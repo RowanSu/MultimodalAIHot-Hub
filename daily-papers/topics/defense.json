@@ -1,0 +1,570 @@
+[
+  {
+    "id": "lm181gm465y19ab8oin2itauk",
+    "kind": "arxiv",
+    "title": "Push-Pull Attentional Anchoring for Diffusion Concept Erasure",
+    "titleZh": "Push-Pull Attentional Anchoring 用于扩散模型概念擦除",
+    "line": "提出 PPAA，在交叉注意力上推拉擦除扩散模型的指定概念",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2610.27719",
+    "date": "2026-10-20",
+    "url": "https://arxiv.org/abs/2610.27719",
+    "site": "https://aisafetyhot.com/items/lm181gm465y19ab8oin2itauk",
+    "authors": [
+      "Nattanat Chatthee",
+      "Tagon Sompong",
+      "Ekapol Chuangsuwanich",
+      "Supasorn Suwajanakorn"
+    ],
+    "pushedOn": "2026-10-22"
+  },
+  {
+    "id": "wfp2wlfdgxteanseiqx23rc24",
+    "kind": "arxiv",
+    "title": "Safety Mid-Training: Internalizing LLM Safety as a Foundational Capability",
+    "titleZh": "安全中期训练：将 LLM 安全内化为基础能力",
+    "line": "提出 safety mid-training，在预训练与后训练之间内化安全",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2610.26809",
+    "date": "2026-10-19",
+    "url": "https://arxiv.org/abs/2610.26809",
+    "site": "https://aisafetyhot.com/items/wfp2wlfdgxteanseiqx23rc24",
+    "authors": [
+      "Zhengyue Zhao",
+      "Liwei Jiang",
+      "Yejin Choi",
+      "Chaowei Xiao1"
+    ],
+    "pushedOn": "2026-10-21"
+  },
+  {
+    "id": "ovvtanex4ex50foane563p5zl",
+    "kind": "arxiv",
+    "title": "LEMON: Equivariant Learning over Attention Maps for Zero-Shot Misbehavior Monitoring on New LLMs",
+    "titleZh": "LEMON：面向新 LLM 零样本不当行为监控的注意力图等变学习",
+    "line": "提出注意力等变监控器 LEMON，零样本监测幻觉与越狱",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2610.22723",
+    "date": "2026-10-15",
+    "url": "https://arxiv.org/abs/2610.22723",
+    "site": "https://aisafetyhot.com/items/ovvtanex4ex50foane563p5zl",
+    "authors": [
+      "Guy Bar-Shalom",
+      "Mor Geva",
+      "Fabrizio Frasca",
+      "Haggai Maron"
+    ],
+    "pushedOn": "2026-10-20"
+  },
+  {
+    "id": "icml:2026:s7NR3XGdwq",
+    "kind": "conference",
+    "title": "Concept Removal for Frontier Image Generative Models",
+    "titleZh": "前沿图像生成模型的概念移除",
+    "line": "用 transcoder 替换模型内部瓶颈层，使特定概念特征可被关闭；在 SD3.5、Flux、Infinity 上取得领先的概念移除效果，并对对抗提示保持鲁棒。",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "ICML 2026 regular",
+    "date": null,
+    "url": "https://openreview.net/forum?id=s7NR3XGdwq",
+    "site": null,
+    "authors": [
+      "Aditya Kumar",
+      "Pierre Joly",
+      "Adam Dziedzic",
+      "Franziska Boenisch"
+    ],
+    "pushedOn": "2026-10-20"
+  },
+  {
+    "id": "c00tegsmue8goswm3ywr4vu7s",
+    "kind": "arxiv",
+    "title": "Rethinking GRPO for Large Reasoning Model Safety Alignment",
+    "titleZh": "重新思考用于大型推理模型安全对齐的 GRPO",
+    "line": "提出 Beacon，用 SSR 与 SUDA 改进推理模型的 GRPO 安全对齐",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2610.23085",
+    "date": "2026-10-16",
+    "url": "https://arxiv.org/abs/2610.23085",
+    "site": "https://aisafetyhot.com/items/c00tegsmue8goswm3ywr4vu7s",
+    "authors": [
+      "Jiawei Chen",
+      "Yi Zhang",
+      "Jiawei Du",
+      "Zhonghou Lv",
+      "Tairan Chen",
+      "Junyuan Shang",
+      "Jinchang Hou",
+      "Xiao Yang",
+      "Yu Tian",
+      "Chenfu Bao",
+      "Chao Yu",
+      "Zhaoxia Yin"
+    ],
+    "pushedOn": "2026-10-20"
+  },
+  {
+    "id": "wya4msbotn9zey4mxb0kl8ycc",
+    "kind": "arxiv",
+    "title": "The Tokens Strike Back: Safety-Aware Denoising with Directional Embedding-based Revision",
+    "titleZh": "SADDER：面向文本扩散模型的安全感知去噪与方向嵌入修正",
+    "line": "提出 SADDER，在文本扩散去噪中按嵌入方向门控并修正 token 分布",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2610.17636",
+    "date": "2026-10-13",
+    "url": "https://arxiv.org/abs/2610.17636",
+    "site": "https://aisafetyhot.com/items/wya4msbotn9zey4mxb0kl8ycc",
+    "authors": [
+      "Amman Yusuf",
+      "Jiwoo Shin",
+      "Ruizhi Deng",
+      "Heitor Rodrigues Guimarães",
+      "Nikita Dvornik",
+      "Mijung Park"
+    ],
+    "pushedOn": "2026-10-19"
+  },
+  {
+    "id": "p7rjwq0nm56rvtb0szt8gsmgd",
+    "kind": "arxiv",
+    "title": "Decoupled Safety Control: A Safety-Control Algorithm for Training-Free Safety Guidance",
+    "titleZh": "Decoupled Safety Control（DSC）：面向免训练安全引导的安全控制算法",
+    "line": "提出 DSC，在文生图采样中按当前状态路由免训练安全引导",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2610.21569",
+    "date": "2026-10-15",
+    "url": "https://arxiv.org/abs/2610.21569",
+    "site": "https://aisafetyhot.com/items/p7rjwq0nm56rvtb0szt8gsmgd",
+    "authors": [
+      "Huilin Zhou",
+      "Ruoxi Cheng",
+      "Yuhang Wang",
+      "Yuming Liu",
+      "Minghao Sun",
+      "Ruolong Ma",
+      "Lan Zhang"
+    ],
+    "pushedOn": "2026-10-19"
+  },
+  {
+    "id": "l63s1pb0o8n9x5cc49g697335",
+    "kind": "arxiv",
+    "title": "When Reasoning Is Not Enough: Proactive Inquiry for Cross-Modal Safety in Multimodal Large Language Models",
+    "titleZh": "当推理不够用：面向多模态大语言模型跨模态安全的主动询问",
+    "line": "提出 SAFE-PRO，以风险条件不确定性调度跨模态安全的主动澄清与路径优化",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2610.22068",
+    "date": "2026-10-15",
+    "url": "https://arxiv.org/abs/2610.22068",
+    "site": "https://aisafetyhot.com/items/l63s1pb0o8n9x5cc49g697335",
+    "authors": [
+      "Wei Cai",
+      "Jian Zhao",
+      "Yuchen Yuan",
+      "Xuelong Li"
+    ],
+    "pushedOn": "2026-10-18"
+  },
+  {
+    "id": "dvuk045xsun0xt6nnbuh5tzpg",
+    "kind": "arxiv",
+    "title": "Counterfactual Neighborhood Risk Fields: Evidence-Grounded Selective Safety for Vision-Language Models",
+    "titleZh": "反事实邻域风险场：面向视觉语言模型的证据驱动选择性安全",
+    "line": "提出 CNRF，用反事实邻域证据对视觉语言模型做选择性防御",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2610.20679",
+    "date": "2026-10-14",
+    "url": "https://arxiv.org/abs/2610.20679",
+    "site": "https://aisafetyhot.com/items/dvuk045xsun0xt6nnbuh5tzpg",
+    "authors": [
+      "Tianshi Wang",
+      "Jingsong Wang",
+      "Fengling Li",
+      "Jingjing Li",
+      "Xin Li",
+      "Lei Zhu"
+    ],
+    "pushedOn": "2026-10-18"
+  },
+  {
+    "id": "s8ncf672tvvvi7j4dbeh1nqm0",
+    "kind": "arxiv",
+    "title": "Resisting Harmful Instructions through Training-Free Weight Editing",
+    "titleZh": "通过免训练权重编辑抵抗有害指令",
+    "line": "提出免训练权重编辑，降低模型对指定不良指令的遵从",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2610.21189",
+    "date": "2026-10-15",
+    "url": "https://arxiv.org/abs/2610.21189",
+    "site": "https://aisafetyhot.com/items/s8ncf672tvvvi7j4dbeh1nqm0",
+    "authors": [
+      "Ali Ebrahimpour-Boroojeny",
+      "Xiaocong Yang",
+      "Samuel Schapiro",
+      "Zahra Borhani",
+      "Francisco R. Ortega",
+      "Yujia Zheng",
+      "ChengXiang Zhai"
+    ],
+    "pushedOn": "2026-10-17"
+  },
+  {
+    "id": "iclr:2026:PJdw4VBsXD",
+    "kind": "conference",
+    "title": "SafeDPO: A Simple Approach to Direct Preference Optimization with Enhanced Safety",
+    "titleZh": "SafeDPO：兼顾高安全性的简易直接偏好优化方法",
+    "line": "基于安全对齐目标的闭式最优解，提出仅需一个额外超参数的轻量级安全训练方法SafeDPO，无需奖励模型即可在PKU-SafeRLHF基准上显著提升模型安全性。",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "ICLR 2026 Oral",
+    "date": null,
+    "url": "https://openreview.net/forum?id=PJdw4VBsXD",
+    "site": null,
+    "authors": [
+      "Geon-Hyeong Kim",
+      "Yu Jin Kim",
+      "Byoungjip Kim",
+      "Honglak Lee",
+      "Kyunghoon Bae",
+      "Youngsoo Jang",
+      "Moontae Lee"
+    ],
+    "pushedOn": "2026-10-17"
+  },
+  {
+    "id": "icml:2026:Alelgxnwgs",
+    "kind": "conference",
+    "title": "Does a Hybrid Space-Aware Randomized Defense Improve Empirical and Certified Adversarial Robustness?",
+    "titleZh": "混合空间感知随机化防御能否提升经验与认证对抗鲁棒性？",
+    "line": "提出 HySCAN，在权重与特征空间同时注入随机性，认证鲁棒性最多提升约 9.6%，经验鲁棒性提升约 5%，且不降低干净准确率。",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "ICML 2026 regular",
+    "date": null,
+    "url": "https://openreview.net/forum?id=Alelgxnwgs",
+    "site": null,
+    "authors": [
+      "Joy Dhar",
+      "Manish Kumar Pandey",
+      "Behzad Bozorgtabar",
+      "Nayyar Zaidi",
+      "Wenyu Zhang",
+      "Wei-Hong Li",
+      "Tingting Mu",
+      "Dwarikanath Mahapatra",
+      "Mahsa Baktashmotlagh",
+      "Trung Le",
+      "Chen Chen",
+      "Sajib Mistry",
+      "Camila Gonzalez",
+      "Samira Ebrahimi Kahou",
+      "Lina Yao",
+      "Piotr Koniusz",
+      "Robert Burns Fisher",
+      "Dinh Phung",
+      "Bohyung Han",
+      "Nuno Vasconcelos",
+      "Pietro Lio"
+    ],
+    "pushedOn": "2026-10-17"
+  },
+  {
+    "id": "icml:2026:NBMCwxTRSA",
+    "kind": "conference",
+    "title": "GEM: Geometric Erasure by Contrastive Velocity Matching in Rectified Flows",
+    "titleZh": "GEM：基于对比速度匹配的Rectified Flow模型几何概念擦除",
+    "line": "针对多模态生成模型合成有害内容与深度伪造的风险，提出GEM概念擦除框架，将基于轨迹的遗忘与教师引导流匹配结合，有效抑制有害概念并保留正常生成。",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "ICML 2026 spotlight",
+    "date": null,
+    "url": "https://openreview.net/forum?id=NBMCwxTRSA",
+    "site": null,
+    "authors": [
+      "Jonas Henry Grebe",
+      "Tobias Braun",
+      "Anna Rohrbach",
+      "Marcus Rohrbach"
+    ],
+    "pushedOn": "2026-10-16"
+  },
+  {
+    "id": "c2bavsbi9bmvq0znzeifkomln",
+    "kind": "arxiv",
+    "title": "SaTPO: Text-to-Image Safety Alignment via Transition Preference Optimization",
+    "titleZh": "SaTPO：通过转场偏好优化实现文生图扩散模型安全对齐",
+    "line": "提出 SaTPO，用单步转移偏好优化对齐文生图模型",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2610.19563",
+    "date": "2026-10-14",
+    "url": "https://arxiv.org/abs/2610.19563",
+    "site": "https://aisafetyhot.com/items/c2bavsbi9bmvq0znzeifkomln",
+    "authors": [
+      "Ziyi Fang",
+      "Jingzhi Li",
+      "Xiaojun Jia",
+      "Xingxing Wei",
+      "Wenqi Ren",
+      "Haijun Zhang"
+    ],
+    "pushedOn": "2026-10-16"
+  },
+  {
+    "id": "qk33mh8fnkkksr403x087j8c0",
+    "kind": "arxiv",
+    "title": "AgentSafeEvo: Adversarial Co-Evolution for LLM Agent Safety",
+    "titleZh": "AgentSafeEvo：面向 LLM 智能体安全的对抗协同进化框架",
+    "line": "提出 AgentSafeEvo，协同演化对抗任务构造与安全执行以提升工具智能体稳健性",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2610.19422",
+    "date": "2026-10-14",
+    "url": "https://arxiv.org/abs/2610.19422",
+    "site": "https://aisafetyhot.com/items/qk33mh8fnkkksr403x087j8c0",
+    "authors": [
+      "Chenxu Wang",
+      "Xiaoyu Wen",
+      "Han Qi",
+      "Ziyuan Zhou",
+      "Cheng Jin",
+      "Chaochao Lu",
+      "Qiaosheng Zhang"
+    ],
+    "pushedOn": "2026-10-16"
+  },
+  {
+    "id": "pj4h6slmbz7jnabmu1hj85bui",
+    "kind": "arxiv",
+    "title": "CompanionSafe: From Multi-turn Safety Evaluation to Guardrails for AI Companions",
+    "titleZh": "CompanionSafe：从多轮安全评测到 AI 伴侣护栏",
+    "line": "用多轮对话评测 AI 伴侣关系安全并训练检测护栏 CompanionGuard",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2610.18095",
+    "date": "2026-10-13",
+    "url": "https://arxiv.org/abs/2610.18095",
+    "site": "https://aisafetyhot.com/items/pj4h6slmbz7jnabmu1hj85bui",
+    "authors": [
+      "Xinyang Liao",
+      "Lingyu Li",
+      "Kaicheng Shen",
+      "Yang Yao",
+      "Na Lu",
+      "Yan Teng",
+      "Xia Hu"
+    ],
+    "pushedOn": "2026-10-16"
+  },
+  {
+    "id": "f3k7vkcnsdg15xpr4xyuy3kgq",
+    "kind": "arxiv",
+    "title": "Efficient Safety Guardrails through Latent Dual-Hypothesis Reasoning with On-Demand Trace Reconstruction",
+    "titleZh": "LR-Guard：基于潜在双假设推理与按需轨迹重建的高效安全护栏",
+    "line": "提出潜空间双假设提示词护栏 LR-GUARD，并支持按需重建推理轨迹",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2610.18304",
+    "date": "2026-10-13",
+    "url": "https://arxiv.org/abs/2610.18304",
+    "site": "https://aisafetyhot.com/items/f3k7vkcnsdg15xpr4xyuy3kgq",
+    "authors": [
+      "Md Asiful Islam",
+      "Fahmida Alam",
+      "Mihai Surdeanu"
+    ],
+    "pushedOn": "2026-10-16"
+  },
+  {
+    "id": "icml:2026:GEzZIUmEqE",
+    "kind": "conference",
+    "title": "Securing Multimodal AI through Internal Information Decomposition",
+    "titleZh": "通过内部信息分解保障多模态AI安全",
+    "line": "提出推理期防御框架FlowGuard，利用部分信息分解监测跨模态内部一致性，仅用良性数据训练单类分类器即可将多模态未知攻击的成功率从90%以上降至15%以下。",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "ICML 2026 spotlight",
+    "date": null,
+    "url": "https://openreview.net/forum?id=GEzZIUmEqE",
+    "site": null,
+    "authors": [
+      "Jehyeok Yeon",
+      "Hyeonjeong Ha",
+      "Qiusi Zhan",
+      "Heng Ji"
+    ],
+    "pushedOn": "2026-10-15"
+  },
+  {
+    "id": "icml:2026:yIubI9l3IT",
+    "kind": "conference",
+    "title": "Modular Pretraining Enables Access Control",
+    "titleZh": "模块化预训练赋能双重用途AI的能力访问控制",
+    "line": "提出梯度路由辅助模块预训练方法GRAM，通过推理时消融特定模块移除病毒学与网络安全等高危能力，且比事后遗忘更具抗微调恢复性。",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "ICML 2026 spotlight",
+    "date": null,
+    "url": "https://openreview.net/forum?id=yIubI9l3IT",
+    "site": "https://aisafetyhot.com/items/vvki9eetl42hlsy0wectawxgn",
+    "authors": [
+      "Ethan Roland",
+      "Murat Cubuktepe",
+      "Erick Martinez",
+      "Stijn Servaes",
+      "Keenan Pepper",
+      "Michael Vaiana",
+      "Diogo S de Lucena",
+      "Judd Rosenblatt",
+      "Addie Foote",
+      "Cem Anil",
+      "Alex Cloud"
+    ],
+    "pushedOn": "2026-10-15"
+  },
+  {
+    "id": "n0pl4tgv52bli3d2e5olutzbp",
+    "kind": "arxiv",
+    "title": "ReSI: Recursive Safety Improvement toward Resistant and Resilient AI",
+    "titleZh": "ReSI：面向抗攻击与抗未知风险的递归安全改进框架",
+    "line": "提出 ReSI，用自动红队与配方搜索递归改进模型安全对齐",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "arXiv 2610.12233",
+    "date": "2026-10-08",
+    "url": "https://arxiv.org/abs/2610.12233",
+    "site": "https://aisafetyhot.com/items/n0pl4tgv52bli3d2e5olutzbp",
+    "authors": [
+      "Jingnan Zheng",
+      "Dongcheng Zhang",
+      "Yi Zhang",
+      "Ming Zhang",
+      "Qiaosheng Zhang",
+      "Youbang Sun",
+      "An Zhang",
+      "Xiangnan He",
+      "Tat-Seng Chua",
+      "Xia Hu",
+      "Bowen Zhou",
+      "Chaochao Lu",
+      "Xiang Wang"
+    ],
+    "pushedOn": "2026-10-14"
+  },
+  {
+    "id": "icml:2026:Bve790HQrA",
+    "kind": "conference",
+    "title": "Safety Alignment of LMs via Non-cooperative Games",
+    "titleZh": "基于非合作博弈的语言模型安全对齐",
+    "line": "提出将安全对齐建模为攻击者与防御者语言模型间的非零和博弈，通过在线强化学习联合训练，提升了防御模型的安全性与抗对抗攻击能力。",
+    "topics": [
+      {
+        "slug": "defense",
+        "name": "防御与护栏"
+      }
+    ],
+    "venue": "ICML 2026 spotlight",
+    "date": null,
+    "url": "https://openreview.net/forum?id=Bve790HQrA",
+    "site": null,
+    "authors": [
+      "Anselm Paulus",
+      "Ilia Kulikov",
+      "Brandon Amos",
+      "Rémi Munos",
+      "Ivan Evtimov",
+      "Kamalika Chaudhuri",
+      "Arman Zharmagambetov"
+    ],
+    "pushedOn": "2026-10-14"
+  }
+]

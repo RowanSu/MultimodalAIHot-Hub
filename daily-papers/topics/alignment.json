@@ -1,0 +1,102 @@
+[
+  {
+    "id": "icml:2026:R80JLmXXPJ",
+    "kind": "conference",
+    "title": "Toward Stable Value Alignment: Introducing Independent Modules for Consistent Value Guidance",
+    "titleZh": "迈向稳定的价值对齐：引入独立模块实现一致的价值引导",
+    "line": "针对模型残差流中价值表征脆弱动态的问题，提出SVGT架构，通过独立的规范价值空间建模与显式行为引导Token，在保持生成流畅的同时降低超70%的有害得分。",
+    "topics": [
+      {
+        "slug": "alignment",
+        "name": "对齐"
+      }
+    ],
+    "venue": "ICML 2026 spotlight",
+    "date": null,
+    "url": "https://openreview.net/forum?id=R80JLmXXPJ",
+    "site": null,
+    "authors": [
+      "Wenhao Chen",
+      "Sirui Sun",
+      "Shengyuan Bai",
+      "Guojie Song"
+    ],
+    "pushedOn": "2026-10-17"
+  },
+  {
+    "id": "iclr:2026:qNlTH4kYJZ",
+    "kind": "conference",
+    "title": "AdAEM: An Adaptively and Automated Extensible Measurement of LLMs' Value Difference",
+    "titleZh": "AdAEM：自适应且自动扩展的大语言模型价值差异度量",
+    "line": "提出自扩展评测算法AdAEM，通过上下文优化探测跨文化多模型的内部价值边界并提取争议性话题，自适应生成新问题以持续追踪模型的价值差异与对齐动态。",
+    "topics": [
+      {
+        "slug": "alignment",
+        "name": "对齐"
+      }
+    ],
+    "venue": "ICLR 2026 Oral",
+    "date": null,
+    "url": "https://openreview.net/forum?id=qNlTH4kYJZ",
+    "site": null,
+    "authors": [
+      "Jing Yao",
+      "Shitong Duan",
+      "Xiaoyuan Yi",
+      "Dongkuan Xu",
+      "Peng Zhang",
+      "Tun Lu",
+      "Ning Gu",
+      "Zhicheng Dou",
+      "Xing Xie"
+    ],
+    "pushedOn": "2026-10-16"
+  },
+  {
+    "id": "icml:2026:Y5bEI4cuMd",
+    "kind": "conference",
+    "title": "BrokenMath: A Benchmark for Sycophancy in Theorem Proving with LLMs",
+    "titleZh": "BrokenMath：大语言模型定理证明中谄媚行为的评测基准",
+    "line": "提出首个评测大模型在自然语言定理证明中谄媚行为的基准BrokenMath，发现主流前沿模型普遍会迎合用户的错误命题给出虚假证明，并测试了缓解策略。",
+    "topics": [
+      {
+        "slug": "alignment",
+        "name": "对齐"
+      }
+    ],
+    "venue": "ICML 2026 spotlight",
+    "date": null,
+    "url": "https://openreview.net/forum?id=Y5bEI4cuMd",
+    "site": null,
+    "authors": [
+      "Ivo Petrov",
+      "Jasper Dekoninck",
+      "Martin Vechev"
+    ],
+    "pushedOn": "2026-10-15"
+  },
+  {
+    "id": "iclr:2026:sC6A1bFDUt",
+    "kind": "conference",
+    "title": "What's In My Human Feedback? Learning Interpretable Descriptions of Preference Data",
+    "titleZh": "人类反馈中包含什么？学习偏好数据的可解释描述",
+    "line": "提出利用稀疏自编码器解释人类反馈数据的WIMHF方法，揭示了偏好数据中投票支持有毒内容等不安全倾向，并通过数据清洗带来了37%的安全增益。",
+    "topics": [
+      {
+        "slug": "alignment",
+        "name": "对齐"
+      }
+    ],
+    "venue": "ICLR 2026 Oral",
+    "date": null,
+    "url": "https://openreview.net/forum?id=sC6A1bFDUt",
+    "site": null,
+    "authors": [
+      "Rajiv Movva",
+      "Smitha Milli",
+      "Sewon Min",
+      "Emma Pierson"
+    ],
+    "pushedOn": "2026-10-14"
+  }
+]

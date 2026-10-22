@@ -1,0 +1,158 @@
+[
+  {
+    "id": "icml:2026:oLmwqIhzqj",
+    "kind": "conference",
+    "title": "Exact Unlearning in Reinforcement Learning",
+    "titleZh": "强化学习中的精确遗忘",
+    "line": "形式化强化学习中的精确遗忘问题，提出TV稳定的RL算法，使删除用户数据后的输出与从未交互不可区分，计算成本仅为重训的一小部分，并证明其接近极小极大最优。",
+    "topics": [
+      {
+        "slug": "privacy",
+        "name": "隐私与数据泄露"
+      }
+    ],
+    "venue": "ICML 2026 spotlight",
+    "date": null,
+    "url": "https://openreview.net/forum?id=oLmwqIhzqj",
+    "site": null,
+    "authors": [
+      "Thanh Nguyen-Tang",
+      "Raman Arora"
+    ],
+    "pushedOn": "2026-10-22"
+  },
+  {
+    "id": "acl:2026:2026.acl-long.72",
+    "kind": "conference",
+    "title": "Leave My Images Alone: Preventing Multi-Modal Large Language Models from Analyzing Images via Visual Prompt Injection",
+    "titleZh": "别动我的图片:用视觉提示注入阻止 MLLM 分析图像",
+    "line": "提出 ImageProtector,在图像中嵌入近乎不可见的扰动使 MLLM 拒答,在六个模型和四个数据集上有效,对部分对策仍具抵抗力。",
+    "topics": [
+      {
+        "slug": "privacy",
+        "name": "隐私与数据泄露"
+      }
+    ],
+    "venue": "ACL 2026 long",
+    "date": null,
+    "url": "https://aclanthology.org/2026.acl-long.72/",
+    "site": null,
+    "authors": [
+      "Zedian Shao",
+      "Hongbin Liu",
+      "Yuepeng Hu",
+      "Neil Zhenqiang Gong"
+    ],
+    "pushedOn": "2026-10-18"
+  },
+  {
+    "id": "iclr:2026:jY7fAo9rfK",
+    "kind": "conference",
+    "title": "Benchmarking Empirical Privacy Protection for Adaptations of Large Language Models",
+    "titleZh": "大语言模型微调经验隐私保护基准评测",
+    "line": "系统评估了差分隐私微调大模型在成员推断与金丝雀提取攻击下的实际隐私风险，发现分布偏移对经验隐私保护具有显著影响。",
+    "topics": [
+      {
+        "slug": "privacy",
+        "name": "隐私与数据泄露"
+      }
+    ],
+    "venue": "ICLR 2026 Oral",
+    "date": null,
+    "url": "https://openreview.net/forum?id=jY7fAo9rfK",
+    "site": null,
+    "authors": [
+      "Bartłomiej Marek",
+      "Lorenzo Rossi",
+      "Vincent Hanke",
+      "Xun Wang",
+      "Michael Backes",
+      "Franziska Boenisch",
+      "Adam Dziedzic"
+    ],
+    "pushedOn": "2026-10-16"
+  },
+  {
+    "id": "iclr:2026:0FJYicpOj0",
+    "kind": "conference",
+    "title": "Gaussian certified unlearning in high dimensions: A hypothesis testing approach",
+    "titleZh": "高维空间中的高斯可认证机器遗忘：基于假设检验的方法",
+    "line": "提出面向高维机制的ε-高斯可认证性，理论证明单步牛顿法结合高斯噪声即可同时实现隐私消除与模型精度。",
+    "topics": [
+      {
+        "slug": "privacy",
+        "name": "隐私与数据泄露"
+      }
+    ],
+    "venue": "ICLR 2026 Oral",
+    "date": null,
+    "url": "https://openreview.net/forum?id=0FJYicpOj0",
+    "site": null,
+    "authors": [
+      "Aaradhya Pandey",
+      "Arnab Auddy",
+      "Haolin Zou",
+      "Arian Maleki",
+      "Sanjeev Kulkarni"
+    ],
+    "pushedOn": "2026-10-16"
+  },
+  {
+    "id": "icml:2026:bA6BgSbaUi",
+    "kind": "conference",
+    "title": "How much can language models memorize?",
+    "titleZh": "语言模型能记忆多少内容？",
+    "line": "提出区分非预期记忆与泛化的新方法，测定GPT模型容量约为每参数3.6比特，并建立了模型容量、数据规模与成员推断之间的标度律。",
+    "topics": [
+      {
+        "slug": "privacy",
+        "name": "隐私与数据泄露"
+      }
+    ],
+    "venue": "ICML 2026 spotlight",
+    "date": null,
+    "url": "https://openreview.net/forum?id=bA6BgSbaUi",
+    "site": null,
+    "authors": [
+      "John Xavier Morris",
+      "Chawin Sitawarin",
+      "Chuan Guo",
+      "Narine Kokhlikyan",
+      "G. Edward Suh",
+      "Alexander M Rush",
+      "Kamalika Chaudhuri",
+      "Saeed Mahloujifar"
+    ],
+    "pushedOn": "2026-10-14"
+  },
+  {
+    "id": "iclr:2026:ZfdnZhOP0k",
+    "kind": "conference",
+    "title": "Hubble: a Model Suite to Advance the Study of LLM Memorization",
+    "titleZh": "Hubble：推进大语言模型记忆研究的模型套件",
+    "line": "发布开源模型套件Hubble，通过可控插入文本模拟记忆风险，揭示敏感数据频率和训练阶段对记忆的影响，为成员推断与机器遗忘提供基准。",
+    "topics": [
+      {
+        "slug": "privacy",
+        "name": "隐私与数据泄露"
+      }
+    ],
+    "venue": "ICLR 2026 Oral",
+    "date": null,
+    "url": "https://openreview.net/forum?id=ZfdnZhOP0k",
+    "site": null,
+    "authors": [
+      "Johnny Wei",
+      "Ameya Godbole",
+      "Mohammad Aflah Khan",
+      "Ryan Yixiang Wang",
+      "Xiaoyuan Zhu",
+      "James Flemings",
+      "Nitya Kashyap",
+      "Krishna P. Gummadi",
+      "Willie Neiswanger",
+      "Robin Jia"
+    ],
+    "pushedOn": "2026-10-14"
+  }
+]
