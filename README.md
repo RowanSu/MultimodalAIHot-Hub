@@ -2,7 +2,7 @@
 
 多模态研究的每日论文归档、方向索引与 Agent 技能。本仓库目前用于本地开发，GitHub 仓库保持私有。
 
-- 网站代码：相邻目录 `../myhot`，本地网站 http://localhost:3000。
+- 网站代码：相邻目录 `../MultimodalAIHot`，本地网站 http://localhost:3000。
 - 本地 Hub：本目录。网站后端发布结果经 HTTP 导出到这里，不需要 GitHub Token。
 - 论文：arXiv 原始发表日期；Hugging Face 提供热点信号，同一 arXiv ID 合并；会议来自官方论文库，按会议与届次浏览。
 - 每日推荐目标 30 篇，跨日去重。推荐日期与发表日期分开；不足时展示实际数量。
