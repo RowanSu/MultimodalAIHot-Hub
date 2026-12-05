@@ -1,0 +1,76 @@
+name: Publish research Hub
+
+on:
+  schedule:
+    # 22:40 Beijing time, after the site's 18:25 research sync.
+    - cron: "40 14 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Recommendation date (YYYY-MM-DD); blank uses today's Beijing date"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-research-hub
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      HUB_SITE_URL: ${{ vars.HUB_SITE_URL }}
+      HUB_API_BASE: ${{ vars.HUB_API_BASE }}
+      HUB_DATE: ${{ inputs.date }}
+    steps:
+      - name: Check publication settings
+        env:
+          WEBSITE_SOURCE_TOKEN: ${{ secrets.WEBSITE_SOURCE_TOKEN }}
+        run: |
+          test -n "$HUB_SITE_URL" || { echo 'Set HUB_SITE_URL in Hub repository variables'; exit 1; }
+          test -n "$WEBSITE_SOURCE_TOKEN" || { echo 'Set WEBSITE_SOURCE_TOKEN in Hub repository secrets'; exit 1; }
+      - name: Check out Hub
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: hub
+      - name: Check out website exporter
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: RowanSu/MultimodalAIHot
+          ref: main
+          path: website
+          token: ${{ secrets.WEBSITE_SOURCE_TOKEN }}
+          persist-credentials: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - name: Install website exporter dependencies
+        working-directory: website
+        run: npm ci --no-audit --no-fund
+      - name: Export published papers
+        shell: bash
+        working-directory: website
+        env:
+          HUB_SOURCE_BASIC_AUTH: ${{ secrets.HUB_SOURCE_BASIC_AUTH }}
+        run: |
+          args=(--base "${HUB_API_BASE:-$HUB_SITE_URL}" --site "$HUB_SITE_URL" --out "$GITHUB_WORKSPACE/hub")
+          if [ -n "$HUB_DATE" ]; then args+=(--date "$HUB_DATE"); fi
+          node scripts/export-research-hub.ts "${args[@]}"
+      - name: Commit and push Hub archives
+        shell: bash
+        working-directory: hub
+        run: |
+          git add README.md topics.json status.json daily-papers papers
+          if git diff --cached --quiet; then
+            echo 'Hub archives are already current'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Publish research papers for ${HUB_DATE:-$(TZ=Asia/Shanghai date +%F)}"
+          git push origin HEAD:main
