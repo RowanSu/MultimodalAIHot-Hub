@@ -1,0 +1,89 @@
+{
+  "kind": "daily",
+  "key": "2026-11-07",
+  "issueNumber": 3,
+  "title": "多模日报 · 2026-11-07",
+  "generatedAt": "2026-11-07T00:00:45.629Z",
+  "overview": null,
+  "highlights": [
+    {
+      "title": "METR 审计发现 Anthropic 或已在 7 月越过自身 AI 加速预警阈值",
+      "summary": "METR 对 Anthropic 的审计认为，其模型能力增速自 2025 年 10 月起约为此前的 1.9 倍，AECI 年增从约 15 分升至 29 分，可能已在 7 月 15 日触及自身预警阈值。",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/metr-finds-anthropic-may-have-crossed-its-own-ai-acceleration-warning-threshold-back-in-july/",
+      "itemId": "gxof5xs5t6arj8hl64f6ylsqv",
+      "available": true
+    },
+    {
+      "title": "PlayGen2：用显式 3D 状态学习实时可玩世界",
+      "summary": null,
+      "sourceName": "",
+      "sourceUrl": "",
+      "itemId": "a8iepc6tguouzdqeeujfaks8u",
+      "available": false
+    },
+    {
+      "title": "Ai2 发布 ToyBlocks 机器人学习仿真框架",
+      "summary": "Ai2 发布 ToyBlocks，一个围绕机械臂与桌面方块的开源仿真框架，可自动生成任务与演示数据并评测机器人行为。框架在 Isaac Lab 中用强化学习与运动规划生成推、翻、旋转等技能，单块 GPU 上并行执行规划，最高达 24 倍实时速度。",
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/allenai/toyblocks",
+      "itemId": "b4g9rr6lhoph81xd885k649b9",
+      "available": true
+    }
+  ],
+  "sections": [
+    {
+      "label": "行业动态",
+      "summary": null,
+      "items": [
+        {
+          "title": "Anthropic 1.5 万亿美元 IPO 遇阻，投资者质疑估值过高",
+          "summary": "Anthropic 的 IPO 因投资者质疑 1.5 万亿美元估值而遇阻，部分潜在投资方怀疑原定下周启动的路演能否如期进行。据路透社报道，9 月时公司还曾瞄准最高 2 万亿美元估值，如今有投资者提出仅 1 万亿美元的估值；投资者要求更大折价，理由是 Anthropic 仍在亏损并为扩展 AI 基础设施持续消耗现金，且更新后的 S-1 文件缺少 10 月营收数据。",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/anthropics-1-5-trillion-ipo-hits-resistance-as-investors-balk-at-valuation/",
+          "itemId": "en0xxpay4qcr6l1zduui5ryuz",
+          "available": true
+        },
+        {
+          "title": "METR 审计发现 Anthropic 或已在 7 月越过自身 AI 加速预警阈值",
+          "summary": "METR 对 Anthropic 的审计认为，其模型能力增速自 2025 年 10 月起约为此前的 1.9 倍，AECI 年增从约 15 分升至 29 分，可能已在 7 月 15 日触及自身预警阈值。",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/metr-finds-anthropic-may-have-crossed-its-own-ai-acceleration-warning-threshold-back-in-july/",
+          "itemId": "gxof5xs5t6arj8hl64f6ylsqv",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "论文研究",
+      "summary": null,
+      "items": [
+        {
+          "title": "PlayGen2：用显式 3D 状态学习实时可玩世界",
+          "summary": null,
+          "sourceName": "",
+          "sourceUrl": "",
+          "itemId": "a8iepc6tguouzdqeeujfaks8u",
+          "available": false
+        },
+        {
+          "title": "Ai2 发布 ToyBlocks 机器人学习仿真框架",
+          "summary": "Ai2 发布 ToyBlocks，一个围绕机械臂与桌面方块的开源仿真框架，可自动生成任务与演示数据并评测机器人行为。框架在 Isaac Lab 中用强化学习与运动规划生成推、翻、旋转等技能，单块 GPU 上并行执行规划，最高达 24 倍实时速度。",
+          "sourceName": "Hugging Face Blog",
+          "sourceUrl": "https://huggingface.co/blog/allenai/toyblocks",
+          "itemId": "b4g9rr6lhoph81xd885k649b9",
+          "available": true
+        },
+        {
+          "title": "WeLM-Image：面向视觉智能的统一图像生成模型",
+          "summary": null,
+          "sourceName": "",
+          "sourceUrl": "",
+          "itemId": "tf3x3as27mu8r8g1hgnwabdyv",
+          "available": false
+        }
+      ]
+    }
+  ],
+  "flashes": []
+}

@@ -1,0 +1,184 @@
+{
+  "kind": "daily",
+  "key": "2026-11-11",
+  "issueNumber": 7,
+  "title": "多模日报 · 2026-11-11",
+  "generatedAt": "2026-11-11T00:00:30.134Z",
+  "overview": null,
+  "highlights": [
+    {
+      "title": "微软研究提出 Lazarus：改写休眠神经元给 AI 智能体植入后门",
+      "summary": "微软研究人员披露名为 Lazarus 的后门技术，只需改写 LLM 中不到 10 个休眠神经元、无需训练，就能让智能体在隐藏触发条件出现时执行攻击者命令，例如时钟跨入 2027 年后下载并运行攻击者代码。",
+      "sourceName": "Microsoft Research",
+      "sourceUrl": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+      "itemId": "ad0gap1ztpabl2mw1kz7izifg",
+      "available": true
+    },
+    {
+      "title": "Google DeepMind 推出 AlphaProof Code，用 AI 智能体形式化验证 Signal 协议代码",
+      "summary": "Google DeepMind 发布 AlphaProof Code，一个多 LLM 智能体形式化验证框架，并用它数学证明了 Signal 协议实际代码的关键安全属性。",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "itemId": "yp3wncxwqy9t6nxu0vo9hzwz9",
+      "available": true
+    },
+    {
+      "title": "Anthropic Fable 5.2 在真实自由职业任务基准中完成率升至 41.3%",
+      "summary": "Anthropic 的 Fable 5.2 在 Scale Labs 的 RLI 基准中完成了 41.3% 的真实自由职业任务，而该基准约一年前上线时最高系统 Manus 仅完成 2.5%。",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropics-fable-5-2-completes-41-percent-of-real-freelance-jobs-up-from-2-5-percent-a-year-ago/",
+      "itemId": "pxx4hm4npig2jjyxu48z2inin",
+      "available": true
+    }
+  ],
+  "sections": [
+    {
+      "label": "多模态基础模型与架构",
+      "summary": null,
+      "items": [
+        {
+          "title": "Google DeepMind 发布 Gemini 4 Carbon 前沿模型",
+          "summary": "Google DeepMind 面向开发者、企业、科研人员和消费者开放 Gemini 4 Carbon，称其在网络安全能力和长程智能体工作流上达到前沿水平。",
+          "sourceName": "Google DeepMind",
+          "sourceUrl": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+          "itemId": "k1u5g1pttjznhnpt0pp69h5qz",
+          "available": true
+        },
+        {
+          "title": "Hugging Face 解读决策模型：统一接口、三类决策原语与生态支持",
+          "summary": "Hugging Face 发文介绍决策模型，即不生成文本、直接对预设选项输出概率分布，接口为状态加问题加允许答案得到决策与概率。",
+          "sourceName": "Hugging Face Blog",
+          "sourceUrl": "https://huggingface.co/blog/decision",
+          "itemId": "electeafq59k77i66nmpbtnh5",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态理解与推理",
+      "summary": null,
+      "items": [
+        {
+          "title": "ElevenLabs 发布语音转文字模型 Scribe v3 与 Scribe v3 Live",
+          "summary": "ElevenLabs 发布两款语音转文字模型 Scribe v3 和 Scribe v3 Live。",
+          "sourceName": "ElevenLabs Blog",
+          "sourceUrl": "https://elevenlabs.io/blog/scribe-v3",
+          "itemId": "pl5a12chw8vbf1dbnw62c38zq",
+          "available": true
+        },
+        {
+          "title": "为言语障碍者定制语音识别：用 LoRA 微调 Whisper 并开发 AVoz 应用",
+          "summary": null,
+          "sourceName": "",
+          "sourceUrl": "",
+          "itemId": "xorm6snjugaphzi0s4biothvj",
+          "available": false
+        }
+      ]
+    },
+    {
+      "label": "多模态生成与编辑",
+      "summary": null,
+      "items": [
+        {
+          "title": "量子位实测字节Seedream 5.5：100轮图像编辑与多图融合表现",
+          "summary": "量子位在豆包中实测字节 Seedream 5.5，用100轮连续编辑手表时间对比 GPT-Image 2.6，后者约第10轮开始畸变，Seedream 5.5 后期虽有畸变但保真度更高。",
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/11/508828.html",
+          "itemId": "jskobmi124ypjl358jbm1tzmu",
+          "available": true
+        },
+        {
+          "title": "Fable 5.2 首批实测汇总：网友用它做游戏、视频和 3D 建模",
+          "summary": "量子位汇总了 Fable 5.2 发布后海外开发者的首批实测案例，覆盖游戏开发、纯代码生成视频、作曲和 3D 建模等场景。",
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/11/508912.html",
+          "itemId": "ksm1chainksy7g83bg8ircexl",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "具身智能与机器人学习",
+      "summary": null,
+      "items": [
+        {
+          "title": "MolmoBot：大规模仿真实现零样本操作迁移",
+          "summary": null,
+          "sourceName": "",
+          "sourceUrl": "",
+          "itemId": "paaiedt4hzenx654fyztjghxl",
+          "available": false
+        }
+      ]
+    },
+    {
+      "label": "数据集、基准与评测",
+      "summary": null,
+      "items": [
+        {
+          "title": "Anthropic Fable 5.2 在真实自由职业任务基准中完成率升至 41.3%",
+          "summary": "Anthropic 的 Fable 5.2 在 Scale Labs 的 RLI 基准中完成了 41.3% 的真实自由职业任务，而该基准约一年前上线时最高系统 Manus 仅完成 2.5%。",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/anthropics-fable-5-2-completes-41-percent-of-real-freelance-jobs-up-from-2-5-percent-a-year-ago/",
+          "itemId": "pxx4hm4npig2jjyxu48z2inin",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态安全、可信与可控性",
+      "summary": null,
+      "items": [
+        {
+          "title": "微软研究提出 Lazarus：改写休眠神经元给 AI 智能体植入后门",
+          "summary": "微软研究人员披露名为 Lazarus 的后门技术，只需改写 LLM 中不到 10 个休眠神经元、无需训练，就能让智能体在隐藏触发条件出现时执行攻击者命令，例如时钟跨入 2027 年后下载并运行攻击者代码。",
+          "sourceName": "Microsoft Research",
+          "sourceUrl": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+          "itemId": "ad0gap1ztpabl2mw1kz7izifg",
+          "available": true
+        },
+        {
+          "title": "Google DeepMind 推出 AlphaProof Code，用 AI 智能体形式化验证 Signal 协议代码",
+          "summary": "Google DeepMind 发布 AlphaProof Code，一个多 LLM 智能体形式化验证框架，并用它数学证明了 Signal 协议实际代码的关键安全属性。",
+          "sourceName": "Google DeepMind",
+          "sourceUrl": "https://deepmind.google/blog/introducing-alphaproof-code/",
+          "itemId": "yp3wncxwqy9t6nxu0vo9hzwz9",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态生态、产业与治理",
+      "summary": null,
+      "items": [
+        {
+          "title": "OpenAI 在 ChatGPT 中推出 Businesses 功能",
+          "summary": null,
+          "sourceName": "",
+          "sourceUrl": "",
+          "itemId": "sveai0co2o69puhvrtkefr90q",
+          "available": false
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "title": "Google DeepMind 发布 Gemini Robotics 2.5 视觉-语言-动作模型",
+      "summary": "Google DeepMind 发布 Gemini Robotics 2.5，称其为目前能力最强的视觉-语言-动作（VLA）模型，在技能广度与学习速度上均有提升。",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "itemId": "n41g115u35t4542f14sz7e1dd",
+      "available": true
+    },
+    {
+      "title": "Anthropic 启动 IPO 路演，每股 70 至 78 美元、目标估值 1.02 万亿美元",
+      "summary": "Anthropic 启动 IPO 路演，计划发行 8.25 亿股 A 类普通股，定价区间 70 至 78 美元，拟募资至多 644 亿美元，按招股书股本计算目标估值最高 1.02 万亿美元。",
+      "sourceName": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-kicks-off-ipo-roadshow-offering-shares-at-70-to-78-and-targeting-a-trillion-dollar-valuation/",
+      "itemId": "d1pevas6crcplnnbdmbrt2v2r",
+      "available": true
+    }
+  ]
+}

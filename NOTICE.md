@@ -1,7 +1,7 @@
 # 来源与保留内容
 
-结构参考 [AI Safety HOT Hub](https://github.com/wuyoscar/AISafetyHot-Hub)。本仓库由站主通过本地上传建立；原始品牌、历史归档和 Agent 配置已移至 `reference/aisafetyhot/`，保留原路径结构与原许可证副本，供开发参考。
+网站框架参考 [AIHOT](https://github.com/KKKKhazix/AIHOT)（[项目网站](https://aihot.news)）；网站与 Hub 联动、归档及 Agent 接入参考 [AISafetyHot](https://github.com/wuyoscar/AISafetyHot)（[项目网站](https://aisafetyhot.com/zh)）。原站参考资料保存在 `reference/aisafetyhot/`，仅供开发参考，不作为本站归档发布。
 
-根目录 `LICENSE` 保留原仓库的许可声明，适用于继承的原站资料；本次新增的多模态配置、脚本与技能尚未另行指定发布许可，公开前由站主确定。原论文版权归作者和出版方。本站不将原站解读与历史推荐宣称为自己的成果，也不沿用其作者邮箱、捐赠入口或服务授权说明。
+根目录 `LICENSE` 仅适用于 Multimodal AI HOT 有权许可的本站新增文字内容。`reference/aisafetyhot/` 中的原站资料及任何继承内容仍依其原始许可与署名使用；原论文、文章、图片版权归各自作者和出版方。本站脚本、技能与其他代码不因文字内容许可自动获得相同授权。本站不将原站解读与历史推荐宣称为自己的成果，也不沿用其作者邮箱、捐赠入口或服务授权说明。
 
 原站公开仓库不包含采集后端和发布调度器。本站的导出器对接的是相邻 `MultimodalAIHot` 网站的论文接口；GitHub Actions 可直接把已发布结果归档到本 Hub。

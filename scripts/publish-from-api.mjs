@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
+import { access, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
@@ -131,17 +131,66 @@ const files = new Map([
     return [day, { count: ids.length, ids, idsSha256: createHash("sha256").update(ids.join("\n")).digest("hex") }];
   })) })],
 ]);
+const reportIndex = await get("/api/site/reports/daily");
+if (reportIndex.kind !== "daily" || !Array.isArray(reportIndex.items)) throw new Error("Unexpected daily report index");
+const reportItems = reportIndex.items.filter((item) => /^\d{4}-\d{2}-\d{2}$/.test(item.key)).sort((a, b) => b.key.localeCompare(a.key));
+const latestReportKey = reportItems[0]?.key;
+let latestReport = null;
+const citation = (item) => ({
+  title: item.title, summary: item.summary ?? null, sourceName: item.sourceName,
+  sourceUrl: item.sourceUrl, itemId: item.itemId, available: item.available,
+});
+const renderCitation = (item) => {
+  const href = item.available && item.itemId ? `${site}/items/${encodeURIComponent(item.itemId)}` : item.sourceUrl;
+  const source = item.sourceUrl?.startsWith("https://") || item.sourceUrl?.startsWith("http://") ? `[${plain(item.sourceName)}](${item.sourceUrl})` : plain(item.sourceName);
+  return [`- **[${plain(item.title)}](${href})**${source ? ` · ${source}` : ""}`, ...(item.summary ? [`  ${plain(item.summary)}`] : [])];
+};
+for (const item of reportItems) {
+  const filename = `daily/${item.key.slice(0, 4)}/${item.key}`;
+  let exists = false;
+  try { await access(path.join(out, `${filename}.json`)); exists = true; } catch { /* First publication for this issue. */ }
+  if (exists && item.key !== date && item.key !== latestReportKey) continue;
+  const report = await get(`/api/site/reports/daily/${item.key}`);
+  if (report.kind !== "daily" || report.key !== item.key || !Array.isArray(report.sections)) throw new Error(`Unexpected daily report: ${item.key}`);
+  const published = {
+    kind: "daily", key: report.key, issueNumber: report.issueNumber, title: report.title,
+    generatedAt: report.generatedAt, overview: report.overview,
+    highlights: report.highlights.map(citation),
+    sections: report.sections.map((section) => ({ label: section.label, summary: section.summary, items: section.items.map(citation) })),
+    flashes: report.flashes.map(citation),
+  };
+  if (item.key === latestReportKey) latestReport = published;
+  const lines = [`# ${plain(report.title)}`, "", `[网站阅读](${site}/daily/${item.key}) · 第 ${report.issueNumber} 期 · ${item.key}`, ""];
+  if (report.overview) lines.push(plain(report.overview), "");
+  if (report.highlights.length) lines.push("## 重点", "", ...report.highlights.flatMap(renderCitation), "");
+  for (const section of report.sections) lines.push(`## ${plain(section.label)}`, "", ...(section.summary ? [plain(section.summary), ""] : []), ...section.items.flatMap(renderCitation), "");
+  if (report.flashes.length) lines.push("## 快讯", "", ...report.flashes.flatMap(renderCitation), "");
+  files.set(`${filename}.json`, json(published));
+  files.set(`${filename}.md`, lines.join("\n") + "\n");
+}
+files.set("daily/README.md", ["# 多模日报归档", "", "以下为网站已发布的日报；点击日期阅读 Hub 文件，正文中的标题可跳到站内动态或原始来源。", "", ...reportItems.map((item) => `- [${item.key}](./${item.key.slice(0, 4)}/${item.key}.md) · ${plain(item.title)} · ${item.count} 条`), ""].join("\n"));
 for (const [topic, rows] of byTopic) files.set(`daily-papers/topics/${topic}.json`, json(rows));
 for (const { id } of directions) if (!byTopic.has(id)) files.set(`daily-papers/topics/${id}.json`, json([]));
 const readme = await readFile(path.join(out, "README.md"), "utf8");
 if (!/<!-- papers:start -->[\s\S]*?<!-- papers:end -->/.test(readme)) throw new Error("Hub README is missing papers:start/end markers");
+if (!/<!-- today:start -->[\s\S]*?<!-- today:end -->/.test(readme)) throw new Error("Hub README is missing today:start/end markers");
 const latestDay = [...all.keys()].sort().at(-1);
 const latest = all.get(latestDay);
-const block = [`### ${latestDay} · ${latest.length} 篇`, "", ...latest.map((row, index) => `${index + 1}. [${plain(row.title)}](${row.url}) · ${row.date ?? row.venue ?? "会议论文"}`)].join("\n");
-files.set("README.md", readme.replace(/<!-- papers:start -->[\s\S]*?<!-- papers:end -->/, () => `<!-- papers:start -->\n${block}\n<!-- papers:end -->`));
+const block = [`### ${latestDay} · ${latest.length} 篇`, "", ...latest.flatMap((row, index) => [
+  `${index + 1}. **[${plain(row.title)}](${row.url})**`,
+  `   ${[plain(row.line), row.topics.map((topic) => plain(topic.name)).join(" / "), row.venue, row.date, `[站内阅读](${row.site})`].filter(Boolean).join(" · ")}`,
+])].join("\n");
+const today = latestReport ? [
+  `### 多模日报 · ${latestReport.key}`,
+  ...latestReport.sections.flatMap((section) => section.items).slice(0, 5).map((item) => `- [${plain(item.title)}](${item.available && item.itemId ? `${site}/items/${encodeURIComponent(item.itemId)}` : item.sourceUrl})`),
+  `[阅读完整日报](${site}/daily/${latestReport.key}) · [Hub 归档](daily/${latestReport.key.slice(0, 4)}/${latestReport.key}.md)`,
+].join("\n") : "日报归档将在网站发布后自动出现在这里。";
+files.set("README.md", readme
+  .replace(/<!-- today:start -->[\s\S]*?<!-- today:end -->/, () => `<!-- today:start -->\n${today}\n<!-- today:end -->`)
+  .replace(/<!-- papers:start -->[\s\S]*?<!-- papers:end -->/, () => `<!-- papers:start -->\n${block}\n<!-- papers:end -->`));
 for (const [filename, content] of files) {
   const target = path.join(out, filename);
   await mkdir(path.dirname(target), { recursive: true });
   await writeFile(target, content, "utf8");
 }
-console.log({ date, picks: daily.length, originalDatePapers: originals.length, files: files.size });
+console.log({ date, picks: daily.length, originalDatePapers: originals.length, reports: reportItems.length, files: files.size });

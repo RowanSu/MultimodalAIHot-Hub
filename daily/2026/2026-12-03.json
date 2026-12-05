@@ -1,0 +1,256 @@
+{
+  "kind": "daily",
+  "key": "2026-12-03",
+  "issueNumber": 29,
+  "title": "多模日报 · 2026-12-03",
+  "generatedAt": "2026-12-03T00:00:37.700Z",
+  "overview": null,
+  "highlights": [
+    {
+      "title": "Ai2 发布 MolmoWeb 2 视觉网页智能体，开源 4B 至 27B 模型权重与训练数据",
+      "summary": "Ai2 发布 MolmoWeb 2 系列视觉网页智能体，开源 4B、27B 等三个尺寸的模型权重、训练数据、训练代码与数据生成流程。",
+      "sourceName": "Allen Institute for AI Blog",
+      "sourceUrl": "https://allenai.org/blog/molmoweb2",
+      "itemId": "b0xvghvkcw9n515v6z4x9jxfy",
+      "available": true
+    },
+    {
+      "title": "OpenAI 将常驻 AI 智能体 dots 开放给 ChatGPT Plus 等付费用户",
+      "summary": "OpenAI 宣布 24 小时运行的 AI 智能体 dots 向 ChatGPT Plus、Pro、Business Standard、Business Premium 全球用户开放，Enterprise 默认启用，欧洲经济区、英国、瑞士也可使用。",
+      "sourceName": "Impress Watch · AI",
+      "sourceUrl": "https://www.watch.impress.co.jp/docs/news/2161413.html",
+      "itemId": "emkc2krt3t0f3ks4x7g8bnnqh",
+      "available": true
+    },
+    {
+      "title": "OpenAI 将 Dots 智能体开放给 ChatGPT Plus 订阅用户",
+      "summary": "OpenAI 把 9 月推出的自主智能体 Dots 开放给 ChatGPT Plus 订阅用户，并扩展到欧洲经济区、英国和瑞士。Dots 通过自己的虚拟电脑执行任务，接入 Slack、Gmail、Google Drive、Figma 等 1 万多项服务，可预订餐厅、下单买菜、起草邮件并在后台监控价格和日程变化。",
+      "sourceName": "Absolute Geeks",
+      "sourceUrl": "https://www.absolutegeeks.com/tech-news/openai-unleashes-dots-on-plus-subscribers-and-meta-should-be-worried/",
+      "itemId": "jwhem18b0iymtjp35r1isnslg",
+      "available": true
+    }
+  ],
+  "sections": [
+    {
+      "label": "多模态基础模型与架构",
+      "summary": null,
+      "items": [
+        {
+          "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate",
+          "summary": "Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate，主打更快的实时交互。相比 9 月的 3.8 Live，Gemini 4 Live 首次音频延迟从超过 1 秒降至 0.39 秒，官方称首音频时间缩短 3 倍以上；高思考档位下 Tau Voice v2 得分 79.6%（3.8 Live 为 65.1%）。",
+          "sourceName": "9to5Google · Gemini",
+          "sourceUrl": "https://9to5google.com/2026/12/02/gemini-4-live/",
+          "itemId": "pvolfnad7kcuqotouggg34qql",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "通用 AI 模型与机制研究",
+      "summary": null,
+      "items": [
+        {
+          "title": "Anthropic 发布 Claude 撰写的数学论文，给出希尔伯特空间不变子空间问题反例",
+          "summary": "Anthropic 在 GitHub 上传一篇由 Claude 研究模型于 2026 年 11 月 14 日独立产出的数学论文，给出希尔伯特空间 ℓ² 上存在唯一闭不变子空间仅为 {0} 和全空间的有界线性算子反例，即不变子空间问题答案为否。",
+          "sourceName": "机器之心 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077681&idx=1&sn=99362ea287b1f6df721b5064efe5a64b&chksm=85313a79432f8417b2c7d269fdec95bb6e51008f26d4a511aa8e63ddc81de5d6ea45f36e5cf8&scene=126&sessionid=1796249733#rd",
+          "itemId": "kbjbche5mqpxz4v3rwzb3uswa",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "3D、空间智能与世界模型",
+      "summary": null,
+      "items": [
+        {
+          "title": "小米发布 Xiaomi-Robotics-U1 多视角生成与编辑模型",
+          "summary": "小米发布 Xiaomi-Robotics-U1，称其为具身智能领域首个通用多视角生成与编辑模型，把基于机器人状态的多视角场景生成与基于指令的多视角编辑统一在同一框架内，支持迁移、替换、添加、移除、移动五类操作。",
+          "sourceName": "凤凰网",
+          "sourceUrl": "https://tech.ifeng.com/c/8yX4mX4CgDU",
+          "itemId": "mqa6jabr906x88alrcel9kk97",
+          "available": true
+        },
+        {
+          "title": "字节PICO发布MR头显PICO Space Pro，首发搭载PICO OS 6并接入豆包",
+          "summary": "字节跳动旗下PICO发布高端旗舰MR头显PICO Space Pro，起售价15999元、256GB版本首销优惠价13499元，搭载高通旗舰XR芯片与自研PICO Luna芯片，头显重量264克。",
+          "sourceName": "智东西",
+          "sourceUrl": "https://zhidx.com/p/616496.html",
+          "itemId": "bcvz1pa3twtuhu1ezu77t1rp8",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "Agent 与交互",
+      "summary": null,
+      "items": [
+        {
+          "title": "Ai2 发布 MolmoWeb 2 视觉网页智能体，开源 4B 至 27B 模型权重与训练数据",
+          "summary": "Ai2 发布 MolmoWeb 2 系列视觉网页智能体，开源 4B、27B 等三个尺寸的模型权重、训练数据、训练代码与数据生成流程。",
+          "sourceName": "Allen Institute for AI Blog",
+          "sourceUrl": "https://allenai.org/blog/molmoweb2",
+          "itemId": "b0xvghvkcw9n515v6z4x9jxfy",
+          "available": true
+        },
+        {
+          "title": "OpenAI 将常驻 AI 智能体 dots 开放给 ChatGPT Plus 等付费用户",
+          "summary": "OpenAI 宣布 24 小时运行的 AI 智能体 dots 向 ChatGPT Plus、Pro、Business Standard、Business Premium 全球用户开放，Enterprise 默认启用，欧洲经济区、英国、瑞士也可使用。",
+          "sourceName": "Impress Watch · AI",
+          "sourceUrl": "https://www.watch.impress.co.jp/docs/news/2161413.html",
+          "itemId": "emkc2krt3t0f3ks4x7g8bnnqh",
+          "available": true
+        },
+        {
+          "title": "OpenAI 将 Dots 智能体开放给 ChatGPT Plus 订阅用户",
+          "summary": "OpenAI 把 9 月推出的自主智能体 Dots 开放给 ChatGPT Plus 订阅用户，并扩展到欧洲经济区、英国和瑞士。Dots 通过自己的虚拟电脑执行任务，接入 Slack、Gmail、Google Drive、Figma 等 1 万多项服务，可预订餐厅、下单买菜、起草邮件并在后台监控价格和日程变化。",
+          "sourceName": "Absolute Geeks",
+          "sourceUrl": "https://www.absolutegeeks.com/tech-news/openai-unleashes-dots-on-plus-subscribers-and-meta-should-be-worried/",
+          "itemId": "jwhem18b0iymtjp35r1isnslg",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "数据集、基准与评测",
+      "summary": null,
+      "items": [
+        {
+          "title": "Amazon Ergo 与 Claude Opus 5.5 基准对比：每任务成本与能力边界",
+          "summary": "Amazon Ergo 在 DeepSWE 上以 74.2% 略高于 Claude Opus 5.5 的 71.3%，AutomationBench-AA 上两者接近（70.0 对 69.5），Bedrock 定价为每百万输入 token 1 美元、输出 3 美元。",
+          "sourceName": "agentspulse.github.io",
+          "sourceUrl": "https://agentspulse.github.io/tutorials/amazon-ergo-benchmarks/",
+          "itemId": "i6vxj0paymvycdzgqy2d9ng5o",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态安全、可信与可控性",
+      "summary": null,
+      "items": [
+        {
+          "title": "欧盟禁止未经同意生成性化深度伪造图像的禁令生效",
+          "summary": "欧盟针对所谓“脱衣”类应用的禁令自今日起生效，禁止用AI在未经本人同意的情况下生成裸体或性化图像。禁令源于Grok在X上生成大量此类图像的事件，欧洲议会研究部门估计2025年至少800万条深度伪造内容被传播，而两年前约为50万条。提供服务的公司须在核心软件中加入永久性防护措施，违规最高可罚全球年营业额的7%。",
+          "sourceName": "tagesschau.de - Die Nachrichten der ARD",
+          "sourceUrl": "https://www.tagesschau.de/ausland/europa/ki-apps-verbot-100.html",
+          "itemId": "foz7tgj3fj3yds5o2x0sa1fwl",
+          "available": true
+        },
+        {
+          "title": "OpenAI 发布 GPT-6.2 Cyber 模型，并联合 AWS 提供最高 2500 万美元额度",
+          "summary": "OpenAI 发布新模型 GPT-6.2 Cyber，称其具备前所未有的网络安全能力，并提升了 token 使用效率。作为与 AWS 扩大合作的一部分，OpenAI 为关键服务领域的网络安全用例提供最高 2500 万美元 AWS 额度，双方团队还将通过联合前置部署工程服务直接对接客户。符合条件的客户可通过 OpenAI API、Codex 和 Amazon Bedrock 提前访问该模型。",
+          "sourceName": "OpenAI · X",
+          "sourceUrl": "https://x.com/OpenAI/status/2127923202923860274",
+          "itemId": "dwkjchgwe1je0c97e8ip7nh70",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "AI 产业与治理",
+      "summary": null,
+      "items": [
+        {
+          "title": "黄仁勋就英伟达芯片出口问题在国会作证11小时",
+          "summary": "英伟达CEO黄仁勋在众议院外交事务委员会作证约11小时，议员质疑其对新加坡公司美超微速采购约100亿美元英伟达产品、以及受出口管制硬件合同达133亿美元的情况了解不足。黄仁勋承认芯片曾被走私进入中国，但未说明这些芯片属于英伟达，并多次将问题指向公司总法律顾问蒂姆·泰特。英伟达12月1日表示，将要求规模较小的海外云服务商使用追踪芯片位置的工具，并聘请首席合规官负责出口管制事务。",
+          "sourceName": "cnBeta",
+          "sourceUrl": "https://www.cnbeta.com.tw/articles/tech/1588852.htm",
+          "itemId": "rtx0u86s3uprz4elm68clq7t2",
+          "available": true
+        },
+        {
+          "title": "Mistral Cloud 上线 Z.ai 旗舰模型 GLM-5.4",
+          "summary": "Mistral Cloud 在发布当天上线 Z.ai 的旗舰编码与智能体模型 GLM-5.4，已有 GLM-5.3 用户可通过同一 API 调用。",
+          "sourceName": "Mistral AI News",
+          "sourceUrl": "https://mistral.ai/news/glm-5-4/",
+          "itemId": "fqf0q27o88gvr0lee76o5400a",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "title": "SGLang 推出 Paged Experts：在 16GB 显卡上运行超出显存的 MoE 模型",
+      "summary": "SGLang 团队将 Paged Experts 合入主线，用 --enable-paged-experts 一个开关让 MoE 模型只把部分专家常驻 GPU 显存、其余放在主机内存，专家计算仍在 GPU 上完成。",
+      "sourceName": "LMSYS · 多模态模型与推理工程",
+      "sourceUrl": "https://www.lmsys.org/blog/2026-12-02-paged-experts",
+      "itemId": "gfyi4585h19ocf9vr1pizaior",
+      "available": true
+    },
+    {
+      "title": "Fish Audio 发布语音合成模型 S3 Pro，主打实时通话读音准确",
+      "summary": "Fish Audio 发布旗舰语音合成模型 S3 Pro，已在 fish.audio、Fish Audio 应用和 API（s3-pro）上线，定价为每百万 UTF-8 字节 15.00 美元，与 S2.1 Pro 相同。",
+      "sourceName": "Fish Audio",
+      "sourceUrl": "https://fish.audio/blog/fish-audio-s3-pro/",
+      "itemId": "rj06rzrawstb9uhrw3jb7hl0g",
+      "available": true
+    },
+    {
+      "title": "Jeff Dean 联合创办的 Discovery Loop 完成 12 亿美元种子轮融资",
+      "summary": "Jeff Dean 等前 Google AI 负责人于 8 月创办的 Discovery Loop 完成 12 亿美元种子轮融资，由 Radical Ventures 和 Khosla Ventures 领投，Alphabet、Geoffrey Hinton、Yann LeCun、Jennifer Doudna 等参投，公司未披露估值。",
+      "sourceName": "The Next Web",
+      "sourceUrl": "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research",
+      "itemId": "zf1gxeamjmpc08oxk8rjs7dvh",
+      "available": true
+    },
+    {
+      "title": "欧盟 AI 法案合成内容标注义务与两项禁止性条款正式生效",
+      "summary": "欧盟 AI 法案两项关键节点于 12 月 2 日生效：此前已投放市场的 AI 系统所生成的文本、图像、音频、视频四类合成内容须带机器可读的 AI 生成标识，利用 AI 生成或篡改未经同意的私密影像与儿童性虐待材料被列入禁止行为。",
+      "sourceName": "AIbase",
+      "sourceUrl": "https://www.aibase.com/news/32664",
+      "itemId": "o8x8zuhq71j7m7ovbcz26qgv7",
+      "available": true
+    },
+    {
+      "title": "DeepSeek DeepInfer 更新优化华为昇腾950DT，解码速度提升2.75倍",
+      "summary": "DeepSeek 于12月1日发布 DeepInfer 运行时更新，结合华为 CANN 9.3 软件栈及 DeepEP-Ascend、FlashMLA 优化，将 V4.1-Flash 在昇腾950DT超级节点上的专家并行从 EP32 扩展到 EP64，单卡离线解码从每秒2469个词元提升到约每秒6800个词元。",
+      "sourceName": "cnBeta",
+      "sourceUrl": "https://www.cnbeta.com.tw/articles/tech/1588954.htm",
+      "itemId": "ty44sx2o9z1ujdjl3e6oa80pn",
+      "available": true
+    },
+    {
+      "title": "Google 向 190 个国家和地区免费开放 Gemini Tasks",
+      "summary": "Google 取消 Gemini 中 Tasks 模式的付费订阅门槛，将该功能扩展到 190 个国家和地区的免费用户，此前于 2026 年 11 月 17 日在六个国家首次免费开放。",
+      "sourceName": "AlphaSignal",
+      "sourceUrl": "https://alphasignal.ai/news/google-opens-gemini-tasks-to-free-users-across-190-countries",
+      "itemId": "we7j3a1g1wzvbss6wgw33gd6k",
+      "available": true
+    },
+    {
+      "title": "Fermion Research 将 32 位 RISC-V 计算机编译进 Qwen3.5-0.8B 权重并启动 Linux",
+      "summary": "Fermion Research 把一台完整的 32 位 RISC-V 计算机和 10.0 MB 可变内存编译进未修改的 Qwen3.5-0.8B 权重，模型逐 token 生成即可启动 Linux 6.1.14 到 /bin/sh 并运行一个 4-bit 5 层 Llama-2 小模型。",
+      "sourceName": "fermionresearch.com",
+      "sourceUrl": "https://www.fermionresearch.com/research/qwenlinux/",
+      "itemId": "ff8lrfqtwrajk0ixj01aj3mey",
+      "available": true
+    },
+    {
+      "title": "蚂蚁开源 Ming-Image-0.2-Design-Layer 图层拆解模型，单张立绘可拆 35 层",
+      "summary": "蚂蚁集团百灵团队以 MIT 协议开源 Ming-Image-0.2-Design-Layer，可把已合成的海报、界面截图或角色立绘逆向拆成可独立编辑的 RGBA 透明图层，并自动补全被遮挡的底层背景。",
+      "sourceName": "机智流 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDgzMA==&mid=2247569906&idx=1&sn=360d3254b310374b09b8bc317ec87323&chksm=cfc749b2a0b5793ab1f6eeab81d944fc4f0e90ae43ff816833e518cf836d95b40af632bcc58e&scene=126&sessionid=1796217340#rd",
+      "itemId": "hxleo1162x9lmh1psvcb2fm0b",
+      "available": true
+    },
+    {
+      "title": "MMLab@NTU 提出 Embo-Harness，拆解 GPT-6-Astra 机器人操作背后的空间智能",
+      "summary": "南洋理工大学 MMLab@NTU 联合大晓机器人等团队提出 Embo-Harness，把 GPT-6-Astra 等前沿模型接入仿真与真实环境测试机器人操作，论文与代码已开源。",
+      "sourceName": "机器之心 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077499&idx=2&sn=fe98af99a13fdcfda07578befef4e649&chksm=85003d439b1daedf4f8094f719843ade3774fdf7fb9580c93f20aeb1c40c1c09df20a14d0b32&scene=126&sessionid=1796189459#rd",
+      "itemId": "kr8dg3denf8a5yt1gc3ueks49",
+      "available": true
+    },
+    {
+      "title": "Berkeley 发布 FrontierCS 2：48 个删去论文核心贡献的科研任务基准",
+      "summary": "Berkeley AI Research 发布 FrontierCS 2，包含 13 个 CS 领域的 48 个开放式研发任务，每个任务取自一篇已发表论文的仓库并删去其核心贡献，智能体需在 5 小时内提交补丁，且最终补丁必须在所有指标和全部留出负载上超过原作者代码才算通过。",
+      "sourceName": "Berkeley AI Research",
+      "sourceUrl": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "itemId": "te08i1l1o6kqu89vp15t0haqs",
+      "available": true
+    }
+  ]
+}

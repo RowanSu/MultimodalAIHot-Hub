@@ -31,7 +31,7 @@ jobs:
         with:
           node-version: "24"
           package-manager-cache: false
-      - name: Export published papers
+      - name: Export published papers and daily reports
         shell: bash
         env:
           HUB_SOURCE_BASIC_AUTH: ${{ secrets.HUB_SOURCE_BASIC_AUTH }}
@@ -42,7 +42,7 @@ jobs:
       - name: Commit and push Hub archives
         shell: bash
         run: |
-          git add README.md topics.json status.json daily-papers papers
+          git add README.md topics.json status.json daily-papers papers daily
           if git diff --cached --quiet; then
             echo 'Hub archives are already current'
             exit 0

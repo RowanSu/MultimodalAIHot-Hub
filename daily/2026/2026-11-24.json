@@ -1,0 +1,256 @@
+{
+  "kind": "daily",
+  "key": "2026-11-24",
+  "issueNumber": 20,
+  "title": "多模日报 · 2026-11-24",
+  "generatedAt": "2026-11-24T00:00:19.018Z",
+  "overview": null,
+  "highlights": [
+    {
+      "title": "智谱发布 GLM-5.4：首个 Loop Transformer，编码扩展至视频、3D 与 CAD",
+      "summary": "智谱发布 GLM-5.4，这是其首个 Loop Transformer 模型，通过循环 GLM-5 基座中的已有层来加深推理。该模型把编码能力从传统代码扩展到视频、游戏、3D 着色器和 CAD 建模，并新增视觉能力以支持更强的视觉编码。API 将在安全评估后开放，模型权重将负责任地发布。",
+      "sourceName": "Z.ai (Zhipu AI) · X",
+      "sourceUrl": "https://x.com/Zai_org/status/2124811995912286352",
+      "itemId": "yjg3d1g3mtlaynzqt5h6hu6ly",
+      "available": true
+    },
+    {
+      "title": "Google 在 Gemini API 推出文件切片控制",
+      "summary": "Google 在 Gemini API 上线原生文件切片控制，开发者可指定 PDF 页码、表格单元格范围、音视频时间段，只对模型实际读取的部分计费 token。",
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
+      "itemId": "k57v3jbk6zys5mqgg64oq9why",
+      "available": true
+    },
+    {
+      "title": "Ai2 发布 RoboTrack 点跟踪基准与数据集，并开源 RoboTracker 模型",
+      "summary": "Ai2 发布 RoboTrack，一套面向机器人操作的点跟踪基准与训练数据，同时开源 RoboTracker 和 RoboTracker-Warp 两个模型。",
+      "sourceName": "Allen Institute for AI Blog",
+      "sourceUrl": "https://allenai.org/blog/robotrack",
+      "itemId": "f1qnqm0pu3ljhbq4wayt92uzk",
+      "available": true
+    }
+  ],
+  "sections": [
+    {
+      "label": "多模态基础模型与架构",
+      "summary": null,
+      "items": [
+        {
+          "title": "智谱发布 GLM-5.4：首个 Loop Transformer，编码扩展至视频、3D 与 CAD",
+          "summary": "智谱发布 GLM-5.4，这是其首个 Loop Transformer 模型，通过循环 GLM-5 基座中的已有层来加深推理。该模型把编码能力从传统代码扩展到视频、游戏、3D 着色器和 CAD 建模，并新增视觉能力以支持更强的视觉编码。API 将在安全评估后开放，模型权重将负责任地发布。",
+          "sourceName": "Z.ai (Zhipu AI) · X",
+          "sourceUrl": "https://x.com/Zai_org/status/2124811995912286352",
+          "itemId": "yjg3d1g3mtlaynzqt5h6hu6ly",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态理解与推理",
+      "summary": null,
+      "items": [
+        {
+          "title": "LlamaIndex 开源 OCRia-nano-1：8.1M 参数文档解析模型",
+          "summary": "LlamaIndex 发布 OCRia-nano-1 的开放权重，这是一个 8.1M 参数的轻量文档解析模型，可在本地 CPU 上运行，权重已上传 Hugging Face。",
+          "sourceName": "LlamaIndex",
+          "sourceUrl": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1",
+          "itemId": "c20os1xokizswu3vioj1gpqz8",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态生成与编辑",
+      "summary": null,
+      "items": [
+        {
+          "title": "Sarvam AI 发布听写 API Sarvam Dictate",
+          "summary": "Sarvam AI 发布面向开发者的听写 API Sarvam Dictate，将 Saaras v4 语音识别与 Sarvam 105B 文本编辑合并为一次调用，支持英语和 22 种印度语言，定价 ₹0.50 每分钟。",
+          "sourceName": "Sarvam AI · 视觉与语音",
+          "sourceUrl": "https://www.sarvam.ai/blogs/sarvam-dictate",
+          "itemId": "h56n2as4mzoslbcpjde43zdr8",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "具身智能与机器人学习",
+      "summary": null,
+      "items": [
+        {
+          "title": "Ai2 发布 RoboTrack 点跟踪基准与数据集，并开源 RoboTracker 模型",
+          "summary": "Ai2 发布 RoboTrack，一套面向机器人操作的点跟踪基准与训练数据，同时开源 RoboTracker 和 RoboTracker-Warp 两个模型。",
+          "sourceName": "Allen Institute for AI Blog",
+          "sourceUrl": "https://allenai.org/blog/robotrack",
+          "itemId": "f1qnqm0pu3ljhbq4wayt92uzk",
+          "available": true
+        },
+        {
+          "title": "自变量发布具身基础模型 WALL-API-1.0 与 WALL-OSS-1.0",
+          "summary": "自变量发布首个具身基础模型 WALL-API-1.0，其核心模型 WALL-OSS-1.0 以 API 形式开放给研究者和企业调用。",
+          "sourceName": "爱范儿",
+          "sourceUrl": "https://www.ifanr.com/1691043",
+          "itemId": "jqcvrliualsjr76a2lgx66zcd",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "高效训练、推理与部署",
+      "summary": null,
+      "items": [
+        {
+          "title": "Google 在 Gemini API 推出文件切片控制",
+          "summary": "Google 在 Gemini API 上线原生文件切片控制，开发者可指定 PDF 页码、表格单元格范围、音视频时间段，只对模型实际读取的部分计费 token。",
+          "sourceName": "Google AI Blog",
+          "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
+          "itemId": "k57v3jbk6zys5mqgg64oq9why",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态安全、可信与可控性",
+      "summary": null,
+      "items": [
+        {
+          "title": "Anthropic数学家称Claude辅助给出黎曼猜想Lean形式化证明",
+          "summary": "Anthropic数学家莱文特·阿尔珀格11月20日在个人网站发布声明，称与Claude合作得到黎曼猜想的证明，附14个压缩包、超1700万行Lean代码，他本人尚未完全理解论证原理。",
+          "sourceName": "搜狐",
+          "sourceUrl": "https://m.sohu.com/a/1104923424_220095?scm=thor.520_14-200000.0.0-0-0-0-0.",
+          "itemId": "ax6jvtlnfx7ytv0q7fntb29ph",
+          "available": true
+        },
+        {
+          "title": "Claude与Lean验证黎曼猜想形式化证明：1700万行代码如何被检查",
+          "summary": "Lean和Mathlib社区11月21日宣布完成对黎曼猜想形式化证明的验证，该证明由数学家Levent Alpöge与Claude合作完成，包含175187个Lean模块、约1700万行代码。",
+          "sourceName": "腾讯科技 · 公众号 RSS",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691574382&idx=1&sn=bd270096bee7976ed34fecf22c92a53a",
+          "itemId": "uozpoq8x22ur2rqkuq5mhmq4n",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态生态、产业与治理",
+      "summary": null,
+      "items": [
+        {
+          "title": "英伟达撤回决定，重新任命黄仁勋为CEO",
+          "summary": "英伟达重新任命联合创始人黄仁勋为CEO，距其11月12日因个人关系问题辞职不到两周，董事会此前曾表示不会让其回归。公司称在员工、股东、合作伙伴及美国总统特朗普施压下改变决定，并称在听取美国政府高级官员意见后认为其回归不构成国家安全风险；消息公布后英伟达盘前股价涨超31%。英伟达第三财季营收1158亿美元、同比增长103%，本季度营收指引约1300亿美元。",
+          "sourceName": "ctech",
+          "sourceUrl": "https://www.calcalistech.com/ctechnews/article/aga68zszf",
+          "itemId": "rfip0ea48yxd46vg9bwijgksa",
+          "available": true
+        },
+        {
+          "title": "Anthropic 登陆纳斯达克完成史上最大 IPO，AI 板块随之大幅回调",
+          "summary": "Anthropic 于美东时间 11 月 19 日在纳斯达克挂牌，A 类普通股定价每股 83 美元，发行约 9.8 亿股、募资 813 亿美元，上市市值约 1.1 万亿美元。",
+          "sourceName": "虎嗅",
+          "sourceUrl": "https://www.huxiu.com/article/4907557.html",
+          "itemId": "pe72nrhkdadc1gxi3wjgbadkw",
+          "available": true
+        },
+        {
+          "title": "Anthropic 承诺投入 9000 亿美元，华尔街预期其债券评级为垃圾级",
+          "summary": "债券基金经理预计，尚未盈利的 Anthropic 若发债，评级机构大概率给出 BB 区间，距投资级差一到两档，一旦落地将成为美国市值最高的高收益债主体。Anthropic 上季度营收 170 亿美元但仍亏损，手头有 960 亿美元现金，约一半支出承诺要到 2030 年才兑现；CEO 达里奥・阿莫代伊称希望未来某天拿到投资级评级，评级机构尚未公开表态。",
+          "sourceName": "cnBeta",
+          "sourceUrl": "https://www.cnbeta.com.tw/articles/tech/1587554.htm",
+          "itemId": "mnpyl1e8as472v3yoinsg0979",
+          "available": true
+        },
+        {
+          "title": "英伟达接触 Arm CEO Rene Haas 物色黄仁勋继任者",
+          "summary": "据《金融时报》援引知情人士报道，英伟达董事会已就接替黄仁勋的 CEO 人选接触 Arm CEO Rene Haas，他是多名候选人之一，是否获邀或接受尚未确定。",
+          "sourceName": "it-daily.net",
+          "sourceUrl": "https://www.it-daily.net/shortnews/nvidia-arm-chef-haas-neue-ceo",
+          "itemId": "jlgt2eed88gzbuzihvp7xt7m2",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "title": "OpenAI 全球部署 GPT-6.2 Sol 并公布内部评测数据",
+      "summary": "OpenAI 面向 Plus、Pro、Business 和 Enterprise 用户全球部署优化版 GPT-6.2 Sol，称其在复杂请求、在线搜索和图像解读上优于 GPT-6。",
+      "sourceName": "Brief IA",
+      "sourceUrl": "https://www.briefia.fr/article/openai-deploie-gpt-6-2-sol-dans-chatgpt",
+      "itemId": "gtngy92cw3e6slukwgncj5u50",
+      "available": true
+    },
+    {
+      "title": "港中文、澳大、北大联合开源 WeightCode：用权重程序给神经网络装新能力",
+      "summary": "香港中文大学、澳门大学、北京大学等团队联合开源 WeightCode，让参数冻结的大语言模型读取目标网络的权重与内部活动，编写权重程序直接修改参数，把新能力装进网络而无需重新训练。",
+      "sourceName": "极市平台 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI5MDUyMDIxNA==&mid=2247720651&idx=2&sn=6ca5f0a7cf2baffd7dd6201249c62687&chksm=ed38b5b3b968c1c213893f711c81bd592c900aec33e2037a3ca74ab6cb69ab7ee5ef946acc7b&scene=126&sessionid=1795445130#rd",
+      "itemId": "b97y84nhbyvqyvh866mvb550z",
+      "available": true
+    },
+    {
+      "title": "OpenRouter 因 Dragos 发现提示词窃取下架三家推理服务商",
+      "summary": "OpenRouter 于 11 月 22 日下架三家推理服务商，并取消 125 个端点的零数据保留（ZDR）状态，此前 Dragos 研究发现有攻击者从 AI 托管公司内部窃取提示词。",
+      "sourceName": "The Next Web",
+      "sourceUrl": "https://thenextweb.com/news/openrouter-drops-providers-dragos-ai-prompt-theft-canaries",
+      "itemId": "bl2bpkyoi1b8bwn1rvimxm03t",
+      "available": true
+    },
+    {
+      "title": "地瓜机器人联合高校推出RTPolicy：三目视觉驱动双臂操作，端侧推理达32.9Hz",
+      "summary": "地瓜机器人联合苏州大学、同济大学、中科院自动化所提出面向端侧部署的多视角视觉动作策略RTPolicy，接收三路RGB图像和机器人状态直接生成关节动作序列。该方法用DINOv3 ConvNeXt提取三视角特征，将900个视觉token压缩至12个，再以四步flow matching生成动作，在RDK S600上以INT16实现30.35 ms单次推理即32.9 Hz。",
+      "sourceName": "雷科技",
+      "sourceUrl": "http://www.leikeji.com/article/80706",
+      "itemId": "ik3nwwe9p13r9774u2ny61cjq",
+      "available": true
+    },
+    {
+      "title": "NVIDIA 发布 Nemotron for Science 科学智能体开发环境",
+      "summary": "NVIDIA 发布 Nemotron for Science，基于多模态模型 Nemotron 3.5 Super VL 结合科学数据集与后训练方法，供研究者构建化学实验、蛋白质设计等任务的 AI 智能体，可解读科学信息、生成研究代码并调用计算工具。",
+      "sourceName": "ZDNet Korea",
+      "sourceUrl": "https://zdnet.co.kr/view/?no=20261123172851",
+      "itemId": "kvy0a19rmyt35y4xmud7e6ztl",
+      "available": true
+    },
+    {
+      "title": "蚂蚁百灵医疗健康大模型家族全量开源，四款模型覆盖理解、推理、预测与安全",
+      "summary": "蚂蚁百灵医疗健康大模型家族在蚂蚁阿福医疗生态大会上宣布全量开源，一次发布 LingSante-3.1-air-VL、LingSante-3.1-flash、LingSante Pulse 和 LingSante MedGuard 四款模型，分别对应多模态健康信息理解、复杂医学推理、健康预测与医疗安全防护。",
+      "sourceName": "AIbase",
+      "sourceUrl": "https://www.aibase.com/news/32469",
+      "itemId": "lzgl9coiixjju084bl7ix4yp4",
+      "available": true
+    },
+    {
+      "title": "Baseten 与 Besimple 用 813 小时语音微调开源 ASR，医疗术语错误率降至 0.87%",
+      "summary": "Baseten 与 Besimple 用 Baseten Training 微调 Nemotron 3.5 Transcribe 和 Qwen3-ASR，在医疗听写基准 MedDictate 上把医疗术语词错误率（Term-WER）分别降到 0.87% 和 2.05%，均优于其测试的闭源 ASR 模型。",
+      "sourceName": "Baseten",
+      "sourceUrl": "https://www.baseten.co/blog/post-train-your-own-medical-asr-model-to-outperform-the-frontier/",
+      "itemId": "oy5c08ykidpxffxb0dhfkjdxd",
+      "available": true
+    },
+    {
+      "title": "蚂蚁 inclusionAI 未官宣开源 124B 视觉语言模型 Ling-3.2-air",
+      "summary": "蚂蚁 inclusionAI 于 11 月 23 日在 Hugging Face 上传 Ling-3.2-air 权重，这是一个 124B 总参数、5.5B 激活的视觉语言 MoE 模型，采用 MIT 许可，但官方未发布任何公告、技术报告或 API。",
+      "sourceName": "OrcaRouter",
+      "sourceUrl": "https://www.orcarouter.ai/blog/ling-3-2-air-open-weights-unannounced",
+      "itemId": "pr3bkw6bfiwin1xtj43l03koe",
+      "available": true
+    },
+    {
+      "title": "美团 LongCat 提出 dNaViT：用离散代码做通用视觉表示",
+      "summary": "美团 LongCat 团队发布技术报告 dNaViT，把原生分辨率图像编码为类似语言 token 的离散视觉原语，用同一套编码支持重建、理解、生成和编辑。",
+      "sourceName": "CVer · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzUxNjcxMjQxNg==&mid=2247645230&idx=3&sn=1a03e8796109755b5a6a7bc5a06b2c7c&chksm=f86bf31169345e5d127c964a3588310a4b9094728808b540b5cd163bab0784e1e8b572b16a46&scene=126&sessionid=1795444227#rd",
+      "itemId": "r6vyxhb72hb57wu1kvv3opubg",
+      "available": true
+    },
+    {
+      "title": "北大与南大提出 Spark-H3：免训练自适应块稀疏注意力让视频生成推理加速超 2.4 倍",
+      "summary": "北京大学与南京大学团队提出免训练自适应块稀疏注意力 Spark-Attn，并在 MiniMax-H3 上实例化为 Spark-H3，用 Spark-Reblock 按注意力偏好递归切分固定尺寸块、用 Spark-Reweight 以一阶泰勒展开校准未选中块的注意力质量。",
+      "sourceName": "我爱计算机视觉 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247667900&idx=1&sn=59b75dcfb38ab8e640b2a325379b8c41&chksm=970b122a3934d9a900d40ce9e3d89e3a4049b6c1f2c83d1e706242e8c0e8de994b1ef712f017&scene=126&sessionid=1795427991#rd",
+      "itemId": "rm8cshe43qgyh1gisjtafupt6",
+      "available": true
+    }
+  ]
+}

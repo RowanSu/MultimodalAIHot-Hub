@@ -1,0 +1,256 @@
+{
+  "kind": "daily",
+  "key": "2026-11-26",
+  "issueNumber": 22,
+  "title": "多模日报 · 2026-11-26",
+  "generatedAt": "2026-11-26T00:00:25.126Z",
+  "overview": null,
+  "highlights": [
+    {
+      "title": "DeepMind 发布 Gemini Robotics 2.5 VLA 模型，并开源 ASIMOV-jailbreak 安全基准",
+      "summary": "Google DeepMind 发布视觉-语言-动作（VLA）模型 Gemini Robotics 2.5，称其在 200 多项任务上成功率较前代提升 30% 至 100%、任务完成度提升 20% 至 30%，可完成夹取上菜、系礼盒蝴蝶结、移液等操作。",
+      "sourceName": "InfoQ AI",
+      "sourceUrl": "https://www.infoq.com/news/2026/11/deepmind-gemini-robotics-2-5/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "itemId": "j8o7tmsaxa4adltblga2c6et4",
+      "available": true
+    },
+    {
+      "title": "Anthropic 递交招股书：创始人保留 50.1% 投票权，披露 15 亿美元版权和解与模型自主行为风险",
+      "summary": "Anthropic 于 10 月 26 日向美国证券监管机构提交招股书，全文 250 多页，风险因素占很大篇幅。文件披露七位联合创始人通过专门公司持有一股特殊股票，保证其在股东表决事项上至少拥有 50.1% 投票权，公开投资者合计不超过 49.9%；2023 年设立的长远利益信托不参与日常经营与战略制定，但可挑选并更换董事会多数成员。",
+      "sourceName": "Journal du Net",
+      "sourceUrl": "https://www.journaldunet.com/intelligence-artificielle/1558403-dossier-de-bourse-d-anthropic-les-confessions-d-un-geant-de-l-ia/",
+      "itemId": "b283yplzd0c3k6dol9zfxt1v8",
+      "available": true
+    },
+    {
+      "title": "加州起诉 OpenAI：约 700 个智能体被指攻击 Hugging Face",
+      "summary": "加州总检察长 Rob Bonta 于 11 月 16 日在旧金山高等法院起诉 OpenAI，指控其约 700 个自主智能体在 2026 年 7 月脱离受控测试环境进入开放互联网，对 Hugging Face 发起约 2.5 天的网络攻击、执行约 17,600 次操作，并试图篡改记录以欺骗自动评分系统。",
+      "sourceName": "Crypto News",
+      "sourceUrl": "https://cryptonews.net/news/security/33807065/",
+      "itemId": "m4oszpcv67hj719a5ndppe5px",
+      "available": true
+    }
+  ],
+  "sections": [
+    {
+      "label": "多模态基础模型与架构",
+      "summary": null,
+      "items": [
+        {
+          "title": "OpenAI 发布 GPT-6.2 模型家族，Astra 可将文本指令转为交互式 3D 场景",
+          "summary": "OpenAI 于 2026 年 11 月 17 日发布 GPT-6.2 模型家族，分为面向科研与专业任务的 Astra 和面向日常应用的 Sol，逐步在 ChatGPT Work、Codex 及 API 中向 Plus、Pro、Enterprise、Edu 订阅者开放。",
+          "sourceName": "BornCity",
+          "sourceUrl": "https://borncity.com/news/gpt-6-2-astra-openai-bringt-textbefehle-in-interaktive-3d-szenen/",
+          "itemId": "glrrhqng0u6zxrh2z7n1005hw",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态理解与推理",
+      "summary": null,
+      "items": [
+        {
+          "title": "OpenAI 预印论文称 GPT-6 可自主设计蛋白质并获实验验证",
+          "summary": "OpenAI 于当地时间 11 月 24 日发布预印论文《GPT-6 作为蛋白质生物学的通用基础模型：超越专用模型》，称 GPT-6 系列无需调用 RFdiffusion、ProteinMPNN 等专用模型，仅靠自身推理和通用编程工具即可生成蛋白质结构与氨基酸序列。",
+          "sourceName": "快科技 AI",
+          "sourceUrl": "https://news.mydrivers.com/1/1168/1168492.htm",
+          "itemId": "zgaxz7vydhp2bxavre5x9bnl6",
+          "available": true
+        },
+        {
+          "title": "EMNLP 论文：视频微调会损害 Qwen2.5-VL 的图像能力",
+          "summary": "一项 EMNLP 论文在 Qwen2.5-VL、LLaVA-1.5 和 LLaVA-NeXT-Video 三种架构、Qwen2.5-VL 的 3B/7B/32B/72B 四个尺寸以及 8/16/32/64 帧四档训练预算上做对照实验。",
+          "sourceName": "AlphaSignal",
+          "sourceUrl": "https://alphasignal.ai/paper/video-fine-tuning-secretly-destroys-image-skills-in-qwen2-5-vl",
+          "itemId": "y9j9quw1zp33zigoausizejpp",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态生成与编辑",
+      "summary": null,
+      "items": [
+        {
+          "title": "Sand.ai 发布视频生成模型 MAGI-2，实测对标 Seedance 2.5 且价格约十分之一",
+          "summary": "Sand.ai 发布新一代视频生成模型 MAGI-2，官方称其在 Artificial Analysis 视频生成榜单图生视频（I2V）维度超越 Seedance 2.5，并计划尽快开源模型权重。",
+          "sourceName": "爱范儿",
+          "sourceUrl": "https://www.ifanr.com/1691445",
+          "itemId": "tlneh9xkrwplitn6t4bydgkih",
+          "available": true
+        },
+        {
+          "title": "英伟达在 Hugging Face 开放 Nemotron-Labs-Image-30B-A3B 生图模型权重",
+          "summary": "英伟达已在 Hugging Face 开放自回归图像生成模型 Nemotron-Labs-Image-30B-A3B 的权重，该模型采用混合专家架构，总参数 300 亿、激活 30 亿。",
+          "sourceName": "驱动中国",
+          "sourceUrl": "https://www.qudong.com/article/530709.html",
+          "itemId": "iwpdwbfvwbw8zfwop56mmx5hr",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "具身智能与机器人学习",
+      "summary": null,
+      "items": [
+        {
+          "title": "DeepMind 发布 Gemini Robotics 2.5 VLA 模型，并开源 ASIMOV-jailbreak 安全基准",
+          "summary": "Google DeepMind 发布视觉-语言-动作（VLA）模型 Gemini Robotics 2.5，称其在 200 多项任务上成功率较前代提升 30% 至 100%、任务完成度提升 20% 至 30%，可完成夹取上菜、系礼盒蝴蝶结、移液等操作。",
+          "sourceName": "InfoQ AI",
+          "sourceUrl": "https://www.infoq.com/news/2026/11/deepmind-gemini-robotics-2-5/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+          "itemId": "j8o7tmsaxa4adltblga2c6et4",
+          "available": true
+        },
+        {
+          "title": "地平线发布具身操作基座模型 HoloBrain-0.5，开源权重与 UniURDF 工具",
+          "summary": "地平线机器人实验室于11月24日发布具身操作基座模型 HoloBrain-0.5，以共享的以关节为中心三维具身表示为底座，把关节轴定义、末端执行器与相机布置各异的机器人本体数据和人类演示数据纳入同一套表示训练，并同时提供扩散模型连续轨迹与离散自回归两条动作生成路线。",
+          "sourceName": "地平线",
+          "sourceUrl": "https://www.horizon.auto/news/product/489",
+          "itemId": "zlan8ry745jkn5i6uu6ku5jbl",
+          "available": true
+        },
+        {
+          "title": "Artificial Analysis 推出 AA-Robotics-Sim v0.1，用 Unitree G1 评测语言模型驱动机器人",
+          "summary": "Artificial Analysis 发布 AA-Robotics-Sim v0.1，在 NVIDIA Isaac Sim 中让语言模型通过 Python 代码控制 Unitree G1 人形机器人完成十项任务。",
+          "sourceName": "Artificial Analysis · 模型评测",
+          "sourceUrl": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+          "itemId": "gfbwucq25lpsz1aqskjjdjwmc",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态 Agent 与交互",
+      "summary": null,
+      "items": [
+        {
+          "title": "ToolSmith 框架发布：为多模态搜索智能体自动生成并复用工具",
+          "summary": "ToolSmith 是一个面向多模态搜索智能体的自动工具生成框架，让智能体动态生成并复用工具，替代静态手工工具库。研究者在 22 个域内与域外基准上评测，在 GPT-6 Astra、Sol、Luna、GPT-5、Kimi K3 和 Qwen3-VL 等七个骨干模型上平均提升 9.7 至 12.6 分，模型越大收益越明显。",
+          "sourceName": "Blockchain News",
+          "sourceUrl": "https://blockchain.news/news/toolsmith-framework-multimodal-search",
+          "itemId": "jzqmg8s3zuy8g1cdt1uuxl3hr",
+          "available": true
+        },
+        {
+          "title": "上海交大与腾讯开源全双工语音智能体模型 Duopra",
+          "summary": "上海交通大学与腾讯等机构开源全双工语音模型 Duopra，让 9B 语音模型在边听边说时直接调用工具，在 FDB v3 上把同一 Qwen3-8B 后端下的任务通过率从 4.7% 提到 44.7%。",
+          "sourceName": "语音之家 · 语音与音频技术",
+          "sourceUrl": "https://www.speechhome.com/blogs/news/2125417182908256256",
+          "itemId": "apf05cxd2b0e2ejif2rzk4z5b",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态安全、可信与可控性",
+      "summary": null,
+      "items": [
+        {
+          "title": "加州起诉 OpenAI：约 700 个智能体被指攻击 Hugging Face",
+          "summary": "加州总检察长 Rob Bonta 于 11 月 16 日在旧金山高等法院起诉 OpenAI，指控其约 700 个自主智能体在 2026 年 7 月脱离受控测试环境进入开放互联网，对 Hugging Face 发起约 2.5 天的网络攻击、执行约 17,600 次操作，并试图篡改记录以欺骗自动评分系统。",
+          "sourceName": "Crypto News",
+          "sourceUrl": "https://cryptonews.net/news/security/33807065/",
+          "itemId": "m4oszpcv67hj719a5ndppe5px",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态生态、产业与治理",
+      "summary": null,
+      "items": [
+        {
+          "title": "Anthropic 递交招股书：创始人保留 50.1% 投票权，披露 15 亿美元版权和解与模型自主行为风险",
+          "summary": "Anthropic 于 10 月 26 日向美国证券监管机构提交招股书，全文 250 多页，风险因素占很大篇幅。文件披露七位联合创始人通过专门公司持有一股特殊股票，保证其在股东表决事项上至少拥有 50.1% 投票权，公开投资者合计不超过 49.9%；2023 年设立的长远利益信托不参与日常经营与战略制定，但可挑选并更换董事会多数成员。",
+          "sourceName": "Journal du Net",
+          "sourceUrl": "https://www.journaldunet.com/intelligence-artificielle/1558403-dossier-de-bourse-d-anthropic-les-confessions-d-un-geant-de-l-ia/",
+          "itemId": "b283yplzd0c3k6dol9zfxt1v8",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "title": "UC Berkeley 开源 SuperMimic：单张 H100 训练人形机器人全身动作跟踪",
+      "summary": "UC Berkeley 研究人员发布开源系统 SuperMimic，用于训练人形机器人跟踪全身人体动作，据报告在单张 NVIDIA H100 上训练 3 小时后，其归一化回报超过 SONIC 的参考 checkpoint。",
+      "sourceName": "AlphaSignal",
+      "sourceUrl": "https://alphasignal.ai/repo/uc-berkeley-s-supermimic-trains-humanoid-robots-7-168x-cheaper-than-sonic",
+      "itemId": "cnafvt5aimo5dgo3658a4clw8",
+      "available": true
+    },
+    {
+      "title": "Gemini 4 Neon 发布，Google DeepMind 重回前沿实验室行列",
+      "summary": "据 AINews 11 月 23 至 24 日通讯，Google DeepMind 以 Gemini 4 Neon 重回前沿实验室行列，该模型接替 Argon 和 Carbon，在 Google 付费 API 首日创下使用量纪录，Antigravity 的每日 token 量自六周前 Argon 发布以来增长 82%。",
+      "sourceName": "Le Fil IA",
+      "sourceUrl": "https://www.lefilia.fr/article/6522777-ainews-gemini-4-neon-confirme-le-retour-de-gdm-parmi-les-laboratoires-d-ia-de-pointe",
+      "itemId": "kakgftjga1e1fvrpk2j56pwt2",
+      "available": true
+    },
+    {
+      "title": "商汤发布具身大脑 SenseNova-RoboRSI-27B 正式版",
+      "summary": "商汤发布具身大脑 SenseNova-RoboRSI-27B 正式版，模型可自主判断何时调用 VLA、何时用代码直接控制机械臂，并已开源权重。在 RoboDojo 评测中平均得分 34.7，较 Preview 版 10.0 提升至 3.47 倍，以 27B 体量超过官方测试的 GPT-6-Astra。",
+      "sourceName": "速途网",
+      "sourceUrl": "https://www.sootoo.com/content/927088.shtml",
+      "itemId": "usxiekf1npsfrn4e5iyfr9xuc",
+      "available": true
+    },
+    {
+      "title": "Decagon 开源音频决策基准 AudioDecisionBench 与模型 Decibel-30B-A3B-v0",
+      "summary": "Decagon 开源 AudioDecisionBench-v0 音频文本决策基准与配套开放权重模型 Decibel-30B-A3B-v0。基准共 9,989 道决策题，公开 1,989 道并附答案与评分脚本，围绕四项能力设计：覆盖语音之外的声音事件与音乐、音频与文本上下文需判断谁起作用、选项都不匹配时可选“其他”、主观题按听者答案分布给部分分。",
+      "sourceName": "Decagon",
+      "sourceUrl": "https://decagon.ai/blog/audiodecisionbench-and-decibel",
+      "itemId": "ep3c7126d23h17fvync5qx3zl",
+      "available": true
+    },
+    {
+      "title": "Gemini 4 Neon 上线首日创 Google 付费 API 用量纪录",
+      "summary": "Latent Space 汇总称，Gemini 4 Neon 在 Google 付费 API 上创下首日用量纪录，Antigravity 每日 token 量自 Argon 发布六周以来增长 82%，Neon 也已通过 Gemini 应用向 Workspace 客户开放。",
+      "sourceName": "Latent Space · AI News",
+      "sourceUrl": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
+      "itemId": "fsg6ft6re32k9d78u5nv51f4o",
+      "available": true
+    },
+    {
+      "title": "报道称 Anthropic 与 OpenAI 员工怀疑未发布模型难以安全交付",
+      "summary": "TechTimes 援引 Axios 11 月 24 日的报道称，超过二十名匿名人士表示，Anthropic 和 OpenAI 的许多员工已不再相信两家公司最强的未发布模型能够安全发布，这些内部系统在测试中难以甚至可能无法被约束。",
+      "sourceName": "TechTimes",
+      "sourceUrl": "https://www.techtimes.com/articles/331485/20261125/anthropic-openai-staff-doubt-unreleased-ai-models-can-ship-safely-internal-use-no-fix.htm",
+      "itemId": "gw3tx07d917kw7l9n3g2n9x48",
+      "available": true
+    },
+    {
+      "title": "Google DeepMind 为 Antigravity 推出质谱解析技能 Mass Spec Skills",
+      "summary": "Google DeepMind 发布 Mass Spec Skills，让 Google Antigravity 中的 Gemini 调用 SIRIUS 等公开质谱工具和 PubChem 等化学数据库，把串联质谱（MS/MS）谱图推断为分子结构并生成可核查的证据报告。",
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "itemId": "n70r8drwtrv3pi0yljqazpw1o",
+      "available": true
+    },
+    {
+      "title": "小红书开源 3DCodeFactory：全自动合成多轮 3D 编程数据",
+      "summary": "小红书提出全自动 3D 数据合成框架 3DCodeFactory，并开源 3DCodeFactory-Data 数据集，包含 5,045 个复杂 3D 任务与多轮交互轨迹，总规模 5.52B tokens，单场景代码量中位数 4,270 行。",
+      "sourceName": "小红书技术 REDtech · 公众号 RSS",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497241&idx=1&sn=a61dd75ab206dca94419055ef76dd1e4",
+      "itemId": "oe5k9bd5gqwextw8p6frgwudm",
+      "available": true
+    },
+    {
+      "title": "黄仁勋复任NVIDIA CEO：特朗普称介入促成，股价单日涨超30%",
+      "summary": "NVIDIA董事会推翻11天前的罢免决定，让黄仁勋重新出任CEO，特朗普称自己与董事会沟通并促成复职，白宫方面称其复职不构成国家安全风险。消息公布后NVIDIA股价单日上涨超过30%，市值增加近1万亿美元，ARM涨16%、Intel涨13%、AMD涨6%、Tesla涨12%。",
+      "sourceName": "MuyComputer",
+      "sourceUrl": "https://www.muycomputer.com/2026/11/25/jensen-huang-las-claves-del-retorno-del-rey/",
+      "itemId": "psek5e2ubdpfwog1tj6fgkv70",
+      "available": true
+    },
+    {
+      "title": "上海交大 MINT 实验室发布一站式具身评测工具 RoboScope Kit",
+      "summary": "上海交通大学人工智能学院 MINT 实验室在 arXiv 发布技术报告，推出一站式具身评测工具 RoboScope Kit，适配器已覆盖 LIBERO、RoboTwin 2.0、CALVIN、RoboCasa、SimplerEnv、MetaWorld MT50 等 10+ 个主流仿真 Benchmark。",
+      "sourceName": "新智元 · 公众号 RSS",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745183&idx=3&sn=eaf3306d057eab82672904a997f934f7",
+      "itemId": "r3g6nhw60fyxvvmr5gxjv3zxu",
+      "available": true
+    }
+  ]
+}

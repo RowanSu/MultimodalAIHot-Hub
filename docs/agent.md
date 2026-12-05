@@ -2,7 +2,7 @@
 
 ## 本地文件
 
-把此 Hub 目录交给 Agent，按 `skills/` 中的技能读取。无需 GitHub 网络访问，私有仓库不会阻止本地文件读取。优先使用 `node scripts/read-papers.mjs`；无数据时如实报告。不要读取 `reference/` 当作本站内容。
+把此 Hub 目录交给 Agent，按 `skills/` 中的技能读取。本地文件读取无需持续连接 GitHub。读取日报可从 `daily/README.md` 选择日期，读取论文可使用 `node scripts/read-papers.mjs`。无数据时如实报告。不要读取 `reference/` 当作本站内容。
 
 ## 本地 MCP
 
@@ -16,4 +16,4 @@ MCP 仅负责实时查询，离线归档不要求 MCP 可用。此处没有原�
 
 ## 服务器部署后
 
-将 `hub.config.json` 中的 site、apiBase 和 `.mcp.json` 的 URL 改为真实域名；再对接 Git 发布。网站代码仍在独立目录。私有 GitHub raw 地址不作为匿名读取入口；服务器可以发布本站 API，或由维护者把审核后的归档公开。
+Hub 已通过 GitHub Actions 从网站 API 同步已发布的论文归档，见 [发布说明](publishing.md)。网站代码仍在独立目录，本地 `.mcp.json` 的回环地址不适用于其他人的电脑。Agent 离线读取本地 Hub 即可；接入网站 MCP 前需确认其对外地址及访问方式。
