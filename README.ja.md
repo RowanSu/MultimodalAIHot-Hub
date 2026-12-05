@@ -1,4 +1,6 @@
-# Multimodal AI HOT Hub
+<p align="center"><a href="https://mmaihot.com"><img src="assets/logo.png" width="76" alt="Multimodal AI HOT ロゴ"></a></p>
+
+<h1 align="center">Multimodal AI HOT Hub</h1>
 
 **マルチモーダル AI の研究動向を毎日追います。[Web サイト](https://mmaihot.com)で最新情報を読み、この Hub で公開済み論文のアーカイブとローカル Agent スキルを利用できます。**
 

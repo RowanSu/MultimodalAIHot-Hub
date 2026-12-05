@@ -1,18 +1,31 @@
-# Multimodal AI HOT Hub
+<p align="center"><a href="https://mmaihot.com"><img src="assets/logo.png" width="76" alt="Multimodal AI HOT 标志"></a></p>
 
-**每天追踪多模态 AI 的研究进展。网站负责发现与阅读，Hub 负责归档与接入 Agent。**
+<h1 align="center">Multimodal AI HOT Hub</h1>
 
-[简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md)
+<p align="center"><strong>追踪多模态 AI 的新闻与研究。打开网站阅读，把归档交给你的 Agent。</strong></p>
 
-[总览](https://mmaihot.com/) · [实时动态](https://mmaihot.com/all) · [热点新闻](https://mmaihot.com/hot) · [论文](https://mmaihot.com/papers) · [会议论文](https://mmaihot.com/conferences) · [日报](https://mmaihot.com/daily) · [每日论文归档](daily-papers/README.md) · [Hub GitHub](https://github.com/RowanSu/MultimodalAIHot-Hub)
+<p align="center">
+  <a href="https://mmaihot.com"><img src="https://img.shields.io/badge/Website-mmaihot.com-2864d8?style=flat-square" alt="访问 Multimodal AI HOT 网站"></a>
+  <a href="daily/README.md"><img src="https://img.shields.io/badge/Daily-Archive-00a99d?style=flat-square" alt="浏览日报归档"></a>
+  <a href="daily-papers/README.md"><img src="https://img.shields.io/badge/Papers-Daily%20picks-754bd6?style=flat-square" alt="浏览每日论文推荐"></a>
+  <a href="skills/"><img src="https://img.shields.io/badge/Agent-3%20skills-202830?style=flat-square" alt="查看三个 Agent 技能"></a>
+</p>
+
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a></p>
+
+<p align="center"><a href="https://mmaihot.com">打开网站</a> · <a href="https://mmaihot.com/papers">找论文</a> · <a href="daily/README.md">读日报</a> · <a href="#agent">接入 Agent</a></p>
 
 <!-- today:start -->
-### 多模日报 · 2026-12-05
-- [Qwen 开源 Qwen4-35B-A3B：每次推理仅激活 3B 参数，部分能力对标百亿参数模型](https://mmaihot.com/items/c0gv06kd3tanktrfxactjn5nq)
-- [Google 发布 MedGemma 2：基于 Gemma 4 的开源医疗模型，支持原生工具调用](https://mmaihot.com/items/n4fgz3p3smzetknt3vln635i3)
-- [NVIDIA 发布 Nemotron 3.5 Super VL：120B-A12B 开放权重多模态模型，支持 22 种印度语言](https://mmaihot.com/items/o23uzo78j4n18vmadhps79sdf)
-- [Black Forest Labs 发布 FLUX 3.1 Image：1MP 约 3 秒生成，支持掩码与边界框局部编辑](https://mmaihot.com/items/bz947bg50ps1yqlf31lngmc57)
-- [ETH Zurich 等研究：AI 智能体调查准确率 78% 超人类侦探，成本仅约四分之一](https://mmaihot.com/items/jh4gw2f6oa0gwv16rh51t2yn5)
+## 今日 5 条 · 2026-12-05
+
+来自网站已发布的多模日报；点击标题阅读动态，沿来源继续核对。
+
+- [Qwen 开源 Qwen4-35B-A3B：每次推理仅激活 3B 参数，部分能力对标百亿参数模型](https://mmaihot.com/items/c0gv06kd3tanktrfxactjn5nq) · AIbase
+- [Google 发布 MedGemma 2：基于 Gemma 4 的开源医疗模型，支持原生工具调用](https://mmaihot.com/items/n4fgz3p3smzetknt3vln635i3) · Google Research
+- [NVIDIA 发布 Nemotron 3.5 Super VL：120B-A12B 开放权重多模态模型，支持 22 种印度语言](https://mmaihot.com/items/o23uzo78j4n18vmadhps79sdf) · AlphaSignal
+- [Black Forest Labs 发布 FLUX 3.1 Image：1MP 约 3 秒生成，支持掩码与边界框局部编辑](https://mmaihot.com/items/bz947bg50ps1yqlf31lngmc57) · CGinterest
+- [ETH Zurich 等研究：AI 智能体调查准确率 78% 超人类侦探，成本仅约四分之一](https://mmaihot.com/items/jh4gw2f6oa0gwv16rh51t2yn5) · Unite.AI
+
 [阅读完整日报](https://mmaihot.com/daily/2026-12-05) · [Hub 归档](daily/2026/2026-12-05.md)
 <!-- today:end -->
 
@@ -27,6 +40,7 @@
 | 每天集中读一遍 | [网站日报](https://mmaihot.com/daily)看当天动态；[每日论文归档](daily-papers/README.md)看当期推荐。也可在[Hub 日报归档](daily/README.md)离线阅读。 |
 | 在本地整理相关工作 | 克隆本 Hub，读取[方向索引](daily-papers/topics/index.json)、论文 JSON、BibTeX 和[技能](skills/)。 |
 
+<a id="agent"></a>
 ## 把 Hub 交给 Agent
 
 克隆本 Hub 后，把目录路径交给本地 Agent。它可以使用[日报阅读技能](skills/multimodal-daily-brief/SKILL.md)追踪新闻、[论文查找技能](skills/multimodal-paper-scout/SKILL.md)查每日推荐，或用[相关工作技能](skills/multimodal-related-work/SKILL.md)按研究问题整理线索。具体步骤见 [Agent 接入说明](docs/install.md)。

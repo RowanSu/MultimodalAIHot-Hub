@@ -181,8 +181,12 @@ const block = [`### ${latestDay} · ${latest.length} 篇`, "", ...latest.flatMap
   `   ${[plain(row.line), row.topics.map((topic) => plain(topic.name)).join(" / "), row.venue, row.date, `[站内阅读](${row.site})`].filter(Boolean).join(" · ")}`,
 ])].join("\n");
 const today = latestReport ? [
-  `### 多模日报 · ${latestReport.key}`,
-  ...latestReport.sections.flatMap((section) => section.items).slice(0, 5).map((item) => `- [${plain(item.title)}](${item.available && item.itemId ? `${site}/items/${encodeURIComponent(item.itemId)}` : item.sourceUrl})`),
+  `## 今日 5 条 · ${latestReport.key}`,
+  "",
+  "来自网站已发布的多模日报；点击标题阅读动态，沿来源继续核对。",
+  "",
+  ...latestReport.sections.flatMap((section) => section.items).slice(0, 5).map((item) => `- [${plain(item.title)}](${item.available && item.itemId ? `${site}/items/${encodeURIComponent(item.itemId)}` : item.sourceUrl})${item.sourceName ? ` · ${plain(item.sourceName)}` : ""}`),
+  "",
   `[阅读完整日报](${site}/daily/${latestReport.key}) · [Hub 归档](daily/${latestReport.key.slice(0, 4)}/${latestReport.key}.md)`,
 ].join("\n") : "日报归档将在网站发布后自动出现在这里。";
 files.set("README.md", readme

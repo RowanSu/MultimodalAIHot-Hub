@@ -1,4 +1,6 @@
-# Multimodal AI HOT Hub
+<p align="center"><a href="https://mmaihot.com"><img src="assets/logo.png" width="76" alt="Multimodal AI HOT logo"></a></p>
+
+<h1 align="center">Multimodal AI HOT Hub</h1>
 
 **Follow multimodal AI research every day. Read the latest on the [website](https://mmaihot.com); use this Hub for published paper archives and local Agent skills.**
 
