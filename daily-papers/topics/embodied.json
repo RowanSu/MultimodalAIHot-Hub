@@ -1,5 +1,474 @@
 [
   {
+    "id": "arxiv:2612.01086",
+    "kind": "arxiv",
+    "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
+    "titleZh": "Contact-WAM：在世界动作模型中统一几何与触觉",
+    "line": "提出10.5B参数世界动作模型，联合预测外观、3D几何、语义与触觉并生成动作，提升接触丰富操作成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.01086",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-02T16:25:42.368183+00:00",
+    "url": "https://arxiv.org/abs/2612.01086",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.01086",
+    "authors": [
+      "Arman Akbari",
+      "Fan Zhang",
+      "Christopher Hazard",
+      "Haoming Li",
+      "Mahimana Bhatt",
+      "Cheng Fei",
+      "Yu Ding",
+      "Jian Zheng"
+    ],
+    "arxivId": "2612.01086",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "world-model",
+        "zh": "世界模型",
+        "en": "World Models"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.01086",
+        "likes": 1,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T19:10:53.184Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.01086",
+        "upvotes": 1,
+        "observedAt": "2026-12-03T04:25:38.830Z"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-02T19:10:53.184Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-06"
+  },
+  {
+    "id": "arxiv:2612.01893",
+    "kind": "arxiv",
+    "title": "KnowinAgent-for-RoboDojo Technical Report",
+    "titleZh": "KnowinAgent-for-RoboDojo技术报告",
+    "line": "提出固定VLM驱动的双臂操作具身智能体框架，无需演示与权重更新，在RoboDojo达87.60分。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.01893",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-02T16:25:40.727759+00:00",
+    "url": "https://arxiv.org/abs/2612.01893",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.01893",
+    "authors": [
+      "Chunyang Zhang",
+      "Chenxu Wang",
+      "Yehang Zhang",
+      "Haojian Huang",
+      "Wenqian Li",
+      "Dan Qiao",
+      "Zhenqiu Zhou",
+      "Ruize Gao",
+      "Binghui Xie",
+      "Peiran Dong",
+      "Yingjie Xu",
+      "Leyi Wu",
+      "Bohan Zhou",
+      "Shiyuan Deng",
+      "Haozhi Wang",
+      "Han Yang",
+      "Chunchun Yang",
+      "Yangkai Wei",
+      "Tianyi Zhang",
+      "Kaiwen Zhou",
+      "Zexi Li",
+      "Yinchuan Li"
+    ],
+    "arxivId": "2612.01893",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 11,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T21:56:28.155Z",
+        "repository": "Robo-Harness/KnowinAgent-for-RoboDojo"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.01893",
+        "likes": 0,
+        "views": 9,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T21:10:36.097Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.01893",
+        "upvotes": 3,
+        "observedAt": "2026-12-04T23:10:42.709Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T22:56:28.406Z",
+        "checkedAt": "2026-12-05T21:56:28.406Z",
+        "repository": "Robo-Harness/KnowinAgent-for-RoboDojo"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "af58ba4140faa21a4faeed33863eb453"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-02T21:10:36.097Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-06"
+  },
+  {
+    "id": "arxiv:2509.13317",
+    "kind": "arxiv",
+    "title": "3D Aware Region Prompted Vision Language Model",
+    "titleZh": "3D感知区域提示视觉语言模型",
+    "line": "提出SR-3D模型，用3D位置嵌入增强2D特征，实现灵活区域提示与跨帧空间推理。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "discoveredAt": "2026-12-04T01:10:40.144776+00:00",
+    "url": "https://openreview.net/pdf?id=GTpf2NuwtR",
+    "site": "https://mmaihot.com/papers/arxiv%3A2509.13317",
+    "authors": [
+      "An-Chieh Cheng",
+      "Yang Fu",
+      "Yukang Chen",
+      "Zhijian Liu",
+      "Xiaolong Li",
+      "Subhashree Radhakrishnan",
+      "Song Han",
+      "Yao Lu",
+      "Jan Kautz",
+      "Pavlo Molchanov",
+      "Hongxu Yin",
+      "Xiaolong Wang",
+      "Sifei Liu"
+    ],
+    "arxivId": "2509.13317",
+    "conferenceUrl": "https://openreview.net/pdf?id=GTpf2NuwtR",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "6e86487682c94e704c1585f190e36868"
+      },
+      "abstractCheckedAt": "2026-12-04T01:50:58.204728+00:00"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-06"
+  },
+  {
+    "id": "title:e37d88730194759e506e944c94262dc5124d7cd37198bfcb29fb5533bb54e0bb",
+    "kind": "conference",
+    "title": "3D Consistency Tokens: Explicit Geometric Anchors for Feedforward 3D Gaussian Splatting",
+    "titleZh": null,
+    "line": null,
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "discoveredAt": "2026-12-04T01:43:11.592525+00:00",
+    "url": "https://openreview.net/pdf?id=SZH9L8lpSt",
+    "site": "https://mmaihot.com/papers/title%3Ae37d88730194759e506e944c94262dc5124d7cd37198bfcb29fb5533bb54e0bb",
+    "authors": [],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=SZH9L8lpSt",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      }
+    ],
+    "metrics": {
+      "canonicalPaperId": "title:33aea97d943e70605d1e881985ca60f1a58062e2cdff76471fc33e8b00cbe0ca",
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "b18a7ed6c662d0bcb3dad52227a123f2"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-06"
+  },
+  {
+    "id": "arxiv:2607.21595",
+    "kind": "arxiv",
+    "title": "3D-Aware VLMs with Implicit and Explicit Geometries",
+    "titleZh": "具备隐式与显式几何的3D感知VLM",
+    "line": "提出VLM-IE3D，用隐式与显式几何token增强VLM的3D空间理解，在多项3D任务上取得更优表现。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "discoveredAt": "2026-12-04T01:08:53.43324+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/446.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2607.21595",
+    "authors": [
+      "Wenhao Li",
+      "Xueying Jiang",
+      "Quanhao Qian",
+      "Deli Zhao",
+      "Ran Xu",
+      "Shijian Lu",
+      "Gongjie Zhang"
+    ],
+    "arxivId": "2607.21595",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/446.pdf",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 30,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T21:50:34.228Z",
+        "repository": "Vegetebird/VLM-IE3D"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T22:50:34.371Z",
+        "checkedAt": "2026-12-05T21:50:34.371Z",
+        "repository": "Vegetebird/VLM-IE3D"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "05f9f9fc2e82ac94528633568b3ccb10"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-06"
+  },
+  {
+    "id": "arxiv:2603.02896",
+    "kind": "arxiv",
+    "title": "3D-DRES: Detailed 3D Referring Expression Segmentation",
+    "titleZh": "3D-DRES：细粒度三维指代分割",
+    "line": "论文提出细粒度三维指代分割任务，构建短语级映射数据集DetailRefer与双模式基线DetailBase，提升三维视觉语言理解。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "discoveredAt": "2026-12-04T01:07:00.649814+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37288",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.02896",
+    "authors": [
+      "Qi Chen",
+      "Changli Wu",
+      "Jiayi Ji",
+      "Yiwei Ma",
+      "Liujuan Cao"
+    ],
+    "arxivId": "2603.02896",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37288",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "e568490f379ba43dc7a3d310f0926046"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-06"
+  },
+  {
+    "id": "arxiv:2604.03296",
+    "kind": "arxiv",
+    "title": "3D-IDE: 3D Implicit Depth Emergent",
+    "titleZh": "3D-IDE：三维隐式深度涌现",
+    "line": "提出3D-IDE，以几何自监督构建信息瓶颈，让3D感知在视觉语言模型中隐式涌现，推理无需深度与位姿且延迟降低55%。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "discoveredAt": "2026-12-04T01:08:12.61331+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_3D-IDE_3D_Implicit_Depth_Emergent_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2604.03296",
+    "authors": [
+      "Chushan Zhang",
+      "Ruihan Lu",
+      "Jinguang Tong",
+      "Yikai Wang",
+      "Hongdong Li"
+    ],
+    "arxivId": "2604.03296",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_3D-IDE_3D_Implicit_Depth_Emergent_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "8ff1f7aac60affbf083a008b4bd8a7ac"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-06"
+  },
+  {
     "id": "arxiv:2612.03699",
     "kind": "arxiv",
     "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-$Ω$",

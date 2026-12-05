@@ -1,5 +1,285 @@
 [
   {
+    "id": "arxiv:2612.02243",
+    "kind": "arxiv",
+    "title": "What and Where: Side-Decoupled Language-Image Pre-Training",
+    "titleZh": "What与Where：侧化解耦的语言-图像预训练",
+    "line": "提出SdLIP，将视觉表征解耦为patch与composer两组token，兼顾语义与空间能力，提升空间智能与机器人智能。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.02243",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-02T16:25:39.978385+00:00",
+    "url": "https://arxiv.org/abs/2612.02243",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.02243",
+    "authors": [
+      "Jinghua Hou",
+      "Zhe Liu",
+      "Yuxiang Lu",
+      "Zhenya Yang",
+      "Hengshuang Zhao"
+    ],
+    "arxivId": "2612.02243",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 42,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T21:56:29.174Z",
+        "repository": "hku-sail/SdLIP"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.02243",
+        "likes": 0,
+        "views": 5,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T22:10:50.479Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.02243",
+        "upvotes": 9,
+        "observedAt": "2026-12-04T23:10:42.709Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T22:56:29.549Z",
+        "checkedAt": "2026-12-05T21:56:29.549Z",
+        "repository": "hku-sail/SdLIP"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "714c8332ef39804c962dab1c23c62b25"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-02T22:10:50.479Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-06"
+  },
+  {
+    "id": "arxiv:2612.01883",
+    "kind": "arxiv",
+    "title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
+    "titleZh": "图像中是谁？多模态大语言模型中的任意身份匿名化基准评测",
+    "line": "提出TUTUS基准，从身份抑制、效用保持和鲁棒性评估MLLMs任意身份匿名化，并比较免训练与后训练对齐策略。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.01883",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-02T16:25:40.800124+00:00",
+    "url": "https://arxiv.org/abs/2612.01883",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.01883",
+    "authors": [
+      "Simone Caldarella",
+      "Matteo Farina",
+      "Rahaf Aljundi",
+      "Elisa Ricci",
+      "Massimiliano Mancini"
+    ],
+    "arxivId": "2612.01883",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T21:22:50.449Z",
+        "repository": "SimoneCaldarella/who-is-in-the-image"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.01883",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T21:10:33.585Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.01883",
+        "upvotes": 1,
+        "observedAt": "2026-12-03T04:25:38.831Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T22:22:50.652Z",
+        "checkedAt": "2026-12-05T21:22:50.652Z",
+        "repository": "SimoneCaldarella/who-is-in-the-image"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-02T21:10:33.585Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-06"
+  },
+  {
+    "id": "arxiv:2607.16280",
+    "kind": "arxiv",
+    "title": "3D FaceShell: Attribute Transfer in 3D Face Avatars as a VLM Defense Mechanism",
+    "titleZh": "3D FaceShell：作为VLM防御机制的3D人脸虚拟形象属性迁移",
+    "line": "提出3D FaceShell，用可学习高斯壳对3D人脸渲染施加隐蔽扰动，在多视角对齐下误导VLM属性推断并保持身份与外观。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "discoveredAt": "2026-12-04T01:09:17.754463+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3260.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2607.16280",
+    "authors": [
+      "Weston Bondurant",
+      "Srijan Das",
+      "Hieu Le",
+      "Stephanie Schuckers"
+    ],
+    "arxivId": "2607.16280",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3260.pdf",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "ac51cf875c735a0ec7dcf56874b77dba"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-06"
+  },
+  {
+    "id": "arxiv:2511.07040",
+    "kind": "arxiv",
+    "title": "3D-ANC: Adaptive Neural Collapse for Robust 3D Point Cloud Recognition",
+    "titleZh": "3D-ANC：面向鲁棒3D点云识别的自适应神经坍缩",
+    "line": "提出基于神经坍缩的自适应训练框架，通过ETF对齐分类与平衡学习提升3D点云识别的对抗鲁棒性。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "discoveredAt": "2026-12-04T01:07:11.657013+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37434",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.07040",
+    "authors": [
+      "Yuanmin Huang",
+      "Wenxuan Li",
+      "Mi Zhang",
+      "Xiaohan Zhang",
+      "Xiaoyu You",
+      "Min Yang"
+    ],
+    "arxivId": "2511.07040",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37434",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "8a9ac09d1b4c24fdfd6d0a91c6b473a6"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-06"
+  },
+  {
     "id": "arxiv:2612.04174",
     "kind": "arxiv",
     "title": "Fast and Adaptive Visual Memory for Video and World Models",

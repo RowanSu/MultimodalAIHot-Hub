@@ -1,5 +1,136 @@
 [
   {
+    "id": "arxiv:2612.01612",
+    "kind": "arxiv",
+    "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs",
+    "titleZh": "被使用不等于被读取：测试驾驶VLM中的LiDAR与雷达接地",
+    "line": "提出READ框架与Unboxed基准，检验驾驶VLM是否真正读取LiDAR与雷达测量而非仅使用输入。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.01612",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-02T16:25:41.25627+00:00",
+    "url": "https://arxiv.org/abs/2612.01612",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.01612",
+    "authors": [
+      "Finn Rasmus Schäfer",
+      "Kaan Becker",
+      "Yuan Gao",
+      "Dingrui Wang",
+      "Mattia Piccinini",
+      "Stephan Günnemann",
+      "Sebastian Schmidt",
+      "Johannes Betz"
+    ],
+    "arxivId": "2612.01612",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.01612",
+        "likes": 0,
+        "views": 4,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T20:10:50.456Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.01612",
+        "upvotes": 3,
+        "observedAt": "2026-12-04T04:25:20.553Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "dd2959b51a89a30dcea30a18cdeaa208"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-02T20:10:50.456Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-06"
+  },
+  {
+    "id": "arxiv:2511.20646",
+    "kind": "arxiv",
+    "title": "3D-Aware Multi-Task Learning with Cross-View Correlations for Dense Scene Understanding",
+    "titleZh": "面向稠密场景理解的跨视图相关性3D感知多任务学习",
+    "line": "提出跨视图模块CvM，将代价体几何一致性注入多任务网络，提升分割与深度估计等稠密预测性能。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "discoveredAt": "2026-12-04T01:08:34.204721+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_3D-Aware_Multi-Task_Learning_with_Cross-View_Correlations_for_Dense_Scene_Understanding_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.20646",
+    "authors": [
+      "Xiaoye Wang",
+      "Chen Tang",
+      "Xiangyu Yue",
+      "Wei-Hong Li"
+    ],
+    "arxivId": "2511.20646",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_3D-Aware_Multi-Task_Learning_with_Cross-View_Correlations_for_Dense_Scene_Understanding_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "347b9a5092879484aa2cda8ee42a7eed"
+      },
+      "abstractCheckedAt": "2026-12-04T02:20:00.05384+00:00",
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-06"
+  },
+  {
     "id": "doi:10.18653/2026.emnlp-main.1744",
     "kind": "conference",
     "title": "(How) Do MLLMs Report Bistable Images Like Humans?",

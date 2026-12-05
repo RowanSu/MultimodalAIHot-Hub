@@ -70,68 +70,68 @@ node scripts/read-papers.mjs --topic video --q reasoning --limit 10
 网站按北京时间记录推荐日期，每期目标 30 篇，跨日不重复；不足 30 篇时保留实际篇数。下面的清单由 Hub 发布任务自动更新。点击标题到论文原始来源；[按期浏览 Markdown、JSON 与 BibTeX](daily-papers/README.md)。
 
 <!-- papers:start -->
-### 2026-12-05 · 30 篇
+### 2026-12-06 · 30 篇
 
-1. **[Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning](https://arxiv.org/abs/2612.06293)**
-   分析VLM物体中心视频推理中视觉token的作用，发现物体周围halo token承载关键信息，并提出HaloTok剪枝方法。 · 视频理解 · arXiv 2612.06293 · 2026-12-04 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.06293)
-2. **[PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs](https://arxiv.org/abs/2612.05855)**
-   提出全开源构建的音视频问答数据集与人工复核基准，监督时间证据定位与答案预测，并微调Qwen2.5-Omni等模型提升联合表现。 · 音频语音 · arXiv 2612.05855 · 2026-12-04 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.05855)
-3. **[Self-Reinforcing Creativity in Diffusion Generative Models](https://arxiv.org/abs/2612.06302)**
-   提出用模型自身距离信号奖励新颖性并加KL约束微调扩散模型，无需外部监督即可生成高创造性图像。 · 多模态生成 · arXiv 2612.06302 · 2026-12-04 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.06302)
-4. **[Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-$Ω$](https://arxiv.org/abs/2612.03699)**
-   提出LPEGS，从冻结VGGT-Ω特征中学习跨视角几何状态相似度，实现零样本迁移并超越刚性物体操作。 · 空间具身 · arXiv 2612.03699 · 2026-12-03 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.03699)
-5. **[Complete3D: Unified 3D Scene Reconstruction and Completion](https://arxiv.org/abs/2612.03578)**
-   Complete3D统一重建与补全，保留观测区域并补全未知空间，提升点云补全与导航仿真效果。 · 空间具身 · arXiv 2612.03578 · 2026-12-03 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.03578)
-6. **[EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276)**
-   提出EmbodiEvo框架，用执行反馈驱动经验图持续演化，在多个具身基准上提升任务成功率。 · 空间具身 · arXiv 2612.03276 · 2026-12-03 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.03276)
-7. **[Fast and Adaptive Visual Memory for Video and World Models](https://arxiv.org/abs/2612.04174)**
-   提出运动补偿管状编解码记忆CodecMem，以远低于稠密注意力的成本实现长上下文视频建模。 · 通用研究 · arXiv 2612.04174 · 2026-12-03 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.04174)
-8. **[Grounded Policy Learning for Computer Use Agents](https://arxiv.org/abs/2612.04357)**
-   提出GPL强化学习框架，用反事实状态对奖励屏幕接地动作，提升计算机使用智能体的成功率与屏幕敏感性。 · Agent · arXiv 2612.04357 · 2026-12-03 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.04357)
-9. **[Native Autoregressive Few-step Video Diffusion Model](https://arxiv.org/abs/2612.04334)**
-   提出原生自回归视频生成流程，结合多步预训练与因果分数蒸馏，实现高质量少步视频生成。 · 多模态生成 · arXiv 2612.04334 · 2026-12-03 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.04334)
-10. **[Rethinking Active Perception with Passive VLMs](https://arxiv.org/abs/2612.03306)**
-   冻结VLM通过陈述所需证据、预测动作所见并复核观察来选择动作，在基准与机械臂上接近oracle视野精度。 · 空间具身 · arXiv 2612.03306 · 2026-12-03 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.03306)
-11. **[Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs](https://arxiv.org/abs/2612.03034)**
-   发现MLLM视觉编码器与语言解码器中间层时序对齐弱，提出无标签自监督微调ReGAIN提升时序推理。 · 视频理解 · arXiv 2612.03034 · 2026-12-03 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.03034)
-12. **[SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models](https://arxiv.org/abs/2612.03522)**
-   提出视觉-动作token记忆框架SnapAct，以快照锚定并压缩历史动作，实现长时程VLA的高效记忆。 · 空间具身 · arXiv 2612.03522 · 2026-12-03 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.03522)
-13. **[USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://arxiv.org/abs/2612.03411)**
-   提出带编码智能体的自改进物理类型程序化建模，生成稳定可用的日常物体并支持仿真到真机迁移。 · 空间具身 · arXiv 2612.03411 · 2026-12-03 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.03411)
-14. **[3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](https://arxiv.org/abs/2612.01413)**
-   提出全流程游戏开发基准，将制作分解为白盒构建、独立资产生成与试玩改进三阶段，发现现有系统仍难可靠产出完整游戏。 · 多模态生成 · arXiv 2612.01413 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.01413)
-15. **[A transductive framework for boosting zero-shot out-of-distribution detection](https://arxiv.org/abs/2612.02323)**
-   提出TACO框架，将OOD检测机制融入直推式零样本分类器，在开放集下大幅提升检测性能。 · 通用研究 · arXiv 2612.02323 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.02323)
-16. **[$\mathbf{D^{3}S^{2}}$: Diffusion-Guided Dataset Distillation for Semantic Segmentation](https://neurips.cc/virtual/2026/poster/155224)**
-   提出两阶段扩散引导数据集蒸馏框架，用类别均衡掩码选择与布局到图像生成合成对齐数据，1%压缩率下显著优于随机选择。 · 通用研究 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3Ab791abaff803156662c84acaf03cb08f47b8ddc10295028ed31582ae474ffcd9)
-17. **[$\mathcal{P}$Torch: Narrowing the Gap Between Projection and Gradient-Based Learning](https://neurips.cc/virtual/2026/poster/153540)**
-   PTorch将投影式无梯度学习构建于PyTorch自动微分之上，降低开销并提升深度扩展性。 · 通用研究 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3A66db1c328a0074d1398e558bf6c240ac4f7c12578f41220501fd253977f8caed)
-18. **[$\texttt{bispectrum}$: Selective $G$-Bispectra Made Practical](https://neurips.cc/virtual/2026/poster/148783)**
-   提出开源PyTorch库bispectrum，实现七种群作用的选择性G-双谱可微模块，将有限群计算成本从O(|G|²)降至O(|G|)。 · 通用研究 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3A67a5d85d79c60f736c64e50d7e596c22a849962f250cbcf863289d8154db6317)
-19. **[$\text{A}^3$-VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation](https://neurips.cc/virtual/2026/poster/155296)**
-   提出A^3-VLA，利用交互视觉变化生成感知引导，对齐VLA注意力，提升操作成功率与泛化能力。 · 空间具身 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3A0fbf47f846822fbf0e32b6422cf751efb7245242930e0e1e7be161b08b3adb0b)
-20. **[$h$-control: Training-Free Camera Control via Block-Conditional Gibbs Refinement](https://neurips.cc/virtual/2026/poster/155968)**
-   提出$h$-control，用块条件伪Gibbs细化改进采样器，实现免训练相机控制并提升轨迹遵循与视觉质量。 · 多模态生成 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3A23c3c8947aab4d3157bb1fbd2c3a2af16d19407fd373b33e5f3aeae3faa4cdb2)
-21. **[(1D) Ordered Tokens Enable Efficient Test-Time Search](https://openreview.net/pdf?id=Gr3wxsTqLw)**
-   研究图像生成中1D粗到细有序token结构比2D网格更利于测试时搜索，并实现免训练文生图。 · 多模态生成 · ICML 2026 · 2026-04-30 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2604.15453)
-22. **[(How) Do MLLMs Report Bistable Images Like Humans?](https://aclanthology.org/2026.emnlp-main.1744.pdf)**
-   研究LLaVA系列对双稳态图像的报告行为，发现视觉与语言线索可系统性偏移解读，且回答多保持单一解释。 · 图文理解 · EMNLP 2026 · 2026-08-20 · [站内阅读](https://mmaihot.com/papers/doi%3A10.18653%2F2026.emnlp-main.1744)
-23. **[10 Open Challenges Steering the Future of Vision-Language-Action Models](https://doi.org/10.1609/aaai.v40i46.41333)**
-   空间具身 · AAAI 2026 · 2025-11-08 · [站内阅读](https://mmaihot.com/papers/doi%3A10.1609%2Faaai.v40i46.41333)
-24. **[2D Spatial Reasoning with Adaptive Neural Cellular Automata](https://neurips.cc/virtual/2026/poster/154751)**
-   提出自适应神经细胞自动机aNCA，用可变形卷积动态调整感受野，在图像网格上迭代推理二维空间关系，在数独和迷宫等基准上取得可理解且泛化性强的结果。 · 通用研究 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3A72ac91693f6d23aea94d8a0051152d4740a560fdc61a8041c0028c55009b33ce)
-25. **[2K Retrofit: Entropy-Guided Efficient Sparse Refinement for High-Resolution 3D Geometry Prediction](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4888.pdf)**
-   提出2K Retrofit框架，用粗预测加熵引导稀疏细化，让几何基础模型无需重训即可高效输出2K高精度结果。 · 通用研究 · ECCV 2026 · 2026-06-17 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2603.19964)
-26. **[2nd CASTLE Multimodal Analytics Challenge](https://2026.acmmm.org/site/technical-programme.html#:~:text=2nd%20CASTLE%20Multimodal%20Analytics%20Challenge)**
-   第2届CASTLE挑战赛在ACM Multimedia 2026举办，围绕多流自我中心与外部视角视频，设置事件检索、物体检索与问答任务。 · 视频理解 · ACM MM 2026 · 2026-07-09 · [站内阅读](https://mmaihot.com/papers/title%3Ace14721f8b7944df1fca148f78e1475c530d962bfd38b14f98af4c488a0cf689)
-27. **[360Anything: Geometry-Free Lifting of Images and Videos to 360°](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2495.pdf)**
-   提出无几何约束框架360Anything，将透视图像和视频直接生成为360°全景，无需相机参数。 · 多模态生成 · ECCV 2026 · 2026-06-17 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2601.16192)
-28. **[360CityArena: A Realistic Virtual Urban Navigation Benchmark for Embodied Agents](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9421.pdf)**
-   提出基于360度视频重建东京秋叶原街区的城市导航基准，含175项任务，评测显示最强模型远低于人类水平。 · 空间具身 · ECCV 2026 · 2026-06-17 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2608.08814)
-29. **[360° Image Perception with MLLMs: A Comprehensive Benchmark and a Training-Free Method](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4577.pdf)**
-   论文构建360Bench基准评测MLLM的360°图像感知，并提出免训练场景图框架Free360提升高分辨率360°VQA表现。 · 图文理解 · ECCV 2026 · 2026-06-17 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2603.16179)
-30. **[3A-VLA: Abstraction-Aligned Action Learning for Vision-Language Agents in 3D Game Worlds](https://neurips.cc/virtual/2026/poster/153557)**
-   提出3A-VLA框架，用意图抽象与环境语义抽象对齐动作学习，在开放世界与PvP游戏中取得最优表现。 · 空间具身 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3A06f1642f3a3d9ce289b7985c3847a11cfac7b5e59714d99ef6c3214bb8f6ed1b)
+1. **[Contact-WAM: Unifying Geometry and Touch in World Action Models](https://arxiv.org/abs/2612.01086)**
+   提出10.5B参数世界动作模型，联合预测外观、3D几何、语义与触觉并生成动作，提升接触丰富操作成功率。 · 空间具身 · arXiv 2612.01086 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.01086)
+2. **[EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation](https://arxiv.org/abs/2612.00098)**
+   EvoMA将记忆管理视为在线决策，用视觉语言智能体维护实体身份与状态，提升长视频生成一致性。 · 多模态生成 · arXiv 2612.00098 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.00098)
+3. **[GRAVITY: Physically Grounded Audio-Visual Object Removal](https://arxiv.org/abs/2612.00215)**
+   提出物理grounded音视频物体移除任务，构建IsaacWave数据集并微调扩散模型生成新接触及其声音。 · 多模态生成 · arXiv 2612.00215 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.00215)
+4. **[KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893)**
+   提出固定VLM驱动的双臂操作具身智能体框架，无需演示与权重更新，在RoboDojo达87.60分。 · 空间具身 · arXiv 2612.01893 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.01893)
+5. **[Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://arxiv.org/abs/2612.02332)**
+   Lumine 2直接从像素输出键鼠动作，借助双时间尺度记忆与SASH推理，首次实时通关多款AAA游戏。 · Agent · arXiv 2612.02332 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.02332)
+6. **[PhysGenHOI: Physics-Conditioned Hand--Object Interaction Video Generation](https://arxiv.org/abs/2612.02329)**
+   提出PhysGenHOI，通过物理推理与仿真生成物理一致的手-物交互视频。 · 多模态生成 · arXiv 2612.02329 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.02329)
+7. **[PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization](https://arxiv.org/abs/2612.02018)**
+   提出PrevisWorld基准，用三级3D预可视化代理系统评估智能体视频生成各组件能力与瓶颈。 · 多模态生成 · arXiv 2612.02018 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.02018)
+8. **[PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act](https://arxiv.org/abs/2612.00725)**
+   提出交互式3D密室逃脱基准PuzzleMixEscape，揭示MLLM探索与推理间的知行差距，并提出记忆架构CoordMem。 · Agent · arXiv 2612.00725 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.00725)
+9. **[RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video](https://arxiv.org/abs/2612.01173)**
+   提出RePin基准，评估第一人称视频中物体实例、放置位置与方向的记忆更新，发现现有模型显著落后于人类。 · 视频理解 · arXiv 2612.01173 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.01173)
+10. **[Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs](https://arxiv.org/abs/2612.01612)**
+   提出READ框架与Unboxed基准，检验驾驶VLM是否真正读取LiDAR与雷达测量而非仅使用输入。 · 图文理解 · arXiv 2612.01612 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.01612)
+11. **[WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://arxiv.org/abs/2612.01618)**
+   WeGen2以非对称MoT与渐进异构训练统一像素空间理解与生成，在11个生成编辑基准上领先。 · 多模态生成 · arXiv 2612.01618 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.01618)
+12. **[What and Where: Side-Decoupled Language-Image Pre-Training](https://arxiv.org/abs/2612.02243)**
+   提出SdLIP，将视觉表征解耦为patch与composer两组token，兼顾语义与空间能力，提升空间智能与机器人智能。 · 通用研究 · arXiv 2612.02243 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.02243)
+13. **[Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models](https://arxiv.org/abs/2612.01883)**
+   提出TUTUS基准，从身份抑制、效用保持和鲁棒性评估MLLMs任意身份匿名化，并比较免训练与后训练对齐策略。 · 通用研究 · arXiv 2612.01883 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.01883)
+14. **[AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly](https://arxiv.org/abs/2611.40798)**
+   提出双循环自我改进框架，让LLM智能体从自身经验改写技能，提升铰接式3D资产装配成功率。 · Agent · arXiv 2611.40798 · 2026-12-01 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2611.40798)
+15. **[Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World](https://arxiv.org/abs/2611.41695)**
+   提出事件与对象感知的4D状态图框架，协调观测与查询双循环，提升流式视频理解准确率。 · 视频理解 · arXiv 2611.41695 · 2026-12-01 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2611.41695)
+16. **[3D Aware Region Prompted Vision Language Model](https://openreview.net/pdf?id=GTpf2NuwtR)**
+   提出SR-3D模型，用3D位置嵌入增强2D特征，实现灵活区域提示与跨帧空间推理。 · 空间具身 · ICLR 2026 · 2026-01-25 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2509.13317)
+17. **[3D Consistency Tokens](https://neurips.cc/virtual/2026/poster/152512)**
+   提出3D一致性Token，用显式几何锚点替代外观匹配建立跨视图对应，提升前馈高斯渲染质量。 · 多模态生成 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3A33aea97d943e70605d1e881985ca60f1a58062e2cdff76471fc33e8b00cbe0ca)
+18. **[3D Consistency Tokens: Explicit Geometric Anchors for Feedforward 3D Gaussian Splatting](https://openreview.net/pdf?id=SZH9L8lpSt)**
+   空间具身 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3Ae37d88730194759e506e944c94262dc5124d7cd37198bfcb29fb5533bb54e0bb)
+19. **[3D FaceShell: Attribute Transfer in 3D Face Avatars as a VLM Defense Mechanism](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3260.pdf)**
+   提出3D FaceShell，用可学习高斯壳对3D人脸渲染施加隐蔽扰动，在多视角对齐下误导VLM属性推断并保持身份与外观。 · 通用研究 · ECCV 2026 · 2026-06-17 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2607.16280)
+20. **[3D Field of Junctions: A Noise-Robust, Training-Free Structural Prior for Volumetric Inverse Problems](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/14656.pdf)**
+   提出免训练的3D Field of Junctions体表示，作为结构先验提升低信噪比体成像去噪与重建效果。 · 交叉学科 · ECCV 2026 · 2026-06-17 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2603.02149)
+21. **[3D Gaussian Splatting within Self-Learned Neural View-Dependent Color Fields](https://neurips.cc/virtual/2026/poster/156149)**
+   提出在自学习神经视角相关颜色场中学习辐射场，以连续颜色约束改善3DGS的几何恢复与深度质量。 · 多模态生成 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3Aaef7902f933c1992fa2f483836d9890ed9e8207b44bbee8a8e8eb433d24e5cbf)
+22. **[3D Scene Prompting for Scene-Consistent Camera-Controllable Video Generation](https://openreview.net/pdf?id=3XxoBwMusJ)**
+   提出3DScenePrompt，用静态3D场景记忆作空间提示，实现长程场景一致且相机可控的视频生成。 · 多模态生成 · ICLR 2026 · 2026-01-25 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2510.14945)
+23. **[3D Scene-Adaptive Trajectory-Controllable Human Image Animation with Camera Movement](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4941.pdf)**
+   提出场景自适应人体图像动画框架，在重建3D环境中同时控制人体运动与相机轨迹生成视频。 · 多模态生成 · ECCV 2026 · 2026-06-17 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2606.30514)
+24. **[3D Visual Prompting: Empowering 3D-Aware Visual Generation via In-Context Self-Refinement](https://aclanthology.org/2026.findings-emnlp.2197.pdf)**
+   提出3D视觉提示范式，将3D约束投影到2D并借助MLLM理解意图，实现单次推理的高精度3D操控生成。 · 多模态生成 · EMNLP 2026 · 2026-08-20 · [站内阅读](https://mmaihot.com/papers/doi%3A10.18653%2F2026.findings-emnlp.2197)
+25. **[3D-ANC: Adaptive Neural Collapse for Robust 3D Point Cloud Recognition](https://ojs.aaai.org/index.php/AAAI/article/view/37434)**
+   提出基于神经坍缩的自适应训练框架，通过ETF对齐分类与平衡学习提升3D点云识别的对抗鲁棒性。 · 通用研究 · AAAI 2026 · 2025-11-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2511.07040)
+26. **[3D-Aware Eye Generation for Controllable Gaze Data Synthesis](https://2026.acmmm.org/site/technical-programme.html#:~:text=3D-Aware%20Eye%20Generation%20for%20Controllable%20Gaze%20Data%20Synthesis)**
+   提出3D-aware框架，将眼部外观分解为静态场与运动场，通过显式眼球旋转和几何感知判别器合成标签保真的注视数据。 · 多模态生成 · ACM MM 2026 · 2026-07-09 · [站内阅读](https://mmaihot.com/papers/title%3A88cb183f853342675b276b43c8446a50bcdaf26d68e53455295d1c4f1e58ee04)
+27. **[3D-Aware Multi-Task Learning with Cross-View Correlations for Dense Scene Understanding](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_3D-Aware_Multi-Task_Learning_with_Cross-View_Correlations_for_Dense_Scene_Understanding_CVPR_2026_paper.pdf)**
+   提出跨视图模块CvM，将代价体几何一致性注入多任务网络，提升分割与深度估计等稠密预测性能。 · 图文理解 · CVPR 2026 · 2026-02-20 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2511.20646)
+28. **[3D-Aware VLMs with Implicit and Explicit Geometries](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/446.pdf)**
+   提出VLM-IE3D，用隐式与显式几何token增强VLM的3D空间理解，在多项3D任务上取得更优表现。 · 空间具身 · ECCV 2026 · 2026-06-17 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2607.21595)
+29. **[3D-DRES: Detailed 3D Referring Expression Segmentation](https://ojs.aaai.org/index.php/AAAI/article/view/37288)**
+   论文提出细粒度三维指代分割任务，构建短语级映射数据集DetailRefer与双模式基线DetailBase，提升三维视觉语言理解。 · 空间具身 · AAAI 2026 · 2025-11-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2603.02896)
+30. **[3D-IDE: 3D Implicit Depth Emergent](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_3D-IDE_3D_Implicit_Depth_Emergent_CVPR_2026_paper.pdf)**
+   提出3D-IDE，以几何自监督构建信息瓶颈，让3D感知在视觉语言模型中隐式涌现，推理无需深度与位姿且延迟降低55%。 · 空间具身 · CVPR 2026 · 2026-02-20 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2604.03296)
 <!-- papers:end -->
 
 ## 归档怎么读

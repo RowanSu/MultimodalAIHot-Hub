@@ -1,1 +1,87 @@
-[]
+[
+  {
+    "id": "arxiv:2603.02149",
+    "kind": "arxiv",
+    "title": "3D Field of Junctions: A Noise-Robust, Training-Free Structural Prior for Volumetric Inverse Problems",
+    "titleZh": "3D Field of Junctions：面向体成像逆问题的噪声鲁棒免训练结构先验",
+    "line": "提出免训练的3D Field of Junctions体表示，作为结构先验提升低信噪比体成像去噪与重建效果。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "discoveredAt": "2026-12-04T01:09:02.824852+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/14656.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.02149",
+    "authors": [
+      "Namhoon Kim",
+      "Narges Moeini",
+      "Justin Romberg",
+      "Sara Fridovich-Keil"
+    ],
+    "arxivId": "2603.02149",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/14656.pdf",
+    "domains": [
+      "medical-imaging",
+      "remote-sensing"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      },
+      {
+        "id": "remote-sensing",
+        "zh": "遥感地理",
+        "en": "Geospatial"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T21:47:32.725Z",
+        "repository": "voilalab/3D-Field-of-Junctions"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T22:47:32.868Z",
+        "checkedAt": "2026-12-05T21:47:32.868Z",
+        "repository": "voilalab/3D-Field-of-Junctions"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "b7261bc297cf260e455d48b0dac0dd50"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-06"
+  }
+]

@@ -1,5 +1,181 @@
 [
   {
+    "id": "arxiv:2612.01173",
+    "kind": "arxiv",
+    "title": "RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video",
+    "titleZh": "RePin：第一人称视频中基于交互的物体记忆基准",
+    "line": "提出RePin基准，评估第一人称视频中物体实例、放置位置与方向的记忆更新，发现现有模型显著落后于人类。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.01173",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-02T16:25:42.207189+00:00",
+    "url": "https://arxiv.org/abs/2612.01173",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.01173",
+    "authors": [
+      "Wenqi Jia",
+      "Junho Kim",
+      "James Matthew Rehg"
+    ],
+    "arxivId": "2612.01173",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "tracking",
+        "zh": "定位跟踪",
+        "en": "Tracking"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T21:23:12.089Z",
+        "repository": "VJWQ/RePin"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.01173",
+        "likes": 0,
+        "views": 2,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T19:10:56.477Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.01173",
+        "upvotes": 10,
+        "observedAt": "2026-12-04T04:25:20.554Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T22:23:12.247Z",
+        "checkedAt": "2026-12-05T21:23:12.247Z",
+        "repository": "VJWQ/RePin"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "b07a06a495dec00cf82de7dde10885fb"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-02T19:10:56.477Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-06"
+  },
+  {
+    "id": "arxiv:2611.41695",
+    "kind": "arxiv",
+    "title": "Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World",
+    "titleZh": "Dynamics-Claw：利用流式视频理解物理4D世界",
+    "line": "提出事件与对象感知的4D状态图框架，协调观测与查询双循环，提升流式视频理解准确率。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2611.41695",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-01T10:25:51.838226+00:00",
+    "url": "https://arxiv.org/abs/2611.41695",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.41695",
+    "authors": [
+      "Runyu Chen",
+      "Peiwei Lin",
+      "Gaohui Liang",
+      "Li Luo",
+      "Liang Fan",
+      "Rongxin Gao",
+      "Xiaotong Tu",
+      "Yue Huang",
+      "Yuzhi Huang",
+      "Xinghao Ding",
+      "Kairun Wen"
+    ],
+    "arxivId": "2611.41695",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "action-event",
+        "zh": "动作事件",
+        "en": "Actions & Events"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "streaming",
+        "zh": "实时理解",
+        "en": "Streaming"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T21:00:18.517Z",
+        "repository": "RunyuChen/Dynamics-Claw"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.41695",
+        "likes": 0,
+        "views": 18,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T16:11:10.165Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.41695",
+        "upvotes": 5,
+        "observedAt": "2026-12-04T23:10:42.709Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T22:00:18.656Z",
+        "checkedAt": "2026-12-05T21:00:18.656Z",
+        "repository": "RunyuChen/Dynamics-Claw"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-01T16:11:10.165Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-06"
+  },
+  {
     "id": "arxiv:2612.06293",
     "kind": "arxiv",
     "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
