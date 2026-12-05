@@ -19,14 +19,14 @@ node scripts/sync-local.mjs --date 2026-10-22
 
 ## Agent 使用
 
-本地 Agent 可以直接读取本仓库，使用 [论文查找技能](skills/multimodal-paper-scout/SKILL.md) 和 [相关工作技能](skills/multimodal-related-work/SKILL.md)。无需公开仓库、数据库账号或 raw GitHub 权限。
+本地 Agent 可以直接读取本仓库，使用 [论文查找技能](skills/multimodal-paper-scout/SKILL.md) 和 [相关工作技能](skills/multimodal-related-work/SKILL.md)。站主本地使用无需 GitHub 权限；其他人从 GitHub 获取归档，需要仓库开放读取权限。
 
 ```powershell
 node scripts/read-papers.mjs --date 2026-10-22
 node scripts/read-papers.mjs --topic video --q reasoning --limit 10
 ```
 
-[MCP 接入说明](docs/agent.md) · [本地数据结构](docs/local-development.md) · [研究方向](topics.json)
+[Agent 安装说明](docs/install.md) · [MCP 接入说明](docs/agent.md) · [本地数据结构](docs/local-development.md) · [研究方向](topics.json)
 
 ## 每日推荐
 
