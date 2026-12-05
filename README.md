@@ -26,7 +26,38 @@ node scripts/read-papers.mjs --topic video --q reasoning --limit 10
 ## 每日推荐
 
 <!-- papers:start -->
-尚未同步本站的推荐。这里不会展示 AISafety 的历史论文。
+### 2026-12-05 · 30 篇
+
+1. [Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning](https://arxiv.org/abs/2612.06293) · 2026-12-04
+2. [PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs](https://arxiv.org/abs/2612.05855) · 2026-12-04
+3. [Self-Reinforcing Creativity in Diffusion Generative Models](https://arxiv.org/abs/2612.06302) · 2026-12-04
+4. [Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-$Ω$](https://arxiv.org/abs/2612.03699) · 2026-12-03
+5. [Complete3D: Unified 3D Scene Reconstruction and Completion](https://arxiv.org/abs/2612.03578) · 2026-12-03
+6. [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276) · 2026-12-03
+7. [Fast and Adaptive Visual Memory for Video and World Models](https://arxiv.org/abs/2612.04174) · 2026-12-03
+8. [Grounded Policy Learning for Computer Use Agents](https://arxiv.org/abs/2612.04357) · 2026-12-03
+9. [Native Autoregressive Few-step Video Diffusion Model](https://arxiv.org/abs/2612.04334) · 2026-12-03
+10. [Rethinking Active Perception with Passive VLMs](https://arxiv.org/abs/2612.03306) · 2026-12-03
+11. [Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs](https://arxiv.org/abs/2612.03034) · 2026-12-03
+12. [SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models](https://arxiv.org/abs/2612.03522) · 2026-12-03
+13. [USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://arxiv.org/abs/2612.03411) · 2026-12-03
+14. [3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](https://arxiv.org/abs/2612.01413) · 2026-12-02
+15. [A transductive framework for boosting zero-shot out-of-distribution detection](https://arxiv.org/abs/2612.02323) · 2026-12-02
+16. [$\mathbf{D^{3}S^{2}}$: Diffusion-Guided Dataset Distillation for Semantic Segmentation](https://neurips.cc/virtual/2026/poster/155224) · 2026-09-24
+17. [$\mathcal{P}$Torch: Narrowing the Gap Between Projection and Gradient-Based Learning](https://neurips.cc/virtual/2026/poster/153540) · 2026-09-24
+18. [$\texttt{bispectrum}$: Selective $G$-Bispectra Made Practical](https://neurips.cc/virtual/2026/poster/148783) · 2026-09-24
+19. [$\text{A}^3$-VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation](https://neurips.cc/virtual/2026/poster/155296) · 2026-09-24
+20. [$h$-control: Training-Free Camera Control via Block-Conditional Gibbs Refinement](https://neurips.cc/virtual/2026/poster/155968) · 2026-09-24
+21. [(1D) Ordered Tokens Enable Efficient Test-Time Search](https://openreview.net/pdf?id=Gr3wxsTqLw) · 2026-04-30
+22. [(How) Do MLLMs Report Bistable Images Like Humans?](https://aclanthology.org/2026.emnlp-main.1744.pdf) · 2026-08-20
+23. [10 Open Challenges Steering the Future of Vision-Language-Action Models](https://doi.org/10.1609/aaai.v40i46.41333) · 2025-11-08
+24. [2D Spatial Reasoning with Adaptive Neural Cellular Automata](https://neurips.cc/virtual/2026/poster/154751) · 2026-09-24
+25. [2K Retrofit: Entropy-Guided Efficient Sparse Refinement for High-Resolution 3D Geometry Prediction](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4888.pdf) · 2026-06-17
+26. [2nd CASTLE Multimodal Analytics Challenge](https://2026.acmmm.org/site/technical-programme.html#:~:text=2nd%20CASTLE%20Multimodal%20Analytics%20Challenge) · 2026-07-09
+27. [360Anything: Geometry-Free Lifting of Images and Videos to 360°](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2495.pdf) · 2026-06-17
+28. [360CityArena: A Realistic Virtual Urban Navigation Benchmark for Embodied Agents](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9421.pdf) · 2026-06-17
+29. [360° Image Perception with MLLMs: A Comprehensive Benchmark and a Training-Free Method](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4577.pdf) · 2026-06-17
+30. [3A-VLA: Abstraction-Aligned Action Learning for Vision-Language Agents in 3D Game Worlds](https://neurips.cc/virtual/2026/poster/153557) · 2026-09-24
 <!-- papers:end -->
 
 ## 归档结构

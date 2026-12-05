@@ -1,0 +1,710 @@
+[
+  {
+    "id": "arxiv:2612.03699",
+    "kind": "arxiv",
+    "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-$Ω$",
+    "titleZh": "超越对应关系：基于VGGT-Ω的跨视角机器人状态几何相似度",
+    "line": "提出LPEGS，从冻结VGGT-Ω特征中学习跨视角几何状态相似度，实现零样本迁移并超越刚性物体操作。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.03699",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-03T04:25:34.570983+00:00",
+    "url": "https://arxiv.org/abs/2612.03699",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.03699",
+    "authors": [
+      "Tsun-Yi Yang",
+      "Ishan Khatri",
+      "Michael Arthur Leopold Pearce",
+      "Jarrod Lewis Williams",
+      "Thomas J. Cashman"
+    ],
+    "arxivId": "2612.03699",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T10:09:05.766Z",
+        "repository": "shamangary/lpegs"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.03699",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T08:10:50.236Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.03699",
+        "upvotes": 1,
+        "observedAt": "2026-12-04T23:10:42.709Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T11:09:05.947Z",
+        "checkedAt": "2026-12-05T10:09:05.947Z",
+        "repository": "shamangary/lpegs"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-03T08:10:50.236Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2612.03578",
+    "kind": "arxiv",
+    "title": "Complete3D: Unified 3D Scene Reconstruction and Completion",
+    "titleZh": "Complete3D：统一的三维场景重建与补全",
+    "line": "Complete3D统一重建与补全，保留观测区域并补全未知空间，提升点云补全与导航仿真效果。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.03578",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-03T04:25:34.77035+00:00",
+    "url": "https://arxiv.org/abs/2612.03578",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.03578",
+    "authors": [
+      "Zirui Wang",
+      "Weikai Huang",
+      "Jieyu Zhang",
+      "Xiang Li",
+      "James M. Rehg",
+      "Zhongzheng Ren"
+    ],
+    "arxivId": "2612.03578",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T10:32:50.875Z",
+        "repository": "Ziruiwang409/Complete3D"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.03578",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T07:10:56.783Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.03578",
+        "upvotes": 0,
+        "observedAt": "2026-12-04T23:10:42.709Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T11:32:51.059Z",
+        "checkedAt": "2026-12-05T10:32:51.059Z",
+        "repository": "Ziruiwang409/Complete3D"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-03T07:10:56.783Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2612.03276",
+    "kind": "arxiv",
+    "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+    "titleZh": "EmbodiEvo：面向自我改进具身智能体的持续经验演化",
+    "line": "提出EmbodiEvo框架，用执行反馈驱动经验图持续演化，在多个具身基准上提升任务成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.03276",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-03T04:25:35.447342+00:00",
+    "url": "https://arxiv.org/abs/2612.03276",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.03276",
+    "authors": [
+      "Zhifeng Gu",
+      "Ying Chen",
+      "Zhe Hu",
+      "Rui Jiang",
+      "Zhengjie Zhang",
+      "Lei Yi",
+      "Wenwei Zhang",
+      "Yixiao Ge",
+      "Bing Wang"
+    ],
+    "arxivId": "2612.03276",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.03276",
+        "likes": 1,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T06:11:07.170Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.03276",
+        "upvotes": 1,
+        "observedAt": "2026-12-04T23:10:42.709Z"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-03T06:11:07.170Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2612.03306",
+    "kind": "arxiv",
+    "title": "Rethinking Active Perception with Passive VLMs",
+    "titleZh": "重新思考主动感知：用被动VLM实现主动探索",
+    "line": "冻结VLM通过陈述所需证据、预测动作所见并复核观察来选择动作，在基准与机械臂上接近oracle视野精度。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.03306",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-03T04:25:35.372078+00:00",
+    "url": "https://arxiv.org/abs/2612.03306",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.03306",
+    "authors": [
+      "Sangoh Lee",
+      "Sangwoo Mo",
+      "Wook-Shin Han"
+    ],
+    "arxivId": "2612.03306",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T10:05:21.815Z",
+        "repository": "Leesangoh/rethinking-active-perception-code"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.03306",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T07:10:46.026Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.03306",
+        "upvotes": 27,
+        "observedAt": "2026-12-05T10:11:13.776Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T11:05:21.955Z",
+        "checkedAt": "2026-12-05T10:05:21.955Z",
+        "repository": "Leesangoh/rethinking-active-perception-code"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "0baea56a6c51330d0b8fab4cffc5a074"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W49",
+          "rank": 74,
+          "upvotes": 27,
+          "observedAt": "2026-12-05T10:11:13.776Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 62,
+          "upvotes": 27,
+          "observedAt": "2026-12-05T10:11:13.776Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-03T07:10:46.026Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2612.03522",
+    "kind": "arxiv",
+    "title": "SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models",
+    "titleZh": "SnapAct：面向长时程视觉-语言-动作模型的高效视觉-动作记忆",
+    "line": "提出视觉-动作token记忆框架SnapAct，以快照锚定并压缩历史动作，实现长时程VLA的高效记忆。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.03522",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-03T04:25:34.881476+00:00",
+    "url": "https://arxiv.org/abs/2612.03522",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.03522",
+    "authors": [
+      "Lufang Chiang",
+      "Yu-Cheng Lin",
+      "Kang-Shuo Li",
+      "Chi-Pin Huang",
+      "Fu-En Yang",
+      "Yu-Chiang Frank Wang"
+    ],
+    "arxivId": "2612.03522",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.03522",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T07:10:54.613Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.03522",
+        "upvotes": 1,
+        "observedAt": "2026-12-04T04:25:20.554Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "ed974d3a21fa4a4d1e53187e597c5b76"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-03T07:10:54.613Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2612.03411",
+    "kind": "arxiv",
+    "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+    "titleZh": "USDCraft v2：面向仿真的日常物体自改进物理类型程序化建模",
+    "line": "提出带编码智能体的自改进物理类型程序化建模，生成稳定可用的日常物体并支持仿真到真机迁移。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.03411",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-03T04:25:35.103919+00:00",
+    "url": "https://arxiv.org/abs/2612.03411",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.03411",
+    "authors": [
+      "Chuanrui Zhang",
+      "Duomin Wang",
+      "Zaijia Yang",
+      "Lu Shi",
+      "Daquan Zhou",
+      "Ruihua Zhang",
+      "Ziwei Wang"
+    ],
+    "arxivId": "2612.03411",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 138,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T10:05:22.547Z",
+        "repository": "NVlabs/USDCraft"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.03411",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T07:10:50.082Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.03411",
+        "upvotes": 42,
+        "observedAt": "2026-12-05T10:11:13.776Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T11:05:22.683Z",
+        "checkedAt": "2026-12-05T10:05:22.683Z",
+        "repository": "NVlabs/USDCraft"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W49",
+          "rank": 42,
+          "upvotes": 42,
+          "observedAt": "2026-12-05T10:11:13.776Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 36,
+          "upvotes": 42,
+          "observedAt": "2026-12-05T10:11:13.776Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-03T07:10:50.082Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "title:0fbf47f846822fbf0e32b6422cf751efb7245242930e0e1e7be161b08b3adb0b",
+    "kind": "conference",
+    "title": "$\\text{A}^3$-VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation",
+    "titleZh": "A^3-VLA：面向机器人操作的自动感知引导注意力对齐",
+    "line": "提出A^3-VLA，利用交互视觉变化生成感知引导，对齐VLA注意力，提升操作成功率与泛化能力。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/155296",
+    "site": "https://mmaihot.com/papers/title%3A0fbf47f846822fbf0e32b6422cf751efb7245242930e0e1e7be161b08b3adb0b",
+    "authors": [
+      "Shengzhe Zhang",
+      "Qi Zhang",
+      "Dazhong Shen",
+      "Chao Wang",
+      "Shaopeng Zhai",
+      "Hui Xiong"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/155296",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "56c5e22fce5ca22f3043827ef15643dd"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "doi:10.1609/aaai.v40i46.41333",
+    "kind": "conference",
+    "title": "10 Open Challenges Steering the Future of Vision-Language-Action Models",
+    "titleZh": null,
+    "line": null,
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "discoveredAt": "2026-12-04T01:32:25.388897+00:00",
+    "url": "https://doi.org/10.1609/aaai.v40i46.41333",
+    "site": "https://mmaihot.com/papers/doi%3A10.1609%2Faaai.v40i46.41333",
+    "authors": [
+      "Soujanya Poria",
+      "Navonil Majumder",
+      "Chia-Yu Hung",
+      "Amir Ali Bagherzadeh",
+      "Chuan Li",
+      "Kenneth Kwok",
+      "Ziwei Wang",
+      "Cheston Tan",
+      "Jiajun Wu",
+      "David Hsu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://doi.org/10.1609/aaai.v40i46.41333",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "b8e34eb31d074438cf6e9fa13cd4c6d6"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2608.08814",
+    "kind": "arxiv",
+    "title": "360CityArena: A Realistic Virtual Urban Navigation Benchmark for Embodied Agents",
+    "titleZh": "360CityArena：面向具身智能体的真实感虚拟城市导航基准",
+    "line": "提出基于360度视频重建东京秋叶原街区的城市导航基准，含175项任务，评测显示最强模型远低于人类水平。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "discoveredAt": "2026-12-04T01:08:58.623397+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9421.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2608.08814",
+    "authors": [
+      "Kenta Watanabe",
+      "Atsuyuki Miyai",
+      "Mizuki Takenawa",
+      "Kiyoharu Aizawa",
+      "Toshihiko Yamasaki"
+    ],
+    "arxivId": "2608.08814",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9421.pdf",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "451aa7656efdf01338073999cc7a7b09"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "title:06f1642f3a3d9ce289b7985c3847a11cfac7b5e59714d99ef6c3214bb8f6ed1b",
+    "kind": "conference",
+    "title": "3A-VLA: Abstraction-Aligned Action Learning for Vision-Language Agents in 3D Game Worlds",
+    "titleZh": "3A-VLA：面向3D游戏世界视觉语言智能体的抽象对齐动作学习",
+    "line": "提出3A-VLA框架，用意图抽象与环境语义抽象对齐动作学习，在开放世界与PvP游戏中取得最优表现。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/153557",
+    "site": "https://mmaihot.com/papers/title%3A06f1642f3a3d9ce289b7985c3847a11cfac7b5e59714d99ef6c3214bb8f6ed1b",
+    "authors": [
+      "Zheyuan Zhou",
+      "Liang Du",
+      "Zixun Sun",
+      "Xiaoyu Zhou",
+      "Ruimin Ye",
+      "Qihao Chen",
+      "Yinda Chen",
+      "Lemiao Qiu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/153557",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "world-model",
+        "zh": "世界模型",
+        "en": "World Models"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "4d210ce874bc1ff2c0185d6cbd3562e9"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-05"
+  }
+]

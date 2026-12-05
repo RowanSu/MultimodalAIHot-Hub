@@ -1,0 +1,78 @@
+[
+  {
+    "id": "arxiv:2612.05855",
+    "kind": "arxiv",
+    "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+    "titleZh": "PunctumOmni：面向时间定位全模态大模型的以证据为中心的音视频问答数据集",
+    "line": "提出全开源构建的音视频问答数据集与人工复核基准，监督时间证据定位与答案预测，并微调Qwen2.5-Omni等模型提升联合表现。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "arXiv 2612.05855",
+    "date": "2026-12-04",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-04T04:25:19.939775+00:00",
+    "url": "https://arxiv.org/abs/2612.05855",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.05855",
+    "authors": [
+      "Abduljalil Radman",
+      "Iram Fatima Aulakh",
+      "Ines Riahi",
+      "Zixin Guo",
+      "Jorma Laaksonen"
+    ],
+    "arxivId": "2612.05855",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T09:57:53.894Z",
+        "repository": "abdurad/PunctumOmni"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.05855",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-04T06:12:43.558Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.05855",
+        "upvotes": 0,
+        "observedAt": "2026-12-05T10:25:35.015Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T10:57:54.412Z",
+        "checkedAt": "2026-12-05T09:57:54.412Z",
+        "repository": "abdurad/PunctumOmni"
+      },
+      "catalogDirection": {
+        "id": "audio",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "16430d8a3318d6fcb0eb33180069fba3"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-04T06:12:43.558Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-05"
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "id": "doi:10.18653/2026.emnlp-main.1744",
+    "kind": "conference",
+    "title": "(How) Do MLLMs Report Bistable Images Like Humans?",
+    "titleZh": "多模态大模型如何像人类一样报告双稳态图像？",
+    "line": "研究LLaVA系列对双稳态图像的报告行为，发现视觉与语言线索可系统性偏移解读，且回答多保持单一解释。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "discoveredAt": "2026-12-04T01:31:25.252881+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.1744.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2F2026.emnlp-main.1744",
+    "authors": [
+      "Ryota Takatsuki",
+      "Tomoki Doi",
+      "Amane Watahiki",
+      "Anil K Seth",
+      "Hitomi Yanaka"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.1744.pdf",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "bb95d0b98c71151dd01c3034f55a80dc"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2603.16179",
+    "kind": "arxiv",
+    "title": "360° Image Perception with MLLMs: A Comprehensive Benchmark and a Training-Free Method",
+    "titleZh": "基于MLLM的360°图像感知：综合基准与免训练方法",
+    "line": "论文构建360Bench基准评测MLLM的360°图像感知，并提出免训练场景图框架Free360提升高分辨率360°VQA表现。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "discoveredAt": "2026-12-04T01:09:02.243557+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4577.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.16179",
+    "authors": [
+      "Huyen Thi Thanh Tran",
+      "Van-Quang Nguyen",
+      "Farros Alferro",
+      "Kang-Jun Liu",
+      "Takayuki Okatani"
+    ],
+    "arxivId": "2603.16179",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4577.pdf",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      },
+      {
+        "id": "multi-image",
+        "zh": "多图理解",
+        "en": "Multi-image"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "49707d5665c0309e9fc303efcd71186f"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-05"
+  }
+]

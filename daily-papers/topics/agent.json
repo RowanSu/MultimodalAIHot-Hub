@@ -1,0 +1,90 @@
+[
+  {
+    "id": "arxiv:2612.04357",
+    "kind": "arxiv",
+    "title": "Grounded Policy Learning for Computer Use Agents",
+    "titleZh": "面向计算机使用智能体的接地策略学习",
+    "line": "提出GPL强化学习框架，用反事实状态对奖励屏幕接地动作，提升计算机使用智能体的成功率与屏幕敏感性。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.04357",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-03T10:25:40.298254+00:00",
+    "url": "https://arxiv.org/abs/2612.04357",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.04357",
+    "authors": [
+      "Hyunseo Yang",
+      "Byungwoo Jeon",
+      "Jinheon Baek",
+      "Jinwoo Shin"
+    ],
+    "arxivId": "2612.04357",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 4,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T10:48:29.231Z",
+        "repository": "yanghyeonseo/GPL"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.04357",
+        "likes": 0,
+        "views": 2,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T11:10:50.217Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.04357",
+        "upvotes": 35,
+        "observedAt": "2026-12-05T10:11:13.776Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T11:48:29.380Z",
+        "checkedAt": "2026-12-05T10:48:29.380Z",
+        "repository": "yanghyeonseo/GPL"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W49",
+          "rank": 49,
+          "upvotes": 35,
+          "observedAt": "2026-12-05T10:11:13.776Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 43,
+          "upvotes": 35,
+          "observedAt": "2026-12-05T10:11:13.776Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-03T11:10:50.217Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-05"
+  }
+]

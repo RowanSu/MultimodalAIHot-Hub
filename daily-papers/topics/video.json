@@ -1,0 +1,211 @@
+[
+  {
+    "id": "arxiv:2612.06293",
+    "kind": "arxiv",
+    "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+    "titleZh": "并非所有token都值得看：背景token在物体中心视频推理中的作用",
+    "line": "分析VLM物体中心视频推理中视觉token的作用，发现物体周围halo token承载关键信息，并提出HaloTok剪枝方法。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.06293",
+    "date": "2026-12-04",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-04T10:25:09.899619+00:00",
+    "url": "https://arxiv.org/abs/2612.06293",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.06293",
+    "authors": [
+      "Saman Motamed",
+      "Minghao Chen",
+      "Luc Van Gool",
+      "Iro Laina"
+    ],
+    "arxivId": "2612.06293",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T10:16:57.764Z",
+        "repository": "insait-institute/halotok"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.06293",
+        "likes": 0,
+        "views": 2,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-04T11:11:57.849Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.06293",
+        "upvotes": 2,
+        "observedAt": "2026-12-05T10:25:35.017Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T11:16:57.904Z",
+        "checkedAt": "2026-12-05T10:16:57.904Z",
+        "repository": "insait-institute/halotok"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "feb7debe965c22368902475b4bc2bd2d"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-04T11:11:57.849Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2612.03034",
+    "kind": "arxiv",
+    "title": "Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs",
+    "titleZh": "看见、遗忘、重获：多模态大模型中的无标签时序结构恢复",
+    "line": "发现MLLM视觉编码器与语言解码器中间层时序对齐弱，提出无标签自监督微调ReGAIN提升时序推理。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.03034",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-03T04:25:36.031158+00:00",
+    "url": "https://arxiv.org/abs/2612.03034",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.03034",
+    "authors": [
+      "Xavier Thomas",
+      "Shraman Pramanick",
+      "Hoang Nguyen",
+      "Subhashini Venugopalan",
+      "Makarand Tapaswi",
+      "Deepti Ghadiyaram"
+    ],
+    "arxivId": "2612.03034",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.03034",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T06:10:49.465Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.03034",
+        "upvotes": 0,
+        "observedAt": "2026-12-04T04:25:20.553Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "b5eb5757e804dcbe9016019d84888ef8"
+      },
+      "alphaXivCheckedAt": "2026-12-03T06:10:49.465Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "title:ce14721f8b7944df1fca148f78e1475c530d962bfd38b14f98af4c488a0cf689",
+    "kind": "conference",
+    "title": "2nd CASTLE Multimodal Analytics Challenge",
+    "titleZh": "第2届CASTLE多模态分析挑战赛",
+    "line": "第2届CASTLE挑战赛在ACM Multimedia 2026举办，围绕多流自我中心与外部视角视频，设置事件检索、物体检索与问答任务。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "discoveredAt": "2026-12-04T02:34:00.448335+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=2nd%20CASTLE%20Multimodal%20Analytics%20Challenge",
+    "site": "https://mmaihot.com/papers/title%3Ace14721f8b7944df1fca148f78e1475c530d962bfd38b14f98af4c488a0cf689",
+    "authors": [
+      "Luca Rossetto",
+      "Werner Bailer",
+      "Cathal Gurrin",
+      "Björn Jónsson",
+      "Duc Tien Dang Nguyen",
+      "Klaus Schoeffmann",
+      "Allie Tran"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=2nd%20CASTLE%20Multimodal%20Analytics%20Challenge",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "action-event",
+        "zh": "动作事件",
+        "en": "Actions & Events"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "catalogDirection": {
+        "id": "video",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "b29f6a1c9d787f937b2bcc57a85d5561"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-05"
+  }
+]

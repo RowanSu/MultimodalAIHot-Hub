@@ -1,0 +1,444 @@
+[
+  {
+    "id": "arxiv:2612.04174",
+    "kind": "arxiv",
+    "title": "Fast and Adaptive Visual Memory for Video and World Models",
+    "titleZh": "面向视频与世界模型的快速自适应视觉记忆",
+    "line": "提出运动补偿管状编解码记忆CodecMem，以远低于稠密注意力的成本实现长上下文视频建模。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.04174",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-03T04:25:33.406019+00:00",
+    "url": "https://arxiv.org/abs/2612.04174",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.04174",
+    "authors": [
+      "Liyuan Zhu",
+      "Chao Liu",
+      "Julius Berner",
+      "Tao Sun",
+      "Ying Shen",
+      "Shengyu Huang",
+      "Tianye Li",
+      "Amrita Mazumdar",
+      "Rafał Karp",
+      "Enting Liu",
+      "Haithem Turki",
+      "Gordon Wetzstein",
+      "Iro Armeni",
+      "Shalini De Mello",
+      "Alex Trevithick"
+    ],
+    "arxivId": "2612.04174",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.04174",
+        "likes": 5,
+        "views": 85,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-04T09:12:39.326Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.04174",
+        "upvotes": 1,
+        "observedAt": "2026-12-03T23:10:31.071Z"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-04T09:12:39.326Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2612.02323",
+    "kind": "arxiv",
+    "title": "A transductive framework for boosting zero-shot out-of-distribution detection",
+    "titleZh": "一种提升零样本分布外检测的直推式框架",
+    "line": "提出TACO框架，将OOD检测机制融入直推式零样本分类器，在开放集下大幅提升检测性能。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.02323",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-02T16:25:39.838489+00:00",
+    "url": "https://arxiv.org/abs/2612.02323",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.02323",
+    "authors": [
+      "Matheus V. Todescato",
+      "Galadrielle Humblot-Renaux",
+      "Thomas B. Moeslund",
+      "Joel L. Carbonera"
+    ],
+    "arxivId": "2612.02323",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T10:13:41.108Z",
+        "repository": "mvtodescato/TACO"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.02323",
+        "likes": 1,
+        "views": 2,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T22:10:51.746Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.02323",
+        "upvotes": 1,
+        "observedAt": "2026-12-05T10:25:35.015Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T11:13:41.811Z",
+        "checkedAt": "2026-12-05T10:13:41.811Z",
+        "repository": "mvtodescato/TACO"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "80abc98a47e64c5d316c114d1dd31203"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-02T22:10:51.746Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "title:b791abaff803156662c84acaf03cb08f47b8ddc10295028ed31582ae474ffcd9",
+    "kind": "conference",
+    "title": "$\\mathbf{D^{3}S^{2}}$: Diffusion-Guided Dataset Distillation for Semantic Segmentation",
+    "titleZh": "D³S²：面向语义分割的扩散引导数据集蒸馏",
+    "line": "提出两阶段扩散引导数据集蒸馏框架，用类别均衡掩码选择与布局到图像生成合成对齐数据，1%压缩率下显著优于随机选择。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/155224",
+    "site": "https://mmaihot.com/papers/title%3Ab791abaff803156662c84acaf03cb08f47b8ddc10295028ed31582ae474ffcd9",
+    "authors": [
+      "Wenjie Zheng",
+      "Haoji Hu",
+      "Jiali Lu",
+      "Xingze Zou",
+      "Jing Wang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/155224",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "490e62781879064bc99124b06561413a"
+      },
+      "conferenceSourceUrls": [
+        "https://openreview.net/forum?id=7L1ql4wXb3"
+      ],
+      "conferenceTitleAliases": [
+        "D$^3$S$^2$: Diffusion-Guided Dataset Distillation for Semantic Segmentation"
+      ]
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "title:66db1c328a0074d1398e558bf6c240ac4f7c12578f41220501fd253977f8caed",
+    "kind": "conference",
+    "title": "$\\mathcal{P}$Torch: Narrowing the Gap Between Projection and Gradient-Based Learning",
+    "titleZh": "$\\mathcal{P}$Torch：缩小投影学习与梯度学习之间的差距",
+    "line": "PTorch将投影式无梯度学习构建于PyTorch自动微分之上，降低开销并提升深度扩展性。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/153540",
+    "site": "https://mmaihot.com/papers/title%3A66db1c328a0074d1398e558bf6c240ac4f7c12578f41220501fd253977f8caed",
+    "authors": [
+      "Jeff Cyuzuzo Jambé",
+      "Jan Quan",
+      "Panagiotis Patrinos"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/153540",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "a1057bacb6068e8a3e5c459e2db901bc"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "title:67a5d85d79c60f736c64e50d7e596c22a849962f250cbcf863289d8154db6317",
+    "kind": "conference",
+    "title": "$\\texttt{bispectrum}$: Selective $G$-Bispectra Made Practical",
+    "titleZh": "bispectrum：实用化的选择性G-双谱",
+    "line": "提出开源PyTorch库bispectrum，实现七种群作用的选择性G-双谱可微模块，将有限群计算成本从O(|G|²)降至O(|G|)。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/148783",
+    "site": "https://mmaihot.com/papers/title%3A67a5d85d79c60f736c64e50d7e596c22a849962f250cbcf863289d8154db6317",
+    "authors": [
+      "Johan Mathe",
+      "Adele Lantow",
+      "Simon Mataigne",
+      "Nina Miolane"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/148783",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "730ce8c72407556c405be24e7f257713"
+      },
+      "conferenceSourceUrls": [
+        "https://openreview.net/forum?id=v6QHAQkjiQ"
+      ],
+      "conferenceTitleAliases": [
+        "bispectrum: Selective G-Bispectra Made Practical"
+      ]
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "title:72ac91693f6d23aea94d8a0051152d4740a560fdc61a8041c0028c55009b33ce",
+    "kind": "conference",
+    "title": "2D Spatial Reasoning with Adaptive Neural Cellular Automata",
+    "titleZh": "基于自适应神经细胞自动机的二维空间推理",
+    "line": "提出自适应神经细胞自动机aNCA，用可变形卷积动态调整感受野，在图像网格上迭代推理二维空间关系，在数独和迷宫等基准上取得可理解且泛化性强的结果。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/154751",
+    "site": "https://mmaihot.com/papers/title%3A72ac91693f6d23aea94d8a0051152d4740a560fdc61a8041c0028c55009b33ce",
+    "authors": [
+      "Martin Spitznagel",
+      "Janis Keuper"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/154751",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "5ba8fe1bfc254e7ef9eb3fa54cb5f4d7"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2603.19964",
+    "kind": "arxiv",
+    "title": "2K Retrofit: Entropy-Guided Efficient Sparse Refinement for High-Resolution 3D Geometry Prediction",
+    "titleZh": "2K Retrofit：熵引导的高效稀疏细化用于高分辨率3D几何预测",
+    "line": "提出2K Retrofit框架，用粗预测加熵引导稀疏细化，让几何基础模型无需重训即可高效输出2K高精度结果。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "discoveredAt": "2026-12-04T01:09:13.882226+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4888.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.19964",
+    "authors": [
+      "Tianbao Zhang",
+      "Zhenyu Liang",
+      "Zhenbo Song",
+      "Nana Wang",
+      "Xiaomei Zhang",
+      "Xudong Cai",
+      "Zheng Zhu",
+      "Kejian Wu",
+      "Gang Wang",
+      "Zhaoxin Fan"
+    ],
+    "arxivId": "2603.19964",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4888.pdf",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "41b06d335f6e3ba00fc7a68173dc5cff"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-05"
+  }
+]

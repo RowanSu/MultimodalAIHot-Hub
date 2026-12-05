@@ -1,0 +1,463 @@
+[
+  {
+    "id": "arxiv:2612.06302",
+    "kind": "arxiv",
+    "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+    "titleZh": "扩散生成模型中的自我强化创造力",
+    "line": "提出用模型自身距离信号奖励新颖性并加KL约束微调扩散模型，无需外部监督即可生成高创造性图像。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.06302",
+    "date": "2026-12-04",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-04T10:25:09.891465+00:00",
+    "url": "https://arxiv.org/abs/2612.06302",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.06302",
+    "authors": [
+      "Maya Vishnevsky",
+      "Shelly Golan",
+      "Guy Ohayon",
+      "Daniel Cohen-Or",
+      "Or Patashnik"
+    ],
+    "arxivId": "2612.06302",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.06302",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-04T11:11:58.240Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.06302",
+        "upvotes": 4,
+        "observedAt": "2026-12-05T10:25:35.017Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "b036f406bee70a168ebb2cdb93fb08c0"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-04T11:11:58.240Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2612.04334",
+    "kind": "arxiv",
+    "title": "Native Autoregressive Few-step Video Diffusion Model",
+    "titleZh": "原生自回归少步视频扩散模型",
+    "line": "提出原生自回归视频生成流程，结合多步预训练与因果分数蒸馏，实现高质量少步视频生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.04334",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-03T10:25:40.355751+00:00",
+    "url": "https://arxiv.org/abs/2612.04334",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.04334",
+    "authors": [
+      "Haoyu Wu",
+      "Weiyang Jin",
+      "Sijin Chen",
+      "Jun-hao Zhuang",
+      "Yaowei Li",
+      "Zihan Su",
+      "Songchun Zhang",
+      "Yuming Li",
+      "Zeyue Xue",
+      "Xihui Liu"
+    ],
+    "arxivId": "2612.04334",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 21,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-05T10:05:23.229Z",
+        "repository": "CIntellifusion/Native-AR-Video"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.04334",
+        "likes": 0,
+        "views": 16,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T11:10:49.085Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.04334",
+        "upvotes": 11,
+        "observedAt": "2026-12-04T23:10:42.709Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T11:05:23.521Z",
+        "checkedAt": "2026-12-05T10:05:23.521Z",
+        "repository": "CIntellifusion/Native-AR-Video"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "e43cb8dc12b3dfb945e0b3bd238d90b2"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-03T11:10:49.085Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2612.01413",
+    "kind": "arxiv",
+    "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+    "titleZh": "3AGameFactory-GameBench：评估大语言模型真实世界游戏开发能力的基准",
+    "line": "提出全流程游戏开发基准，将制作分解为白盒构建、独立资产生成与试玩改进三阶段，发现现有系统仍难可靠产出完整游戏。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.01413",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-02T16:25:41.722696+00:00",
+    "url": "https://arxiv.org/abs/2612.01413",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.01413",
+    "authors": [
+      "Yifan Yang",
+      "Bohan Zeng",
+      "Kaixin Zhu",
+      "Tianqi Xiao",
+      "Yuanyi Yan",
+      "Jinhang Liu",
+      "Dongge Yu",
+      "Zhou Liu",
+      "Chengyu Shen",
+      "Zeli Su",
+      "Mingkun Chang",
+      "Daili Hua",
+      "Zihao Wu",
+      "Yifan Dai",
+      "Yuran Wang",
+      "Chengzhuo Tong",
+      "Hao Liang",
+      "Xiaochen Ma",
+      "Ruichuan An",
+      "Zhen Hao Wong",
+      "Mingrui Chen",
+      "Yang Shi",
+      "Hongcheng Gao",
+      "Heng Chang",
+      "jinhaozhang",
+      "Tianyi Bai",
+      "Zeno Zeng",
+      "Penghao Zhao",
+      "Yuanbo Peng",
+      "Key Zhang",
+      "Qihui Zhao",
+      "Wentao Zhang"
+    ],
+    "arxivId": "2612.01413",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      },
+      {
+        "id": "3d-gen",
+        "zh": "3D生成",
+        "en": "3D Generation"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 1604,
+        "stars7d": 174,
+        "baselineAt": "2026-11-27T15:25:59.578Z",
+        "observedAt": "2026-12-05T10:30:57.602Z",
+        "repository": "OpenDCAI/GameFactory-3A"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.01413",
+        "likes": 0,
+        "views": 3,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T19:11:06.719Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.01413",
+        "upvotes": 58,
+        "observedAt": "2026-12-05T10:11:13.776Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-05T11:30:57.756Z",
+        "checkedAt": "2026-12-05T10:30:57.756Z",
+        "repository": "OpenDCAI/GameFactory-3A"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W49",
+          "rank": 27,
+          "upvotes": 58,
+          "observedAt": "2026-12-05T10:11:13.776Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 24,
+          "upvotes": 58,
+          "observedAt": "2026-12-05T10:11:13.776Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-02T19:11:06.719Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "title:23c3c8947aab4d3157bb1fbd2c3a2af16d19407fd373b33e5f3aeae3faa4cdb2",
+    "kind": "conference",
+    "title": "$h$-control: Training-Free Camera Control via Block-Conditional Gibbs Refinement",
+    "titleZh": "$h$-control：基于块条件Gibbs细化的免训练相机控制",
+    "line": "提出$h$-control，用块条件伪Gibbs细化改进采样器，实现免训练相机控制并提升轨迹遵循与视觉质量。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/155968",
+    "site": "https://mmaihot.com/papers/title%3A23c3c8947aab4d3157bb1fbd2c3a2af16d19407fd373b33e5f3aeae3faa4cdb2",
+    "authors": [
+      "Yuzhu Wang",
+      "Xi Ye",
+      "Duo Su",
+      "Yangyang Xu",
+      "Jun Zhu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/155968",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "1e30f61105816eb23d8671998f87bbb0"
+      },
+      "conferenceSourceUrls": [
+        "https://openreview.net/forum?id=1URtIBjIQ0"
+      ],
+      "conferenceTitleAliases": [
+        "GibbsLens: Training-Free Camera Control via Block-Conditional Gibbs Refinement"
+      ]
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2604.15453",
+    "kind": "arxiv",
+    "title": "(1D) Ordered Tokens Enable Efficient Test-Time Search",
+    "titleZh": "(1D)有序Token实现高效测试时搜索",
+    "line": "研究图像生成中1D粗到细有序token结构比2D网格更利于测试时搜索，并实现免训练文生图。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "discoveredAt": "2026-12-04T01:12:35.930366+00:00",
+    "url": "https://openreview.net/pdf?id=Gr3wxsTqLw",
+    "site": "https://mmaihot.com/papers/arxiv%3A2604.15453",
+    "authors": [
+      "Zhitong Gao",
+      "Parham Rezaei",
+      "Ali Cy",
+      "Mingqiao Ye",
+      "Nata?a Jovanovi?",
+      "Jesse Allardice",
+      "Afshin Dehghan",
+      "Amir Zamir",
+      "Roman Bachmann",
+      "O?uzhan Fatih Kar"
+    ],
+    "arxivId": "2604.15453",
+    "conferenceUrl": "https://openreview.net/pdf?id=Gr3wxsTqLw",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "584685f45dd58398809572c4b9729bc0"
+      },
+      "multimodalEvidence": {
+        "field": "abstract",
+        "quote": "Moreover, we demonstrate that, thanks to the ordered structure, pure test-time search over token sequences (i.e., without training an AR model) can perform training-free text-to-image generation when guided by an image-text verifier.",
+        "direction": "foundation",
+        "sourceUrl": "https://arxiv.org/abs/2604.15453v1",
+        "modalities": [
+          "text",
+          "vision"
+        ],
+        "sourceHash": "584685f45dd58398809572c4b9729bc0"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2601.16192",
+    "kind": "arxiv",
+    "title": "360Anything: Geometry-Free Lifting of Images and Videos to 360°",
+    "titleZh": "360Anything：无几何约束地将图像和视频提升为360°全景",
+    "line": "提出无几何约束框架360Anything，将透视图像和视频直接生成为360°全景，无需相机参数。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "discoveredAt": "2026-12-04T01:08:56.547459+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2495.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2601.16192",
+    "authors": [
+      "Ziyi Wu",
+      "Daniel Watson",
+      "Andrea Tagliasacchi",
+      "David Fleet",
+      "Marcus Brubaker",
+      "Saurabh Saxena"
+    ],
+    "arxivId": "2601.16192",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2495.pdf",
+    "domains": [],
+    "scenarios": [],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "0abc4f117a2b5d718a9ebc062b689bc3"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-05"
+  }
+]
