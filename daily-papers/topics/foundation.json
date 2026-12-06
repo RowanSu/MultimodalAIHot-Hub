@@ -1,5 +1,439 @@
 [
   {
+    "id": "arxiv:2611.39353",
+    "kind": "arxiv",
+    "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
+    "titleZh": "LIFE-VLR：重新审视视觉潜在推理中的形成、演化与读出",
+    "line": "系统检验视觉潜在推理三阶段假设，提出统一训练流程，在54项对比中51项提升最高17.35个百分点。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2611.39353",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-01T04:25:38.109589+00:00",
+    "url": "https://arxiv.org/abs/2611.39353",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.39353",
+    "authors": [
+      "Hangui Lin",
+      "Yan Shu",
+      "Zequn Yang",
+      "Xuanming Shang",
+      "Yuhang Han",
+      "Wenbin Duan",
+      "Teng Long"
+    ],
+    "arxivId": "2611.39353",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 12,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:17:48.247Z",
+        "repository": "Sammy20207109/LIFE-VLR"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.39353",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T08:11:11.406Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.39353",
+        "upvotes": 33,
+        "observedAt": "2026-12-06T21:10:42.637Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T05:17:48.273Z",
+        "checkedAt": "2026-12-06T04:17:48.273Z",
+        "repository": "Sammy20207109/LIFE-VLR"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W49",
+          "rank": 57,
+          "upvotes": 33,
+          "observedAt": "2026-12-06T21:10:42.637Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 49,
+          "upvotes": 33,
+          "observedAt": "2026-12-06T21:10:42.637Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-01T08:11:11.406Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-07"
+  },
+  {
+    "id": "arxiv:2611.40814",
+    "kind": "arxiv",
+    "title": "MLLM-as-an-Annotator: Online Video Annotation for On-Policy Self Distillation",
+    "titleZh": "MLLM作为标注者：面向在线策略自蒸馏的在线视频标注",
+    "line": "提出用MLLM在线标注视频替代人工标注，为自蒸馏提供监督，在10个视频基准上平均提升3.7分。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2611.40814",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-01T10:25:53.370713+00:00",
+    "url": "https://arxiv.org/abs/2611.40814",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.40814",
+    "authors": [
+      "Jiwook Kim",
+      "Jinwoo Lee",
+      "Byunghyun Jeon",
+      "Hyunjung Shim"
+    ],
+    "arxivId": "2611.40814",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 7,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:17:51.492Z",
+        "repository": "kaist-cvml/MLLM_as_an_Annotator"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.40814",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T13:11:00.936Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.40814",
+        "upvotes": 8,
+        "observedAt": "2026-12-03T06:10:30.056Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T05:17:51.521Z",
+        "checkedAt": "2026-12-06T04:17:51.521Z",
+        "repository": "kaist-cvml/MLLM_as_an_Annotator"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-01T13:11:00.936Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-07"
+  },
+  {
+    "id": "arxiv:2611.39519",
+    "kind": "arxiv",
+    "title": "Omni-modal Compression can be Surprisingly Simple",
+    "titleZh": "全模态压缩可以出奇简单",
+    "line": "提出免训练框架SOC，用注意力显著性筛选音视频token，在15%–45%保留率下优于或持平六种压缩方法并实现1.66倍加速。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2611.39519",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-01T04:25:37.720824+00:00",
+    "url": "https://arxiv.org/abs/2611.39519",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.39519",
+    "authors": [
+      "Zhiyuan Liang",
+      "Pengcheng Wang",
+      "Jianyu Zhang",
+      "Jiashu Yang",
+      "Wangbo Zhao",
+      "Yang You"
+    ],
+    "arxivId": "2611.39519",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 35,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:17:54.780Z",
+        "repository": "jerryliang24/Simple-Omni-Compression"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.39519",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T08:11:27.067Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.39519",
+        "upvotes": 29,
+        "observedAt": "2026-12-06T21:10:42.637Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T05:17:54.818Z",
+        "checkedAt": "2026-12-06T04:17:54.818Z",
+        "repository": "jerryliang24/Simple-Omni-Compression"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W49",
+          "rank": 72,
+          "upvotes": 29,
+          "observedAt": "2026-12-06T21:10:42.637Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 62,
+          "upvotes": 29,
+          "observedAt": "2026-12-06T21:10:42.637Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-01T08:11:27.067Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-07"
+  },
+  {
+    "id": "arxiv:2611.40308",
+    "kind": "arxiv",
+    "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
+    "titleZh": "同答案，不同证据：面向测试时强化学习的视觉依赖奖励",
+    "line": "ViDeR按注意力遮挡证据区域衡量回答的视觉依赖，并调制共识奖励以改进测试时强化学习。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2611.40308",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-01T10:25:54.559132+00:00",
+    "url": "https://arxiv.org/abs/2611.40308",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.40308",
+    "authors": [
+      "Zhen Zhang",
+      "Wenfang Sun",
+      "Cheng Li",
+      "Le Wu",
+      "Hefei Xu",
+      "Yingjun Du",
+      "Min Hou",
+      "Cees G. M. Snoek"
+    ],
+    "arxivId": "2611.40308",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.40308",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T11:11:45.415Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.40308",
+        "upvotes": 3,
+        "observedAt": "2026-12-06T16:25:23.843Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "d7e8ba7282ccbf8e3e8393db3a6c5080"
+      },
+      "alphaXivCheckedAt": "2026-12-01T11:11:45.415Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-07"
+  },
+  {
+    "id": "arxiv:2611.39630",
+    "kind": "arxiv",
+    "title": "Steering What VLMs Should See Beyond the Limits of Prompting",
+    "titleZh": "引导VLM所见：超越提示的局限",
+    "line": "构建七类线索冲突测试床，发现提示引导偏置存在瓶颈，提出可学习steering token注入冻结视觉编码器实现更强偏置调控。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2611.39630",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-01T04:25:37.595833+00:00",
+    "url": "https://arxiv.org/abs/2611.39630",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.39630",
+    "authors": [
+      "Paul Gavrikov",
+      "Arnas Uselis",
+      "Jovita Lukasik",
+      "Simon Schrodi",
+      "Bernard Ghanem"
+    ],
+    "arxivId": "2611.39630",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:17:44.916Z",
+        "repository": "paulgavrikov/cuelimits"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.39630",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T08:11:34.002Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.39630",
+        "upvotes": 16,
+        "observedAt": "2026-12-06T21:10:42.637Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T05:17:44.979Z",
+        "checkedAt": "2026-12-06T04:17:44.979Z",
+        "repository": "paulgavrikov/cuelimits"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 95,
+          "upvotes": 16,
+          "observedAt": "2026-12-06T21:10:42.637Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-01T08:11:34.002Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-07"
+  },
+  {
     "id": "arxiv:2612.02243",
     "kind": "arxiv",
     "title": "What and Where: Side-Decoupled Language-Image Pre-Training",

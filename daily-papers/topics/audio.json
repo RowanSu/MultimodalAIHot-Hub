@@ -1,5 +1,120 @@
 [
   {
+    "id": "title:8a1f34d95365ea616e0852cb0d37c4cbf289ffe32b2f6b76fde786464aad65fa",
+    "kind": "conference",
+    "title": "$\\tau$-Voice: Benchmarking Full-Duplex Voice Agents on Real-World Domains",
+    "titleZh": "$\\tau$-Voice：在真实领域评测全双工语音智能体",
+    "line": "提出τ-Voice基准，将τ2-bench扩展为全双工语音智能体评测，发现语音智能体任务完成率仅31–51%，远低于文本能力。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "discoveredAt": "2026-12-06T07:52:43.261878+00:00",
+    "url": "https://hongsong-wang.github.io/ICML2026/",
+    "site": "https://mmaihot.com/papers/title%3A8a1f34d95365ea616e0852cb0d37c4cbf289ffe32b2f6b76fde786464aad65fa",
+    "authors": [
+      "Soham Ray",
+      "Keshav Dhandhania",
+      "Victor Barres",
+      "Karthik R Narasimhan"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://hongsong-wang.github.io/ICML2026/",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "catalogDirection": {
+        "id": "audio",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "9b94107c7a9da53d7c05ffe1ad751072"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-07"
+  },
+  {
+    "id": "title:0b951bce6b669abc6dce810cd696f679c8aa8319d36515a8327a38345f849dde",
+    "kind": "conference",
+    "title": "$τ$-Voice: Benchmarking Full-Duplex Voice Agents on Real-World Domains",
+    "titleZh": "$\\tau$-Voice：在真实领域评测全双工语音智能体",
+    "line": "提出$\\tau$-Voice基准，联合评测全双工语音智能体的任务完成与交互质量，发现语音性能远低于文本。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "discoveredAt": "2026-12-06T14:23:13.904115+00:00",
+    "url": "https://proceedings.mlr.press/v306/ray26a.html",
+    "site": "https://mmaihot.com/papers/title%3A0b951bce6b669abc6dce810cd696f679c8aa8319d36515a8327a38345f849dde",
+    "authors": [
+      "Soham Ray",
+      "Keshav Dhandhania",
+      "Victor Barres",
+      "Karthik R Narasimhan"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://proceedings.mlr.press/v306/ray26a.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      }
+    ],
+    "metrics": {
+      "catalogDirection": {
+        "id": "audio",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "9a12bb5e3cf7e36a47986886c12251b2"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-07"
+  },
+  {
     "id": "arxiv:2612.05855",
     "kind": "arxiv",
     "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",

@@ -1,5 +1,299 @@
 [
   {
+    "id": "arxiv:2611.38866",
+    "kind": "arxiv",
+    "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+    "titleZh": "小型视觉语言模型是快速自检的指向决策模型",
+    "line": "将坐标数字前缀的下一词概率读作指向分布，使小型VLM单次前向即可完成定位并自检。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2611.38866",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "discoveredAt": "2026-12-01T04:25:38.882988+00:00",
+    "url": "https://arxiv.org/abs/2611.38866",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.38866",
+    "authors": [
+      "Geewook Kim"
+    ],
+    "arxivId": "2611.38866",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.38866",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T06:11:50.725Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.38866",
+        "upvotes": 13,
+        "observedAt": "2026-12-06T16:25:23.843Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "ad46f9e1e726993fbb152cae40d8a3be"
+      },
+      "alphaXivCheckedAt": "2026-12-01T06:11:50.725Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-07"
+  },
+  {
+    "id": "arxiv:2604.26520",
+    "kind": "arxiv",
+    "title": "3D-LENS: A 3D Lifting-based Elevated Novel-view Synthesis method for Single-View Aerial-Ground Re-Identification",
+    "titleZh": "3D-LENS：面向单视角空地重识别的三维提升式高空新视角合成方法",
+    "line": "提出3D-LENS，结合三维网格重建的新视角合成与鲁棒表征学习，解决单视角空地重识别跨视角泛化难题。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "discoveredAt": "2026-12-04T01:09:02.394009+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10340.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2604.26520",
+    "authors": [
+      "William Grolleau",
+      "Astrid Sabourin",
+      "Guillaume Lapouge",
+      "Catherine Achard"
+    ],
+    "arxivId": "2604.26520",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10340.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-04T07:24:11.964Z",
+        "repository": "TurtleSmoke/3D-LENS"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2604.26520",
+        "upvotes": 0,
+        "observedAt": "2026-12-06T20:09:29.477Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-04T08:24:12.100Z",
+        "checkedAt": "2026-12-04T07:24:12.100Z",
+        "repository": "TurtleSmoke/3D-LENS"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "01ac08fcd4daa07a3bb7f13854bf6a25"
+      },
+      "huggingfaceLookup": {
+        "found": true,
+        "checkedAt": "2026-12-06T20:09:29.477Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-07"
+  },
+  {
+    "id": "title:70afd1e0ecb2b802ad0452ccbef8896baeb93c66c2d49bcf63e2f708e317de26",
+    "kind": "arxiv",
+    "title": "3D-PLOT-LLM: Part-Level Object Tokens for 3D Large Language Models",
+    "titleZh": "3D-PLOT-LLM：面向3D大语言模型的部件级物体Token",
+    "line": "提出3D-PLOT-LLM，通过区域标记与保留词表token让冻结点云编码器的部件可被LLM直接寻址，实现部件级问答与描述。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://openreview.net/pdf?id=tubVmG86qx",
+    "site": "https://mmaihot.com/papers/title%3A70afd1e0ecb2b802ad0452ccbef8896baeb93c66c2d49bcf63e2f708e317de26",
+    "authors": [
+      "Jintang Xue",
+      "Xinyu Wang",
+      "Yixing Wu",
+      "Jingwen Chen",
+      "C.-C. J Kuo"
+    ],
+    "arxivId": "2606.19828",
+    "conferenceUrl": "https://openreview.net/pdf?id=tubVmG86qx",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      },
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:14:01.083Z",
+        "repository": "jintangxue/3D-PLOT-LLM"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "paperLinks": {
+        "matched": true,
+        "sourceId": "148954",
+        "projectUrl": "https://github.com/jintangxue/3D-PLOT-LLM"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T05:14:01.112Z",
+        "checkedAt": "2026-12-06T04:14:01.112Z",
+        "repository": "jintangxue/3D-PLOT-LLM"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "8f0b2a0802714069c9b6a28946c47f8a"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-07"
+  },
+  {
+    "id": "title:ea13a475c1ac04aafe533d96af465c2eabe99a37c600bf11d77a15fd95ec1a8f",
+    "kind": "conference",
+    "title": "3D-VITAL: Visibility-aware Identity Training from Artificial Liftings of 3D Reconstruction model for Cross-View Object Re-Identification",
+    "titleZh": "3D-VITAL：利用3D重建模型人工提升的可见性感知身份训练用于跨视角目标重识别",
+    "line": "提出3D-VITAL，用单视图3D网格重建生成新视角，并以可见性图过滤与注意力监督提升跨视角目标重识别性能。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/150244",
+    "site": "https://mmaihot.com/papers/title%3Aea13a475c1ac04aafe533d96af465c2eabe99a37c600bf11d77a15fd95ec1a8f",
+    "authors": [
+      "William Grolleau",
+      "Astrid Sabourin",
+      "Guillaume Lapouge",
+      "Catherine Achard"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/150244",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "cfa3bfa30be8f5d6279c2939d3f66d1b"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-07"
+  },
+  {
     "id": "arxiv:2612.01612",
     "kind": "arxiv",
     "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs",
