@@ -1,5 +1,83 @@
 [
   {
+    "id": "arxiv:2611.38796",
+    "kind": "arxiv",
+    "title": "TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations",
+    "titleZh": "TeleMedBench：评估交互式在线问诊中的临床Agent",
+    "line": "提出多轮工具使用基准TeleMedBench，评测临床Agent在线问诊能力，最优配置总体通过率仅23.4%。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2611.38796",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T04:25:38.965755+00:00",
+    "url": "https://arxiv.org/abs/2611.38796",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.38796",
+    "authors": [
+      "Yalun Zhu",
+      "Xuanzhang Liu",
+      "Cheng Wei",
+      "Zhiling Ye",
+      "Jian Wang",
+      "Jinjie Gu",
+      "Zuyi Zhu"
+    ],
+    "arxivId": "2611.38796",
+    "conferenceUrl": null,
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.38796",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T06:11:43.454Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.38796",
+        "upvotes": 1,
+        "observedAt": "2026-12-02T04:25:15.857Z"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-01T06:11:43.454Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-08"
+  },
+  {
     "id": "arxiv:2612.02332",
     "kind": "arxiv",
     "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",

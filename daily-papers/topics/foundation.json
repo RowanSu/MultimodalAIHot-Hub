@@ -1,5 +1,170 @@
 [
   {
+    "id": "arxiv:2511.13211",
+    "kind": "arxiv",
+    "title": "3DAlign-DAER: Dynamic Attention Policy and Efficient Retrieval Strategy for Fine-grained 3D-Text Alignment at Scale",
+    "titleZh": "3DAlign-DAER：面向大规模细粒度3D-文本对齐的动态注意力策略与高效检索策略",
+    "line": "提出3DAlign-DAER框架，用动态注意力策略和高效检索策略实现细粒度3D-文本对齐，并构建2M对数据集。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:22.202232+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/36987",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.13211",
+    "authors": [
+      "Yijia Fan",
+      "Jusheng Zhang",
+      "Kaitong Cai",
+      "Jing Yang",
+      "Jian Wang",
+      "Keze Wang"
+    ],
+    "arxivId": "2511.13211",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/36987",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-04T07:21:13.822Z",
+        "repository": "waltstephen/Cost-Effective-Communication"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-04T08:21:13.985Z",
+        "checkedAt": "2026-12-04T07:21:13.985Z",
+        "repository": "waltstephen/Cost-Effective-Communication"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "acadd95419818aa04ba437f9baaedfee"
+      },
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-06T07:32:51.438Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2608.01185",
+    "kind": "arxiv",
+    "title": "3DZip: Spatial-Aware Feature Diversity-Guided Token Compression for 3D Question Answering",
+    "titleZh": "3DZip：面向3D问答的空间感知特征多样性引导token压缩",
+    "line": "提出三阶段token压缩框架3DZip，用体素化、特征多样性选锚点与空间约束合并，在3D问答中仅用128个token保留94.7%性能并提速1.92倍。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:00.206855+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10383.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2608.01185",
+    "authors": [
+      "Changwoo Baek",
+      "Kyeongbo Kong"
+    ],
+    "arxivId": "2608.01185",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10383.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "codeOrigin": "huggingface",
+      "paperLinks": {
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10383.pdf",
+        "arxivId": "2608.01185",
+        "matched": true,
+        "checkedAt": "2026-12-06T21:15:19.525Z",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/",
+        "attemptedAt": "2026-12-06T21:15:19.525Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2608.01185",
+        "upvotes": 13,
+        "observedAt": "2026-12-06T21:15:29.750Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "fabaed6e0dc984fe2675b6ec1866e598"
+      },
+      "huggingfaceLookup": {
+        "found": true,
+        "checkedAt": "2026-12-06T21:15:29.750Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-08"
+  },
+  {
     "id": "arxiv:2611.39353",
     "kind": "arxiv",
     "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",

@@ -1,5 +1,86 @@
 [
   {
+    "id": "arxiv:2512.11557",
+    "kind": "arxiv",
+    "title": "3DTeethSAM: Taming SAM2 for 3D Teeth Segmentation",
+    "titleZh": "3DTeethSAM：驯化SAM2用于3D牙齿分割",
+    "line": "提出3DTeethSAM，通过多视角渲染与2D-3D投影适配SAM2，并加入轻量模块，实现高精度3D牙齿分割。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:01.9809+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37702",
+    "site": "https://mmaihot.com/papers/arxiv%3A2512.11557",
+    "authors": [
+      "Zhiguo Lu",
+      "Jianwen Lou",
+      "Mingjun Ma",
+      "Hairong Jin",
+      "Youyi Zheng",
+      "Kun Zhou"
+    ],
+    "arxivId": "2512.11557",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37702",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "paperLinks": {
+        "error": "HTTP 520 for paper page",
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37702",
+        "arxivId": "2512.11557",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/",
+        "attemptedAt": "2026-12-07T14:47:54.262Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "7f82ec41605e41cff5126350b6dbb936"
+      },
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-07T14:47:56.529Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-08"
+  },
+  {
     "id": "arxiv:2603.02149",
     "kind": "arxiv",
     "title": "3D Field of Junctions: A Noise-Robust, Training-Free Structural Prior for Volumetric Inverse Problems",

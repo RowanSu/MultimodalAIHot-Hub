@@ -1,5 +1,84 @@
 [
   {
+    "id": "arxiv:2611.38708",
+    "kind": "arxiv",
+    "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",
+    "titleZh": "原位识别注意力头的投影引导提升视觉语言模型的方向关系预测",
+    "line": "提出投影引导方法，通过激活修补定位因果注意力头，提升VLM方向关系预测且不损通用VQA。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2611.38708",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T04:25:39.068514+00:00",
+    "url": "https://arxiv.org/abs/2611.38708",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.38708",
+    "authors": [
+      "Patricia Stöhr",
+      "Hannah Kniesel",
+      "Timo Ropinski"
+    ],
+    "arxivId": "2611.38708",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.38708",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T06:11:29.330Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.38708",
+        "upvotes": 10,
+        "observedAt": "2026-12-08T03:10:47.337Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "b5b6a3f72388adc893a001e8cbcc514f"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 23,
+          "upvotes": 10,
+          "observedAt": "2026-12-08T03:10:47.337Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-01T06:11:29.330Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-08"
+  },
+  {
     "id": "arxiv:2611.38866",
     "kind": "arxiv",
     "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",

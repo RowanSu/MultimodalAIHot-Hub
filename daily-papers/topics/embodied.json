@@ -1,5 +1,858 @@
 [
   {
+    "id": "arxiv:2612.07837",
+    "kind": "arxiv",
+    "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+    "titleZh": "超越像素：以状态为中心的信息为视频世界模型提供依据",
+    "line": "提出以显式状态信息与视频联合建模的双流世界模型，提升训练效率与物理理解，并支持部分配对数据训练。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.07837",
+    "date": "2026-12-07",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-07T10:25:58.501566+00:00",
+    "url": "https://arxiv.org/abs/2612.07837",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.07837",
+    "authors": [
+      "Alyx Liao",
+      "Vaclav Volhejn",
+      "Amelie Royer"
+    ],
+    "arxivId": "2612.07837",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "world-model",
+        "zh": "世界模型",
+        "en": "World Models"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.07837",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T12:18:58.632Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.07837",
+        "upvotes": 2,
+        "observedAt": "2026-12-08T03:10:47.337Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "d9ed1e4d88a0aec188a465d6629dc7a0"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 40,
+          "upvotes": 2,
+          "observedAt": "2026-12-08T03:10:47.337Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-07T12:18:58.632Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.07941",
+    "kind": "arxiv",
+    "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+    "titleZh": "去噪预测编码：端到端生成式世界模型",
+    "line": "提出DPC，用去噪损失端到端学习世界模型高层表征，在驾驶、导航与机器人任务上优于冻结表征。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.07941",
+    "date": "2026-12-07",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-07T10:25:58.09162+00:00",
+    "url": "https://arxiv.org/abs/2612.07941",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.07941",
+    "authors": [
+      "Dongwon Kim",
+      "Yeho Gwon",
+      "Gawon Seo",
+      "Ying Wang",
+      "Gaoyue Zhou",
+      "Jeany Son",
+      "Suha Kwak"
+    ],
+    "arxivId": "2612.07941",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "world-model",
+        "zh": "世界模型",
+        "en": "World Models"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.07941",
+        "likes": 1,
+        "views": 2,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T12:19:04.877Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.07941",
+        "upvotes": 15,
+        "observedAt": "2026-12-08T03:10:47.337Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "112b28dfa51cf4eac7cb34a77814c271"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 16,
+          "upvotes": 15,
+          "observedAt": "2026-12-08T03:10:47.337Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-07T12:19:04.877Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2612.05284",
+    "kind": "arxiv",
+    "title": "Robots Should Not Start Over",
+    "titleZh": "机器人不应从头开始",
+    "line": "提出SnowBall框架，将机器人历史执行记录转化为可复用经验，引导冻结VLM适配新任务并形成递归闭环。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.05284",
+    "date": "2026-12-04",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-04T04:25:20.032103+00:00",
+    "url": "https://arxiv.org/abs/2612.05284",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.05284",
+    "authors": [
+      "Zeyu Lou",
+      "Yanhong Zeng",
+      "Shaohan Yu",
+      "Yong Wang",
+      "Ken Li",
+      "Jiazhe Wei",
+      "Wende Tan",
+      "Yujun Shen",
+      "Yukang Cao",
+      "Chenyang Si"
+    ],
+    "arxivId": "2612.05284",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.05284",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-04T06:12:26.685Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.05284",
+        "upvotes": 16,
+        "observedAt": "2026-12-08T03:10:47.337Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "781f6038ae43374a233a43848a08e192"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 14,
+          "upvotes": 16,
+          "observedAt": "2026-12-08T03:10:47.337Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-04T06:12:26.685Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2611.38651",
+    "kind": "arxiv",
+    "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+    "titleZh": "ExecHMR：基于双向对齐的过渡感知机器人可执行人体运动恢复",
+    "line": "ExecHMR用共享时序Transformer联合建模人体运动恢复与机器人动作预测，通过帧间过渡推理和双向对齐提升执行成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2611.38651",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T04:25:39.200985+00:00",
+    "url": "https://arxiv.org/abs/2611.38651",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.38651",
+    "authors": [
+      "Jamie",
+      "Leo Fung",
+      "Jack Yu",
+      "Zhao Wang"
+    ],
+    "arxivId": "2611.38651",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.38651",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T06:11:23.010Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.38651",
+        "upvotes": 12,
+        "observedAt": "2026-12-07T18:10:56.995Z"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-01T06:11:23.010Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2611.40739",
+    "kind": "arxiv",
+    "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+    "titleZh": "GigaWorld-Policy-0.6：从人类视频学习灵巧操作",
+    "line": "提出统一人机动作表示与时间压缩策略学习的世界-动作模型，从人类视频学习灵巧操作并在仿真与真实世界领先。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2611.40739",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T10:25:53.480846+00:00",
+    "url": "https://arxiv.org/abs/2611.40739",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.40739",
+    "authors": [
+      "Angyuan Ma",
+      "Boyuan Wang",
+      "Bingyao Yu",
+      "Chaojun Ni",
+      "Fengnian Zhang",
+      "Guan Huang",
+      "Guo Li",
+      "Guosheng Zhao",
+      "Hao Huang",
+      "Haoyun Li",
+      "Jiwen Lu",
+      "Jiangnan Shao",
+      "Lingfeng Wang",
+      "Mingxuan Ma",
+      "Peng Li",
+      "Qiuping Deng",
+      "Songling Liu",
+      "Wentao Tan",
+      "Xinze Chen",
+      "Xiaojie Jin",
+      "Xiaoyu Tian",
+      "Xiaofeng Wang",
+      "Xinyu Zhou",
+      "Yifan Chang",
+      "Yanping Fu",
+      "Yiquan Gao",
+      "Yang Wang",
+      "Yun Ye",
+      "Zongyan Deng",
+      "Zihan Guan",
+      "Zhanqian Wu",
+      "Zhekai Wang",
+      "Zheng Zhu"
+    ],
+    "arxivId": "2611.40739",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "world-model",
+        "zh": "世界模型",
+        "en": "World Models"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.40739",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T13:10:56.829Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.40739",
+        "upvotes": 14,
+        "observedAt": "2026-12-08T03:10:47.337Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "57351bad50524cf1d4c83af5494f624b"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 17,
+          "upvotes": 14,
+          "observedAt": "2026-12-08T03:10:47.337Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-01T13:10:56.829Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2611.41228",
+    "kind": "arxiv",
+    "title": "Supervise Relations, Not Answers: Relational State Identification for Spatial World Models",
+    "titleZh": "监督关系而非答案：面向空间世界模型的关系状态识别",
+    "line": "提出关系状态识别，用四类空间关系监督8B视觉语言模型，缓解查询导致的状态混叠并提升空间基准表现。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2611.41228",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T10:25:52.828983+00:00",
+    "url": "https://arxiv.org/abs/2611.41228",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.41228",
+    "authors": [
+      "Yihao Hu",
+      "Pan Wang",
+      "Yitong Lin",
+      "Xianglong Zeng",
+      "Deyuan Liu",
+      "Mingda Wan",
+      "Hang Wang",
+      "Yongqi Tong",
+      "Wei Wu",
+      "Zhihao Wen"
+    ],
+    "arxivId": "2611.41228",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "world-model",
+        "zh": "世界模型",
+        "en": "World Models"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.41228",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T14:11:09.482Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.41228",
+        "upvotes": 1,
+        "observedAt": "2026-12-03T23:10:31.071Z"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-01T14:11:09.482Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-08"
+  },
+  {
+    "id": "title:2637e6fec774d42649d07e5ecace2fac86c740cd3f1afc179084f41b377f62d4",
+    "kind": "conference",
+    "title": "3DWay: Generalizing Robot Manipulation via 3D Consistent Waypoints",
+    "titleZh": "3DWay：通过3D一致路点泛化机器人操作",
+    "line": "提出从多视角图像预测3D一致路点，将3D路点预测转化为多视角一致2D路点加几何三角化，提升机器人操作的3D空间定位与泛化能力。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T10:06:28.399863+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7465.pdf",
+    "site": "https://mmaihot.com/papers/title%3A2637e6fec774d42649d07e5ecace2fac86c740cd3f1afc179084f41b377f62d4",
+    "authors": [
+      "Huang Ziqin",
+      "Yingyue Li",
+      "Chenyangguang Zhang",
+      "Ruida Zhang",
+      "Yuxin Chen",
+      "Gu Wang",
+      "Xingyu Liu",
+      "Masayoshi Tomizuka",
+      "Xiangyang Ji"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7465.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7465.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T20:21:58.118Z",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/",
+        "attemptedAt": "2026-12-07T20:21:58.118Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "3d31830889d25defdbbd831cea83ccc5"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-08"
+  },
+  {
+    "id": "title:297b88877de1201f9fc10273987385f017591f03d4988c7ff1ac83a0df46413a",
+    "kind": "conference",
+    "title": "3R-Adapter: Retrieval, Rewiring, and Refinement for Efficient Adaptation of 3D Reconstruction Model",
+    "titleZh": "3R-Adapter：面向三维重建模型高效适配的检索、重连与精炼",
+    "line": "论文将三维重建模型适配建模为域偏移下的对应关系恢复问题，提出3R-Adapter参数高效微调范式，在低光照、人-场景联合重建和测试时适配中提升鲁棒性。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": {
+      "url": "https://openreview.net/forum?id=1PQ7pf3kVm",
+      "kind": "spotlight"
+    },
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/155977",
+    "site": "https://mmaihot.com/papers/title%3A297b88877de1201f9fc10273987385f017591f03d4988c7ff1ac83a0df46413a",
+    "authors": [
+      "Zixiang Ai",
+      "Zhenyu Cui",
+      "Xu Zou",
+      "Jiahuan Zhou"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/155977",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "error": "Official paper page has no PDF link",
+        "pdfUrl": "https://neurips.cc/virtual/2026/poster/155977",
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "attemptedAt": "2026-12-07T12:27:47.992Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "d99a0970a9488d760ab5d438338f6cfd"
+      },
+      "conferencePresentation": {
+        "url": "https://openreview.net/forum?id=1PQ7pf3kVm",
+        "kind": "spotlight"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2603.07751",
+    "kind": "arxiv",
+    "title": "3ViewSense: Spatial and Mental Perspective Reasoning from Orthographic Views in Vision-Language Models",
+    "titleZh": "3ViewSense：视觉语言模型中基于正交视图的空间与心理视角推理",
+    "line": "提出3ViewSense框架，以正交视图和“模拟-推理”机制弥补VLM空间智能差距，显著提升遮挡计数与视角一致空间推理。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": {
+      "url": "https://icml.cc/virtual/2026/oral/71163",
+      "kind": "oral"
+    },
+    "discoveredAt": "2026-12-04T01:12:01.330927+00:00",
+    "url": "https://proceedings.mlr.press/v306/zhan26b.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.07751",
+    "authors": [
+      "Shaoxiong Zhan",
+      "Yanlin Lai",
+      "Zheng Liu",
+      "Lin Hai",
+      "Shen Li",
+      "Xiaodong Cai",
+      "Zijian Lin",
+      "Wen Huang",
+      "Hai-Tao Zheng"
+    ],
+    "arxivId": "2603.07751",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/zhan26b.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 7,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:21:16.817Z",
+        "repository": "Jasaxion/3ViewSense"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.07751",
+        "upvotes": 12,
+        "observedAt": "2026-12-07T07:13:35.612Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T05:21:16.860Z",
+        "checkedAt": "2026-12-06T04:21:16.860Z",
+        "repository": "Jasaxion/3ViewSense"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "fd7f5172aac6aca2572a95d5f20bd4ef"
+      },
+      "abstractCheckedAt": "2026-12-06T04:06:59.769972+00:00",
+      "huggingfaceLookup": {
+        "found": true,
+        "checkedAt": "2026-12-07T07:13:35.612Z"
+      },
+      "conferenceAuthority": "official",
+      "conferencePresentation": {
+        "url": "https://icml.cc/virtual/2026/oral/71163",
+        "kind": "oral"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-08"
+  },
+  {
+    "id": "arxiv:2511.18416",
+    "kind": "arxiv",
+    "title": "4D-VGGT: A SpatioTemporal Foundation Model for Dynamic Scene Geometry Estimation",
+    "titleZh": "4D-VGGT：面向动态场景几何估计的时空基础模型",
+    "line": "提出分治时空表征的4D-VGGT基础模型，统一多视角多时刻输入，实现动态场景几何估计。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:58.773746+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1131.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.18416",
+    "authors": [
+      "Haonan Wang",
+      "Hanyu Zhou",
+      "Haoyue Liu",
+      "Luxin Yan"
+    ],
+    "arxivId": "2511.18416",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1131.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "world-model",
+        "zh": "世界模型",
+        "en": "World Models"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 10,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-04T07:21:37.495Z",
+        "repository": "Haonan-Wang-aurora/4D-VGGT"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2511.18416",
+        "upvotes": 0,
+        "observedAt": "2026-12-06T18:41:12.185Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-04T08:21:37.644Z",
+        "checkedAt": "2026-12-04T07:21:37.644Z",
+        "repository": "Haonan-Wang-aurora/4D-VGGT"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "c8f603e9cec8a090d2622ef1c364035b"
+      },
+      "abstractCheckedAt": "2026-12-04T02:18:39.354104+00:00",
+      "huggingfaceLookup": {
+        "found": true,
+        "checkedAt": "2026-12-06T18:41:12.185Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-08"
+  },
+  {
     "id": "arxiv:2611.40699",
     "kind": "arxiv",
     "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
