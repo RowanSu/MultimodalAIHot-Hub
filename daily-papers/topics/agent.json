@@ -1,5 +1,174 @@
 [
   {
+    "id": "arxiv:2612.00957",
+    "kind": "arxiv",
+    "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
+    "titleZh": "RoboSimReady：编码智能体能否从真实观测构建机器人交互仿真？",
+    "line": "提出RoboSimReady基准，评测编码智能体从真实观测构建可交互仿真环境的能力，最高分仅43分。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.00957",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-02T16:25:42.608033+00:00",
+    "url": "https://arxiv.org/abs/2612.00957",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.00957",
+    "authors": [
+      "Bingxuan Li",
+      "Siqi Song",
+      "Rui Yang",
+      "Jiarui Yao",
+      "Yizhuo Wu",
+      "Hanyang Chen",
+      "Chenyu Wan",
+      "Ziwen Chen",
+      "Mingru Zhu",
+      "Chinar Deshpande",
+      "Nan Huang",
+      "Yifan Shen",
+      "Huan Zhang",
+      "Tong Zhang"
+    ],
+    "arxivId": "2612.00957",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.00957",
+        "likes": 1,
+        "views": 8,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T18:11:20.055Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.00957",
+        "upvotes": 9,
+        "observedAt": "2026-12-09T00:10:51.265Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-08",
+          "rank": 25,
+          "upvotes": 9,
+          "observedAt": "2026-12-08T23:10:41.761Z"
+        },
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 47,
+          "upvotes": 9,
+          "observedAt": "2026-12-09T00:10:51.265Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-02T18:11:20.055Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2611.40749",
+    "kind": "arxiv",
+    "title": "Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models",
+    "titleZh": "Code2RSI：面向Real-to-Sim代码世界模型的递归自我改进",
+    "line": "提出Code2RSI智能体框架，通过区分即时修复与持久技能更新实现递归自我改进，提升Real-to-Sim世界构建可靠性。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2611.40749",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T10:25:53.460409+00:00",
+    "url": "https://arxiv.org/abs/2611.40749",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.40749",
+    "authors": [
+      "Jingyu Hu",
+      "Haoxuan Cao",
+      "Zeyu Zhang",
+      "Mingju Gao",
+      "Hao Tang"
+    ],
+    "arxivId": "2611.40749",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.40749",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T13:10:57.345Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.40749",
+        "upvotes": 0,
+        "observedAt": "2026-12-08T23:10:41.761Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-08",
+          "rank": 65,
+          "upvotes": 0,
+          "observedAt": "2026-12-08T23:10:41.761Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-01T13:10:57.345Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-09"
+  },
+  {
     "id": "arxiv:2611.38796",
     "kind": "arxiv",
     "title": "TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations",

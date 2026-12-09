@@ -1,5 +1,418 @@
 [
   {
+    "id": "arxiv:2612.06732",
+    "kind": "arxiv",
+    "title": "Unified Continuous Diffusion for Multimodal Modeling",
+    "titleZh": "面向多模态建模的统一连续扩散",
+    "line": "提出统一连续扩散模型，用连续扩散同时生成文本与图像，缓解自回归与扩散目标竞争并提升视觉生成。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.06732",
+    "date": "2026-12-07",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-07T10:25:59.715752+00:00",
+    "url": "https://arxiv.org/abs/2612.06732",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.06732",
+    "authors": [
+      "Jiho Park",
+      "Sanghyun Lee",
+      "Junwan Kim",
+      "Seonghu Jeon",
+      "Seungyeon Back",
+      "Jungbin Cho",
+      "Deva Ramanan",
+      "Seungryong Kim"
+    ],
+    "arxivId": "2612.06732",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.06732",
+        "likes": 0,
+        "views": 10,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T11:12:17.869Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.06732",
+        "upvotes": 32,
+        "observedAt": "2026-12-09T00:10:51.265Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "349bdc3715cfb1b7958f2f1f67ba5876"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-08",
+          "rank": 8,
+          "upvotes": 32,
+          "observedAt": "2026-12-08T23:10:41.761Z"
+        },
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 12,
+          "upvotes": 32,
+          "observedAt": "2026-12-09T00:10:51.265Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 60,
+          "upvotes": 32,
+          "observedAt": "2026-12-09T00:10:51.265Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-07T11:12:17.869Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "title:10573d3fb3dd50af4e52451563654752d718ea3325149d0386479fe0243f9ac7",
+    "kind": "conference",
+    "title": "A Biconvex Formulation for Stable Transport of Mixture Models with a Unique Solution",
+    "titleZh": "一种具有唯一解的混合模型稳定传输双凸公式",
+    "line": "提出最优混合传输OMT，将传输问题重构为严格双凸优化并具唯一全局最优解，使计算复杂度与样本量解耦。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/151803",
+    "site": "https://mmaihot.com/papers/title%3A10573d3fb3dd50af4e52451563654752d718ea3325149d0386479fe0243f9ac7",
+    "authors": [
+      "Yeganeh Mohammadali Marghi",
+      "Kelly Jin",
+      "Uygar Sümbül"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/151803",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "error": "Official paper page has no PDF link",
+        "pdfUrl": "https://neurips.cc/virtual/2026/poster/151803",
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "attemptedAt": "2026-12-08T18:06:18.966Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "98d43e2009eede11033d41c6658cdfbd"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "title:7f6c4c129472c18aed8e21953eae87f02628ce8c72398a5dcd47b86d9985d61d",
+    "kind": "conference",
+    "title": "A Causal Marriage between VLM and IRM from Understanding to Reasoning",
+    "titleZh": "VLM与IRM的因果联姻：从理解到推理",
+    "line": "论文证明CLIP对比目标与IRM不变性准则在token级因果表征上等价，提出CLIP-IRM中训练范式并用于多模态推理奖励。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:21.039273+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_A_Causal_Marriage_between_VLM_and_IRM_from_Understanding_to_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3A7f6c4c129472c18aed8e21953eae87f02628ce8c72398a5dcd47b86d9985d61d",
+    "authors": [
+      "Chen, Ziliang",
+      "Xiao, Tianang",
+      "Zhang, Jusheng",
+      "Zheng, Yongsen",
+      "Liu, Yang",
+      "Lai, Zhao-rong",
+      "Lin, Liang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_A_Causal_Marriage_between_VLM_and_IRM_from_Understanding_to_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_A_Causal_Marriage_between_VLM_and_IRM_from_Understanding_to_CVPR_2026_paper.pdf",
+        "matched": false,
+        "checkedAt": "2026-12-06T16:55:54.799Z",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/",
+        "attemptedAt": "2026-12-06T16:55:54.799Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "0e7e2f3637be863ea6a41839431e7b4f"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "title:d7d95f9b106844c55cf9040dbd51c0f8420494e2a0b05e724d08df4a2378befb",
+    "kind": "conference",
+    "title": "A Close Look at Negative Label Guided Out-of-distribution Detection in Pre-trained Vision-Language Models",
+    "titleZh": "细究预训练视觉语言模型中负标签引导的分布外检测",
+    "line": "本文用能量框架分析负标签引导的OOD检测，揭示其过悲观问题并提出基于Rényi散度的改进方法。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:50.672343+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/peng26i/peng26i.pdf",
+    "site": "https://mmaihot.com/papers/title%3Ad7d95f9b106844c55cf9040dbd51c0f8420494e2a0b05e724d08df4a2378befb",
+    "authors": [
+      "Bo Peng",
+      "Jie Lu",
+      "Zhen Fang",
+      "Guangquan Zhang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/peng26i/peng26i.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/peng26i/peng26i.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T07:52:59.671Z",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/",
+        "attemptedAt": "2026-12-07T07:52:59.671Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "1c1b5ada4c96e1414a8bab0bdaf2965b"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2603.29676",
+    "kind": "arxiv",
+    "title": "A Comprehensive Information-Decomposition Analysis of Large Vision-Language Models",
+    "titleZh": "大型视觉语言模型的综合信息分解分析",
+    "line": "提出基于部分信息分解的框架，量化26个LVLM的冗余、独特与协同信息，揭示两类任务机制与两种模型族策略。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:46.394273+00:00",
+    "url": "https://openreview.net/pdf?id=6WsBGk4Iag",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.29676",
+    "authors": [
+      "Lixin Xiu",
+      "Xufang Luo",
+      "Hideki Nakayama"
+    ],
+    "arxivId": "2603.29676",
+    "conferenceUrl": "https://openreview.net/pdf?id=6WsBGk4Iag",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 6,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-04T07:23:47.918Z",
+        "repository": "RiiShin/pid-lvlm-analysis"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.29676",
+        "upvotes": 0,
+        "observedAt": "2026-12-07T05:48:11.950Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-04T08:23:48.092Z",
+        "checkedAt": "2026-12-04T07:23:48.092Z",
+        "repository": "RiiShin/pid-lvlm-analysis"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "fa9d47c8b27ebd0031ca4aa0a13efece"
+      },
+      "huggingfaceLookup": {
+        "found": true,
+        "checkedAt": "2026-12-07T05:48:11.950Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-09"
+  },
+  {
     "id": "arxiv:2511.13211",
     "kind": "arxiv",
     "title": "3DAlign-DAER: Dynamic Attention Policy and Efficient Retrieval Strategy for Fine-grained 3D-Text Alignment at Scale",

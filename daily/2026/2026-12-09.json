@@ -1,0 +1,256 @@
+{
+  "kind": "daily",
+  "key": "2026-12-09",
+  "issueNumber": 35,
+  "title": "多模日报 · 2026-12-09",
+  "generatedAt": "2026-12-09T00:00:43.570Z",
+  "overview": null,
+  "highlights": [
+    {
+      "title": "World Labs 发布 Atlas 技术报告：用自回归视角合成统一重建与生成",
+      "summary": "World Labs 发布其世界模型 Atlas 的技术报告，Atlas 是一个 14B 参数的自回归扩散模型，以文本、图像、深度图和时间为条件逐帧生成视角，把稀疏输入的重建与生成视为同一谱系的两端。",
+      "sourceName": "World Labs Blog",
+      "sourceUrl": "https://worldlabs.ai/blog/atlas-paper",
+      "itemId": "a6vh53jnpcknus607xh10qsav",
+      "available": true
+    },
+    {
+      "title": "Anthropic 研究者用 Claude 在公开望远镜数据中发现新的矮行星候选体",
+      "summary": "Anthropic 研究者 Nolan Koblischke 给 Claude Fable 5.2 一条寻找 Planet 9 的 Prompt，要求它只在公开数据集中搜索，结果 Claude 在不到五小时内自行编写 shift and stack 软件、处理银河带密集星场中的星光扣除，并在 TESS 影像中找到一个此前未知的矮行星候选体。",
+      "sourceName": "Anthropic Research",
+      "sourceUrl": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "itemId": "c2igauaox74zkes6ew5vqb8n8",
+      "available": true
+    },
+    {
+      "title": "Meta 发布 Muse Ember 1.1：每任务成本约减半，缓存输入降价 50%",
+      "summary": "Meta 发布 Muse Ember 1.1，称其在智能体、编码和多模态任务上强于 1.0，每任务成本约为前代一半；在 Artificial Analysis Intelligence Index v5.0.2 上。",
+      "sourceName": "Meta AI Research",
+      "sourceUrl": "https://research.meta.ai/blog/muse-ember-1-1",
+      "itemId": "qcvqs8jqes7dda40zvlzsgtyu",
+      "available": true
+    }
+  ],
+  "sections": [
+    {
+      "label": "通用 AI 模型与机制研究",
+      "summary": null,
+      "items": [
+        {
+          "title": "Anthropic 研究者用 Claude 在公开望远镜数据中发现新的矮行星候选体",
+          "summary": "Anthropic 研究者 Nolan Koblischke 给 Claude Fable 5.2 一条寻找 Planet 9 的 Prompt，要求它只在公开数据集中搜索，结果 Claude 在不到五小时内自行编写 shift and stack 软件、处理银河带密集星场中的星光扣除，并在 TESS 影像中找到一个此前未知的矮行星候选体。",
+          "sourceName": "Anthropic Research",
+          "sourceUrl": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "itemId": "c2igauaox74zkes6ew5vqb8n8",
+          "available": true
+        },
+        {
+          "title": "Meta 发布 Muse Ember 1.1：每任务成本约减半，缓存输入降价 50%",
+          "summary": "Meta 发布 Muse Ember 1.1，称其在智能体、编码和多模态任务上强于 1.0，每任务成本约为前代一半；在 Artificial Analysis Intelligence Index v5.0.2 上。",
+          "sourceName": "Meta AI Research",
+          "sourceUrl": "https://research.meta.ai/blog/muse-ember-1-1",
+          "itemId": "qcvqs8jqes7dda40zvlzsgtyu",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态生成与编辑",
+      "summary": null,
+      "items": [
+        {
+          "title": "Google 发布 Nano Banana 3：新增原生透明、分层与 8K，价格与 2.1 持平",
+          "summary": "Google 在 Google AI Studio 和 Gemini API 发布 Nano Banana 3（gemini-nano-banana-3），定价与 Nano Banana 2.1 完全一致：输入 $1.50/1M token、图像输出 $30.00/1M token，1K 约 $0.034/张、8K 约 $0.340/张，Batch API 可再减半。",
+          "sourceName": "DEV Community",
+          "sourceUrl": "https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l",
+          "itemId": "poajevbrjn1ytg82kliykt72z",
+          "available": true
+        },
+        {
+          "title": "Vidu S3 系列模型发布：消费级 GPU 实时输出 1080p 视频，支持交互、编辑与游戏生成",
+          "summary": "生数科技团队在 arXiv（2612.05429）发布 Vidu S3 系列模型，12 月 7 日起在 Hugging Face 和 GitHub 公开模型权重与代码。",
+          "sourceName": "Blockchain News",
+          "sourceUrl": "https://blockchain.news/news/vidu-s3-real-time-ai-models",
+          "itemId": "xm1acn0ndnjd4yrow0a7ge45v",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "跨模态表征与检索",
+      "summary": null,
+      "items": [
+        {
+          "title": "Ai2 发布 SPECTER3 科学与专利检索嵌入模型及 SPECTER-Bench 基准",
+          "summary": "Ai2 发布 SPECTER3 系列嵌入模型，用于科学论文与专利检索，同时发布 SPECTER-Bench 数据集与评测代码。",
+          "sourceName": "Allen Institute for AI Blog",
+          "sourceUrl": "https://allenai.org/blog/specter3",
+          "itemId": "tdfj3hqw42j24zh2tpxzaf2ep",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "3D、空间智能与世界模型",
+      "summary": null,
+      "items": [
+        {
+          "title": "World Labs 发布 Atlas 技术报告：用自回归视角合成统一重建与生成",
+          "summary": "World Labs 发布其世界模型 Atlas 的技术报告，Atlas 是一个 14B 参数的自回归扩散模型，以文本、图像、深度图和时间为条件逐帧生成视角，把稀疏输入的重建与生成视为同一谱系的两端。",
+          "sourceName": "World Labs Blog",
+          "sourceUrl": "https://worldlabs.ai/blog/atlas-paper",
+          "itemId": "a6vh53jnpcknus607xh10qsav",
+          "available": true
+        },
+        {
+          "title": "Niantic Spatial 发布 Vega 视觉定位能力：秒级建神经地图，可定位夜间与百年前照片",
+          "summary": "Niantic Spatial 公布其 3D 视觉基础模型 Vega 的视觉定位能力：把任意地点的图像编译成神经地图，建图只需数秒，单张查询图像定位平均不到 100 ms，可处理已知或未知相机位姿并估计缺失的标定参数。",
+          "sourceName": "Niantic Spatial",
+          "sourceUrl": "https://www.nianticspatial.com/blog/vega-localization",
+          "itemId": "aqr1o7rjh3cpie5afge4qkzb3",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "具身智能与机器人",
+      "summary": null,
+      "items": [
+        {
+          "title": "斯坦福 Chelsea Finn 团队发布 Live Imitation：机器人边执行边训练，剪纸任务学习时间从 40 分钟降至 20 分钟",
+          "summary": "斯坦福团队于 12 月 8 日发布论文《Live Imitation: Robot Learning in Minutes》并公开代码，提出在机器人真实执行过程中持续更新策略的模仿学习框架，操作员在硬件上演示和纠正动作，策略在后台训练，机器人每次请求下一段动作时使用最新权重。",
+          "sourceName": "42HOW Robotics · Embodied AI Reporting",
+          "sourceUrl": "https://ai.42how.com/en/article/stanford-live-imitation-robot-learning",
+          "itemId": "w2mvusecp7jj0evugjz1z4m6u",
+          "available": true
+        },
+        {
+          "title": "清华团队提出 UniW(A)M：用 MoE 统一世界模型与多种世界动作模型",
+          "summary": "清华大学团队推出 UniW(A)M，用 MoE 架构把动作条件世界模型与四种世界动作模型接口放进同一个扩散 Transformer 主干联合训练，论文链接为 arXiv:2610.18697。",
+          "sourceName": "新智元 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652747651&idx=3&sn=8ebf821e87a29a916b4ef57dc008b902&chksm=f067701322e0c599bfaa5331914ddf7e9d24bc1800891b046cd67bbe775a27e2ff5c45b280b4&scene=126&sessionid=1796736641#rd",
+          "itemId": "fs9asubi6woq5upaoqlvtdde4",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态安全、可信与可控性",
+      "summary": null,
+      "items": [
+        {
+          "title": "报道称 OpenAI 曾标记加拿大校园枪击案嫌疑人 ChatGPT 对话但未报警",
+          "summary": "据《华尔街日报》报道，2026年2月加拿大一起致8人死亡、逾25人受伤的校园枪击案发生前约八个月，OpenAI 的 Intelligence and Investigations 团队已审查18岁嫌疑人 Jesse Van Rootselaar 的 ChatGPT 消息。",
+          "sourceName": "India Today",
+          "sourceUrl": "https://www.indiatoday.in/technology/news/story/openai-flagged-school-shooting-suspects-chatgpt-chats-but-chose-not-to-alert-police-report-says-3056557-2026-12-08",
+          "itemId": "dnw089hi27lalnnxuiqarqdrm",
+          "available": true
+        },
+        {
+          "title": "英国 AISI 研究：AI 说服力超过人类专家，8 万人实验显示可诱导实际行为改变",
+          "summary": "英国人工智能安全研究所（AISI）在官方博客公开过去两年的 AI 对人类影响力研究，基于逾 8 万人参与的数十项实证研究，分析 AI 在建立关系、信息收集、心智理论、主动说服和身份隐瞒五方面的能力。",
+          "sourceName": "电子新闻",
+          "sourceUrl": "https://www.etnews.com/20261208000010",
+          "itemId": "ldwf56yxz3dezcpohepoxmcef",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "AI 产业与治理",
+      "summary": null,
+      "items": [
+        {
+          "title": "台积电暂停中国大陆客户 16nm 以下芯片制造订单",
+          "summary": "受美国商务部工业与安全局（BIS）11 月 19 日生效的临时最终规则影响，台积电已通知中国大陆芯片设计企业暂停 16nm 及以下先进制程订单，除非客户获得美国出口许可证。",
+          "sourceName": "cnBeta",
+          "sourceUrl": "https://www.cnbeta.com.tw/articles/tech/1589866.htm",
+          "itemId": "kf2nihwzku3fssqp7taurfa5j",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "title": "数学家竞相理解 AI 辅助的黎曼猜想证明，否认其为“外星数学”",
+      "summary": "在 AI 帮助攻克黎曼猜想后，数学家通过在线聊天服务器协作，借助各自的 AI 智能体研究 Anthropic 员工 Levent Alpöge 于 11 月 20 日发布在其网站上的证明，不到一个月已勾勒出证明的大致数学轮廓。",
+      "sourceName": "Scientific American AI",
+      "sourceUrl": "https://www.scientificamerican.com/article/no-the-riemann-hypothesis-proof-is-not-alien-math/",
+      "itemId": "d8vhs0uc30jbjcv4eayy1i1z2",
+      "available": true
+    },
+    {
+      "title": "蚂蚁开源 Ling-3.2-flash：560B 总参数、25B 激活、1M 上下文，OmniDocBench 1.5 得 92.1 分居首",
+      "summary": "蚂蚁集团百灵大模型团队（inclusionAI）于 12 月 7 日至 8 日在 Hugging Face 与魔搭社区以 MIT 协议全量开源原生多模态 MoE 模型 Ling-3.2-flash，总参数 560B、每 Token 激活 25B，原生支持文本/图像/视频与 1M 上下文，并放出 54 个 FP8 权重分片及 SGLang、vLLM 的 Day-0 部署方案。",
+      "sourceName": "机智流 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDgzMA==&mid=2247570601&idx=2&sn=b8db08542308069f1e11a2de8c892294&chksm=cfb8fb89aec5f51eb7866275ee1bc441e9a6f85c8490308bfca45ca0b93d42c2cb71301f70fc&scene=126&sessionid=1796751935#rd",
+      "itemId": "dwitc9qplw3ixjsmmzciyszjp",
+      "available": true
+    },
+    {
+      "title": "Amazon Ergo 1.1T 参数开源权重模型针对 NVIDIA Vera Rubin 与 Blackwell 平台优化",
+      "summary": "Amazon Frontier Model Research 发布 1.1 万亿参数开源权重模型 Amazon Ergo，并针对 NVIDIA Vera Rubin 与 Blackwell 平台完成推理优化。",
+      "sourceName": "Blockchain News",
+      "sourceUrl": "https://blockchain.news/news/amazon-ergo-nvidia-vera-rubin-blackwell",
+      "itemId": "mm6653abueab22si6pxgnqae1",
+      "available": true
+    },
+    {
+      "title": "千寻智能开源具身基础模型 Spirit v1.8：500 小时数据达到上一代 5000 小时的误差水平",
+      "summary": "千寻智能（海外以 Spirit AI 名义）发布并开源新一代具身基础模型 Spirit v1.8，全部权重已推上 GitHub，引发多家海外机器人媒体报道。",
+      "sourceName": "AI 科技评论 · 公众号 RSS",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247750845&idx=1&sn=aa47042bc24fb0c7a71eaa017ed23cec",
+      "itemId": "ahtl36y6ug6u5so79v6vwgsfm",
+      "available": true
+    },
+    {
+      "title": "Kyutai 发布开源流式视频语言模型 MIRAGE，称在实时摄像头理解上超过 Gemini 4 Live",
+      "summary": "Kyutai 发布 MIRAGE 系列开源视频语言模型，参数从 0.8B 到 9B，逐帧判断是否应答、回答问题或保持沉默，把响应时机和沉默作为训练目标。",
+      "sourceName": "AlphaSignal",
+      "sourceUrl": "https://alphasignal.ai/news/kyutai-s-mirage-beats-gemini-4-live-on-live-camera-understanding",
+      "itemId": "n4xpkls35ku35eop0w23jrto6",
+      "available": true
+    },
+    {
+      "title": "NVIDIA 发布 Nemotron-Cascade 系列开放权重推理模型，14B 版本在编码基准上超过 671B 模型",
+      "summary": "NVIDIA 研究者在 NeurIPS 上展示了 Nemotron-Cascade 系列开放权重推理模型，其训练配方按领域分阶段做强化学习，依次为 SFT、RLHF、指令遵循 RL、数学 RL、代码 RL 和软件工程 RL，并公开了 8B、8B-Thinking、14B-Thinking 三个 checkpoint 及分阶段数据。",
+      "sourceName": "AlphaSignal",
+      "sourceUrl": "https://alphasignal.ai/news/nvidia-s-nemotron-cascade-14b-beats-a-671b-model-on-coding-benchmarks",
+      "itemId": "qqixykjjk1tici0eei1x1esg7",
+      "available": true
+    },
+    {
+      "title": "中科院信工所等 12 家机构推出 TAE-Bench：用「证据图」和有效交互率评测 Agent 效率",
+      "summary": "中国科学院信息工程研究所、小米 MiLM Plus 等 12 家机构的 36 位研究者发布 TAE-Bench，将人工构建的可执行「证据图」引入长程多模态 Agent 评测。",
+      "sourceName": "我爱计算机视觉 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668314&idx=2&sn=5aae76b1b7fc26f56e18f76957d36a9b&chksm=972ab7514ee929594b2d3a4a665312133677c97f14f1021124c23e86d3d450ac68d57f09981f&scene=126&sessionid=1796716830#rd",
+      "itemId": "w1ea2clpx0x65jvcjfh6wjran",
+      "available": true
+    },
+    {
+      "title": "Artificial Analysis 发布浏览器办公 Agent 基准：前沿模型接近饱和，失分多来自读屏错误",
+      "summary": "Artificial Analysis 发布浏览器办公任务基准，52 个主任务要求模型仅通过浏览器操作 OneDrive 中的 Excel、Word、PowerPoint 文件，由确定性评分器逐项给分，另设 25 个长程银行任务（中位 10 个源文件、350 至 900 轮）。",
+      "sourceName": "Artificial Analysis · 模型评测",
+      "sourceUrl": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
+      "itemId": "zgucjqqk0oqtbehh5h1ox7b7k",
+      "available": true
+    },
+    {
+      "title": "DeepSeek、MiniMax、通义千问四天内接连发布，国产大模型转向底层架构改造",
+      "summary": "投中网梳理 12 月 1 日至 4 日国产大模型的三项动作：MiniMax 发布总参数 2.74 万亿、单 token 激活 660 亿的原生多模态模型 M4。",
+      "sourceName": "投中网",
+      "sourceUrl": "https://www.chinaventure.com.cn/news/78-20261208-394373.html",
+      "itemId": "x3gv6v5jwm9q0gsynp4ge3p3i",
+      "available": true
+    },
+    {
+      "title": "MirroS 联合 23 家机构发布 EmbodiVerse：面向开放物理世界的通用物理智能评测基准",
+      "summary": "MirroS 联合 NVIDIA、AI2、MIT、UC Berkeley 等 23 家机构、55 位作者发布评测基准 EmbodiVerse，覆盖 143 种本体、1000 项任务和 355 个仿真场景，并加入本体信息缺失、观测异常、执行受限三类受控扰动。",
+      "sourceName": "机器之心 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079024&idx=1&sn=b17d2f16ec9ced1ee19fa6855745c50a&chksm=8557533d796482c4957cdf0ca9b77840dfb2234582816171214c726818c2e1dd580fd17b22c9&scene=126&sessionid=1796706932#rd",
+      "itemId": "ceo2a7xzf5hgjrdhuf3fylgi3",
+      "available": true
+    }
+  ]
+}

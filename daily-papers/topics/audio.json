@@ -1,5 +1,77 @@
 [
   {
+    "id": "title:92dcbf1436c0e5287395df371f385625ae78802265eca4cf64778838e626e963",
+    "kind": "conference",
+    "title": "A Cross-lingual Comparison of Human and Classification Model Entrainment Behavior in Code-switched Speech Settings",
+    "titleZh": "语码转换语音场景下人类与分类模型趋同行为的跨语言比较",
+    "line": "研究比较三种语码转换对话中人类的趋同行为，并检验分类模型能否捕捉这些模式。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:35.152494+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.798.pdf",
+    "site": "https://mmaihot.com/papers/title%3A92dcbf1436c0e5287395df371f385625ae78802265eca4cf64778838e626e963",
+    "authors": [
+      "Debasmita Bhattacharya",
+      "Siying Ding",
+      "Alayna Nguyen",
+      "Julia Hirschberg"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.798.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      },
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.798.pdf",
+        "matched": false,
+        "checkedAt": "2026-12-07T02:11:11.252Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T02:11:11.252Z"
+      },
+      "catalogDirection": {
+        "id": "audio",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "0d24eefeeb68239ad0cbb76792eb43d7"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-09"
+  },
+  {
     "id": "title:8a1f34d95365ea616e0852cb0d37c4cbf289ffe32b2f6b76fde786464aad65fa",
     "kind": "conference",
     "title": "$\\tau$-Voice: Benchmarking Full-Duplex Voice Agents on Real-World Domains",

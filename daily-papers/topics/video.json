@@ -1,5 +1,369 @@
 [
   {
+    "id": "arxiv:2612.11602",
+    "kind": "arxiv",
+    "title": "MIRAGE: Unlocking Proactive Video Understanding from Image Streams",
+    "titleZh": "MIRAGE：从图像流解锁主动式视频理解",
+    "line": "MIRAGE通过合成图像流与视频对话数据、跨注意力逐帧输入和统一流式评测，实现低内存的主动式视频理解。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.11602",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T10:25:21.029327+00:00",
+    "url": "https://arxiv.org/abs/2612.11602",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11602",
+    "authors": [
+      "Moritz Böhle",
+      "Hedi Ben Younes",
+      "Hala Chafik",
+      "Amélie Royer"
+    ],
+    "arxivId": "2612.11602",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "long-video",
+        "zh": "长视频",
+        "en": "Long Video"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "streaming",
+        "zh": "实时理解",
+        "en": "Streaming"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11602",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T11:11:31.917Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11602",
+        "upvotes": 5,
+        "observedAt": "2026-12-09T00:10:51.265Z"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "2e223cedc66a682a4255a91e1701a8da"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-08",
+          "rank": 34,
+          "upvotes": 5,
+          "observedAt": "2026-12-08T23:10:41.761Z"
+        },
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 60,
+          "upvotes": 5,
+          "observedAt": "2026-12-09T00:10:51.265Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-08T11:11:31.917Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.06478",
+    "kind": "arxiv",
+    "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+    "titleZh": "O-JAT：面向视频理解的以对象为中心的推理-动作-观察联合智能体训练",
+    "line": "提出O-JAT智能体系统，通过以对象为中心的视觉定位工具与三阶段联合训练，高效提升复杂视频理解性能。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.06478",
+    "date": "2026-12-07",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-07T10:26:00.230212+00:00",
+    "url": "https://arxiv.org/abs/2612.06478",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.06478",
+    "authors": [
+      "Qi Long",
+      "Ziyi Rong",
+      "Mei Yuan",
+      "Yizhou Zhao",
+      "Lei Wang",
+      "Yang Liu",
+      "Min Xu"
+    ],
+    "arxivId": "2612.06478",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "anomaly",
+        "zh": "异常理解",
+        "en": "Anomaly Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.06478",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T11:12:06.547Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.06478",
+        "upvotes": 3,
+        "observedAt": "2026-12-09T00:10:51.265Z"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "3e6144d3428195396bd602d8418ee130"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 74,
+          "upvotes": 3,
+          "observedAt": "2026-12-09T00:10:51.265Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-07T11:12:06.547Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "title:3e9821ce09fd69e9b6dee55db3e8a832e16a82f16919f45b840101674befbedb",
+    "kind": "conference",
+    "title": "A Benchmark and Agentic Framework for Omni-Modal Reasoning in Long Videos",
+    "titleZh": "面向长视频全模态推理的基准与智能体框架",
+    "line": "提出长视频全模态基准LongShOTBench及免训练证据检索智能体LongShOTAgent，评测105个模型，最佳仅66.70%。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:44:03.598312+00:00",
+    "url": "https://openreview.net/pdf?id=oCkr3KnHhU",
+    "site": "https://mmaihot.com/papers/title%3A3e9821ce09fd69e9b6dee55db3e8a832e16a82f16919f45b840101674befbedb",
+    "authors": [
+      "Mohammed Irfan Kurpath",
+      "Jaseel M Kaithakkodan",
+      "Jinxing Zhou",
+      "Sahal Shaji Mullappilly",
+      "Mohammad Almansoori",
+      "Noor Ahsan",
+      "Beknur Kalmakhanbet",
+      "sambal shikhar",
+      "Rishabh Lalla",
+      "Jean Lahoud",
+      "Mariette Awad",
+      "Fahad Shahbaz Khan",
+      "Salman Khan",
+      "Rao Anwer",
+      "Hisham Cholakkal"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=oCkr3KnHhU",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "long-video",
+        "zh": "长视频",
+        "en": "Long Video"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "anomaly",
+        "zh": "异常理解",
+        "en": "Anomaly Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=oCkr3KnHhU",
+        "matched": false,
+        "sourceId": "139047",
+        "projectUrl": "https://longshot.cvmbzuai.com/",
+        "attemptedAt": "2026-12-08T18:21:22.418Z"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "67a66eb74e8f6298e9a798c9bdd1f0de"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "title:304c37a5faf6e35ac411d176122178d3c438f4fc549340aca6aa87c0cf208940",
+    "kind": "conference",
+    "title": "A Benchmark for Omni-Modal Reasoning in Long Videos",
+    "titleZh": "面向长视频全模态推理的基准",
+    "line": "提出长视频全模态评测基准LongShOTBench与免训练证据检索智能体LongShOTAgent，评测105个模型。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/139047",
+    "site": "https://mmaihot.com/papers/title%3A304c37a5faf6e35ac411d176122178d3c438f4fc549340aca6aa87c0cf208940",
+    "authors": [
+      "Mohammed Irfan Kurpath",
+      "Jaseel M Kaithakkodan",
+      "Jinxing Zhou",
+      "Sahal Shaji Mullappilly",
+      "Mohammad Almansoori",
+      "Noor Ahsan",
+      "Beknur Kalmakhanbet",
+      "sambal shikhar",
+      "Rishabh Lalla",
+      "Jean Lahoud",
+      "Mariette Awad",
+      "Fahad Shahbaz Khan",
+      "Salman Khan",
+      "Rao Anwer",
+      "Hisham Cholakkal"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/139047",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "long-video",
+        "zh": "长视频",
+        "en": "Long Video"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "anomaly",
+        "zh": "异常理解",
+        "en": "Anomaly Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "error": "Official paper page has no PDF link",
+        "pdfUrl": "https://neurips.cc/virtual/2026/poster/139047",
+        "matched": false,
+        "attemptedAt": "2026-12-08T18:17:06.893Z"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "9314e033a9e4d2508d14db63dda75c74"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-09"
+  },
+  {
     "id": "arxiv:2612.01173",
     "kind": "arxiv",
     "title": "RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video",

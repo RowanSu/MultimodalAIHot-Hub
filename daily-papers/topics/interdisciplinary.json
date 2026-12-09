@@ -1,5 +1,297 @@
 [
   {
+    "id": "arxiv:2512.19058",
+    "kind": "arxiv",
+    "title": "6DAttack: Backdoor Attacks in the 6DoF Pose Estimation",
+    "titleZh": "6DAttack：6DoF位姿估计中的后门攻击",
+    "line": "提出6DAttack框架，用3D物体触发器在6DoF位姿估计中诱导受控错误位姿，攻击成功率高且不影响干净性能。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:06.290271+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40855",
+    "site": "https://mmaihot.com/papers/arxiv%3A2512.19058",
+    "authors": [
+      "Jihui Guo",
+      "Zongmin Zhang",
+      "Zhen Sun",
+      "Yuhao Yang",
+      "Jinlin Wu",
+      "Fu Zhang",
+      "Xinlei He"
+    ],
+    "arxivId": "2512.19058",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/40855",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "paperLinks": {
+        "error": "HTTP 520 for paper page",
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/40855",
+        "arxivId": "2512.19058",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/",
+        "attemptedAt": "2026-12-08T19:43:16.327Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "0d006f462926f5aefd188c74f9a818fd"
+      },
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-08T19:43:18.691Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "title:fd12143ad281d5e5adac4309245bb4f12f567a246b7dc5732a76f73e221e41a7",
+    "kind": "conference",
+    "title": "A Benchmark for Human Personality Analysis in Multimodal Dialogues",
+    "titleZh": "多模态对话中人格分析的基准",
+    "line": "构建基于218段真实面试视频的多模态对话人格分析基准，并提出融合情绪推理的DAMP框架。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:33:59.28834+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=A%20Benchmark%20for%20Human%20Personality%20Analysis%20in%20Multimodal%20Dialogues",
+    "site": "https://mmaihot.com/papers/title%3Afd12143ad281d5e5adac4309245bb4f12f567a246b7dc5732a76f73e221e41a7",
+    "authors": [
+      "Lvhui Lu",
+      "Dan Wu",
+      "Dong Zhang",
+      "Yue Zhang",
+      "Yu Hong",
+      "Shoushan Li"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=A%20Benchmark%20for%20Human%20Personality%20Analysis%20in%20Multimodal%20Dialogues",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "paperLinks": {
+        "error": "Official paper page has no PDF link",
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=A%20Benchmark%20for%20Human%20Personality%20Analysis%20in%20Multimodal%20Dialogues",
+        "matched": false,
+        "attemptedAt": "2026-12-08T12:27:24.092Z"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "d885a33cf1ec931b005c3348fd9f9c69"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2511.12259",
+    "kind": "arxiv",
+    "title": "A Disease-Aware Dual-Stage Framework for Chest X-ray Report Generation",
+    "titleZh": "面向胸部X光报告生成的疾病感知双阶段框架",
+    "line": "提出疾病感知双阶段框架，通过病理语义token与视觉-语言对齐生成更准确的胸部X光报告。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:10.431929+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40688",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.12259",
+    "authors": [
+      "Puzhen Wu",
+      "Hexin Dong",
+      "Yi Lin",
+      "Yihao Ding",
+      "Yifan Peng"
+    ],
+    "arxivId": "2511.12259",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/40688",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "paperLinks": {
+        "error": "HTTP 520 for paper page",
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/40688",
+        "arxivId": "2511.12259",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/",
+        "attemptedAt": "2026-12-08T19:38:41.231Z"
+      },
+      "catalogDirection": {
+        "id": "interdisciplinary",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "f94ec82a46d00f6be5b6dfd523dd95aa"
+      },
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-08T19:38:44.011Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "title:922212910392797404a44baec79c2b1b4a7bd4108d70b7a284385a640c0696a3",
+    "kind": "conference",
+    "title": "A Dual-View Analysis of Multiple Languages in Colonial Newspapers",
+    "titleZh": "殖民时期报纸中多语种的双视角分析",
+    "line": "构建殖民报纸多语种问答与视觉问答数据集，结合时序词嵌入分析种族化语言的历时演变。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:52.580193+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.1029.pdf",
+    "site": "https://mmaihot.com/papers/title%3A922212910392797404a44baec79c2b1b4a7bd4108d70b7a284385a640c0696a3",
+    "authors": [
+      "Zhan Su",
+      "Xiaoya Chen",
+      "Fengran Mo",
+      "Ida L. Vos",
+      "Prayag Tiwari",
+      "Yazhou Zhang",
+      "Qian Zheng",
+      "Natália da Silva Perez"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.1029.pdf",
+    "domains": [
+      "humanities"
+    ],
+    "scenarios": [
+      {
+        "id": "app-heritage",
+        "zh": "文保修复",
+        "en": "Heritage Conservation"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "humanities",
+        "zh": "人文艺术",
+        "en": "Humanities & Arts"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.1029.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-06T11:20:03.321Z",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/",
+        "attemptedAt": "2026-12-06T11:20:03.321Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "50951d98b73172e460d66bb9bd0c3961"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-09"
+  },
+  {
     "id": "arxiv:2512.11557",
     "kind": "arxiv",
     "title": "3DTeethSAM: Taming SAM2 for 3D Teeth Segmentation",

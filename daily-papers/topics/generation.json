@@ -1,5 +1,547 @@
 [
   {
+    "id": "arxiv:2612.10531",
+    "kind": "arxiv",
+    "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+    "titleZh": "先决定运动再生成像素：面向图像到视频生成的物体运动规划",
+    "line": "MoPlan在生成像素前先预测物体运动计划，再微调视频生成器，显著改善I2V生成的物理合理性。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.10531",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T10:25:21.172683+00:00",
+    "url": "https://arxiv.org/abs/2612.10531",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.10531",
+    "authors": [
+      "Ruoliu Yang",
+      "Baiang Li",
+      "Xin Lin",
+      "Wei Xiong",
+      "Felix Heide"
+    ],
+    "arxivId": "2612.10531",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.10531",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T11:11:30.747Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.10531",
+        "upvotes": 20,
+        "observedAt": "2026-12-09T00:10:51.265Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "1412622f3f7c02993ab501f68a0843cb"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-08",
+          "rank": 13,
+          "upvotes": 20,
+          "observedAt": "2026-12-08T23:10:41.761Z"
+        },
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 22,
+          "upvotes": 20,
+          "observedAt": "2026-12-09T00:10:51.265Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 97,
+          "upvotes": 20,
+          "observedAt": "2026-12-09T00:10:51.265Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-08T11:11:30.747Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.11071",
+    "kind": "arxiv",
+    "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+    "titleZh": "LynnReal-Omni 2.0：用导演LLM扩展智能体式多模态视频模型，面向1080p电影制作与世界交互",
+    "line": "提出智能体式多模态视频框架，由导演LLM规划、扩散模型渲染，实现1080p长视频生成与交互。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.11071",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T10:25:20.971025+00:00",
+    "url": "https://arxiv.org/abs/2612.11071",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11071",
+    "authors": [
+      "Xiaofeng Mao",
+      "Peijia Lin",
+      "Shaohao Rui",
+      "Yibo Zhang",
+      "Ruiyu Yan",
+      "Weijie Ma"
+    ],
+    "arxivId": "2612.11071",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      },
+      {
+        "id": "audio-gen",
+        "zh": "音频生成",
+        "en": "Audio Generation"
+      },
+      {
+        "id": "interleaved",
+        "zh": "交错生成",
+        "en": "Interleaved"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11071",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T11:11:32.209Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11071",
+        "upvotes": 9,
+        "observedAt": "2026-12-09T00:10:51.265Z"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "9aa1b138b5d23ca0429b4ecabf9d37a7"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-08",
+          "rank": 23,
+          "upvotes": 9,
+          "observedAt": "2026-12-08T23:10:41.761Z"
+        },
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 45,
+          "upvotes": 9,
+          "observedAt": "2026-12-09T00:10:51.265Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-08T11:11:32.209Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2612.10823",
+    "kind": "arxiv",
+    "title": "TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs",
+    "titleZh": "TinyLoop：选择性块循环实现参数高效DiT",
+    "line": "TinyLoop结合深度剪枝与选择性权重共享循环复用，在保持生成质量的同时将DiT-XL/2参数量减少49.6%。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.10823",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T10:25:21.054528+00:00",
+    "url": "https://arxiv.org/abs/2612.10823",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.10823",
+    "authors": [
+      "Bochong Zhang",
+      "Peng-Tao Jiang",
+      "Chengcheng Liu",
+      "Bo Li",
+      "Bin Li",
+      "Xuhui Fan",
+      "Chi-Man Pun",
+      "Xiaodong Cun"
+    ],
+    "arxivId": "2612.10823",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.10823",
+        "likes": 1,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T11:11:31.687Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.10823",
+        "upvotes": 2,
+        "observedAt": "2026-12-09T00:10:51.265Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "c2ac8b503ac0920ac4d457a1f5841d19"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-08",
+          "rank": 49,
+          "upvotes": 2,
+          "observedAt": "2026-12-08T23:10:41.761Z"
+        },
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 85,
+          "upvotes": 2,
+          "observedAt": "2026-12-09T00:10:51.265Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-08T11:11:31.687Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2511.07241",
+    "kind": "arxiv",
+    "title": "4DSTR: Advancing Generative 4D Gaussians with Spatial-Temporal Rectification for High-Quality and Consistent 4D Generation",
+    "titleZh": "4DSTR：以时空校正推进高质量一致生成式4D高斯",
+    "line": "提出4DSTR，用时空校正调制生成式4D高斯，提升视频到4D生成的时空一致性与快速运动适应能力。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:22.356068+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37659",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.07241",
+    "authors": [
+      "Mengmeng Liu",
+      "Jiuming Liu",
+      "Yunpeng Zhang",
+      "Jiangtao Li",
+      "Michael Ying Yang",
+      "Francesco Nex",
+      "Hao Cheng"
+    ],
+    "arxivId": "2511.07241",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37659",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "3d-gen",
+        "zh": "3D生成",
+        "en": "3D Generation"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "paperLinks": {
+        "error": "HTTP 520 for paper page",
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37659",
+        "arxivId": "2511.07241",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/",
+        "attemptedAt": "2026-12-08T19:35:23.996Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "e84ed43589cf34aa6e07e64a4116d57d"
+      },
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-08T19:35:27.180Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "arxiv:2511.19836",
+    "kind": "arxiv",
+    "title": "4DWorldBench: A Comprehensive Evaluation Framework for 3D/4D World Generation Models",
+    "titleZh": "4DWorldBench：面向3D/4D世界生成模型的综合评测框架",
+    "line": "提出4DWorldBench，从感知质量、条件对齐、物理真实感与4D一致性四维度统一评测3D/4D世界生成模型。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:17.317424+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_4DWorldBench_A_Comprehensive_Evaluation_Framework_for_3D4D_World_Generation_Models_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.19836",
+    "authors": [
+      "Yiting Lu",
+      "Wei Luo",
+      "Peiyan Tu",
+      "Haoran Li",
+      "Hanxin Zhu",
+      "Zihao Yu",
+      "Xingrui Wang",
+      "Xinyi Chen",
+      "Xinge Peng",
+      "Xin Li",
+      "Zhibo Chen"
+    ],
+    "arxivId": "2511.19836",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_4DWorldBench_A_Comprehensive_Evaluation_Framework_for_3D4D_World_Generation_Models_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "3d-gen",
+        "zh": "3D生成",
+        "en": "3D Generation"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_4DWorldBench_A_Comprehensive_Evaluation_Framework_for_3D4D_World_Generation_Models_CVPR_2026_paper.pdf",
+        "arxivId": "2511.19836",
+        "matched": true,
+        "checkedAt": "2026-12-06T15:34:08.680Z",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/",
+        "attemptedAt": "2026-12-06T15:34:08.680Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2511.19836",
+        "upvotes": 5,
+        "observedAt": "2026-12-06T15:34:16.164Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "b13d5bdc7a70c9a53ec25b8796726a94"
+      },
+      "abstractCheckedAt": "2026-12-04T02:19:34.253167+00:00",
+      "huggingfaceLookup": {
+        "found": true,
+        "checkedAt": "2026-12-06T15:34:16.164Z"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-09"
+  },
+  {
+    "id": "title:83343818cae60e9546b62d47e8abb55a669b3d570e9411770077af35ce4b6966",
+    "kind": "conference",
+    "title": "A Benchmark for the Generation and Evaluation of Scientific Architecture Diagrams in HTML / SVG",
+    "titleZh": "面向HTML/SVG科学架构图生成与评估的基准",
+    "line": "论文提出以纯HTML/SVG源码生成科学架构图的新任务，并构建FigureCode基准，从代码层面评估结构保真度与视觉属性。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:35.65641+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.2060.pdf",
+    "site": "https://mmaihot.com/papers/title%3A83343818cae60e9546b62d47e8abb55a669b3d570e9411770077af35ce4b6966",
+    "authors": [
+      "Kyeongman Park",
+      "Kang-il Lee",
+      "Janghoon Han",
+      "Yerin Hwang",
+      "Taegwan Kang",
+      "Minwoo Lee",
+      "Changho Lee",
+      "Kyomin Jung"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.2060.pdf",
+    "domains": [
+      "science"
+    ],
+    "scenarios": [
+      {
+        "id": "app-discovery",
+        "zh": "科研发现",
+        "en": "Scientific Discovery"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2060.pdf",
+        "matched": false,
+        "checkedAt": "2026-12-07T02:08:41.820Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T02:08:41.820Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "3b44526bd058280e6c91698fbaa52be5"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-09"
+  },
+  {
     "id": "arxiv:2612.04855",
     "kind": "arxiv",
     "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
