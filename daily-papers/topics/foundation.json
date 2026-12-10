@@ -1,5 +1,338 @@
 [
   {
+    "id": "arxiv:2612.04778",
+    "kind": "arxiv",
+    "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
+    "titleZh": "多模态思维链：交错文本与潜在视觉推理",
+    "line": "提出CoMT交错文本与连续视觉思维，经专家蒸馏与强化学习训练，在16个多模态基准上平均超越CoVT-4B 4.8分。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.04778",
+    "date": "2026-12-04",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-04T04:25:20.130852+00:00",
+    "url": "https://arxiv.org/abs/2612.04778",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.04778",
+    "authors": [
+      "Bomin Wei",
+      "Junwei Yu",
+      "Yiming Qin",
+      "Konstantinos Kallidromitis",
+      "Jiaxin Ge",
+      "Trevor Darrell",
+      "XuDong Wang"
+    ],
+    "arxivId": "2612.04778",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.04778",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-04T05:12:17.599Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.04778",
+        "upvotes": 3,
+        "observedAt": "2026-12-09T04:25:57.405Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "2a270d610380de4f21e92d52ad559854"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-04T05:12:17.599Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "title:f103f710d9ad650ca369c2b552db7d02a353f2cde27f65c034096f5e04f84d2e",
+    "kind": "arxiv",
+    "title": "A Margin Perspective on LoRA: Robustness to Catastrophic Forgetting and Adapter Merging (MaLoRA)",
+    "titleZh": "从margin视角看LoRA：对灾难性遗忘的鲁棒性与adapter合并（MaLoRA）",
+    "line": "论文从margin角度理论分析LoRA的遗忘鲁棒性与adapter合并，提出免训练合并规则MaLoRA。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://openreview.net/pdf?id=8PbIL0Lq7v",
+    "site": "https://mmaihot.com/papers/title%3Af103f710d9ad650ca369c2b552db7d02a353f2cde27f65c034096f5e04f84d2e",
+    "authors": [
+      "Ziqing Xu",
+      "Hancheng Min",
+      "Lachlan MacDonald",
+      "Salma Tarmoun",
+      "Enrique Mallada",
+      "Weijie Su",
+      "Rene Vidal"
+    ],
+    "arxivId": "2611.14397",
+    "conferenceUrl": "https://openreview.net/pdf?id=8PbIL0Lq7v",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.14397",
+        "likes": 5,
+        "views": 60,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T21:11:23.651Z"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=8PbIL0Lq7v",
+        "arxivId": "2611.14397",
+        "matched": true,
+        "sourceId": "155103",
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "attemptedAt": "2026-12-09T21:25:20.366Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "09ed3aa00da8659881bcb792bddde781"
+      },
+      "alphaXivCheckedAt": "2026-12-07T21:11:23.651Z",
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-09T21:25:28.629Z"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "title:b3b19a0d3bc552b6003b6db5ee47a0dba458db6b13ca54d6f7a6731900d529d0",
+    "kind": "conference",
+    "title": "A Matched-Budget Audit Framework for Recaptioned Image-Text Supervision Distributions",
+    "titleZh": "面向重述图像-文本监督分布的匹配预算审计框架",
+    "line": "提出匹配预算审计框架，用五轴画像在固定词窗下比较重述图文监督分布，揭示跨语料覆盖差异。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T03:05:33.460119+00:00",
+    "url": "https://openreview.net/pdf?id=JobgYHJvPo",
+    "site": "https://mmaihot.com/papers/title%3Ab3b19a0d3bc552b6003b6db5ee47a0dba458db6b13ca54d6f7a6731900d529d0",
+    "authors": [
+      "Giyeong Oh",
+      "Junghun Park",
+      "Yuhan Bae",
+      "Youngjae Yu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=JobgYHJvPo",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=JobgYHJvPo",
+        "matched": false,
+        "sourceId": "139543",
+        "projectUrl": "https://huggingface.co/collections/BootsofLagrangian/recaptioned-image-text",
+        "attemptedAt": "2026-12-09T20:09:19.396Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "bb4a0c9f9340b4e1c0e857bcbdc6ffef"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2605.17954",
+    "kind": "arxiv",
+    "title": "A More Word-like Image Tokenization for MLLMs",
+    "titleZh": "面向MLLM的更类词图像Token化",
+    "line": "提出DiVT，将图像patch聚类为语义单元并自适应token预算，使视觉token更接近词元，在更少token下匹配或超越基线。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:12.265571+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lee_A_More_Word-like_Image_Tokenization_for_MLLMs_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2605.17954",
+    "authors": [
+      "Hyun Lee",
+      "Hyemin Jeong",
+      "Yejin Kim",
+      "Hyungwook Choi",
+      "Hyunsoo Cho",
+      "Soo Kyung Kim",
+      "Joonseok Lee"
+    ],
+    "arxivId": "2605.17954",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lee_A_More_Word-like_Image_Tokenization_for_MLLMs_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 4,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:12:15.786Z",
+        "repository": "snuviplab/DiVT"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.17954",
+        "likes": 11,
+        "views": 112,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T19:11:41.129Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T05:12:15.958Z",
+        "checkedAt": "2026-12-06T04:12:15.958Z",
+        "repository": "snuviplab/DiVT"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "a30d6de31d8367591244a3056a5db346"
+      },
+      "alphaXivCheckedAt": "2026-12-06T19:11:41.129Z",
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-06T16:37:05.482Z"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-10"
+  },
+  {
     "id": "arxiv:2612.06732",
     "kind": "arxiv",
     "title": "Unified Continuous Diffusion for Multimodal Modeling",

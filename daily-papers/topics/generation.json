@@ -1,5 +1,735 @@
 [
   {
+    "id": "arxiv:2612.12225",
+    "kind": "arxiv",
+    "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+    "titleZh": "DreamLite2：基于混合DiT的高效端侧图像生成与编辑",
+    "line": "DreamLite2以0.39B混合DiT统一端侧文生图与指令编辑，经多教师蒸馏实现iPhone上4步1024分辨率3秒内生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.12225",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T04:25:43.062271+00:00",
+    "url": "https://arxiv.org/abs/2612.12225",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.12225",
+    "authors": [
+      "Haoxiang Rao",
+      "Kailai Feng",
+      "Yuxiang Wei",
+      "Bo Chen",
+      "Yang Pan",
+      "Wei Zhou",
+      "Chun Liu",
+      "Xiaoming Li",
+      "Fang Zhao",
+      "Caifeng Shan",
+      "Jagmohan Chauhan",
+      "Yuan Gao",
+      "Daniel K. Du"
+    ],
+    "arxivId": "2612.12225",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.12225",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T05:11:58.730Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.12225",
+        "upvotes": 22,
+        "observedAt": "2026-12-10T05:11:06.709Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "ee04a3dfdb4441c5ad1415649fae2c67"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 37,
+          "upvotes": 22,
+          "observedAt": "2026-12-10T05:11:06.709Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-09T05:11:58.730Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.13637",
+    "kind": "arxiv",
+    "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+    "titleZh": "FORGE-Bench：面向工厂的工业视频生成推理与生成评测",
+    "line": "提出FORGE-Bench，从六个维度评测工业视频生成模型的功能保真度，发现模型在工业逻辑与物理约束上表现最弱。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.13637",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T10:25:21.13879+00:00",
+    "url": "https://arxiv.org/abs/2612.13637",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.13637",
+    "authors": [
+      "Donggang Li",
+      "Yifan Zhou",
+      "Peiyuan Zhang",
+      "Mingxin Liu",
+      "Xuanyi Zhou",
+      "Qibing Ren",
+      "Xue Yang"
+    ],
+    "arxivId": "2612.13637",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.13637",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T11:12:47.114Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.13637",
+        "upvotes": 6,
+        "observedAt": "2026-12-10T04:10:56.707Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "0a730a03801460c239f2f4dc70138a8d"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-09T11:12:47.114Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.13358",
+    "kind": "arxiv",
+    "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
+    "titleZh": "面向流式的稀疏化：在Minimax-H3上实现实时视频编辑",
+    "line": "提出F$^2$Edit，用稀疏注意力让目标帧只关注对应源帧和有限窗口，实现线性复杂度流式视频编辑，双A100达2.4 FPS。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.13358",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T04:25:36.671688+00:00",
+    "url": "https://arxiv.org/abs/2612.13358",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.13358",
+    "authors": [
+      "Zhonghao Dai",
+      "Yunfeng Wu",
+      "Songhua Liu"
+    ],
+    "arxivId": "2612.13358",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.13358",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T06:18:24.384Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.13358",
+        "upvotes": 4,
+        "observedAt": "2026-12-10T04:25:41.061Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "3b67a83b520bc82678d54ab166792748"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-09T06:18:24.384Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.11712",
+    "kind": "arxiv",
+    "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "titleZh": "Code Any Shape：从单张图像前馈生成3D程序",
+    "line": "提出Code-Any-Shape视觉语言模型，单次前向从图像生成对齐的3D程序，并构建GeoFunc语言与CAS-600K数据集。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.11712",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T16:25:24.639958+00:00",
+    "url": "https://arxiv.org/abs/2612.11712",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11712",
+    "authors": [
+      "Zehan Zheng",
+      "Wei Cao",
+      "Chenlong Wang",
+      "Xingrui Wang",
+      "Esther Xu Fei",
+      "Jianwen Xie",
+      "Yaoyao Liu",
+      "Jieneng Chen",
+      "Alan Yuille"
+    ],
+    "arxivId": "2612.11712",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D生成",
+        "en": "3D Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11712",
+        "likes": 0,
+        "views": 5,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T18:18:38.830Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11712",
+        "upvotes": 51,
+        "observedAt": "2026-12-10T05:11:06.709Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "44c821051313cbed10757da5461a3880"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 13,
+          "upvotes": 51,
+          "observedAt": "2026-12-10T05:11:06.709Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 38,
+          "upvotes": 50,
+          "observedAt": "2026-12-10T04:10:56.707Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-08T18:18:38.830Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.11710",
+    "kind": "arxiv",
+    "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+    "titleZh": "视觉生成在测试时该如何扩展？深度、广度与混合策略",
+    "line": "系统评测文本到图像生成的测试时扩展策略，发现混合策略在精度与成本间取得最佳权衡。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.11710",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T16:25:24.677525+00:00",
+    "url": "https://arxiv.org/abs/2612.11710",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11710",
+    "authors": [
+      "Shantanu Jaiswal",
+      "Mihir Prabhudesai",
+      "Nikash Bhardwaj",
+      "Zheyang Qin",
+      "Amir Zadeh",
+      "Chuan Li",
+      "Katerina Fragkiadaki",
+      "Deepak Pathak"
+    ],
+    "arxivId": "2612.11710",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11710",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T18:18:38.505Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11710",
+        "upvotes": 1,
+        "observedAt": "2026-12-09T10:25:23.348Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "39970236dea39bf41b0c7d74d171cdf0"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-08T18:18:38.505Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.11037",
+    "kind": "arxiv",
+    "title": "PaperAvocado: Text-to-SVG Generation for Academic Illustrations",
+    "titleZh": "PaperAvocado：面向学术插图的文本到SVG生成",
+    "line": "提出PaperAvocado框架，用容器树表示与居中视觉偏好优化，从方法描述单次生成可编辑学术SVG图。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.11037",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T04:25:47.880817+00:00",
+    "url": "https://arxiv.org/abs/2612.11037",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11037",
+    "authors": [
+      "MarkX Qian",
+      "Biao Wu",
+      "Yiran Wang",
+      "Junfeng Yan",
+      "Jin Jiang",
+      "Meng Fang",
+      "Wenhao Wang"
+    ],
+    "arxivId": "2612.11037",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "code-presentation",
+        "zh": "代码生成演示",
+        "en": "Code as Presentation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11037",
+        "likes": 0,
+        "views": 5,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T05:11:55.135Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11037",
+        "upvotes": 4,
+        "observedAt": "2026-12-09T14:10:48.978Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "8d0a732b8b05f4b9aa94ea826b471361"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-09T05:11:55.135Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2602.21596",
+    "kind": "arxiv",
+    "title": "A Hidden Semantic Bottleneck in Conditional Embeddings of Diffusion Transformers",
+    "titleZh": "Diffusion Transformer条件嵌入中的隐藏语义瓶颈",
+    "line": "系统研究Diffusion Transformer条件嵌入，发现极端角度相似与维度集中冗余，剪枝三分之二维度后生成质量基本不受影响。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:14:48.87465+00:00",
+    "url": "https://openreview.net/pdf?id=FetaeuGsEs",
+    "site": "https://mmaihot.com/papers/arxiv%3A2602.21596",
+    "authors": [
+      "Trung X. Pham",
+      "Kang Zhang",
+      "Ji Woo Hong",
+      "Chang D. Yoo"
+    ],
+    "arxivId": "2602.21596",
+    "conferenceUrl": "https://openreview.net/pdf?id=FetaeuGsEs",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "audio-gen",
+        "zh": "音频生成",
+        "en": "Audio Generation"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.21596",
+        "likes": 9,
+        "views": 127,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T13:11:32.319Z"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=FetaeuGsEs",
+        "arxivId": "2602.21596",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/",
+        "attemptedAt": "2026-12-10T03:09:50.411Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "cd5278d87c2c60e3dc8256ccc8a301ed"
+      },
+      "alphaXivCheckedAt": "2026-12-06T13:11:32.319Z",
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-10T03:09:55.127Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "title:79d35850fb3d780bd5338387bd114d6e4d10a79a0a2d9e3802953ddb78b36016",
+    "kind": "conference",
+    "title": "A High Quality Dataset and Reliable Evaluation for Interleaved Image-Text Generation",
+    "titleZh": "面向交错图文生成的高质量数据集与可靠评测",
+    "line": "提出交错图文数据集InterSyn与自动评测器SynJudge，实验表明数据规模扩大可持续提升生成质量。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:45.316566+00:00",
+    "url": "https://openreview.net/pdf?id=qBORZkk28r",
+    "site": "https://mmaihot.com/papers/title%3A79d35850fb3d780bd5338387bd114d6e4d10a79a0a2d9e3802953ddb78b36016",
+    "authors": [
+      "Yukang Feng",
+      "Jianwen Sun",
+      "Chuanhao Li",
+      "Zizhen Li",
+      "Jiaxin Ai",
+      "Fanrui Zhang",
+      "Sizhuo Zhou",
+      "Yifan Chang",
+      "Shenglin Zhang",
+      "Yu Dai",
+      "Kaipeng Zhang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=qBORZkk28r",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "interleaved",
+        "zh": "交错生成",
+        "en": "Interleaved"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=qBORZkk28r",
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/",
+        "attemptedAt": "2026-12-10T03:17:30.998Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "a96d4826b1406192838cb89f5349a603"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2412.03895",
+    "kind": "arxiv",
+    "title": "A Noise is Worth Diffusion Guidance",
+    "titleZh": "一个噪声胜过扩散引导",
+    "line": "研究发现低幅低频噪声成分可提升去噪质量，提出精炼初始噪声替代引导，实现无引导高质量图像生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:48.780243+00:00",
+    "url": "https://openreview.net/pdf?id=xEWooSOgaz",
+    "site": "https://mmaihot.com/papers/arxiv%3A2412.03895",
+    "authors": [
+      "Donghoon Ahn",
+      "Jiwon Kang",
+      "Sanghyun Lee",
+      "Jaewon Min",
+      "Minjae Kim",
+      "Wooseok Jang",
+      "Hyoungwon Cho",
+      "Sayak Paul",
+      "SeonHwa Kim",
+      "Eunju Cha",
+      "Kyong Hwan Jin",
+      "Seungryong Kim"
+    ],
+    "arxivId": "2412.03895",
+    "conferenceUrl": "https://openreview.net/pdf?id=xEWooSOgaz",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2412.03895",
+        "likes": 34,
+        "views": 825,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T03:15:01.650Z"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=xEWooSOgaz",
+        "arxivId": "2412.03895",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/",
+        "attemptedAt": "2026-12-10T02:49:10.289Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2412.03895",
+        "upvotes": 28,
+        "observedAt": "2026-12-10T02:49:14.593Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "9848281f1ccc7e8508475560e6610612"
+      },
+      "abstractCheckedAt": "2026-12-04T01:22:33.517386+00:00",
+      "alphaXivCheckedAt": "2026-12-10T03:15:01.650Z",
+      "huggingfaceLookup": {
+        "found": true,
+        "checkedAt": "2026-12-10T02:49:14.593Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-10"
+  },
+  {
     "id": "arxiv:2612.10531",
     "kind": "arxiv",
     "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",

@@ -1,5 +1,227 @@
 [
   {
+    "id": "arxiv:2612.13564",
+    "kind": "arxiv",
+    "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
+    "titleZh": "发现地球上的变化：地球观测中的开放词汇变化定位",
+    "line": "论文提出开放词汇变化定位任务，构建两个卫星与航空影像序列数据集，并提出免训练方法ChangeScan，在两项数据集上整体优于18个基线。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "arXiv 2612.13564",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T04:25:36.295551+00:00",
+    "url": "https://arxiv.org/abs/2612.13564",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.13564",
+    "authors": [
+      "Dionysis Christopoulos",
+      "Bill Psomas",
+      "Sotirios Spanos",
+      "Valerio Marsocci",
+      "Valsamis Ntouskos",
+      "Giorgos Tolias",
+      "Konstantinos Karantzalos"
+    ],
+    "arxivId": "2612.13564",
+    "conferenceUrl": null,
+    "domains": [
+      "remote-sensing"
+    ],
+    "scenarios": [
+      {
+        "id": "app-environment",
+        "zh": "环境监测",
+        "en": "Environmental Monitoring"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "remote-sensing",
+        "zh": "遥感地理",
+        "en": "Geospatial"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.13564",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T06:18:38.129Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.13564",
+        "upvotes": 4,
+        "observedAt": "2026-12-10T04:25:41.061Z"
+      },
+      "catalogDirection": {
+        "id": "interdisciplinary",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "b7fd1cbe1be02b998d7bd49a4f61ae0a"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-09T06:18:38.129Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "title:c3ccee13f428fc09e6d865a688b9463e26e2c03a32d6b216f81959437ac96404",
+    "kind": "conference",
+    "title": "A Large-Scale Multi-Modal Benchmark and Robust Text-Free Inference for Breast Ultrasound Video Segmentation",
+    "titleZh": "面向乳腺超声视频分割的大规模多模态基准与鲁棒无文本推理",
+    "line": "构建首个乳腺超声视频多模态基准，提出无文本推理的分割框架TF-BVS，在自建与公开数据集上取得最优结果。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:33:59.705006+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=A%20Large-Scale%20Multi-Modal%20Benchmark%20and%20Robust%20Text-Free%20Inference%20for%20Breast%20Ultrasound%20Video%20Segmentation",
+    "site": "https://mmaihot.com/papers/title%3Ac3ccee13f428fc09e6d865a688b9463e26e2c03a32d6b216f81959437ac96404",
+    "authors": [
+      "Qiwei Wu",
+      "Zhihui Lai",
+      "Xiaoling Luo",
+      "Heng Kong",
+      "Foping Chen",
+      "Junhong Zhang",
+      "Guangfei Liang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=A%20Large-Scale%20Multi-Modal%20Benchmark%20and%20Robust%20Text-Free%20Inference%20for%20Breast%20Ultrasound%20Video%20Segmentation",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "error": "Official paper page has no PDF link",
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=A%20Large-Scale%20Multi-Modal%20Benchmark%20and%20Robust%20Text-Free%20Inference%20for%20Breast%20Ultrasound%20Video%20Segmentation",
+        "matched": false,
+        "attemptedAt": "2026-12-09T23:39:30.194Z"
+      },
+      "catalogDirection": {
+        "id": "interdisciplinary",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "cb14e7ca80559528f8b70d3583314e5e"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "title:98de9801ef4af5528fe8b8b182aa35250ee0d03ef817990660d32843d4c8555f",
+    "kind": "conference",
+    "title": "A Mechanistic Interpretability Study of an Astronomical Foundation Model",
+    "titleZh": "天文基础模型的机制可解释性研究",
+    "line": "首个天文基础模型机制可解释性研究揭示AION-1多模态红移预测优势源于首个编码器块中一个注意力头的衰减偏差校正。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/153037",
+    "site": "https://mmaihot.com/papers/title%3A98de9801ef4af5528fe8b8b182aa35250ee0d03ef817990660d32843d4c8555f",
+    "authors": [
+      "Rachel Zhang",
+      "Alberto Bietti",
+      "Wes Gurnee",
+      "Alessandro Favero",
+      "Miles Cranmer"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/153037",
+    "domains": [
+      "science"
+    ],
+    "scenarios": [
+      {
+        "id": "app-discovery",
+        "zh": "科研发现",
+        "en": "Scientific Discovery"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "science",
+        "zh": "科学研究",
+        "en": "Science"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "error": "Official paper page has no PDF link",
+        "pdfUrl": "https://neurips.cc/virtual/2026/poster/153037",
+        "matched": false,
+        "attemptedAt": "2026-12-09T19:59:04.273Z"
+      },
+      "canonicalPaperId": "arxiv:2611.15653",
+      "catalogDirection": {
+        "id": "interdisciplinary",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "74b3d5075f38c71d3ea0848c8bdc71ee"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-10"
+  },
+  {
     "id": "arxiv:2512.19058",
     "kind": "arxiv",
     "title": "6DAttack: Backdoor Attacks in the 6DoF Pose Estimation",

@@ -1,0 +1,2458 @@
+[
+  {
+    "id": "arxiv:2612.12225",
+    "kind": "arxiv",
+    "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+    "titleZh": "DreamLite2：基于混合DiT的高效端侧图像生成与编辑",
+    "line": "DreamLite2以0.39B混合DiT统一端侧文生图与指令编辑，经多教师蒸馏实现iPhone上4步1024分辨率3秒内生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.12225",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T04:25:43.062271+00:00",
+    "url": "https://arxiv.org/abs/2612.12225",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.12225",
+    "authors": [
+      "Haoxiang Rao",
+      "Kailai Feng",
+      "Yuxiang Wei",
+      "Bo Chen",
+      "Yang Pan",
+      "Wei Zhou",
+      "Chun Liu",
+      "Xiaoming Li",
+      "Fang Zhao",
+      "Caifeng Shan",
+      "Jagmohan Chauhan",
+      "Yuan Gao",
+      "Daniel K. Du"
+    ],
+    "arxivId": "2612.12225",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.12225",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T05:11:58.730Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.12225",
+        "upvotes": 22,
+        "observedAt": "2026-12-10T05:11:06.709Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "ee04a3dfdb4441c5ad1415649fae2c67"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 37,
+          "upvotes": 22,
+          "observedAt": "2026-12-10T05:11:06.709Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-09T05:11:58.730Z"
+    },
+    "huggingFaceTrending": true
+  },
+  {
+    "id": "arxiv:2612.13637",
+    "kind": "arxiv",
+    "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+    "titleZh": "FORGE-Bench：面向工厂的工业视频生成推理与生成评测",
+    "line": "提出FORGE-Bench，从六个维度评测工业视频生成模型的功能保真度，发现模型在工业逻辑与物理约束上表现最弱。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.13637",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T10:25:21.13879+00:00",
+    "url": "https://arxiv.org/abs/2612.13637",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.13637",
+    "authors": [
+      "Donggang Li",
+      "Yifan Zhou",
+      "Peiyuan Zhang",
+      "Mingxin Liu",
+      "Xuanyi Zhou",
+      "Qibing Ren",
+      "Xue Yang"
+    ],
+    "arxivId": "2612.13637",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.13637",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T11:12:47.114Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.13637",
+        "upvotes": 6,
+        "observedAt": "2026-12-10T04:10:56.707Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "0a730a03801460c239f2f4dc70138a8d"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-09T11:12:47.114Z"
+    },
+    "huggingFaceTrending": true
+  },
+  {
+    "id": "arxiv:2612.13564",
+    "kind": "arxiv",
+    "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
+    "titleZh": "发现地球上的变化：地球观测中的开放词汇变化定位",
+    "line": "论文提出开放词汇变化定位任务，构建两个卫星与航空影像序列数据集，并提出免训练方法ChangeScan，在两项数据集上整体优于18个基线。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "arXiv 2612.13564",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T04:25:36.295551+00:00",
+    "url": "https://arxiv.org/abs/2612.13564",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.13564",
+    "authors": [
+      "Dionysis Christopoulos",
+      "Bill Psomas",
+      "Sotirios Spanos",
+      "Valerio Marsocci",
+      "Valsamis Ntouskos",
+      "Giorgos Tolias",
+      "Konstantinos Karantzalos"
+    ],
+    "arxivId": "2612.13564",
+    "conferenceUrl": null,
+    "domains": [
+      "remote-sensing"
+    ],
+    "scenarios": [
+      {
+        "id": "app-environment",
+        "zh": "环境监测",
+        "en": "Environmental Monitoring"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "remote-sensing",
+        "zh": "遥感地理",
+        "en": "Geospatial"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.13564",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T06:18:38.129Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.13564",
+        "upvotes": 4,
+        "observedAt": "2026-12-10T04:25:41.061Z"
+      },
+      "catalogDirection": {
+        "id": "interdisciplinary",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "b7fd1cbe1be02b998d7bd49a4f61ae0a"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-09T06:18:38.129Z"
+    },
+    "huggingFaceTrending": true
+  },
+  {
+    "id": "arxiv:2612.13358",
+    "kind": "arxiv",
+    "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
+    "titleZh": "面向流式的稀疏化：在Minimax-H3上实现实时视频编辑",
+    "line": "提出F$^2$Edit，用稀疏注意力让目标帧只关注对应源帧和有限窗口，实现线性复杂度流式视频编辑，双A100达2.4 FPS。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.13358",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T04:25:36.671688+00:00",
+    "url": "https://arxiv.org/abs/2612.13358",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.13358",
+    "authors": [
+      "Zhonghao Dai",
+      "Yunfeng Wu",
+      "Songhua Liu"
+    ],
+    "arxivId": "2612.13358",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.13358",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T06:18:24.384Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.13358",
+        "upvotes": 4,
+        "observedAt": "2026-12-10T04:25:41.061Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "3b67a83b520bc82678d54ab166792748"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-09T06:18:24.384Z"
+    },
+    "huggingFaceTrending": true
+  },
+  {
+    "id": "arxiv:2612.12517",
+    "kind": "arxiv",
+    "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+    "titleZh": "早说晚定：全双工语音模型中边思考边说话的锚点-制片人架构",
+    "line": "提出锚点-制片人架构的全双工语音模型，用承诺策略控制何时给出结论，使语音回答准确率从83.1%升至97.6%。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "arXiv 2612.12517",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T04:25:42.90934+00:00",
+    "url": "https://arxiv.org/abs/2612.12517",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.12517",
+    "authors": [
+      "Jie Jin",
+      "Ziyin Ma",
+      "Min Yin",
+      "Jinyu Chen",
+      "Haigang Song",
+      "Zhaoyi Zhang",
+      "Shude Yang",
+      "Yu Yao"
+    ],
+    "arxivId": "2612.12517",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-service",
+        "zh": "客户服务",
+        "en": "Customer Service"
+      },
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      },
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.12517",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T05:12:07.461Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.12517",
+        "upvotes": 56,
+        "observedAt": "2026-12-10T05:11:06.709Z"
+      },
+      "catalogDirection": {
+        "id": "audio",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "a9c801f826e5dfea0b3d9497ca6e7153"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 12,
+          "upvotes": 56,
+          "observedAt": "2026-12-10T05:11:06.709Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 35,
+          "upvotes": 55,
+          "observedAt": "2026-12-10T04:10:56.707Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-09T05:12:07.461Z"
+    },
+    "huggingFaceTrending": true
+  },
+  {
+    "id": "arxiv:2612.11712",
+    "kind": "arxiv",
+    "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "titleZh": "Code Any Shape：从单张图像前馈生成3D程序",
+    "line": "提出Code-Any-Shape视觉语言模型，单次前向从图像生成对齐的3D程序，并构建GeoFunc语言与CAS-600K数据集。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.11712",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T16:25:24.639958+00:00",
+    "url": "https://arxiv.org/abs/2612.11712",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11712",
+    "authors": [
+      "Zehan Zheng",
+      "Wei Cao",
+      "Chenlong Wang",
+      "Xingrui Wang",
+      "Esther Xu Fei",
+      "Jianwen Xie",
+      "Yaoyao Liu",
+      "Jieneng Chen",
+      "Alan Yuille"
+    ],
+    "arxivId": "2612.11712",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D生成",
+        "en": "3D Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11712",
+        "likes": 0,
+        "views": 5,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T18:18:38.830Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11712",
+        "upvotes": 51,
+        "observedAt": "2026-12-10T05:11:06.709Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "44c821051313cbed10757da5461a3880"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 13,
+          "upvotes": 51,
+          "observedAt": "2026-12-10T05:11:06.709Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 38,
+          "upvotes": 50,
+          "observedAt": "2026-12-10T04:10:56.707Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-08T18:18:38.830Z"
+    },
+    "huggingFaceTrending": true
+  },
+  {
+    "id": "arxiv:2612.11710",
+    "kind": "arxiv",
+    "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+    "titleZh": "视觉生成在测试时该如何扩展？深度、广度与混合策略",
+    "line": "系统评测文本到图像生成的测试时扩展策略，发现混合策略在精度与成本间取得最佳权衡。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.11710",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T16:25:24.677525+00:00",
+    "url": "https://arxiv.org/abs/2612.11710",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11710",
+    "authors": [
+      "Shantanu Jaiswal",
+      "Mihir Prabhudesai",
+      "Nikash Bhardwaj",
+      "Zheyang Qin",
+      "Amir Zadeh",
+      "Chuan Li",
+      "Katerina Fragkiadaki",
+      "Deepak Pathak"
+    ],
+    "arxivId": "2612.11710",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11710",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T18:18:38.505Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11710",
+        "upvotes": 1,
+        "observedAt": "2026-12-09T10:25:23.348Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "39970236dea39bf41b0c7d74d171cdf0"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-08T18:18:38.505Z"
+    },
+    "huggingFaceTrending": true
+  },
+  {
+    "id": "arxiv:2612.11037",
+    "kind": "arxiv",
+    "title": "PaperAvocado: Text-to-SVG Generation for Academic Illustrations",
+    "titleZh": "PaperAvocado：面向学术插图的文本到SVG生成",
+    "line": "提出PaperAvocado框架，用容器树表示与居中视觉偏好优化，从方法描述单次生成可编辑学术SVG图。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.11037",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T04:25:47.880817+00:00",
+    "url": "https://arxiv.org/abs/2612.11037",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11037",
+    "authors": [
+      "MarkX Qian",
+      "Biao Wu",
+      "Yiran Wang",
+      "Junfeng Yan",
+      "Jin Jiang",
+      "Meng Fang",
+      "Wenhao Wang"
+    ],
+    "arxivId": "2612.11037",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "code-presentation",
+        "zh": "代码生成演示",
+        "en": "Code as Presentation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11037",
+        "likes": 0,
+        "views": 5,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T05:11:55.135Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11037",
+        "upvotes": 4,
+        "observedAt": "2026-12-09T14:10:48.978Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "8d0a732b8b05f4b9aa94ea826b471361"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-09T05:11:55.135Z"
+    },
+    "huggingFaceTrending": true
+  },
+  {
+    "id": "arxiv:2612.11333",
+    "kind": "arxiv",
+    "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+    "titleZh": "StreamAPD：通过智能体策略蒸馏实现面向在线交互的自改进离线视频LLM",
+    "line": "提出StreamAgent无训练框架与StreamAPD策略蒸馏，将多步流式交互内化到模型权重，提升在线视频理解与主动响应。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.11333",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T16:25:25.28968+00:00",
+    "url": "https://arxiv.org/abs/2612.11333",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11333",
+    "authors": [
+      "Hongbo Liu",
+      "Peixian Chen",
+      "Kai Zou",
+      "Dian Zheng",
+      "Xiaozhe Li",
+      "Zican Hu",
+      "Peiyuan Zhang",
+      "Mengdan Zhang",
+      "Sihan Liu",
+      "Wei Liu",
+      "Weibo Gu",
+      "Shengjie Zhao"
+    ],
+    "arxivId": "2612.11333",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "streaming",
+        "zh": "实时理解",
+        "en": "Streaming"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11333",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T18:18:06.620Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11333",
+        "upvotes": 12,
+        "observedAt": "2026-12-10T05:11:06.709Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "e6f1675e1e7e32e95cc78a513b51bf66"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 79,
+          "upvotes": 12,
+          "observedAt": "2026-12-10T05:11:06.709Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-08T18:18:06.620Z"
+    },
+    "huggingFaceTrending": true
+  },
+  {
+    "id": "arxiv:2612.11416",
+    "kind": "arxiv",
+    "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+    "titleZh": "VLX-Decide：面向数字与物理环境多模态智能体的System 1模型",
+    "line": "提出单次前向在候选中决策的System 1模型VLX-Decide，用混合读出与递归自我改进提升多模态智能体决策。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.11416",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T16:25:25.13852+00:00",
+    "url": "https://arxiv.org/abs/2612.11416",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11416",
+    "authors": [
+      "Tiancheng Zhao",
+      "Peng Liu",
+      "Yibo Ma",
+      "Chunxin Fang",
+      "Kyusong Lee"
+    ],
+    "arxivId": "2612.11416",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      },
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11416",
+        "likes": 0,
+        "views": 2,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T18:18:22.712Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11416",
+        "upvotes": 10,
+        "observedAt": "2026-12-10T05:11:06.709Z"
+      },
+      "catalogDirection": {
+        "id": "agent",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "39cb2ea3f39e10227a98bf44dcdbe64c"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 84,
+          "upvotes": 10,
+          "observedAt": "2026-12-10T05:11:06.709Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-08T18:18:22.712Z"
+    },
+    "huggingFaceTrending": true
+  },
+  {
+    "id": "arxiv:2612.07734",
+    "kind": "arxiv",
+    "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+    "titleZh": "LiteVA：面向实时工业操作的紧凑任务条件视觉-动作策略",
+    "line": "提出9.54M参数任务条件视觉-动作策略LiteVA，在RoboTwin 2.0达78.5%成功率，并可在Jetson上实时运行。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.07734",
+    "date": "2026-12-07",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-07T10:25:58.639391+00:00",
+    "url": "https://arxiv.org/abs/2612.07734",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.07734",
+    "authors": [
+      "Bo Zhan",
+      "Junhao Tan",
+      "Rouru Ruan",
+      "Heshuai Li",
+      "Dongxu Zhou",
+      "Liang Zhang",
+      "Zhijun Yang",
+      "Wenhai Hu",
+      "Weihao Yu"
+    ],
+    "arxivId": "2612.07734",
+    "conferenceUrl": null,
+    "domains": [
+      "industry"
+    ],
+    "scenarios": [
+      {
+        "id": "app-inspection",
+        "zh": "工业质检",
+        "en": "Industrial Inspection"
+      },
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.07734",
+        "likes": 0,
+        "views": 3,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T12:18:52.869Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.07734",
+        "upvotes": 15,
+        "observedAt": "2026-12-10T05:11:06.709Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "c9d7ac20f875e91bff285413300e3ebe"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 66,
+          "upvotes": 15,
+          "observedAt": "2026-12-10T05:11:06.709Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-07T12:18:52.869Z"
+    },
+    "huggingFaceTrending": true
+  },
+  {
+    "id": "arxiv:2612.04778",
+    "kind": "arxiv",
+    "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
+    "titleZh": "多模态思维链：交错文本与潜在视觉推理",
+    "line": "提出CoMT交错文本与连续视觉思维，经专家蒸馏与强化学习训练，在16个多模态基准上平均超越CoVT-4B 4.8分。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.04778",
+    "date": "2026-12-04",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-04T04:25:20.130852+00:00",
+    "url": "https://arxiv.org/abs/2612.04778",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.04778",
+    "authors": [
+      "Bomin Wei",
+      "Junwei Yu",
+      "Yiming Qin",
+      "Konstantinos Kallidromitis",
+      "Jiaxin Ge",
+      "Trevor Darrell",
+      "XuDong Wang"
+    ],
+    "arxivId": "2612.04778",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.04778",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-04T05:12:17.599Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.04778",
+        "upvotes": 3,
+        "observedAt": "2026-12-09T04:25:57.405Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "2a270d610380de4f21e92d52ad559854"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-04T05:12:17.599Z"
+    },
+    "huggingFaceTrending": true
+  },
+  {
+    "id": "arxiv:2612.06285",
+    "kind": "arxiv",
+    "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+    "titleZh": "FireAnt：面向设备端手机控制的节俭推理与资源高效智能体",
+    "line": "FireAnt以API优先框架替代GUI像素操作，联合设计环境与智能体，在手机控制任务上兼顾成功率与效率。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.06285",
+    "date": "2026-12-04",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:25:21.097503+00:00",
+    "url": "https://arxiv.org/abs/2612.06285",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.06285",
+    "authors": [
+      "Amir Jalalirad",
+      "Tribhuvanesh Orekondy",
+      "Aleix Torres-Camps",
+      "Alex Batlle Casellas",
+      "Aleksandr Ermolov",
+      "Arnau Padres Masdemont",
+      "Motasem Alfarra",
+      "Dharmesh Tailor",
+      "Corrado Rainone",
+      "Davide Belli",
+      "Suparna S Nair",
+      "Christos Louizos",
+      "Jordi Ros-Giralt",
+      "Ork de Rooij",
+      "Arash Behboodi",
+      "Bence Major"
+    ],
+    "arxivId": "2612.06285",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "mobile",
+        "zh": "移动操作",
+        "en": "Mobile"
+      },
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.06285",
+        "likes": 1,
+        "views": 15,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T05:11:30.622Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.06285",
+        "upvotes": 17,
+        "observedAt": "2026-12-10T05:11:06.709Z"
+      },
+      "catalogDirection": {
+        "id": "agent",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "c2f09bd1172affb629696e9540e38769"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 53,
+          "upvotes": 17,
+          "observedAt": "2026-12-10T05:11:06.709Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-06T05:11:30.622Z"
+    },
+    "huggingFaceTrending": true
+  },
+  {
+    "id": "arxiv:2612.02194",
+    "kind": "arxiv",
+    "title": "ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting",
+    "titleZh": "ReDexT：训练多样性提升残差策略在灵巧重定向中的泛化能力",
+    "line": "提出共享残差策略ReDexT，通过控制增强与扩大动作覆盖提升灵巧重定向泛化，零样本成功率56.12%。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.02194",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-02T16:25:40.334087+00:00",
+    "url": "https://arxiv.org/abs/2612.02194",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.02194",
+    "authors": [
+      "Jin-Chuan Shi",
+      "Yangjinhui Xu",
+      "Liyang Li",
+      "Muzhi Zhu",
+      "Jiadong Hong",
+      "Yue Hu",
+      "Hao Chen",
+      "Chunhua Shen"
+    ],
+    "arxivId": "2612.02194",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.02194",
+        "likes": 1,
+        "views": 13,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T21:10:42.501Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.02194",
+        "upvotes": 1,
+        "observedAt": "2026-12-09T23:11:10.134Z"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-02T21:10:42.501Z"
+    },
+    "huggingFaceTrending": true
+  },
+  {
+    "id": "arxiv:2612.01887",
+    "kind": "arxiv",
+    "title": "ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement",
+    "titleZh": "ReViSE：从专家干预到纠正性视觉监督的迭代策略改进",
+    "line": "ReViSE利用前沿视觉语言模型离线诊断失败轨迹并生成纠正性VQA，与动作数据联合训练VLA策略，实现迭代自我改进。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.01887",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-02T16:25:40.785689+00:00",
+    "url": "https://arxiv.org/abs/2612.01887",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.01887",
+    "authors": [
+      "Xiaoya Lu",
+      "Zhichao Wu",
+      "Sukai Wang",
+      "Zeren Chen",
+      "Wenyuan Xie",
+      "Feng Han",
+      "Runkun Ju",
+      "Xiaowei Cai",
+      "Chiming Liu",
+      "Lu Sheng",
+      "Wei Shan",
+      "Maoqing Yao",
+      "Jing Shao",
+      "Guanghui Ren"
+    ],
+    "arxivId": "2612.01887",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-retail",
+        "zh": "电商零售",
+        "en": "Commerce & Retail"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.01887",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T21:10:34.036Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.01887",
+        "upvotes": 15,
+        "observedAt": "2026-12-10T05:11:06.709Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "19410929a12394f2b6a9ee0694870761"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 67,
+          "upvotes": 15,
+          "observedAt": "2026-12-10T05:11:06.709Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-02T21:10:34.036Z"
+    },
+    "huggingFaceTrending": true
+  },
+  {
+    "id": "title:3a454a29d944a731df02c9dfa832ae37023cbba6b2c3e76a63db247cf2475726",
+    "kind": "conference",
+    "title": "A Family Affair: Counterintuitive transfer effects in ASR for endangered languages",
+    "titleZh": "一家人：濒危语言ASR中反直觉的迁移效应",
+    "line": "研究发现，用无关语言数据增强濒危语言ASR，比同语系数据更能降低词错误率，效果甚至超过近一倍目标语言数据。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:28.579311+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.1246.pdf",
+    "site": "https://mmaihot.com/papers/title%3A3a454a29d944a731df02c9dfa832ae37023cbba6b2c3e76a63db247cf2475726",
+    "authors": [
+      "Emily Prud’hommeaux",
+      "Hunter Scheppat",
+      "Nicholas Hernandez",
+      "Eric Le Ferrand"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.1246.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1246.pdf",
+        "matched": false,
+        "checkedAt": "2026-12-07T01:45:01.868Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T01:45:01.868Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "3cbbd2519667f0f8d9b8da1d8ca7b390"
+      }
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "arxiv:2606.31225",
+    "kind": "arxiv",
+    "title": "A First Exploration of Neuromorphic OT-CFM for Multi-Speaker VSR",
+    "titleZh": "面向多说话人VSR的神经形态OT-CFM初探",
+    "line": "提出LipsFlow，将RGB视频转为事件流并用OT-CFM建模，在多说话人VSR上以240ms延迟取得22.3%的WER。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:10.188779+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/408.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.31225",
+    "authors": [
+      "Lin Chen",
+      "Jingping Fang",
+      "Hairui Liu",
+      "Chenyang Xu",
+      "Junhao Chen",
+      "Xiaorui Li",
+      "Weidong Cai",
+      "Xiaoming Chen"
+    ],
+    "arxivId": "2606.31225",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/408.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/408.pdf",
+        "arxivId": "2606.31225",
+        "matched": true,
+        "checkedAt": "2026-12-06T20:39:23.324Z",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/",
+        "attemptedAt": "2026-12-06T20:39:23.324Z"
+      },
+      "catalogDirection": {
+        "id": "audio",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "b742df1099c84163a37f284c0977a784"
+      },
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-06T20:40:03.848Z"
+      }
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "title:1f9cd416efa40f53da01fc1949a8ccdb0554ddcc0a8cbcd051721d9dc0e566d4",
+    "kind": "conference",
+    "title": "A Functionality-Grounded Benchmark for Evaluating Web Agents in E -commerce Domains",
+    "titleZh": "一个基于功能性的基准：评估电商领域Web Agent",
+    "line": "提出Amazon-Bench基准，用网页内容生成覆盖多种电商功能的查询，并自动评估Web Agent的性能与安全性。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:49.193448+00:00",
+    "url": "https://aclanthology.org/2026.acl-long.68.pdf",
+    "site": "https://mmaihot.com/papers/title%3A1f9cd416efa40f53da01fc1949a8ccdb0554ddcc0a8cbcd051721d9dc0e566d4",
+    "authors": [
+      "Xianren Zhang",
+      "Shreyas Prasad",
+      "Di Wang",
+      "Qiuhai Zeng",
+      "Suhang Wang",
+      "Wenbo Yan",
+      "Mat Hans"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.acl-long.68.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-retail",
+        "zh": "电商零售",
+        "en": "Commerce & Retail"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "web",
+        "zh": "网页操作",
+        "en": "Web"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.acl-long.68.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-06T11:00:40.448Z",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/",
+        "attemptedAt": "2026-12-06T11:00:40.448Z"
+      },
+      "catalogDirection": {
+        "id": "agent",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "39c2f2349d9226dd4bb13b89044c2ae0"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "title:422ecaffc4e3b586c46e0f27dfa0d3a5273f2ec56c9b25b5bbab6671a81b1894",
+    "kind": "conference",
+    "title": "A Generalist Pair-wise Progress Critic Model for Vision-Language-Action Robots",
+    "titleZh": "面向视觉-语言-动作机器人的通用成对进度评判模型",
+    "line": "提出VLAC，将动作策略与成对进度评判统一于自回归架构，为真实机器人强化学习提供稠密奖励。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:48.968074+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26if/zhang26if.pdf",
+    "site": "https://mmaihot.com/papers/title%3A422ecaffc4e3b586c46e0f27dfa0d3a5273f2ec56c9b25b5bbab6671a81b1894",
+    "authors": [
+      "Qi Zhang",
+      "Shaopeng Zhai",
+      "Shengzhe Zhang",
+      "Litao Liu",
+      "Tianyi Zhang",
+      "Fuxian Huang",
+      "Ming Zhou"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26if/zhang26if.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26if/zhang26if.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T07:43:17.084Z",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/",
+        "attemptedAt": "2026-12-07T07:43:17.084Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "2ca45d9076bf23d26611571458d15f6a"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "arxiv:2602.21596",
+    "kind": "arxiv",
+    "title": "A Hidden Semantic Bottleneck in Conditional Embeddings of Diffusion Transformers",
+    "titleZh": "Diffusion Transformer条件嵌入中的隐藏语义瓶颈",
+    "line": "系统研究Diffusion Transformer条件嵌入，发现极端角度相似与维度集中冗余，剪枝三分之二维度后生成质量基本不受影响。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:14:48.87465+00:00",
+    "url": "https://openreview.net/pdf?id=FetaeuGsEs",
+    "site": "https://mmaihot.com/papers/arxiv%3A2602.21596",
+    "authors": [
+      "Trung X. Pham",
+      "Kang Zhang",
+      "Ji Woo Hong",
+      "Chang D. Yoo"
+    ],
+    "arxivId": "2602.21596",
+    "conferenceUrl": "https://openreview.net/pdf?id=FetaeuGsEs",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "audio-gen",
+        "zh": "音频生成",
+        "en": "Audio Generation"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.21596",
+        "likes": 9,
+        "views": 127,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T13:11:32.319Z"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=FetaeuGsEs",
+        "arxivId": "2602.21596",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/",
+        "attemptedAt": "2026-12-10T03:09:50.411Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "cd5278d87c2c60e3dc8256ccc8a301ed"
+      },
+      "alphaXivCheckedAt": "2026-12-06T13:11:32.319Z",
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-10T03:09:55.127Z"
+      }
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "title:79d35850fb3d780bd5338387bd114d6e4d10a79a0a2d9e3802953ddb78b36016",
+    "kind": "conference",
+    "title": "A High Quality Dataset and Reliable Evaluation for Interleaved Image-Text Generation",
+    "titleZh": "面向交错图文生成的高质量数据集与可靠评测",
+    "line": "提出交错图文数据集InterSyn与自动评测器SynJudge，实验表明数据规模扩大可持续提升生成质量。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:45.316566+00:00",
+    "url": "https://openreview.net/pdf?id=qBORZkk28r",
+    "site": "https://mmaihot.com/papers/title%3A79d35850fb3d780bd5338387bd114d6e4d10a79a0a2d9e3802953ddb78b36016",
+    "authors": [
+      "Yukang Feng",
+      "Jianwen Sun",
+      "Chuanhao Li",
+      "Zizhen Li",
+      "Jiaxin Ai",
+      "Fanrui Zhang",
+      "Sizhuo Zhou",
+      "Yifan Chang",
+      "Shenglin Zhang",
+      "Yu Dai",
+      "Kaipeng Zhang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=qBORZkk28r",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "interleaved",
+        "zh": "交错生成",
+        "en": "Interleaved"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=qBORZkk28r",
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/",
+        "attemptedAt": "2026-12-10T03:17:30.998Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "a96d4826b1406192838cb89f5349a603"
+      }
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "title:761272270f4e7c700c68337e71c4199e1e03d624dbd0d02f7a82424aee160444",
+    "kind": "conference",
+    "title": "A History-Aware Visually Grounded Critic for Computer Use Agents",
+    "titleZh": "面向计算机使用智能体的历史感知视觉接地评论器",
+    "line": "提出HIVIG测试时框架，用历史感知与视觉接地的多模态评论器评估GUI动作，在网页、移动和桌面基准上提升成功率。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:32.635517+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.2147.pdf",
+    "site": "https://mmaihot.com/papers/title%3A761272270f4e7c700c68337e71c4199e1e03d624dbd0d02f7a82424aee160444",
+    "authors": [
+      "Jaewoo Lee",
+      "Zaid Khan",
+      "Archiki Prasad",
+      "Justin Chen",
+      "Supriyo Chakraborty",
+      "Kartik Balasubramaniam",
+      "Sambit Sahu",
+      "Elias Stengel-Eskin",
+      "Hyunji Lee",
+      "Mohit Bansal"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.2147.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2147.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T02:03:04.112Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T02:03:04.112Z"
+      },
+      "catalogDirection": {
+        "id": "agent",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "3921ec14c11701bcda982c25580b8200"
+      }
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "title:c3ccee13f428fc09e6d865a688b9463e26e2c03a32d6b216f81959437ac96404",
+    "kind": "conference",
+    "title": "A Large-Scale Multi-Modal Benchmark and Robust Text-Free Inference for Breast Ultrasound Video Segmentation",
+    "titleZh": "面向乳腺超声视频分割的大规模多模态基准与鲁棒无文本推理",
+    "line": "构建首个乳腺超声视频多模态基准，提出无文本推理的分割框架TF-BVS，在自建与公开数据集上取得最优结果。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:33:59.705006+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=A%20Large-Scale%20Multi-Modal%20Benchmark%20and%20Robust%20Text-Free%20Inference%20for%20Breast%20Ultrasound%20Video%20Segmentation",
+    "site": "https://mmaihot.com/papers/title%3Ac3ccee13f428fc09e6d865a688b9463e26e2c03a32d6b216f81959437ac96404",
+    "authors": [
+      "Qiwei Wu",
+      "Zhihui Lai",
+      "Xiaoling Luo",
+      "Heng Kong",
+      "Foping Chen",
+      "Junhong Zhang",
+      "Guangfei Liang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=A%20Large-Scale%20Multi-Modal%20Benchmark%20and%20Robust%20Text-Free%20Inference%20for%20Breast%20Ultrasound%20Video%20Segmentation",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "error": "Official paper page has no PDF link",
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=A%20Large-Scale%20Multi-Modal%20Benchmark%20and%20Robust%20Text-Free%20Inference%20for%20Breast%20Ultrasound%20Video%20Segmentation",
+        "matched": false,
+        "attemptedAt": "2026-12-09T23:39:30.194Z"
+      },
+      "catalogDirection": {
+        "id": "interdisciplinary",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "cb14e7ca80559528f8b70d3583314e5e"
+      }
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "title:d83d6e2461bf771f5b0ae391d7915e56dfdf12a68e5e7fb046ac0669ede0137c",
+    "kind": "arxiv",
+    "title": "A Latent World-Action Model with Jointly Aligned Reasoning",
+    "titleZh": "Being-H0.7：联合对齐推理的潜在世界-动作模型",
+    "line": "提出潜在世界-动作模型Being-H0.7，用未来帧双分支对齐训练潜在查询，避免生成未来帧并提升机器人操作性能。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://openreview.net/pdf?id=ray5fCkxmm",
+    "site": "https://mmaihot.com/papers/title%3Ad83d6e2461bf771f5b0ae391d7915e56dfdf12a68e5e7fb046ac0669ede0137c",
+    "authors": [
+      "Hao Luo",
+      "Wanpeng Zhang",
+      "Yicheng Feng",
+      "Sipeng Zheng",
+      "Haiweng Xu",
+      "Chaoyi Xu",
+      "Ziheng Xi",
+      "Yuhui Fu",
+      "Zongqing Lu"
+    ],
+    "arxivId": "2605.00078",
+    "conferenceUrl": "https://openreview.net/pdf?id=ray5fCkxmm",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "world-model",
+        "zh": "世界模型",
+        "en": "World Models"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.00078",
+        "likes": 84,
+        "views": 1966,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T21:11:21.735Z"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=ray5fCkxmm",
+        "arxivId": "2605.00078",
+        "matched": true,
+        "sourceId": "149267",
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "attemptedAt": "2026-12-09T21:17:06.012Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2605.00078",
+        "upvotes": 0,
+        "observedAt": "2026-12-09T21:17:12.577Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "30a9f58bcc6d48e6ca3fcc4c1603c45e"
+      },
+      "alphaXivCheckedAt": "2026-12-07T21:11:21.735Z",
+      "huggingfaceLookup": {
+        "found": true,
+        "checkedAt": "2026-12-09T21:17:12.577Z"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "title:f103f710d9ad650ca369c2b552db7d02a353f2cde27f65c034096f5e04f84d2e",
+    "kind": "arxiv",
+    "title": "A Margin Perspective on LoRA: Robustness to Catastrophic Forgetting and Adapter Merging (MaLoRA)",
+    "titleZh": "从margin视角看LoRA：对灾难性遗忘的鲁棒性与adapter合并（MaLoRA）",
+    "line": "论文从margin角度理论分析LoRA的遗忘鲁棒性与adapter合并，提出免训练合并规则MaLoRA。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://openreview.net/pdf?id=8PbIL0Lq7v",
+    "site": "https://mmaihot.com/papers/title%3Af103f710d9ad650ca369c2b552db7d02a353f2cde27f65c034096f5e04f84d2e",
+    "authors": [
+      "Ziqing Xu",
+      "Hancheng Min",
+      "Lachlan MacDonald",
+      "Salma Tarmoun",
+      "Enrique Mallada",
+      "Weijie Su",
+      "Rene Vidal"
+    ],
+    "arxivId": "2611.14397",
+    "conferenceUrl": "https://openreview.net/pdf?id=8PbIL0Lq7v",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.14397",
+        "likes": 5,
+        "views": 60,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T21:11:23.651Z"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=8PbIL0Lq7v",
+        "arxivId": "2611.14397",
+        "matched": true,
+        "sourceId": "155103",
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "attemptedAt": "2026-12-09T21:25:20.366Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "09ed3aa00da8659881bcb792bddde781"
+      },
+      "alphaXivCheckedAt": "2026-12-07T21:11:23.651Z",
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-09T21:25:28.629Z"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "title:b3b19a0d3bc552b6003b6db5ee47a0dba458db6b13ca54d6f7a6731900d529d0",
+    "kind": "conference",
+    "title": "A Matched-Budget Audit Framework for Recaptioned Image-Text Supervision Distributions",
+    "titleZh": "面向重述图像-文本监督分布的匹配预算审计框架",
+    "line": "提出匹配预算审计框架，用五轴画像在固定词窗下比较重述图文监督分布，揭示跨语料覆盖差异。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T03:05:33.460119+00:00",
+    "url": "https://openreview.net/pdf?id=JobgYHJvPo",
+    "site": "https://mmaihot.com/papers/title%3Ab3b19a0d3bc552b6003b6db5ee47a0dba458db6b13ca54d6f7a6731900d529d0",
+    "authors": [
+      "Giyeong Oh",
+      "Junghun Park",
+      "Yuhan Bae",
+      "Youngjae Yu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=JobgYHJvPo",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=JobgYHJvPo",
+        "matched": false,
+        "sourceId": "139543",
+        "projectUrl": "https://huggingface.co/collections/BootsofLagrangian/recaptioned-image-text",
+        "attemptedAt": "2026-12-09T20:09:19.396Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "bb4a0c9f9340b4e1c0e857bcbdc6ffef"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "title:98de9801ef4af5528fe8b8b182aa35250ee0d03ef817990660d32843d4c8555f",
+    "kind": "conference",
+    "title": "A Mechanistic Interpretability Study of an Astronomical Foundation Model",
+    "titleZh": "天文基础模型的机制可解释性研究",
+    "line": "首个天文基础模型机制可解释性研究揭示AION-1多模态红移预测优势源于首个编码器块中一个注意力头的衰减偏差校正。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/153037",
+    "site": "https://mmaihot.com/papers/title%3A98de9801ef4af5528fe8b8b182aa35250ee0d03ef817990660d32843d4c8555f",
+    "authors": [
+      "Rachel Zhang",
+      "Alberto Bietti",
+      "Wes Gurnee",
+      "Alessandro Favero",
+      "Miles Cranmer"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/153037",
+    "domains": [
+      "science"
+    ],
+    "scenarios": [
+      {
+        "id": "app-discovery",
+        "zh": "科研发现",
+        "en": "Scientific Discovery"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "science",
+        "zh": "科学研究",
+        "en": "Science"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "error": "Official paper page has no PDF link",
+        "pdfUrl": "https://neurips.cc/virtual/2026/poster/153037",
+        "matched": false,
+        "attemptedAt": "2026-12-09T19:59:04.273Z"
+      },
+      "canonicalPaperId": "arxiv:2611.15653",
+      "catalogDirection": {
+        "id": "interdisciplinary",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "74b3d5075f38c71d3ea0848c8bdc71ee"
+      }
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "arxiv:2605.17954",
+    "kind": "arxiv",
+    "title": "A More Word-like Image Tokenization for MLLMs",
+    "titleZh": "面向MLLM的更类词图像Token化",
+    "line": "提出DiVT，将图像patch聚类为语义单元并自适应token预算，使视觉token更接近词元，在更少token下匹配或超越基线。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:12.265571+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lee_A_More_Word-like_Image_Tokenization_for_MLLMs_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2605.17954",
+    "authors": [
+      "Hyun Lee",
+      "Hyemin Jeong",
+      "Yejin Kim",
+      "Hyungwook Choi",
+      "Hyunsoo Cho",
+      "Soo Kyung Kim",
+      "Joonseok Lee"
+    ],
+    "arxivId": "2605.17954",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lee_A_More_Word-like_Image_Tokenization_for_MLLMs_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 4,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:12:15.786Z",
+        "repository": "snuviplab/DiVT"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.17954",
+        "likes": 11,
+        "views": 112,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T19:11:41.129Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T05:12:15.958Z",
+        "checkedAt": "2026-12-06T04:12:15.958Z",
+        "repository": "snuviplab/DiVT"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "a30d6de31d8367591244a3056a5db346"
+      },
+      "alphaXivCheckedAt": "2026-12-06T19:11:41.129Z",
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-06T16:37:05.482Z"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "doi:10.18653/v1/2026.acl-industry.99",
+    "kind": "conference",
+    "title": "A Multistage Extraction Pipeline for Long Scanned Financial Documents: An Empirical Study in Industrial KYC Workflows",
+    "titleZh": "面向长扫描金融文档的多阶段抽取流水线：工业KYC工作流的实证研究",
+    "line": "提出融合图像预处理、多语言OCR、页面级检索与VLM抽取的多阶段流水线，在120份KYC文档上字段准确率最高提升31.9个百分点。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:30:38.422082+00:00",
+    "url": "https://aclanthology.org/2026.acl-industry.99.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2Fv1%2F2026.acl-industry.99",
+    "authors": [
+      "Han Yuxuan",
+      "Yuanxing Zhang",
+      "Yushuo Wang",
+      "Yichao Jin"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.acl-industry.99.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-office",
+        "zh": "办公处理",
+        "en": "Office Work"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "document",
+        "zh": "文档OCR",
+        "en": "Documents & OCR"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.acl-industry.99.pdf",
+        "matched": false,
+        "checkedAt": "2026-12-06T10:32:28.973Z",
+        "attemptedAt": "2026-12-06T10:32:28.973Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "773d9a7e744aac45213aaf9ddaaeb05c"
+      },
+      "multimodalEvidence": {
+        "field": "abstract",
+        "quote": "Although recent vision–language models (VLMs) achieve strong benchmark performance, directly applying them end-to-end to full financial reports often leads to unreliable extraction under real-world conditions.We present a multistage extraction framework that integrates image preprocessing, multilingual OCR, hybrid page-level retrieval, and compact VLM-based structured extraction.",
+        "direction": "vision-language",
+        "sourceUrl": "https://aclanthology.org/2026.acl-industry.99/",
+        "modalities": [
+          "vision",
+          "text"
+        ],
+        "sourceHash": "773d9a7e744aac45213aaf9ddaaeb05c",
+        "sourceTitle": "A Multistage Extraction Pipeline for Long Scanned Financial Documents: An Empirical Study in Industrial KYC Workflows"
+      }
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "arxiv:2412.03895",
+    "kind": "arxiv",
+    "title": "A Noise is Worth Diffusion Guidance",
+    "titleZh": "一个噪声胜过扩散引导",
+    "line": "研究发现低幅低频噪声成分可提升去噪质量，提出精炼初始噪声替代引导，实现无引导高质量图像生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:48.780243+00:00",
+    "url": "https://openreview.net/pdf?id=xEWooSOgaz",
+    "site": "https://mmaihot.com/papers/arxiv%3A2412.03895",
+    "authors": [
+      "Donghoon Ahn",
+      "Jiwon Kang",
+      "Sanghyun Lee",
+      "Jaewon Min",
+      "Minjae Kim",
+      "Wooseok Jang",
+      "Hyoungwon Cho",
+      "Sayak Paul",
+      "SeonHwa Kim",
+      "Eunju Cha",
+      "Kyong Hwan Jin",
+      "Seungryong Kim"
+    ],
+    "arxivId": "2412.03895",
+    "conferenceUrl": "https://openreview.net/pdf?id=xEWooSOgaz",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2412.03895",
+        "likes": 34,
+        "views": 825,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T03:15:01.650Z"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=xEWooSOgaz",
+        "arxivId": "2412.03895",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/",
+        "attemptedAt": "2026-12-10T02:49:10.289Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2412.03895",
+        "upvotes": 28,
+        "observedAt": "2026-12-10T02:49:14.593Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "9848281f1ccc7e8508475560e6610612"
+      },
+      "abstractCheckedAt": "2026-12-04T01:22:33.517386+00:00",
+      "alphaXivCheckedAt": "2026-12-10T03:15:01.650Z",
+      "huggingfaceLookup": {
+        "found": true,
+        "checkedAt": "2026-12-10T02:49:14.593Z"
+      }
+    },
+    "huggingFaceTrending": false
+  }
+]

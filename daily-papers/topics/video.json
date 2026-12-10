@@ -1,5 +1,99 @@
 [
   {
+    "id": "arxiv:2612.11333",
+    "kind": "arxiv",
+    "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+    "titleZh": "StreamAPD：通过智能体策略蒸馏实现面向在线交互的自改进离线视频LLM",
+    "line": "提出StreamAgent无训练框架与StreamAPD策略蒸馏，将多步流式交互内化到模型权重，提升在线视频理解与主动响应。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.11333",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T16:25:25.28968+00:00",
+    "url": "https://arxiv.org/abs/2612.11333",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11333",
+    "authors": [
+      "Hongbo Liu",
+      "Peixian Chen",
+      "Kai Zou",
+      "Dian Zheng",
+      "Xiaozhe Li",
+      "Zican Hu",
+      "Peiyuan Zhang",
+      "Mengdan Zhang",
+      "Sihan Liu",
+      "Wei Liu",
+      "Weibo Gu",
+      "Shengjie Zhao"
+    ],
+    "arxivId": "2612.11333",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "streaming",
+        "zh": "实时理解",
+        "en": "Streaming"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11333",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T18:18:06.620Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11333",
+        "upvotes": 12,
+        "observedAt": "2026-12-10T05:11:06.709Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "e6f1675e1e7e32e95cc78a513b51bf66"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 79,
+          "upvotes": 12,
+          "observedAt": "2026-12-10T05:11:06.709Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-08T18:18:06.620Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-10"
+  },
+  {
     "id": "arxiv:2612.11602",
     "kind": "arxiv",
     "title": "MIRAGE: Unlocking Proactive Video Understanding from Image Streams",

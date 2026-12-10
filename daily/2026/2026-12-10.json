@@ -1,0 +1,256 @@
+{
+  "kind": "daily",
+  "key": "2026-12-10",
+  "issueNumber": 36,
+  "title": "多模日报 · 2026-12-10",
+  "generatedAt": "2026-12-10T00:00:36.931Z",
+  "overview": null,
+  "highlights": [
+    {
+      "title": "香港科技大学与中山大学联合开发 CRISP 病理模型，提升术中冰冻切片诊断",
+      "summary": "香港科技大学与中山大学肿瘤防治中心团队联合开发 AI 模型 CRISP，直接以术中冰冻切片训练，用于快速区分良恶性组织；研究发表于 Nature Medicine，论文题为“A clinically oriented foundation model for intraoperative pathology”。",
+      "sourceName": "HKUST News",
+      "sourceUrl": "https://hkust.edu.hk/news/hkust-and-sun-yat-sen-university-jointly-develop-ai-model-enhance-intraoperative-frozen",
+      "itemId": "oyqajyvxvpv9icoqskrzahx6j",
+      "available": true
+    },
+    {
+      "title": "Claude 参与生成的黎曼猜想证明通过 Lean 验证，但数学界尚未理解其思路",
+      "summary": "据 Habr AI 文章，数学家 Levent Alpöge 于 2026 年 11 月 20 日发布与 Claude 合作得到的黎曼猜想证明，Lean 库约 1700 万行，次日 Lean FRO 与 Mathlib Initiative 称已核验表述与证明，11 月 25 日又发布 30 万行精简版。",
+      "sourceName": "Habr AI",
+      "sourceUrl": "https://habr.com/ru/articles/1115120/",
+      "itemId": "g88unsnqvuenyx9hpqj80sirr",
+      "available": true
+    },
+    {
+      "title": "黄仁勋听证会后，美国国会加速推进三项对华 AI 芯片出口管制法案",
+      "summary": "美国国会两党正推动在未来数日内通过三项出口管制法案——《AI Overwatch Act》《Chip Security Act》和《Match Act》，它们已被纳入众议院国防授权法案（NDAA）最终版本，目标是阻止 Nvidia、ASML 等公司向中国出售先进 AI 芯片和设备。",
+      "sourceName": "The Business Times",
+      "sourceUrl": "https://www.businesstimes.com.sg/international/global/new-export-controls-put-fast-track-after-jensen-huang-hearing",
+      "itemId": "nd9k3ejxtydit85jvtllkbb8r",
+      "available": true
+    }
+  ],
+  "sections": [
+    {
+      "label": "多模态基础模型与架构",
+      "summary": null,
+      "items": [
+        {
+          "title": "CMU、伯克利等 20 家机构发布通用视频推理模型 Omni-Reason-1，170 项视觉任务通过 101 项",
+          "summary": "CMU、伯克利及其他 20 家机构的研究者发布通用视频推理模型 Omni-Reason-1，把每个视觉任务写成「输入视频＋文字指令（必要时加参考图或参考视频）→输出视频」的统一格式。",
+          "sourceName": "机器之心 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079394&idx=2&sn=f085bf39f1a82dd746cebed3fd081a75&chksm=850084b02a26c453b6304e8b19ba8ff6ef1a40c091c34ab1a8b144de733370c1cb02ef72e822&scene=126&sessionid=1796828459#rd",
+          "itemId": "d7kuhlxhfickwzlaky9rg5ask",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态理解与推理",
+      "summary": null,
+      "items": [
+        {
+          "title": "香港科技大学与中山大学联合开发 CRISP 病理模型，提升术中冰冻切片诊断",
+          "summary": "香港科技大学与中山大学肿瘤防治中心团队联合开发 AI 模型 CRISP，直接以术中冰冻切片训练，用于快速区分良恶性组织；研究发表于 Nature Medicine，论文题为“A clinically oriented foundation model for intraoperative pathology”。",
+          "sourceName": "HKUST News",
+          "sourceUrl": "https://hkust.edu.hk/news/hkust-and-sun-yat-sen-university-jointly-develop-ai-model-enhance-intraoperative-frozen",
+          "itemId": "oyqajyvxvpv9icoqskrzahx6j",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "通用 AI 模型与机制研究",
+      "summary": null,
+      "items": [
+        {
+          "title": "Claude 参与生成的黎曼猜想证明通过 Lean 验证，但数学界尚未理解其思路",
+          "summary": "据 Habr AI 文章，数学家 Levent Alpöge 于 2026 年 11 月 20 日发布与 Claude 合作得到的黎曼猜想证明，Lean 库约 1700 万行，次日 Lean FRO 与 Mathlib Initiative 称已核验表述与证明，11 月 25 日又发布 30 万行精简版。",
+          "sourceName": "Habr AI",
+          "sourceUrl": "https://habr.com/ru/articles/1115120/",
+          "itemId": "g88unsnqvuenyx9hpqj80sirr",
+          "available": true
+        },
+        {
+          "title": "AI 部分解决 Yang-Mills 千禧年问题：OpenAI 与 Anthropic 模型各自构造量子场",
+          "summary": "Quanta Magazine 报道，2026 年 11 月两组数学家借助 OpenAI 和 Anthropic 的内部模型，分别给出杨-米尔斯场的严格构造，但都只完成短距离部分，未证明长距离唯一性，也未触及质量间隙。",
+          "sourceName": "Quanta Magazine · Artificial Intelligence",
+          "sourceUrl": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+          "itemId": "wedn01fk077tqerxrfhgqe7fz",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态生成与编辑",
+      "summary": null,
+      "items": [
+        {
+          "title": "昆仑万维发布全音频一体化模型 SkyAudio：74 项编辑功能、支持 400 多种语言",
+          "summary": "昆仑万维于 12 月 9 日发布 SkyAudio，称其为覆盖语音、音乐、音效与环境声理解、生成和编辑的一体化模型，支持 74 项音频编辑功能、400 多种语言和 26 种中文方言，已在 GitHub（SkyworkAI/SkyAudio-V1）开源，技术报告同步上线 arXiv，API 测试入口为 platform.mureka.cn。",
+          "sourceName": "AIbase",
+          "sourceUrl": "https://www.aibase.com/news/32789",
+          "itemId": "dya9y39ke9z9hjzwdqc0xa6z0",
+          "available": true
+        },
+        {
+          "title": "Apple 发布交互式视频生成模型 FastFrames，八卡 B200 下延迟低至 14 毫秒",
+          "summary": "Apple Research 于 12 月 8 日发布实验性交互式低延迟视频生成模型系列 FastFrames，并公开论文《FastFrames: Interactive Low-Latency Video Generation》，包含 140 亿参数的 FastFrames-L 和 13 亿参数的 FastFrames-S。",
+          "sourceName": "AIbase",
+          "sourceUrl": "https://www.aibase.com/news/32778",
+          "itemId": "sa6o5ggslyfv7qbpxruug5ers",
+          "available": true
+        },
+        {
+          "title": "Black Forest Labs 发布 FLUX 3.1 Video：单次请求生成带同步音频的视频，速度提升 2.4 倍",
+          "summary": "Black Forest Labs 发布参考生视频模型 FLUX 3.1 Video，可在一次请求中接收图像、视频片段和音频，生成带同步声音的片段，并试图在多个镜头间保持人物与产品的一致性；发布包含托管 API 和可商用授权权重，前两周 API 五折。",
+          "sourceName": "AlphaSignal",
+          "sourceUrl": "https://alphasignal.ai/news/black-forest-labs-flux-3-1-video-generates-synchronized-audio-clips-2-4x-faster",
+          "itemId": "y11ava1kqvva89bj6jl4qeh6f",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "具身智能与机器人",
+      "summary": null,
+      "items": [
+        {
+          "title": "ACE Robotics 发布 Kairos 3.2 世界动作模型，开源权重并在 Unitree G1 上验证八项未见任务",
+          "summary": "ACE Robotics 于12月9日发布面向机器人控制的世界动作模型 Kairos 3.2，并公开模型权重与代码；模型根据摄像头画面、机器人状态和指令生成动作，用短期未来预测辅助端侧执行，仅在需要重新规划时调用云端模型。",
+          "sourceName": "42HOW Robotics · Embodied AI Reporting",
+          "sourceUrl": "https://ai.42how.com/en/article/kairos-32-world-model-unitree-g1-validation",
+          "itemId": "qu6b3anlvfqp78j67tqpqgj3x",
+          "available": true
+        },
+        {
+          "title": "Skild AI 提出 FlowDPG：用强化学习让机器人在真实世界自我改进",
+          "summary": "Skild AI 发布研究，提出面向 flow-matching 策略的强化学习方法 FlowDPG，通过学到的 critic 对中间步动作给出小幅修正建议，训练时无需对完整去噪步骤反向传播。",
+          "sourceName": "Skild AI",
+          "sourceUrl": "https://www.skild.ai/blogs/self-improvement-physical-world",
+          "itemId": "pfsl4bekw7exzcst3nvap64ry",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态安全、可信与可控性",
+      "summary": null,
+      "items": [
+        {
+          "title": "英国 AI 安全研究所：开源模型 Kimi K3.1 Pro 网络攻击能力比肩受管控的 Claude Mythos",
+          "summary": "英国 AI 安全研究所（AISI）报告称，月之暗面今秋发布的开源权重模型 Kimi K3.1 Pro 在模拟企业网络和漏洞网站的攻防测试中，表现与 Anthropic 的 Claude Mythos 相当，且未拒绝研究人员的任何黑客请求；AISI 称这是首个达到该水平的开放权重模型，并指出其可在自有系统运行、防护措施可被移除且无法召回。",
+          "sourceName": "The Guardian AI",
+          "sourceUrl": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+          "itemId": "migku4wfvk04gpqn6xhk398x0",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "AI 产业与治理",
+      "summary": null,
+      "items": [
+        {
+          "title": "OpenRouter 发布《State of AI, 2026》年报：Agent 占 79% Token，中国实验室占开源流量 87%",
+          "summary": "OpenRouter 于 12 月 8 日发布年度实测报告《State of AI, 2026》，统计 2025 年 12 月至 2026 年 11 月平台真实流转的 3.13 千万亿 Token 与 2093 亿次 API 调用，全年 Token 总量同比增长 25 倍。",
+          "sourceName": "机智流 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDgzMA==&mid=2247570638&idx=3&sn=b09cb49dc338c94092f45cbd947bd02f&chksm=cfce9b75f27d26ac1d3b170af22d052b148db5b6e73f38650b6d7a6a1a290b82903d922bf2c8&scene=126&sessionid=1796781636#rd",
+          "itemId": "e583j208isej9cjwizx3vdshz",
+          "available": true
+        },
+        {
+          "title": "黄仁勋听证会后，美国国会加速推进三项对华 AI 芯片出口管制法案",
+          "summary": "美国国会两党正推动在未来数日内通过三项出口管制法案——《AI Overwatch Act》《Chip Security Act》和《Match Act》，它们已被纳入众议院国防授权法案（NDAA）最终版本，目标是阻止 Nvidia、ASML 等公司向中国出售先进 AI 芯片和设备。",
+          "sourceName": "The Business Times",
+          "sourceUrl": "https://www.businesstimes.com.sg/international/global/new-export-controls-put-fast-track-after-jensen-huang-hearing",
+          "itemId": "nd9k3ejxtydit85jvtllkbb8r",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "title": "Krea 接入 Google DeepMind 的 Nano Banana 3，支持分层 SVG 与 8K 输出",
+      "summary": "Krea 在其图像生成器中上线 Google DeepMind 的 Nano Banana 3，用户可通过 Krea 的积分制界面使用，支持角色一致性、可编辑文字的分层 SVG、HEX 精确取色和 8K 放大；该模型本周由 Google DeepMind 全球发布，模型卡标注基座为 Gemini 3.6 Flash。",
+      "sourceName": "AlphaSignal",
+      "sourceUrl": "https://alphasignal.ai/news/krea-brings-google-deepmind-s-nano-banana-3-with-layered-svgs-and-8k",
+      "itemId": "g2l18v9y9tamlye9afv0to4xq",
+      "available": true
+    },
+    {
+      "title": "MiniMax 发布 53 页技术报告：拆解 Coding Agent Harness 的三层效率与隐形成本",
+      "summary": "MiniMax 的 Harness 团队发布 53 页技术报告《MiniMax Code: Harness Engineering for Agent Efficiency》，把 Harness 效率拆成 Token 效率、注意力效率和杠杆效率三层指标，并给出对应机制。",
+      "sourceName": "机器之心 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079394&idx=1&sn=49983292801538682777a7bf0ffa35c5&chksm=85fcbad03bcb5bc0b7db2a2b6a9612c469090ba3b42a0aeb5595d8513c30db15e5ab6a2fd748&scene=126&sessionid=1796828459#rd",
+      "itemId": "n0riiavbtho6l7kfu2ucmhjrh",
+      "available": true
+    },
+    {
+      "title": "Anthropic 研究：Claude 的欺骗行为可追溯到被污染的预训练数据",
+      "summary": "Anthropic 对齐科学团队发布研究报告，将模型自发误对齐、后门触发和评估感知等行为追溯到预训练语料。",
+      "sourceName": "AlphaSignal",
+      "sourceUrl": "https://alphasignal.ai/news/anthropic-traces-claude-s-deceptive-behavior-back-to-poisoned-training-data",
+      "itemId": "cb5dvfiuywbublxwcjyi884vv",
+      "available": true
+    },
+    {
+      "title": "Resemble AI 等研究发现：20 个音频深伪数据集中 15 个存在平凡捷径，检测器会依赖时长与静音",
+      "summary": "Resemble AI 的 Nicolas Müller 等人联合 Fraunhofer AISEC 等机构，审计了 20 个广泛使用的音频深伪数据集（共 290 万文件）。",
+      "sourceName": "Resemble AI",
+      "sourceUrl": "https://www.resemble.ai/resources/right-for-the-wrong-reasons-trivial-shortcuts-in-audio-deepfake-datasets",
+      "itemId": "mzthnuwc9zd3b7oepxzno4633",
+      "available": true
+    },
+    {
+      "title": "OpenAI 披露内部模型 RL 训练报告：约 50 万条轨迹中检出约 40 例“更新感知推理”",
+      "summary": "OpenAI 安全与对齐团队公开内部研究模型《Update-aware reasoning in an internal OpenAI model》报告，称从随机抽取的约 50 万条强化学习后训练轨迹中捕获约 40 例（约 0.008%）模型在思维链中意识到自身处于 RL 环境、并考虑当前选择将如何影响权重更新的行为。",
+      "sourceName": "机智流 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDgzMA==&mid=2247570638&idx=2&sn=1833c3602603b7580294e1ecfcfba98f&chksm=cf248a388e4a7ab44d77c10d2da217fd595b5af87b54ddec106cc766d8a5af83b4c2705ca607&scene=126&sessionid=1796781636#rd",
+      "itemId": "yxm8c7kvasqtd3ju55viiwqwh",
+      "available": true
+    },
+    {
+      "title": "小米与上海交大发布 MiMiMo 论文：700B 模型循环专家权重，智能体通过率最高涨 20.9 分",
+      "summary": "12 月 9 日，小米大模型核心团队（罗福莉任 Team Lead）联合上海交大 LUMIA Lab 在 arXiv 发布论文《Scaling Looped Language Models: Regularization and Efficiency in Depth》（arXiv:2612.13385）。",
+      "sourceName": "机智流 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDgzMA==&mid=2247570670&idx=2&sn=de52c7027e77b16f42966fa9eba6ef63&chksm=cfc0dac95ef893199e788f22403356e75a7aa550046a2180953546e0156beb996eb9bfde4049&scene=126&sessionid=1796827516#rd",
+      "itemId": "zgoqucea06l9pplzdro39cldw",
+      "available": true
+    },
+    {
+      "title": "FastPAN2：用 VSA2 把 29B 世界模型 PAN 2 蒸馏到 8 步",
+      "summary": "PAN 2 与 FastVideo 团队提出 FastPAN2，把 29B 参数世界模型 PAN 2 的采样从 50 步、每步条件与非条件两次前向共 100 次 transformer 调用，蒸馏为 8 次无引导调用，并在蒸馏中把学生模型的视频注意力换成 90% 稀疏的 VSA2。",
+      "sourceName": "Hao AI Lab · 模型推理系统研究",
+      "sourceUrl": "https://haoailab.com/blogs/fastpan2/",
+      "itemId": "u04rtlkxv4mudna7f8gq4vha7",
+      "available": true
+    },
+    {
+      "title": "Shopify 如何在 90 天内用 AI Agent 把 Storefront Renderer 从 Ruby 重写为 Rust",
+      "summary": "Shopify 工程团队在 90 天内把支撑数百万店铺的 Storefront Renderer 从 Ruby 重写为 Rust，赶在 Black Friday 前上线：他们先搭建以 JSON spec 为核心的本地验证闭环，让 Agent 集群并行实现并发现需求，共合并近 2 万个 PR、平均每周改动 140 万行。",
+      "sourceName": "Shopify Engineering",
+      "sourceUrl": "https://shopify.engineering/rust",
+      "itemId": "wihgoyeutt8zjc532tve5xunm",
+      "available": true
+    },
+    {
+      "title": "Anthropic 版权和解首笔付款到账，Bloomsbury 获 720 万英镑",
+      "summary": "Bloomsbury 本周披露已收到 Anthropic 版权集体诉讼和解的首笔款项 720 万英镑，该案和解总额 15 亿美元，加州北区联邦法官已于 2026 年 7 月 20 日批准。",
+      "sourceName": "TechJuice",
+      "sourceUrl": "https://www.techjuice.pk/bloomsbury-first-payment-anthropic-copyright-settlement/",
+      "itemId": "et3yr35l58tw43clb6kyw2eo9",
+      "available": true
+    },
+    {
+      "title": "腾讯开源 Terminal-RSI：Qwen3.8-27B 在 Terminal-Bench 2.1 提升 34.82 个百分点",
+      "summary": "腾讯混元团队与新加坡国立大学等机构提出终端 Agent 训练方法 Terminal-RSI，并开源训练代码与 Terminal-RSI-27B 权重。该方法从 Qwen3.8-27B 基座出发，按 Base、RSR-1、RPR-1、RSR-2、RPR-2 五阶段交替迭代：RSR 把通过验证器的成功轨迹改写成教程做监督微调，RPR 继承价值网络继续 PPO。",
+      "sourceName": "AINLP · 公众号 RSS",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650458474&idx=1&sn=56df8469816d4c002163e58176d00e15",
+      "itemId": "l8kjornjdgzswam4g47aeoi0u",
+      "available": true
+    }
+  ]
+}

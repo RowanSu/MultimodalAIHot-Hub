@@ -1,5 +1,244 @@
 [
   {
+    "id": "arxiv:2612.12517",
+    "kind": "arxiv",
+    "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+    "titleZh": "早说晚定：全双工语音模型中边思考边说话的锚点-制片人架构",
+    "line": "提出锚点-制片人架构的全双工语音模型，用承诺策略控制何时给出结论，使语音回答准确率从83.1%升至97.6%。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "arXiv 2612.12517",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T04:25:42.90934+00:00",
+    "url": "https://arxiv.org/abs/2612.12517",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.12517",
+    "authors": [
+      "Jie Jin",
+      "Ziyin Ma",
+      "Min Yin",
+      "Jinyu Chen",
+      "Haigang Song",
+      "Zhaoyi Zhang",
+      "Shude Yang",
+      "Yu Yao"
+    ],
+    "arxivId": "2612.12517",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-service",
+        "zh": "客户服务",
+        "en": "Customer Service"
+      },
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      },
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.12517",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T05:12:07.461Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.12517",
+        "upvotes": 56,
+        "observedAt": "2026-12-10T05:11:06.709Z"
+      },
+      "catalogDirection": {
+        "id": "audio",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "a9c801f826e5dfea0b3d9497ca6e7153"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 12,
+          "upvotes": 56,
+          "observedAt": "2026-12-10T05:11:06.709Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 35,
+          "upvotes": 55,
+          "observedAt": "2026-12-10T04:10:56.707Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-09T05:12:07.461Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "title:3a454a29d944a731df02c9dfa832ae37023cbba6b2c3e76a63db247cf2475726",
+    "kind": "conference",
+    "title": "A Family Affair: Counterintuitive transfer effects in ASR for endangered languages",
+    "titleZh": "一家人：濒危语言ASR中反直觉的迁移效应",
+    "line": "研究发现，用无关语言数据增强濒危语言ASR，比同语系数据更能降低词错误率，效果甚至超过近一倍目标语言数据。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:28.579311+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.1246.pdf",
+    "site": "https://mmaihot.com/papers/title%3A3a454a29d944a731df02c9dfa832ae37023cbba6b2c3e76a63db247cf2475726",
+    "authors": [
+      "Emily Prud’hommeaux",
+      "Hunter Scheppat",
+      "Nicholas Hernandez",
+      "Eric Le Ferrand"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.1246.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1246.pdf",
+        "matched": false,
+        "checkedAt": "2026-12-07T01:45:01.868Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T01:45:01.868Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "3cbbd2519667f0f8d9b8da1d8ca7b390"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2606.31225",
+    "kind": "arxiv",
+    "title": "A First Exploration of Neuromorphic OT-CFM for Multi-Speaker VSR",
+    "titleZh": "面向多说话人VSR的神经形态OT-CFM初探",
+    "line": "提出LipsFlow，将RGB视频转为事件流并用OT-CFM建模，在多说话人VSR上以240ms延迟取得22.3%的WER。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:10.188779+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/408.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.31225",
+    "authors": [
+      "Lin Chen",
+      "Jingping Fang",
+      "Hairui Liu",
+      "Chenyang Xu",
+      "Junhao Chen",
+      "Xiaorui Li",
+      "Weidong Cai",
+      "Xiaoming Chen"
+    ],
+    "arxivId": "2606.31225",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/408.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/408.pdf",
+        "arxivId": "2606.31225",
+        "matched": true,
+        "checkedAt": "2026-12-06T20:39:23.324Z",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/",
+        "attemptedAt": "2026-12-06T20:39:23.324Z"
+      },
+      "catalogDirection": {
+        "id": "audio",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "b742df1099c84163a37f284c0977a784"
+      },
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-06T20:40:03.848Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-10"
+  },
+  {
     "id": "title:92dcbf1436c0e5287395df371f385625ae78802265eca4cf64778838e626e963",
     "kind": "conference",
     "title": "A Cross-lingual Comparison of Human and Classification Model Entrainment Behavior in Code-switched Speech Settings",

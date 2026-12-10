@@ -1,5 +1,84 @@
 [
   {
+    "id": "doi:10.18653/v1/2026.acl-industry.99",
+    "kind": "conference",
+    "title": "A Multistage Extraction Pipeline for Long Scanned Financial Documents: An Empirical Study in Industrial KYC Workflows",
+    "titleZh": "面向长扫描金融文档的多阶段抽取流水线：工业KYC工作流的实证研究",
+    "line": "提出融合图像预处理、多语言OCR、页面级检索与VLM抽取的多阶段流水线，在120份KYC文档上字段准确率最高提升31.9个百分点。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:30:38.422082+00:00",
+    "url": "https://aclanthology.org/2026.acl-industry.99.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2Fv1%2F2026.acl-industry.99",
+    "authors": [
+      "Han Yuxuan",
+      "Yuanxing Zhang",
+      "Yushuo Wang",
+      "Yichao Jin"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.acl-industry.99.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-office",
+        "zh": "办公处理",
+        "en": "Office Work"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "document",
+        "zh": "文档OCR",
+        "en": "Documents & OCR"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.acl-industry.99.pdf",
+        "matched": false,
+        "checkedAt": "2026-12-06T10:32:28.973Z",
+        "attemptedAt": "2026-12-06T10:32:28.973Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "773d9a7e744aac45213aaf9ddaaeb05c"
+      },
+      "multimodalEvidence": {
+        "field": "abstract",
+        "quote": "Although recent vision–language models (VLMs) achieve strong benchmark performance, directly applying them end-to-end to full financial reports often leads to unreliable extraction under real-world conditions.We present a multistage extraction framework that integrates image preprocessing, multilingual OCR, hybrid page-level retrieval, and compact VLM-based structured extraction.",
+        "direction": "vision-language",
+        "sourceUrl": "https://aclanthology.org/2026.acl-industry.99/",
+        "modalities": [
+          "vision",
+          "text"
+        ],
+        "sourceHash": "773d9a7e744aac45213aaf9ddaaeb05c",
+        "sourceTitle": "A Multistage Extraction Pipeline for Long Scanned Financial Documents: An Empirical Study in Industrial KYC Workflows"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-10"
+  },
+  {
     "id": "arxiv:2611.38708",
     "kind": "arxiv",
     "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",

@@ -16,17 +16,17 @@
 <p align="center"><a href="https://mmaihot.com">打开网站</a> · <a href="https://mmaihot.com/papers">找论文</a> · <a href="daily/README.md">读日报</a> · <a href="#agent">接入 Agent</a></p>
 
 <!-- today:start -->
-## 今日 5 条 · 2026-12-09
+## 今日 5 条 · 2026-12-10
 
 来自网站已发布的多模日报；点击标题阅读动态，沿来源继续核对。
 
-- [Anthropic 研究者用 Claude 在公开望远镜数据中发现新的矮行星候选体](https://mmaihot.com/items/c2igauaox74zkes6ew5vqb8n8) · Anthropic Research
-- [Meta 发布 Muse Ember 1.1：每任务成本约减半，缓存输入降价 50%](https://mmaihot.com/items/qcvqs8jqes7dda40zvlzsgtyu) · Meta AI Research
-- [Google 发布 Nano Banana 3：新增原生透明、分层与 8K，价格与 2.1 持平](https://mmaihot.com/items/poajevbrjn1ytg82kliykt72z) · DEV Community
-- [Vidu S3 系列模型发布：消费级 GPU 实时输出 1080p 视频，支持交互、编辑与游戏生成](https://mmaihot.com/items/xm1acn0ndnjd4yrow0a7ge45v) · Blockchain News
-- [Ai2 发布 SPECTER3 科学与专利检索嵌入模型及 SPECTER-Bench 基准](https://mmaihot.com/items/tdfj3hqw42j24zh2tpxzaf2ep) · Allen Institute for AI Blog
+- [CMU、伯克利等 20 家机构发布通用视频推理模型 Omni-Reason-1，170 项视觉任务通过 101 项](https://mmaihot.com/items/d7kuhlxhfickwzlaky9rg5ask) · 机器之心 · 公众号
+- [香港科技大学与中山大学联合开发 CRISP 病理模型，提升术中冰冻切片诊断](https://mmaihot.com/items/oyqajyvxvpv9icoqskrzahx6j) · HKUST News
+- [Claude 参与生成的黎曼猜想证明通过 Lean 验证，但数学界尚未理解其思路](https://mmaihot.com/items/g88unsnqvuenyx9hpqj80sirr) · Habr AI
+- [AI 部分解决 Yang-Mills 千禧年问题：OpenAI 与 Anthropic 模型各自构造量子场](https://mmaihot.com/items/wedn01fk077tqerxrfhgqe7fz) · Quanta Magazine · Artificial Intelligence
+- [昆仑万维发布全音频一体化模型 SkyAudio：74 项编辑功能、支持 400 多种语言](https://mmaihot.com/items/dya9y39ke9z9hjzwdqc0xa6z0) · AIbase
 
-[阅读完整日报](https://mmaihot.com/daily/2026-12-09) · [Hub 归档](daily/2026/2026-12-09.md)
+[阅读完整日报](https://mmaihot.com/daily/2026-12-10) · [Hub 归档](daily/2026/2026-12-10.md)
 <!-- today:end -->
 
 ## 从网站阅读，到本地研究
@@ -70,68 +70,68 @@ node scripts/read-papers.mjs --topic video --q reasoning --limit 10
 网站按北京时间记录推荐日期，每期目标 30 篇，跨日不重复；不足 30 篇时保留实际篇数。下面的清单由 Hub 发布任务自动更新。点击标题到论文原始来源；[按期浏览 Markdown、JSON 与 BibTeX](daily-papers/README.md)。
 
 <!-- papers:start -->
-### 2026-12-09 · 30 篇
+### 2026-12-10 · 30 篇
 
-1. **[Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation](https://arxiv.org/abs/2612.10531)**
-   MoPlan在生成像素前先预测物体运动计划，再微调视频生成器，显著改善I2V生成的物理合理性。 · 多模态生成 · arXiv 2612.10531 · 2026-12-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.10531)
-2. **[JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control](https://arxiv.org/abs/2612.10944)**
-   提出JAM联合嵌入预测动作模型，将观测编码为单一状态token，共享因果预测器兼作世界模型与策略，实现语言引导的机器人控制。 · 空间具身 · arXiv 2612.10944 · 2026-12-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.10944)
-3. **[LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction](https://arxiv.org/abs/2612.11071)**
-   提出智能体式多模态视频框架，由导演LLM规划、扩散模型渲染，实现1080p长视频生成与交互。 · 多模态生成 · arXiv 2612.11071 · 2026-12-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.11071)
-4. **[MIRAGE: Unlocking Proactive Video Understanding from Image Streams](https://arxiv.org/abs/2612.11602)**
-   MIRAGE通过合成图像流与视频对话数据、跨注意力逐帧输入和统一流式评测，实现低内存的主动式视频理解。 · 视频理解 · arXiv 2612.11602 · 2026-12-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.11602)
-5. **[RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning](https://arxiv.org/abs/2612.10013)**
-   提出视觉语言机器人奖励模型RoboProgress，通过粗到细视觉定位估计任务进度，并构建RoboProgBench基准。 · 空间具身 · arXiv 2612.10013 · 2026-12-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.10013)
-6. **[Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://arxiv.org/abs/2612.11222)**
-   首尔驾驶模型耦合城市级交通仿真与视频生成，用LLM智能体把自然语言what-if请求转为可执行程序，生成一致的驾驶世界。 · 空间具身 · arXiv 2612.11222 · 2026-12-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.11222)
-7. **[SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning](https://arxiv.org/abs/2612.09018)**
-   SpaDAG将空间推理问题转为可检查任务图并逐节点执行，在五个基准上平均得分72.3，超过最强基线65.2。 · 空间具身 · arXiv 2612.09018 · 2026-12-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.09018)
-8. **[The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies](https://arxiv.org/abs/2612.10781)**
-   论文揭示任务成功示范仅验证开环动作完成，提出无标注框架修复闭环视觉可靠性，消除策略冻结陷阱。 · 空间具身 · arXiv 2612.10781 · 2026-12-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.10781)
-9. **[TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs](https://arxiv.org/abs/2612.10823)**
-   TinyLoop结合深度剪枝与选择性权重共享循环复用，在保持生成质量的同时将DiT-XL/2参数量减少49.6%。 · 多模态生成 · arXiv 2612.10823 · 2026-12-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.10823)
-10. **[O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding](https://arxiv.org/abs/2612.06478)**
-   提出O-JAT智能体系统，通过以对象为中心的视觉定位工具与三阶段联合训练，高效提升复杂视频理解性能。 · 视频理解 · arXiv 2612.06478 · 2026-12-07 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.06478)
-11. **[Unified Continuous Diffusion for Multimodal Modeling](https://arxiv.org/abs/2612.06732)**
-   提出统一连续扩散模型，用连续扩散同时生成文本与图像，缓解自回归与扩散目标竞争并提升视觉生成。 · 通用研究 · arXiv 2612.06732 · 2026-12-07 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.06732)
-12. **[PAT: A Local Physical Agent That Teaches Its Own VLA](https://arxiv.org/abs/2612.04896)**
-   PAT用分层智能体自举训练VLA并蒸馏本地编排器，在三个模拟器八项基准上最高提升21.5个百分点。 · 空间具身 · arXiv 2612.04896 · 2026-12-04 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.04896)
-13. **[GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290)**
-   提出智能体进化框架，自动开发并复用机器人控制器，在长时程操作任务上取得较好表现。 · 空间具身 · arXiv 2612.02290 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.02290)
-14. **[RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?](https://arxiv.org/abs/2612.00957)**
-   提出RoboSimReady基准，评测编码智能体从真实观测构建可交互仿真环境的能力，最高分仅43分。 · Agent · arXiv 2612.00957 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.00957)
-15. **[Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models](https://arxiv.org/abs/2611.40749)**
-   提出Code2RSI智能体框架，通过区分即时修复与持久技能更新实现递归自我改进，提升Real-to-Sim世界构建可靠性。 · Agent · arXiv 2611.40749 · 2026-12-01 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2611.40749)
-16. **[4DPC$^2$hat: Towards Dynamic Point Cloud Understanding with Failure-Aware Bootstrapping](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26hg/zhang26hg.pdf)**
-   论文构建4D点云数据集并提出Mamba增强的时序推理MLLM与失败感知自举策略，提升动态点云理解。 · 空间具身 · ICML 2026 · 2026-04-30 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2602.03890)
-17. **[4DSTR: Advancing Generative 4D Gaussians with Spatial-Temporal Rectification for High-Quality and Consistent 4D Generation](https://ojs.aaai.org/index.php/AAAI/article/view/37659)**
-   提出4DSTR，用时空校正调制生成式4D高斯，提升视频到4D生成的时空一致性与快速运动适应能力。 · 多模态生成 · AAAI 2026 · 2025-11-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2511.07241)
-18. **[4DWorldBench: A Comprehensive Evaluation Framework for 3D/4D World Generation Models](https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_4DWorldBench_A_Comprehensive_Evaluation_Framework_for_3D4D_World_Generation_Models_CVPR_2026_paper.pdf)**
-   提出4DWorldBench，从感知质量、条件对齐、物理真实感与4D一致性四维度统一评测3D/4D世界生成模型。 · 多模态生成 · CVPR 2026 · 2026-02-20 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2511.19836)
-19. **[6DAttack: Backdoor Attacks in the 6DoF Pose Estimation](https://ojs.aaai.org/index.php/AAAI/article/view/40855)**
-   提出6DAttack框架，用3D物体触发器在6DoF位姿估计中诱导受控错误位姿，攻击成功率高且不影响干净性能。 · 交叉学科 · AAAI 2026 · 2025-11-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2512.19058)
-20. **[A Benchmark and Agentic Framework for Omni-Modal Reasoning in Long Videos](https://openreview.net/pdf?id=oCkr3KnHhU)**
-   提出长视频全模态基准LongShOTBench及免训练证据检索智能体LongShOTAgent，评测105个模型，最佳仅66.70%。 · 视频理解 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3A3e9821ce09fd69e9b6dee55db3e8a832e16a82f16919f45b840101674befbedb)
-21. **[A Benchmark for Human Personality Analysis in Multimodal Dialogues](https://2026.acmmm.org/site/technical-programme.html#:~:text=A%20Benchmark%20for%20Human%20Personality%20Analysis%20in%20Multimodal%20Dialogues)**
-   构建基于218段真实面试视频的多模态对话人格分析基准，并提出融合情绪推理的DAMP框架。 · 交叉学科 · ACM MM 2026 · 2026-07-09 · [站内阅读](https://mmaihot.com/papers/title%3Afd12143ad281d5e5adac4309245bb4f12f567a246b7dc5732a76f73e221e41a7)
-22. **[A Benchmark for Omni-Modal Reasoning in Long Videos](https://neurips.cc/virtual/2026/poster/139047)**
-   提出长视频全模态评测基准LongShOTBench与免训练证据检索智能体LongShOTAgent，评测105个模型。 · 视频理解 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3A304c37a5faf6e35ac411d176122178d3c438f4fc549340aca6aa87c0cf208940)
-23. **[A Benchmark for the Generation and Evaluation of Scientific Architecture Diagrams in HTML / SVG](https://aclanthology.org/2026.findings-emnlp.2060.pdf)**
-   论文提出以纯HTML/SVG源码生成科学架构图的新任务，并构建FigureCode基准，从代码层面评估结构保真度与视觉属性。 · 多模态生成 · EMNLP 2026 · 2026-08-20 · [站内阅读](https://mmaihot.com/papers/title%3A83343818cae60e9546b62d47e8abb55a669b3d570e9411770077af35ce4b6966)
-24. **[A Biconvex Formulation for Stable Transport of Mixture Models with a Unique Solution](https://neurips.cc/virtual/2026/poster/151803)**
-   提出最优混合传输OMT，将传输问题重构为严格双凸优化并具唯一全局最优解，使计算复杂度与样本量解耦。 · 通用研究 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3A10573d3fb3dd50af4e52451563654752d718ea3325149d0386479fe0243f9ac7)
-25. **[A Causal Marriage between VLM and IRM from Understanding to Reasoning](https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_A_Causal_Marriage_between_VLM_and_IRM_from_Understanding_to_CVPR_2026_paper.pdf)**
-   论文证明CLIP对比目标与IRM不变性准则在token级因果表征上等价，提出CLIP-IRM中训练范式并用于多模态推理奖励。 · 通用研究 · CVPR 2026 · 2026-02-20 · [站内阅读](https://mmaihot.com/papers/title%3A7f6c4c129472c18aed8e21953eae87f02628ce8c72398a5dcd47b86d9985d61d)
-26. **[A Close Look at Negative Label Guided Out-of-distribution Detection in Pre-trained Vision-Language Models](https://raw.githubusercontent.com/mlresearch/v306/main/assets/peng26i/peng26i.pdf)**
-   本文用能量框架分析负标签引导的OOD检测，揭示其过悲观问题并提出基于Rényi散度的改进方法。 · 通用研究 · ICML 2026 · 2026-04-30 · [站内阅读](https://mmaihot.com/papers/title%3Ad7d95f9b106844c55cf9040dbd51c0f8420494e2a0b05e724d08df4a2378befb)
-27. **[A Comprehensive Information-Decomposition Analysis of Large Vision-Language Models](https://openreview.net/pdf?id=6WsBGk4Iag)**
-   提出基于部分信息分解的框架，量化26个LVLM的冗余、独特与协同信息，揭示两类任务机制与两种模型族策略。 · 通用研究 · ICLR 2026 · 2026-01-25 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2603.29676)
-28. **[A Cross-lingual Comparison of Human and Classification Model Entrainment Behavior in Code-switched Speech Settings](https://aclanthology.org/2026.findings-emnlp.798.pdf)**
-   研究比较三种语码转换对话中人类的趋同行为，并检验分类模型能否捕捉这些模式。 · 音频语音 · EMNLP 2026 · 2026-08-20 · [站内阅读](https://mmaihot.com/papers/title%3A92dcbf1436c0e5287395df371f385625ae78802265eca4cf64778838e626e963)
-29. **[A Disease-Aware Dual-Stage Framework for Chest X-ray Report Generation](https://ojs.aaai.org/index.php/AAAI/article/view/40688)**
-   提出疾病感知双阶段框架，通过病理语义token与视觉-语言对齐生成更准确的胸部X光报告。 · 交叉学科 · AAAI 2026 · 2025-11-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2511.12259)
-30. **[A Dual-View Analysis of Multiple Languages in Colonial Newspapers](https://aclanthology.org/2026.findings-acl.1029.pdf)**
-   构建殖民报纸多语种问答与视觉问答数据集，结合时序词嵌入分析种族化语言的历时演变。 · 交叉学科 · ACL 2026 · 2026-04-04 · [站内阅读](https://mmaihot.com/papers/title%3A922212910392797404a44baec79c2b1b4a7bd4108d70b7a284385a640c0696a3)
+1. **[DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer](https://arxiv.org/abs/2612.12225)**
+   DreamLite2以0.39B混合DiT统一端侧文生图与指令编辑，经多教师蒸馏实现iPhone上4步1024分辨率3秒内生成。 · 多模态生成 · arXiv 2612.12225 · 2026-12-09 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.12225)
+2. **[FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation](https://arxiv.org/abs/2612.13637)**
+   提出FORGE-Bench，从六个维度评测工业视频生成模型的功能保真度，发现模型在工业逻辑与物理约束上表现最弱。 · 多模态生成 · arXiv 2612.13637 · 2026-12-09 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.13637)
+3. **[Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation](https://arxiv.org/abs/2612.13564)**
+   论文提出开放词汇变化定位任务，构建两个卫星与航空影像序列数据集，并提出免训练方法ChangeScan，在两项数据集上整体优于18个基线。 · 交叉学科 · arXiv 2612.13564 · 2026-12-09 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.13564)
+4. **[Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3](https://arxiv.org/abs/2612.13358)**
+   提出F$^2$Edit，用稀疏注意力让目标帧只关注对应源帧和有限窗口，实现线性复杂度流式视频编辑，双A100达2.4 FPS。 · 多模态生成 · arXiv 2612.13358 · 2026-12-09 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.13358)
+5. **[Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](https://arxiv.org/abs/2612.12517)**
+   提出锚点-制片人架构的全双工语音模型，用承诺策略控制何时给出结论，使语音回答准确率从83.1%升至97.6%。 · 音频语音 · arXiv 2612.12517 · 2026-12-09 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.12517)
+6. **[Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://arxiv.org/abs/2612.11712)**
+   提出Code-Any-Shape视觉语言模型，单次前向从图像生成对齐的3D程序，并构建GeoFunc语言与CAS-600K数据集。 · 多模态生成 · arXiv 2612.11712 · 2026-12-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.11712)
+7. **[How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies](https://arxiv.org/abs/2612.11710)**
+   系统评测文本到图像生成的测试时扩展策略，发现混合策略在精度与成本间取得最佳权衡。 · 多模态生成 · arXiv 2612.11710 · 2026-12-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.11710)
+8. **[PaperAvocado: Text-to-SVG Generation for Academic Illustrations](https://arxiv.org/abs/2612.11037)**
+   提出PaperAvocado框架，用容器树表示与居中视觉偏好优化，从方法描述单次生成可编辑学术SVG图。 · 多模态生成 · arXiv 2612.11037 · 2026-12-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.11037)
+9. **[StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](https://arxiv.org/abs/2612.11333)**
+   提出StreamAgent无训练框架与StreamAPD策略蒸馏，将多步流式交互内化到模型权重，提升在线视频理解与主动响应。 · 视频理解 · arXiv 2612.11333 · 2026-12-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.11333)
+10. **[VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://arxiv.org/abs/2612.11416)**
+   提出单次前向在候选中决策的System 1模型VLX-Decide，用混合读出与递归自我改进提升多模态智能体决策。 · Agent · arXiv 2612.11416 · 2026-12-08 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.11416)
+11. **[LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation](https://arxiv.org/abs/2612.07734)**
+   提出9.54M参数任务条件视觉-动作策略LiteVA，在RoboTwin 2.0达78.5%成功率，并可在Jetson上实时运行。 · 空间具身 · arXiv 2612.07734 · 2026-12-07 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.07734)
+12. **[Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning](https://arxiv.org/abs/2612.04778)**
+   提出CoMT交错文本与连续视觉思维，经专家蒸馏与强化学习训练，在16个多模态基准上平均超越CoVT-4B 4.8分。 · 通用研究 · arXiv 2612.04778 · 2026-12-04 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.04778)
+13. **[FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control](https://arxiv.org/abs/2612.06285)**
+   FireAnt以API优先框架替代GUI像素操作，联合设计环境与智能体，在手机控制任务上兼顾成功率与效率。 · Agent · arXiv 2612.06285 · 2026-12-04 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.06285)
+14. **[ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting](https://arxiv.org/abs/2612.02194)**
+   提出共享残差策略ReDexT，通过控制增强与扩大动作覆盖提升灵巧重定向泛化，零样本成功率56.12%。 · 空间具身 · arXiv 2612.02194 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.02194)
+15. **[ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement](https://arxiv.org/abs/2612.01887)**
+   ReViSE利用前沿视觉语言模型离线诊断失败轨迹并生成纠正性VQA，与动作数据联合训练VLA策略，实现迭代自我改进。 · 空间具身 · arXiv 2612.01887 · 2026-12-02 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2612.01887)
+16. **[A Family Affair: Counterintuitive transfer effects in ASR for endangered languages](https://aclanthology.org/2026.emnlp-main.1246.pdf)**
+   研究发现，用无关语言数据增强濒危语言ASR，比同语系数据更能降低词错误率，效果甚至超过近一倍目标语言数据。 · 音频语音 · EMNLP 2026 · 2026-08-20 · [站内阅读](https://mmaihot.com/papers/title%3A3a454a29d944a731df02c9dfa832ae37023cbba6b2c3e76a63db247cf2475726)
+17. **[A First Exploration of Neuromorphic OT-CFM for Multi-Speaker VSR](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/408.pdf)**
+   提出LipsFlow，将RGB视频转为事件流并用OT-CFM建模，在多说话人VSR上以240ms延迟取得22.3%的WER。 · 音频语音 · ECCV 2026 · 2026-06-17 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2606.31225)
+18. **[A Functionality-Grounded Benchmark for Evaluating Web Agents in E -commerce Domains](https://aclanthology.org/2026.acl-long.68.pdf)**
+   提出Amazon-Bench基准，用网页内容生成覆盖多种电商功能的查询，并自动评估Web Agent的性能与安全性。 · Agent · ACL 2026 · 2026-04-04 · [站内阅读](https://mmaihot.com/papers/title%3A1f9cd416efa40f53da01fc1949a8ccdb0554ddcc0a8cbcd051721d9dc0e566d4)
+19. **[A Generalist Pair-wise Progress Critic Model for Vision-Language-Action Robots](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26if/zhang26if.pdf)**
+   提出VLAC，将动作策略与成对进度评判统一于自回归架构，为真实机器人强化学习提供稠密奖励。 · 空间具身 · ICML 2026 · 2026-04-30 · [站内阅读](https://mmaihot.com/papers/title%3A422ecaffc4e3b586c46e0f27dfa0d3a5273f2ec56c9b25b5bbab6671a81b1894)
+20. **[A Hidden Semantic Bottleneck in Conditional Embeddings of Diffusion Transformers](https://openreview.net/pdf?id=FetaeuGsEs)**
+   系统研究Diffusion Transformer条件嵌入，发现极端角度相似与维度集中冗余，剪枝三分之二维度后生成质量基本不受影响。 · 多模态生成 · ICLR 2026 · 2026-01-25 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2602.21596)
+21. **[A High Quality Dataset and Reliable Evaluation for Interleaved Image-Text Generation](https://openreview.net/pdf?id=qBORZkk28r)**
+   提出交错图文数据集InterSyn与自动评测器SynJudge，实验表明数据规模扩大可持续提升生成质量。 · 多模态生成 · ICLR 2026 · 2026-01-25 · [站内阅读](https://mmaihot.com/papers/title%3A79d35850fb3d780bd5338387bd114d6e4d10a79a0a2d9e3802953ddb78b36016)
+22. **[A History-Aware Visually Grounded Critic for Computer Use Agents](https://aclanthology.org/2026.findings-emnlp.2147.pdf)**
+   提出HIVIG测试时框架，用历史感知与视觉接地的多模态评论器评估GUI动作，在网页、移动和桌面基准上提升成功率。 · Agent · EMNLP 2026 · 2026-08-20 · [站内阅读](https://mmaihot.com/papers/title%3A761272270f4e7c700c68337e71c4199e1e03d624dbd0d02f7a82424aee160444)
+23. **[A Large-Scale Multi-Modal Benchmark and Robust Text-Free Inference for Breast Ultrasound Video Segmentation](https://2026.acmmm.org/site/technical-programme.html#:~:text=A%20Large-Scale%20Multi-Modal%20Benchmark%20and%20Robust%20Text-Free%20Inference%20for%20Breast%20Ultrasound%20Video%20Segmentation)**
+   构建首个乳腺超声视频多模态基准，提出无文本推理的分割框架TF-BVS，在自建与公开数据集上取得最优结果。 · 交叉学科 · ACM MM 2026 · 2026-07-09 · [站内阅读](https://mmaihot.com/papers/title%3Ac3ccee13f428fc09e6d865a688b9463e26e2c03a32d6b216f81959437ac96404)
+24. **[A Latent World-Action Model with Jointly Aligned Reasoning](https://openreview.net/pdf?id=ray5fCkxmm)**
+   提出潜在世界-动作模型Being-H0.7，用未来帧双分支对齐训练潜在查询，避免生成未来帧并提升机器人操作性能。 · 空间具身 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3Ad83d6e2461bf771f5b0ae391d7915e56dfdf12a68e5e7fb046ac0669ede0137c)
+25. **[A Margin Perspective on LoRA: Robustness to Catastrophic Forgetting and Adapter Merging (MaLoRA)](https://openreview.net/pdf?id=8PbIL0Lq7v)**
+   论文从margin角度理论分析LoRA的遗忘鲁棒性与adapter合并，提出免训练合并规则MaLoRA。 · 通用研究 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3Af103f710d9ad650ca369c2b552db7d02a353f2cde27f65c034096f5e04f84d2e)
+26. **[A Matched-Budget Audit Framework for Recaptioned Image-Text Supervision Distributions](https://openreview.net/pdf?id=JobgYHJvPo)**
+   提出匹配预算审计框架，用五轴画像在固定词窗下比较重述图文监督分布，揭示跨语料覆盖差异。 · 通用研究 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3Ab3b19a0d3bc552b6003b6db5ee47a0dba458db6b13ca54d6f7a6731900d529d0)
+27. **[A Mechanistic Interpretability Study of an Astronomical Foundation Model](https://neurips.cc/virtual/2026/poster/153037)**
+   首个天文基础模型机制可解释性研究揭示AION-1多模态红移预测优势源于首个编码器块中一个注意力头的衰减偏差校正。 · 交叉学科 · NeurIPS 2026 · 2026-09-24 · [站内阅读](https://mmaihot.com/papers/title%3A98de9801ef4af5528fe8b8b182aa35250ee0d03ef817990660d32843d4c8555f)
+28. **[A More Word-like Image Tokenization for MLLMs](https://openaccess.thecvf.com/content/CVPR2026/papers/Lee_A_More_Word-like_Image_Tokenization_for_MLLMs_CVPR_2026_paper.pdf)**
+   提出DiVT，将图像patch聚类为语义单元并自适应token预算，使视觉token更接近词元，在更少token下匹配或超越基线。 · 通用研究 · CVPR 2026 · 2026-02-20 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2605.17954)
+29. **[A Multistage Extraction Pipeline for Long Scanned Financial Documents: An Empirical Study in Industrial KYC Workflows](https://aclanthology.org/2026.acl-industry.99.pdf)**
+   提出融合图像预处理、多语言OCR、页面级检索与VLM抽取的多阶段流水线，在120份KYC文档上字段准确率最高提升31.9个百分点。 · 图文理解 · ACL 2026 · 2026-04-04 · [站内阅读](https://mmaihot.com/papers/doi%3A10.18653%2Fv1%2F2026.acl-industry.99)
+30. **[A Noise is Worth Diffusion Guidance](https://openreview.net/pdf?id=xEWooSOgaz)**
+   研究发现低幅低频噪声成分可提升去噪质量，提出精炼初始噪声替代引导，实现无引导高质量图像生成。 · 多模态生成 · ICLR 2026 · 2026-01-25 · [站内阅读](https://mmaihot.com/papers/arxiv%3A2412.03895)
 <!-- papers:end -->
 
 ## 归档怎么读

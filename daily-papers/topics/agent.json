@@ -1,5 +1,348 @@
 [
   {
+    "id": "arxiv:2612.11416",
+    "kind": "arxiv",
+    "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+    "titleZh": "VLX-Decide：面向数字与物理环境多模态智能体的System 1模型",
+    "line": "提出单次前向在候选中决策的System 1模型VLX-Decide，用混合读出与递归自我改进提升多模态智能体决策。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.11416",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T16:25:25.13852+00:00",
+    "url": "https://arxiv.org/abs/2612.11416",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11416",
+    "authors": [
+      "Tiancheng Zhao",
+      "Peng Liu",
+      "Yibo Ma",
+      "Chunxin Fang",
+      "Kyusong Lee"
+    ],
+    "arxivId": "2612.11416",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      },
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11416",
+        "likes": 0,
+        "views": 2,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T18:18:22.712Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11416",
+        "upvotes": 10,
+        "observedAt": "2026-12-10T05:11:06.709Z"
+      },
+      "catalogDirection": {
+        "id": "agent",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "39cb2ea3f39e10227a98bf44dcdbe64c"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 84,
+          "upvotes": 10,
+          "observedAt": "2026-12-10T05:11:06.709Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-08T18:18:22.712Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "arxiv:2612.06285",
+    "kind": "arxiv",
+    "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+    "titleZh": "FireAnt：面向设备端手机控制的节俭推理与资源高效智能体",
+    "line": "FireAnt以API优先框架替代GUI像素操作，联合设计环境与智能体，在手机控制任务上兼顾成功率与效率。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.06285",
+    "date": "2026-12-04",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:25:21.097503+00:00",
+    "url": "https://arxiv.org/abs/2612.06285",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.06285",
+    "authors": [
+      "Amir Jalalirad",
+      "Tribhuvanesh Orekondy",
+      "Aleix Torres-Camps",
+      "Alex Batlle Casellas",
+      "Aleksandr Ermolov",
+      "Arnau Padres Masdemont",
+      "Motasem Alfarra",
+      "Dharmesh Tailor",
+      "Corrado Rainone",
+      "Davide Belli",
+      "Suparna S Nair",
+      "Christos Louizos",
+      "Jordi Ros-Giralt",
+      "Ork de Rooij",
+      "Arash Behboodi",
+      "Bence Major"
+    ],
+    "arxivId": "2612.06285",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "mobile",
+        "zh": "移动操作",
+        "en": "Mobile"
+      },
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.06285",
+        "likes": 1,
+        "views": 15,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T05:11:30.622Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.06285",
+        "upvotes": 17,
+        "observedAt": "2026-12-10T05:11:06.709Z"
+      },
+      "catalogDirection": {
+        "id": "agent",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "c2f09bd1172affb629696e9540e38769"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 53,
+          "upvotes": 17,
+          "observedAt": "2026-12-10T05:11:06.709Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-06T05:11:30.622Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "title:1f9cd416efa40f53da01fc1949a8ccdb0554ddcc0a8cbcd051721d9dc0e566d4",
+    "kind": "conference",
+    "title": "A Functionality-Grounded Benchmark for Evaluating Web Agents in E -commerce Domains",
+    "titleZh": "一个基于功能性的基准：评估电商领域Web Agent",
+    "line": "提出Amazon-Bench基准，用网页内容生成覆盖多种电商功能的查询，并自动评估Web Agent的性能与安全性。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:49.193448+00:00",
+    "url": "https://aclanthology.org/2026.acl-long.68.pdf",
+    "site": "https://mmaihot.com/papers/title%3A1f9cd416efa40f53da01fc1949a8ccdb0554ddcc0a8cbcd051721d9dc0e566d4",
+    "authors": [
+      "Xianren Zhang",
+      "Shreyas Prasad",
+      "Di Wang",
+      "Qiuhai Zeng",
+      "Suhang Wang",
+      "Wenbo Yan",
+      "Mat Hans"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.acl-long.68.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-retail",
+        "zh": "电商零售",
+        "en": "Commerce & Retail"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "web",
+        "zh": "网页操作",
+        "en": "Web"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.acl-long.68.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-06T11:00:40.448Z",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/",
+        "attemptedAt": "2026-12-06T11:00:40.448Z"
+      },
+      "catalogDirection": {
+        "id": "agent",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "39c2f2349d9226dd4bb13b89044c2ae0"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-10"
+  },
+  {
+    "id": "title:761272270f4e7c700c68337e71c4199e1e03d624dbd0d02f7a82424aee160444",
+    "kind": "conference",
+    "title": "A History-Aware Visually Grounded Critic for Computer Use Agents",
+    "titleZh": "面向计算机使用智能体的历史感知视觉接地评论器",
+    "line": "提出HIVIG测试时框架，用历史感知与视觉接地的多模态评论器评估GUI动作，在网页、移动和桌面基准上提升成功率。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:32.635517+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.2147.pdf",
+    "site": "https://mmaihot.com/papers/title%3A761272270f4e7c700c68337e71c4199e1e03d624dbd0d02f7a82424aee160444",
+    "authors": [
+      "Jaewoo Lee",
+      "Zaid Khan",
+      "Archiki Prasad",
+      "Justin Chen",
+      "Supriyo Chakraborty",
+      "Kartik Balasubramaniam",
+      "Sambit Sahu",
+      "Elias Stengel-Eskin",
+      "Hyunji Lee",
+      "Mohit Bansal"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.2147.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2147.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T02:03:04.112Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T02:03:04.112Z"
+      },
+      "catalogDirection": {
+        "id": "agent",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "3921ec14c11701bcda982c25580b8200"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-10"
+  },
+  {
     "id": "arxiv:2612.00957",
     "kind": "arxiv",
     "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
