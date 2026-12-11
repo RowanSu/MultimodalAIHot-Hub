@@ -1,5 +1,177 @@
 [
   {
+    "id": "arxiv:2612.15482",
+    "kind": "arxiv",
+    "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+    "titleZh": "面向长时程个人视觉数据的推理学习",
+    "line": "构建个人照片历史问答基准，提出可训练智能体camroll-agent，学习检索证据并决定何时从文本记忆转向视觉检查。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.15482",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-10T04:25:41.065482+00:00",
+    "url": "https://arxiv.org/abs/2612.15482",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.15482",
+    "authors": [
+      "Thao Nguyen",
+      "Viet Nguyen",
+      "Krishna Kumar Singh",
+      "Eli Shechtman",
+      "Alexei A. Efros",
+      "Yong Jae Lee",
+      "Yuheng Li"
+    ],
+    "arxivId": "2612.15482",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.15482",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T05:14:37.641Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.15482",
+        "upvotes": 5,
+        "observedAt": "2026-12-10T23:10:49.041Z"
+      },
+      "catalogDirection": {
+        "id": "agent",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "ce42cfe91b85b6de4ccae02056c88ec4"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-10T05:14:37.641Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "arxiv:2612.13699",
+    "kind": "arxiv",
+    "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+    "titleZh": "TWMI-Bench：跨多图主动视觉智能体基准评测",
+    "line": "论文提出TWMI-Bench基准，评测多模态模型跨多图选择与协调视觉工具的能力，最强模型准确率仅62.86%。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.13699",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T10:25:21.099213+00:00",
+    "url": "https://arxiv.org/abs/2612.13699",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.13699",
+    "authors": [
+      "Xiaoyu Liu",
+      "Yongdong Luo",
+      "Yuhao Chen",
+      "YiFan Zhang",
+      "Minghua Wu",
+      "Xiawu Zheng",
+      "Yibo Hu",
+      "Meiguang Jin",
+      "Chaoyou Fu"
+    ],
+    "arxivId": "2612.13699",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.13699",
+        "likes": 18,
+        "views": 53,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T12:13:00.300Z"
+      },
+      "codeOrigin": "huggingface",
+      "alphaxivHot": {
+        "position": 19,
+        "observedAt": "2026-12-11T07:13:46.311Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.13699",
+        "upvotes": 35,
+        "observedAt": "2026-12-11T07:11:13.784Z"
+      },
+      "catalogDirection": {
+        "id": "agent",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "d8831e161686fb8d79b322f31d77a176"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 31,
+          "upvotes": 35,
+          "observedAt": "2026-12-11T07:11:13.784Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 72,
+          "upvotes": 35,
+          "observedAt": "2026-12-11T07:11:13.784Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-10T12:13:00.300Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-11"
+  },
+  {
     "id": "arxiv:2612.11416",
     "kind": "arxiv",
     "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",

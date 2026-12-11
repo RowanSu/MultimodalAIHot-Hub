@@ -1,5 +1,444 @@
 [
   {
+    "id": "arxiv:2612.14355",
+    "kind": "arxiv",
+    "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
+    "titleZh": "面向VLA上下文学习的绑定与重建后训练",
+    "line": "提出BRIDGE后训练方法，通过绑定动作与观测指令token并重建演示动作，提升VLA策略的上下文学习与新任务适应能力。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.14355",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-10T04:25:33.780877+00:00",
+    "url": "https://arxiv.org/abs/2612.14355",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.14355",
+    "authors": [
+      "Taewook Kang",
+      "Minjae Lee",
+      "Minjae Lee",
+      "Jonghyun Choi"
+    ],
+    "arxivId": "2612.14355",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.14355",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T05:15:50.794Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.14355",
+        "upvotes": 16,
+        "observedAt": "2026-12-11T07:11:13.784Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "eb9fb1d0a192809af2340f2bb471b622"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 85,
+          "upvotes": 16,
+          "observedAt": "2026-12-11T07:11:13.784Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-10T05:15:50.794Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "arxiv:2612.14271",
+    "kind": "arxiv",
+    "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+    "titleZh": "FreeGround：用高斯混合模型统一3D自由空间与物体定位",
+    "line": "FreeGround用高斯混合密度统一多视角图像中的3D自由空间、表面与物体定位，自由空间定位较智能体方法提升22%。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.14271",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-10T04:25:33.897128+00:00",
+    "url": "https://arxiv.org/abs/2612.14271",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.14271",
+    "authors": [
+      "Omar Alama",
+      "Rajesh Padgilwar",
+      "Anthony Tan",
+      "Omid Alizadeh",
+      "Sebastian Scherer",
+      "Luca Carlone"
+    ],
+    "arxivId": "2612.14271",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.14271",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T05:15:08.539Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.14271",
+        "upvotes": 2,
+        "observedAt": "2026-12-10T23:10:49.041Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "f821977ed70875fb8dad4db4ad801daf"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-10T05:15:08.539Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "arxiv:2612.14234",
+    "kind": "arxiv",
+    "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
+    "titleZh": "通过免训练指令回写引导冻结的视觉-语言-动作策略",
+    "line": "论文发现Type A VLA模型的语言特征可写入动作专家读取的图像键值，提出免训练指令回写，将命名杯子抓取率从50.8%提升至94.2%。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.14234",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-10T04:25:33.910637+00:00",
+    "url": "https://arxiv.org/abs/2612.14234",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.14234",
+    "authors": [
+      "Yu-Fan Lin",
+      "Chih-Chung Hsu",
+      "Xin Li",
+      "Ming-Ching Chang"
+    ],
+    "arxivId": "2612.14234",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.14234",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T05:15:01.131Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.14234",
+        "upvotes": 1,
+        "observedAt": "2026-12-10T23:10:49.041Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "51319d705bda32744bf2a920dd898f61"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-10T05:15:01.131Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "arxiv:2612.00978",
+    "kind": "arxiv",
+    "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+    "titleZh": "Kairos3.2：面向可靠具身智能体的世界-动作预训练可操控性中心扩展",
+    "line": "提出可操控性中心的世界-动作基础模型，将自我中心预训练扩展至20万小时，显著提升真实机器人少样本与跨具身操作成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.00978",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-02T16:25:42.573635+00:00",
+    "url": "https://arxiv.org/abs/2612.00978",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.00978",
+    "authors": [
+      "Shan You",
+      "Fei Wang",
+      "Wenhao Li",
+      "Ruixuan Zhang",
+      "Feng Lv",
+      "Qiming Zhang",
+      "Pu Li",
+      "Zheng Zhang",
+      "Zeyu Liu",
+      "Yuwei Zhang",
+      "Kangkang Zhu",
+      "Zhi Tao",
+      "Cong Wan",
+      "Zhisheng Zheng",
+      "Qiao Tang",
+      "Ziyi Zhang",
+      "Qiang Wu",
+      "Xiaoming Wu",
+      "Xuzeng Fan",
+      "Shaopeng Yin",
+      "Bixuan Jin",
+      "Xiu Su",
+      "Tao Huang",
+      "Chen Change Loy",
+      "Dacheng Tao",
+      "Xiaogang Wang"
+    ],
+    "arxivId": "2612.00978",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "world-model",
+        "zh": "世界模型",
+        "en": "World Models"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.00978",
+        "likes": 0,
+        "views": 2,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T18:11:20.664Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.00978",
+        "upvotes": 29,
+        "observedAt": "2026-12-11T07:11:13.784Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 40,
+          "upvotes": 29,
+          "observedAt": "2026-12-11T07:11:13.784Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 96,
+          "upvotes": 29,
+          "observedAt": "2026-12-11T07:11:13.784Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-02T18:11:20.664Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "arxiv:2611.39809",
+    "kind": "arxiv",
+    "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+    "titleZh": "自我改进的具身智能体：从虚拟世界迈向真实世界",
+    "line": "提出EVA框架，让具身智能体在逐步逼近现实的虚拟环境中递归自我改进，最终迁移到真实世界。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2611.39809",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T04:25:37.327108+00:00",
+    "url": "https://arxiv.org/abs/2611.39809",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.39809",
+    "authors": [
+      "Chang Dong",
+      "Jiatong Xia",
+      "Wenxuan Song",
+      "Lishan Yang",
+      "Jiajun Liu",
+      "King Hang Wong",
+      "Fuhao Li",
+      "Yikai Qin",
+      "Wenze Wang",
+      "Mingjian Liang",
+      "Junlin Hao",
+      "Yue Chen",
+      "Yutao Ouyang",
+      "Wenbo Zhang",
+      "Huazhe Xu",
+      "Chao Yu",
+      "Hao Dong",
+      "Flood Sung",
+      "Xionghui Chen",
+      "Haoang Li",
+      "Shiyu Huang",
+      "Feras Dayoub",
+      "Minh Hoai",
+      "Lingqiao Liu",
+      "Mengdi Xu"
+    ],
+    "arxivId": "2611.39809",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "world-model",
+        "zh": "世界模型",
+        "en": "World Models"
+      },
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.39809",
+        "likes": 0,
+        "views": 2,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T09:11:18.723Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.39809",
+        "upvotes": 20,
+        "observedAt": "2026-12-11T07:11:13.784Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 66,
+          "upvotes": 20,
+          "observedAt": "2026-12-11T07:11:13.784Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-01T09:11:18.723Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-11"
+  },
+  {
     "id": "arxiv:2612.07734",
     "kind": "arxiv",
     "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",

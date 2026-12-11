@@ -1,5 +1,307 @@
 [
   {
+    "id": "arxiv:2612.15336",
+    "kind": "arxiv",
+    "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+    "titleZh": "重新审视视觉语言模型权重剪枝中的校准：来源选择、流设计与模块敏感度",
+    "line": "系统研究VLM剪枝的校准数据与多模态流设计，发现任务匹配不可靠、共享流偏向视觉而牺牲文本，模块需求不对称。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.15336",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-10T04:25:30.644614+00:00",
+    "url": "https://arxiv.org/abs/2612.15336",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.15336",
+    "authors": [
+      "Hanyun Cui",
+      "Fansen Meng",
+      "Yuan Meng",
+      "Yufeng Yao",
+      "Kangye Ji",
+      "Zhi Wang"
+    ],
+    "arxivId": "2612.15336",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.15336",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T06:19:23.698Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.15336",
+        "upvotes": 4,
+        "observedAt": "2026-12-11T04:25:28.340Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "c28b40e42a7aef3136e96665b7d41a2f"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-10T06:19:23.698Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "arxiv:2612.06803",
+    "kind": "arxiv",
+    "title": "Learning Variable Length Visual Tokens for Efficient Vision Language Models",
+    "titleZh": "学习可变长度视觉token以实现高效视觉语言模型",
+    "line": "提出VLVLM，用轻量边界预测器动态分块图像token，在4倍压缩下保留89%文本密集任务性能。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.06803",
+    "date": "2026-12-07",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-07T10:25:59.655464+00:00",
+    "url": "https://arxiv.org/abs/2612.06803",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.06803",
+    "authors": [
+      "Yusen Peng",
+      "Valentin Hofmann",
+      "Yuki M Asano",
+      "Sachin Kumar"
+    ],
+    "arxivId": "2612.06803",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.06803",
+        "likes": 0,
+        "views": 3,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T11:12:23.551Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.06803",
+        "upvotes": 3,
+        "observedAt": "2026-12-10T23:10:49.041Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "630c4e7085496601b65cfb6e74a5925e"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-07T11:12:23.551Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "title:77c6901df87c6923406cc44cd136bb1165347ce6cc6917140fd23d71eaca7cba",
+    "kind": "conference",
+    "title": "A Picture is Worth a Thousand Words? An Empirical Study of Aggregation Strategies for Visual Financial Document Retrieval",
+    "titleZh": "一图胜千言？视觉金融文档检索聚合策略的实证研究",
+    "line": "构建金融文档诊断基准，发现单向量聚合会掩盖patch级语义变化，根因是全局纹理主导。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:55.87715+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.775.pdf",
+    "site": "https://mmaihot.com/papers/title%3A77c6901df87c6923406cc44cd136bb1165347ce6cc6917140fd23d71eaca7cba",
+    "authors": [
+      "Ho Hung Lim",
+      "Yi Yang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.775.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.775.pdf",
+        "matched": false,
+        "checkedAt": "2026-12-06T11:16:13.547Z",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/",
+        "attemptedAt": "2026-12-06T11:16:13.547Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "35f80c8b5aa34fdbb3d1e3af5bce05ce"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "title:0b9893e2e0a71f7a0f7c3a1a5013d66414bcc9719a7b39702fa3fd2562858adb",
+    "kind": "conference",
+    "title": "A Robust Optimization Guided Pruning Framework for Vision and Large Language Models",
+    "titleZh": "面向视觉与大型语言模型的鲁棒优化引导剪枝框架",
+    "line": "提出RobOP鲁棒优化框架，将校准数据噪声与算法更新不确定性纳入一次性剪枝，提升视觉与语言大模型压缩效果。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:52:43.82283+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/afriat26a/afriat26a.pdf",
+    "site": "https://mmaihot.com/papers/title%3A0b9893e2e0a71f7a0f7c3a1a5013d66414bcc9719a7b39702fa3fd2562858adb",
+    "authors": [
+      "Gabriel Afriat",
+      "Hussein Hazimeh",
+      "Dimitris Paparas",
+      "Rahul Mazumder"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/afriat26a/afriat26a.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/afriat26a/afriat26a.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T16:02:16.686Z",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/",
+        "attemptedAt": "2026-12-07T16:02:16.686Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "193adf78e8cf2cef0d3371489c11fc07"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-11"
+  },
+  {
     "id": "arxiv:2612.04778",
     "kind": "arxiv",
     "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",

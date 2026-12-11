@@ -1,5 +1,194 @@
 [
   {
+    "id": "title:788c95c98c932f9ef8641c116deb704ccb5d9dbf8c5bbcf3dc9331233fc7aa07",
+    "kind": "conference",
+    "title": "A Structured, Tagged, and Localized Visual Question Answering Dataset with Full Sentence Answers and Scene Graphs for Chest X-ray Images",
+    "titleZh": "面向胸片图像、带完整句子答案与场景图的结构化标签化本地化视觉问答数据集",
+    "line": "作者构建了含4200万问答对、边界框与结构化标签的胸片VQA数据集CXR-QBA，以支持更精细的医学图像问答。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:45.957463+00:00",
+    "url": "https://openreview.net/pdf?id=LrmyW9JLYq",
+    "site": "https://mmaihot.com/papers/title%3A788c95c98c932f9ef8641c116deb704ccb5d9dbf8c5bbcf3dc9331233fc7aa07",
+    "authors": [
+      "Philip Müller",
+      "Friederike Jungmann",
+      "Georgios Kaissis",
+      "Daniel Rueckert"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=LrmyW9JLYq",
+    "domains": [
+      "medical-imaging",
+      "science"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "app-discovery",
+        "zh": "科研发现",
+        "en": "Scientific Discovery"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "github": {
+        "stars": 8,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-04T07:36:24.243Z",
+        "repository": "philip-mueller/mimic-ext-cxr-qba"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=LrmyW9JLYq",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/",
+        "attemptedAt": "2026-12-11T01:26:00.841Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-04T08:36:24.374Z",
+        "checkedAt": "2026-12-04T07:36:24.374Z",
+        "repository": "philip-mueller/mimic-ext-cxr-qba"
+      },
+      "catalogDirection": {
+        "id": "interdisciplinary",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "e5a12d056c56a36f774832c94494dc1d"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "title:8d5f60722cb1b4bab9b820d2866f3d4a0003d6b6fd7d0a38191d772f75e02d55",
+    "kind": "arxiv",
+    "title": "A Systematic Evaluation of Co-folding Model Representations for Small-Molecule Learning",
+    "titleZh": "共折叠模型表征用于小分子学习的系统性评估",
+    "line": "系统评估蛋白质-配体共折叠模型Boltz2的配体表征，发现其在小分子任务上可媲美或超越现有模型。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=9cpiiqZlW0",
+    "site": "https://mmaihot.com/papers/title%3A8d5f60722cb1b4bab9b820d2866f3d4a0003d6b6fd7d0a38191d772f75e02d55",
+    "authors": [
+      "Hyosoon Jang",
+      "Hyunjin Seo",
+      "Honghui Kim",
+      "Taewon Kim",
+      "Yunhui Jang",
+      "Seonghyun Park",
+      "Sungsoo Ahn"
+    ],
+    "arxivId": "2602.13249",
+    "conferenceUrl": "https://openreview.net/pdf?id=9cpiiqZlW0",
+    "domains": [
+      "science"
+    ],
+    "scenarios": [
+      {
+        "id": "app-discovery",
+        "zh": "科研发现",
+        "en": "Scientific Discovery"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "science",
+        "zh": "科学研究",
+        "en": "Science"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 17,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:14:22.695Z",
+        "repository": "hsjang0/boltz-as-FM"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.13249",
+        "likes": 7,
+        "views": 148,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T21:11:19.555Z"
+      },
+      "paperLinks": {
+        "matched": true,
+        "sourceId": "154961",
+        "projectUrl": "https://github.com/hsjang0/boltz-as-FM"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T05:14:22.794Z",
+        "checkedAt": "2026-12-06T04:14:22.794Z",
+        "repository": "hsjang0/boltz-as-FM"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "5faaf5122b45ec6210522eae6deff5d8"
+      },
+      "alphaXivCheckedAt": "2026-12-07T21:11:19.555Z",
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-07T13:05:39.616Z"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-11"
+  },
+  {
     "id": "arxiv:2612.13564",
     "kind": "arxiv",
     "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",

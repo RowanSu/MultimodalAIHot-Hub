@@ -1,5 +1,268 @@
 [
   {
+    "id": "title:7f73413d4b2a37ab0c2b1b151d63b105ff7d6baede5eb84aaa6d2f535d33fcf3",
+    "kind": "arxiv",
+    "title": "A Principled Optimal Transport Framework for Frame Selection in Long Video Understanding",
+    "titleZh": "面向长视频理解帧选择的原则性最优传输框架",
+    "line": "提出OTFS最优传输框架，将多源证据映射到视频帧，实现无训练的长视频帧选择，在三个基准上优于强基线。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://openreview.net/pdf?id=4XADBFGyMq",
+    "site": "https://mmaihot.com/papers/title%3A7f73413d4b2a37ab0c2b1b151d63b105ff7d6baede5eb84aaa6d2f535d33fcf3",
+    "authors": [
+      "Ziwei Zhao",
+      "Yuhang Liu"
+    ],
+    "arxivId": "2610.27692",
+    "conferenceUrl": "https://openreview.net/pdf?id=4XADBFGyMq",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "long-video",
+        "zh": "长视频",
+        "en": "Long Video"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:14:13.838Z",
+        "repository": "barry664/OTFS"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2610.27692",
+        "likes": 7,
+        "views": 58,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T21:11:22.610Z"
+      },
+      "paperLinks": {
+        "matched": true,
+        "sourceId": "155583",
+        "projectUrl": "https://github.com/barry664/OTFS"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T05:14:13.879Z",
+        "checkedAt": "2026-12-06T04:14:13.879Z",
+        "repository": "barry664/OTFS"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "a4d11d4cc0269a7aff05acd9bb5109ac"
+      },
+      "alphaXivCheckedAt": "2026-12-07T21:11:22.610Z",
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-07T13:00:10.156Z"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "title:eba9ebb130ccf5b8420bf58f52bf63e140375e142e8990a026fca62695182ea8",
+    "kind": "conference",
+    "title": "A Training-Free Framework for Long Video Understanding via Video-Query-Options Similarity",
+    "titleZh": "基于视频-查询-选项相似度的免训练长视频理解框架",
+    "line": "提出免训练框架，结合自适应帧采样、动态分辨率分配与视频-查询-选项相似度，提升MLLM长视频理解准确率。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:48:14.774133+00:00",
+    "url": "https://openreview.net/pdf?id=hfMfYMoRLk",
+    "site": "https://mmaihot.com/papers/title%3Aeba9ebb130ccf5b8420bf58f52bf63e140375e142e8990a026fca62695182ea8",
+    "authors": [
+      "Zhirong Wu",
+      "Xiaodong Wang",
+      "Langling Huang",
+      "Teng Xu",
+      "Peixi Peng"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=hfMfYMoRLk",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "long-video",
+        "zh": "长视频",
+        "en": "Long Video"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=hfMfYMoRLk",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/",
+        "attemptedAt": "2026-12-11T06:11:28.733Z"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "7c0e4ab0139f9b8689b45d1ecfe2db5f"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "title:f1ee86087ff2a1172b55c8eba88ec33b82df06cf81815d2cbd0037a53789311a",
+    "kind": "conference",
+    "title": "A Training-Free Video Moment Retrieval Framework via Selection from Multiple Visual Prompts",
+    "titleZh": "一种通过多视觉提示选择实现的免训练视频时刻检索框架",
+    "line": "提出事件分割、目标检测与关键帧标记三种视觉提示，并用Yes/No概率差选择机制在免训练下提升视频时刻检索性能。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=paLWDpXw1a",
+    "site": "https://mmaihot.com/papers/title%3Af1ee86087ff2a1172b55c8eba88ec33b82df06cf81815d2cbd0037a53789311a",
+    "authors": [
+      "Xun Mo",
+      "Shengtao Guo",
+      "Yongwei Nie",
+      "Fei Ma",
+      "Xuemiao Xu",
+      "Chengjiang Long"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=paLWDpXw1a",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:15:54.803Z",
+        "repository": "MachineT-T/SelectVP"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=paLWDpXw1a",
+        "matched": true,
+        "sourceId": "149512",
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "projectUrl": "https://github.com/MachineT-T/SelectVP",
+        "attemptedAt": "2026-12-10T21:07:50.938Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T05:15:54.828Z",
+        "checkedAt": "2026-12-06T04:15:54.828Z",
+        "repository": "MachineT-T/SelectVP"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "439c327cde016bd7a76a38a58bd735c5"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-11"
+  },
+  {
     "id": "arxiv:2612.11333",
     "kind": "arxiv",
     "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",

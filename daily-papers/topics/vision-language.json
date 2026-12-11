@@ -1,5 +1,437 @@
 [
   {
+    "id": "arxiv:2612.13820",
+    "kind": "arxiv",
+    "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+    "titleZh": "PsyPhys-Bench：视觉-语言模型能否从人脸感知心理与生理状态？",
+    "line": "论文构建PsyPhys-Bench系统评测31个VLM从人脸感知心理与生理状态，发现生理信号感知失败源于视觉编码器，并提出PsyPhys-VLM改进。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.13820",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-10T04:25:40.174435+00:00",
+    "url": "https://arxiv.org/abs/2612.13820",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.13820",
+    "authors": [
+      "Yifei Li",
+      "Juncheng Yan",
+      "Naichuan Zheng",
+      "Jack Tang",
+      "Peiyu Wang",
+      "Mingyu Zhang",
+      "Yiru Zhang",
+      "Wenrui Liang",
+      "Sicheng Dai",
+      "Yuntao Wang",
+      "Yuanchun Shi"
+    ],
+    "arxivId": "2612.13820",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.13820",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T05:14:37.917Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.13820",
+        "upvotes": 116,
+        "observedAt": "2026-12-11T07:11:13.784Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "e2e541b70fb90d8084bf9b6f9fd0d264"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 5,
+          "upvotes": 116,
+          "observedAt": "2026-12-11T07:11:13.784Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 11,
+          "upvotes": 116,
+          "observedAt": "2026-12-11T07:11:13.784Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-10T05:14:37.917Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "arxiv:2612.14240",
+    "kind": "arxiv",
+    "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
+    "titleZh": "SAMTok-v2：面向大规模密集定位数据的灵活提示对象tokenizer",
+    "line": "SAMTok-v2用点、框、掩码灵活提示将对象编码为两个token，配合DenseWorld-v2密集定位数据与多专家蒸馏，实现区域理解与掩码生成。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.14240",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-10T04:25:33.903135+00:00",
+    "url": "https://arxiv.org/abs/2612.14240",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.14240",
+    "authors": [
+      "Haobo Yuan",
+      "Yueyi Sun",
+      "Yujing Wang",
+      "Ceyuan Yang",
+      "Haodong Duan",
+      "Xin Zhang",
+      "Ming Zeng",
+      "Cheng Chen",
+      "Guangcan Mai",
+      "Lu Qi",
+      "Yunhai Tong",
+      "Tao Zhang",
+      "Yikang Zhou",
+      "Yuhao Wang",
+      "Haochen Wang",
+      "Jiacong Wang",
+      "Qingyu Shi",
+      "Dengxian Gong",
+      "Zhengdong Hu",
+      "Yuanzheng Wu",
+      "Zhuochen Wang",
+      "Bingyue Peng",
+      "Ming-Hsuan Yang",
+      "Xiangtai Li"
+    ],
+    "arxivId": "2612.14240",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      },
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.14240",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T05:15:01.400Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.14240",
+        "upvotes": 34,
+        "observedAt": "2026-12-11T07:11:13.784Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "74066b98b2ba6693b4bbc1397595ebfa"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 33,
+          "upvotes": 34,
+          "observedAt": "2026-12-11T07:11:13.784Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 76,
+          "upvotes": 34,
+          "observedAt": "2026-12-11T07:11:13.784Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-10T05:15:01.400Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "title:55c0edc9e07f41a5517ed5187e3f6d9e2130ed70678954b0431de3d933cb3652",
+    "kind": "conference",
+    "title": "A Progressive Evidence Localization Framework Based on Wasserstein Gradient Flows for Document Visual Question Answering",
+    "titleZh": "基于Wasserstein梯度流的文档视觉问答渐进式证据定位框架",
+    "line": "提出基于Wasserstein梯度流的渐进式证据定位框架，将文档视觉问答中的证据定位建模为最优传输问题，实现由粗到细的精确证据区域刻画。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:50.840465+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26jd/wang26jd.pdf",
+    "site": "https://mmaihot.com/papers/title%3A55c0edc9e07f41a5517ed5187e3f6d9e2130ed70678954b0431de3d933cb3652",
+    "authors": [
+      "Haosen Wang",
+      "Jing Xiao",
+      "Mengqiao Li",
+      "Xuanze Wang",
+      "Mingzheng Zhang",
+      "Xiaowang Zhang",
+      "Zhiyong Feng"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26jd/wang26jd.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      },
+      {
+        "id": "document",
+        "zh": "文档OCR",
+        "en": "Documents & OCR"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26jd/wang26jd.pdf",
+        "matched": false,
+        "checkedAt": "2026-12-07T07:44:25.835Z",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/",
+        "attemptedAt": "2026-12-07T07:44:25.835Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "233719e938e4ee0d6e38cdbdd2fea977"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "title:56a77e7df49a23099a240d6aae93e8e4e6d259419b6560a3cb6f78d7779c50d3",
+    "kind": "conference",
+    "title": "A Rich Knowledge Space for Scalable Deepfake Detection",
+    "titleZh": "面向可扩展深度伪造检测的丰富知识空间",
+    "line": "构建360万张人脸图像的多模态深度伪造数据集，并微调CLIP实现可扩展的深度伪造检测。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:48:14.347597+00:00",
+    "url": "https://openreview.net/pdf?id=hNd5L7WnjC",
+    "site": "https://mmaihot.com/papers/title%3A56a77e7df49a23099a240d6aae93e8e4e6d259419b6560a3cb6f78d7779c50d3",
+    "authors": [
+      "Inho Jung",
+      "Hyeongjun Choi",
+      "Binh M. Le",
+      "Hohyun Na",
+      "Simon S. Woo"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=hNd5L7WnjC",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "industrial-anomaly",
+        "zh": "工业异常",
+        "en": "Industrial Anomalies"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=hNd5L7WnjC",
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/",
+        "attemptedAt": "2026-12-11T05:38:59.548Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "f99b8d56779deab97ae944a58c545f49"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "title:8293a35c7b22d48faa873711e5ee1b5d4b0fc60e528ffa3b6114fa33bd34fe9d",
+    "kind": "conference",
+    "title": "A Thousand Words or An Image: Studying the Influence of Persona Modality in Multimodal LLM s",
+    "titleZh": "千言万语还是一张图：研究多模态大模型中人物属性模态的影响",
+    "line": "论文提出人物属性具身作为MLLM视觉定位诊断任务，构建四模态平行数据集，发现模型常低估视觉信息。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:35.846447+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1564.pdf",
+    "site": "https://mmaihot.com/papers/title%3A8293a35c7b22d48faa873711e5ee1b5d4b0fc60e528ffa3b6114fa33bd34fe9d",
+    "authors": [
+      "Julius Broomfield",
+      "Kartik Sharma",
+      "Srijan Kumar"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.1564.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1564.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T02:08:32.594Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T02:08:32.594Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "104c414b14419b2642b3629e1b2abdda"
+      },
+      "abstractCheckedAt": "2026-12-06T05:09:04.630815+00:00"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-11"
+  },
+  {
     "id": "doi:10.18653/v1/2026.acl-industry.99",
     "kind": "conference",
     "title": "A Multistage Extraction Pipeline for Long Scanned Financial Documents: An Empirical Study in Industrial KYC Workflows",

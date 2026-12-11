@@ -1,5 +1,239 @@
 [
   {
+    "id": "title:8217ca1e06b7bc9bde7728f1f5d332a9893a23a06af4d407eb144cf309dee2dc",
+    "kind": "conference",
+    "title": "A Shaky Voice Is Not Always a Dodge: Benchmarking Textual and Vocal Evasion Detection in Earnings Calls",
+    "titleZh": "颤抖的声音不总是回避：财报电话会议中文本与语音回避检测基准",
+    "line": "提出DualEvasion基准，联合文本与语音置信度检测财报问答中的回避行为，发现多模态模型难以识别语音线索。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:35.953482+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1056.pdf",
+    "site": "https://mmaihot.com/papers/title%3A8217ca1e06b7bc9bde7728f1f5d332a9893a23a06af4d407eb144cf309dee2dc",
+    "authors": [
+      "Mirae Kim",
+      "Seonghun Jeong",
+      "Youngjun Kwak"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.1056.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1056.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T02:08:02.443Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T02:08:02.443Z"
+      },
+      "catalogDirection": {
+        "id": "audio",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "697900690daf76df0448d61e2316291a"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "title:2a681ca2a7c45f45f863255d2974034591a034d5a416a26c0568396247230530",
+    "kind": "conference",
+    "title": "A Simple Method to Enhance Pre-trained Language Models with Speech Tokens for Classification",
+    "titleZh": "一种用语音token增强预训练语言模型以用于分类的简单方法",
+    "line": "提出用lasso特征选择筛选语音token并自监督适配语言模型，在分类任务上优于单模态与大SpeechLM。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:34.462071+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.21.pdf",
+    "site": "https://mmaihot.com/papers/title%3A2a681ca2a7c45f45f863255d2974034591a034d5a416a26c0568396247230530",
+    "authors": [
+      "Nicolás Calbucura",
+      "José Guillen",
+      "Valentin Barriere"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.21.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:13:14.511Z",
+        "repository": "salocinc/EMNLP26SpeechTokLLM"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.21.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T01:39:19.499Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T01:39:19.499Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T05:13:14.537Z",
+        "checkedAt": "2026-12-06T04:13:14.537Z",
+        "repository": "salocinc/EMNLP26SpeechTokLLM"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "cb8b9413be21d8c4672c78ee1948a69c"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "title:6e6b03c638871a2bb8a35381714f3ac5711250e5b9c0635b9f79370b4255a81a",
+    "kind": "conference",
+    "title": "A Survey of Audio Reasoning in Audio Foundation Models",
+    "titleZh": "音频基础模型中的音频推理综述",
+    "line": "该综述首次系统梳理多模态基础模型中的音频推理，将其定义为基于声学证据的推理增强生成，并区分音频到文本与音频到语音两类设定。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:32.34475+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.349.pdf",
+    "site": "https://mmaihot.com/papers/title%3A6e6b03c638871a2bb8a35381714f3ac5711250e5b9c0635b9f79370b4255a81a",
+    "authors": [
+      "Zhihan Guo",
+      "Wenqian Cui",
+      "Guan-Ting Lin",
+      "Daxin Tan",
+      "Jingyao Li",
+      "Qiyong Zheng",
+      "Dingdong Wang",
+      "Jing Xiong",
+      "Han Shi",
+      "Jiaya Jia",
+      "Irwin King"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.349.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      },
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.349.pdf",
+        "matched": false,
+        "checkedAt": "2026-12-07T02:00:18.167Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T02:00:18.167Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "61254ec98d6c38d3afc2239be00eef58"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-11"
+  },
+  {
     "id": "arxiv:2612.12517",
     "kind": "arxiv",
     "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",

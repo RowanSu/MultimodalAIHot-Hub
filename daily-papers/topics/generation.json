@@ -1,5 +1,493 @@
 [
   {
+    "id": "arxiv:2612.14375",
+    "kind": "arxiv",
+    "title": "$A^2$-R1: Aesthetics Censorship Circumvention via Reinforcement Learning",
+    "titleZh": "$A^2$-R1：基于强化学习的美学审查规避",
+    "line": "论文构建ACC-Bench基准并提出强化学习训练的提示重写器$A^2$-R1，使冻结文生图模型仅用正向提示生成反美学图像。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.14375",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-10T04:25:33.752977+00:00",
+    "url": "https://arxiv.org/abs/2612.14375",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.14375",
+    "authors": [
+      "Wenqi Guo",
+      "Kuan-Hao Huang",
+      "Jiayi Xu"
+    ],
+    "arxivId": "2612.14375",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.14375",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T05:15:51.383Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.14375",
+        "upvotes": 3,
+        "observedAt": "2026-12-11T04:25:28.341Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "12982b648a791d6ccf0d92fee1384a56"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-10T05:15:51.383Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "arxiv:2612.14481",
+    "kind": "arxiv",
+    "title": "Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion",
+    "titleZh": "带条件吸引与边缘排斥的文本到图像扩散蒸馏",
+    "line": "提出CAMR框架，用条件吸引与边缘排斥替代辅助模型，实现高效少步文本到图像扩散蒸馏。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.14481",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-10T04:25:33.585822+00:00",
+    "url": "https://arxiv.org/abs/2612.14481",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.14481",
+    "authors": [
+      "Lu Wang",
+      "Zhenyu Zhou",
+      "Can Wang",
+      "Chun Chen",
+      "Zeyu Zheng",
+      "Defang Chen"
+    ],
+    "arxivId": "2612.14481",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.14481",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T05:16:34.266Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.14481",
+        "upvotes": 3,
+        "observedAt": "2026-12-11T04:25:28.340Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "67bbd32c6e0dcee26a3318e8f1dd2fe9"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-10T05:16:34.266Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "arxiv:2612.13678",
+    "kind": "arxiv",
+    "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+    "titleZh": "Program2Video：以视觉程序作为可控视频生成的统一词汇",
+    "line": "提出用DSL视觉程序统一编码身份、位置、运动与时间，编译为控制视频并微调视频扩散模型，实现更精确的可控视频生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.13678",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T10:25:21.12091+00:00",
+    "url": "https://arxiv.org/abs/2612.13678",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.13678",
+    "authors": [
+      "Niladri Shekhar Dutt",
+      "Hyeonho Jeong",
+      "Niloy J. Mitra",
+      "Jakub Fiser"
+    ],
+    "arxivId": "2612.13678",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.13678",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T11:12:52.945Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.13678",
+        "upvotes": 21,
+        "observedAt": "2026-12-11T07:11:13.784Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "12cb2739bf06e4810c4d035a84960252"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 58,
+          "upvotes": 21,
+          "observedAt": "2026-12-11T07:11:13.784Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-09T11:12:52.945Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "arxiv:2611.40295",
+    "kind": "arxiv",
+    "title": "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing",
+    "titleZh": "ThinkerBell：先理解后生成的轨迹条件视频运动编辑",
+    "line": "提出先理解稀疏轨迹再生成的视频运动编辑框架，联合轨迹推理器与生成器，提升目标视频保真度与轨迹可控性。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2611.40295",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T10:25:54.587158+00:00",
+    "url": "https://arxiv.org/abs/2611.40295",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.40295",
+    "authors": [
+      "Minjung Shin",
+      "Sooyeon Go",
+      "Dongseok Shim",
+      "Takashi Shibuya",
+      "Shusuke Takahashi",
+      "Wei-Yao Wang",
+      "Youngjung Uh",
+      "Yuki Mitsufuji"
+    ],
+    "arxivId": "2611.40295",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.40295",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T11:11:43.597Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.40295",
+        "upvotes": 32,
+        "observedAt": "2026-12-11T07:11:13.784Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 88,
+          "upvotes": 32,
+          "observedAt": "2026-12-11T07:11:13.784Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-01T11:11:43.597Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "arxiv:2511.19004",
+    "kind": "arxiv",
+    "title": "A Self-Conditioned Representation Guided Diffusion Model for Realistic Text-to-LiDAR Scene Generation",
+    "titleZh": "一种自条件表征引导的扩散模型用于真实感文本到LiDAR场景生成",
+    "line": "提出自条件表征引导的文本到LiDAR扩散模型T2LDM，并构建T2nuScenes基准，生成更真实的三维场景。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:36.964531+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qu_A_Self-Conditioned_Representation_Guided_Diffusion_Model_for_Realistic_Text-to-LiDAR_Scene_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.19004",
+    "authors": [
+      "Wentao Qu",
+      "Guofeng Mei",
+      "Yang Wu",
+      "YongShun Gong",
+      "Xiaoshui Huang",
+      "Liang Xiao"
+    ],
+    "arxivId": "2511.19004",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qu_A_Self-Conditioned_Representation_Guided_Diffusion_Model_for_Realistic_Text-to-LiDAR_Scene_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D生成",
+        "en": "3D Generation"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 93,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T16:12:24.192Z",
+        "repository": "QWTforGithub/T2LDM"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.19004",
+        "likes": 2,
+        "views": 51,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T18:19:30.738Z"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qu_A_Self-Conditioned_Representation_Guided_Diffusion_Model_for_Realistic_Text-to-LiDAR_Scene_CVPR_2026_paper.pdf",
+        "arxivId": "2511.19004",
+        "matched": true,
+        "checkedAt": "2026-12-06T15:32:37.231Z",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/",
+        "attemptedAt": "2026-12-06T15:32:37.231Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T17:12:24.383Z",
+        "checkedAt": "2026-12-06T16:12:24.383Z",
+        "repository": "QWTforGithub/T2LDM"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "2bbee85e2d89a8bc9d5703e4dc94db4f"
+      },
+      "abstractCheckedAt": "2026-12-04T02:19:14.47933+00:00",
+      "alphaXivCheckedAt": "2026-12-10T18:19:30.738Z",
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-06T15:32:44.837Z"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-11"
+  },
+  {
+    "id": "arxiv:2606.24140",
+    "kind": "arxiv",
+    "title": "A Time-Reparameterized Cumulative Intensity Extrapolation Sampler for Discrete Flow Matching",
+    "titleZh": "面向离散流匹配的时间重参数化累积强度外推采样器",
+    "line": "提出TR-CIE采样器，通过时间重参数化与累积强度外推，在有限NFE下提升离散流匹配的采样质量。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:18.322136+00:00",
+    "url": "https://proceedings.mlr.press/v306/fu26d.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.24140",
+    "authors": [
+      "Feiyang Fu",
+      "Hehe Fan"
+    ],
+    "arxivId": "2606.24140",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/fu26d.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.24140",
+        "likes": 7,
+        "views": 64,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T14:12:08.795Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "6f6fb48564aa0dd5fc151c1f3764d309"
+      },
+      "alphaXivCheckedAt": "2026-12-09T14:12:08.795Z",
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-07T07:34:54.383Z"
+      },
+      "multimodalEvidence": {
+        "field": "abstract",
+        "quote": "Extensive experiments on synthetic tasks, text generation, and text-to-image benchmarks demonstrate that our method improves sampling quality under limited NFE.",
+        "direction": "generation",
+        "sourceUrl": "https://arxiv.org/abs/2606.24140v2",
+        "modalities": [
+          "text",
+          "vision"
+        ],
+        "sourceHash": "62cc61fe52ba3bc0e8811e0d4de236fd"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-11"
+  },
+  {
     "id": "arxiv:2612.12225",
     "kind": "arxiv",
     "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
