@@ -1,5 +1,432 @@
 [
   {
+    "id": "arxiv:2612.16918",
+    "kind": "arxiv",
+    "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+    "titleZh": "MiDiVLA：利用互联网视频的多尺度解耦潜在动作预训练视觉-语言-动作模型",
+    "line": "MiDiVLA从互联网视频学习多尺度解耦潜在动作，为VLA预训练提供伪标签，显著提升机器人操作成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.16918",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-11T04:25:22.423196+00:00",
+    "url": "https://arxiv.org/abs/2612.16918",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.16918",
+    "authors": [
+      "Weiyu Zhao",
+      "Haozhe Xie",
+      "Shuo Yang",
+      "Sizhe Zhao",
+      "Huan Wang",
+      "Shuigen Wang",
+      "Qinglin Liu",
+      "Chenyang Wang",
+      "Shengping Zhang",
+      "Xiangyang Ji"
+    ],
+    "arxivId": "2612.16918",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.16918",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T06:14:36.236Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.16918",
+        "upvotes": 35,
+        "observedAt": "2026-12-12T07:11:02.003Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "78a345fc21f07ded07e691986f67ee7a"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 34,
+          "upvotes": 35,
+          "observedAt": "2026-12-12T07:11:02.003Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 75,
+          "upvotes": 35,
+          "observedAt": "2026-12-12T07:11:02.003Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-11T06:14:36.236Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "arxiv:2612.17132",
+    "kind": "arxiv",
+    "title": "Real-Time VLAs with World Model Foresight",
+    "titleZh": "具有世界模型前瞻的实时VLA",
+    "line": "提出WM4VLA，用世界模型预测执行时刻观测以缓解异步VLA的观测-执行错位，实现实时机器人控制。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.17132",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-11T04:25:22.358007+00:00",
+    "url": "https://arxiv.org/abs/2612.17132",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.17132",
+    "authors": [
+      "Kangye Ji",
+      "Lei Bai",
+      "Huanan Liu",
+      "Ye Li",
+      "Hanyun Cui",
+      "Liuyang Song",
+      "Chenglei Wu",
+      "Hongbo Zhang",
+      "Yuan Meng",
+      "Zhi Wang"
+    ],
+    "arxivId": "2612.17132",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "world-model",
+        "zh": "世界模型",
+        "en": "World Models"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.17132",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T06:14:39.091Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.17132",
+        "upvotes": 19,
+        "observedAt": "2026-12-12T07:11:02.003Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "4471ece05b15e7b1dbf652d2d6c0866f"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 78,
+          "upvotes": 19,
+          "observedAt": "2026-12-12T07:11:02.003Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-11T06:14:39.091Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "arxiv:2612.13611",
+    "kind": "arxiv",
+    "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+    "titleZh": "VAGA：面向机器人基础模型的可扩展子任务监督",
+    "line": "VAGA利用机器人本体部件运动变化定位动作事件边界，再由VLM聚合为子任务，为高层策略与VLA提供时序监督。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.13611",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T10:25:21.183077+00:00",
+    "url": "https://arxiv.org/abs/2612.13611",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.13611",
+    "authors": [
+      "Zijing Hu",
+      "Fengda Zhang",
+      "Kesen Zhao",
+      "Jiachun Pan",
+      "Mingze Zhou",
+      "Weijia Wu",
+      "Kun Kuang"
+    ],
+    "arxivId": "2612.13611",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.13611",
+        "likes": 0,
+        "views": 7,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T11:12:40.961Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.13611",
+        "upvotes": 2,
+        "observedAt": "2026-12-12T04:25:44.324Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "0c5c267c69553465e420fab970069b6b"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-09T11:12:40.961Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "arxiv:2612.04135",
+    "kind": "arxiv",
+    "title": "Behavioral Hijacking of World Models",
+    "titleZh": "世界模型的行为劫持",
+    "line": "提出SPiCA两阶段攻击，仅扰动初始观测即可劫持视频世界模型行为，成功率最高达89.7%。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.04135",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-03T04:25:33.513374+00:00",
+    "url": "https://arxiv.org/abs/2612.04135",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.04135",
+    "authors": [
+      "Shaoyang Zhang",
+      "Haoran Dai",
+      "Zhixin Liu",
+      "Boming Zhang",
+      "Binghui Wang",
+      "Nuno Vasconcelos",
+      "Haozheng Luo",
+      "Xingyi Yang",
+      "Yijiang Li"
+    ],
+    "arxivId": "2612.04135",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "world-model",
+        "zh": "世界模型",
+        "en": "World Models"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.04135",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T08:11:11.522Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.04135",
+        "upvotes": 9,
+        "observedAt": "2026-12-11T10:25:21.148Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "44a1289ec6e77cbc1329dc9e7a4fb8db"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-03T08:11:11.522Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "arxiv:2611.39249",
+    "kind": "arxiv",
+    "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
+    "titleZh": "引导通用机器人策略朝正确方向以释放其隐藏技能",
+    "line": "提出对比方向引导CDS，在流匹配空间学习可复用引导方向，无需更新权重即可提升机器人策略操作成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2611.39249",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T04:25:38.381662+00:00",
+    "url": "https://arxiv.org/abs/2611.39249",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.39249",
+    "authors": [
+      "Ahmet Berke Gokmen",
+      "Atakan Topcu",
+      "Fiona Ryan",
+      "Yutong Bai",
+      "Sergey Levine",
+      "Trevor Darrell"
+    ],
+    "arxivId": "2611.39249",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "world-model",
+        "zh": "世界模型",
+        "en": "World Models"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.39249",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T07:11:23.596Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.39249",
+        "upvotes": 0,
+        "observedAt": "2026-12-08T13:10:43.683Z"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-01T07:11:23.596Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-12"
+  },
+  {
     "id": "arxiv:2612.14355",
     "kind": "arxiv",
     "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",

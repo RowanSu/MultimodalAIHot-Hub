@@ -1,0 +1,262 @@
+{
+  "kind": "daily",
+  "key": "2026-12-12",
+  "issueNumber": 38,
+  "title": "多模日报 · 2026-12-12",
+  "generatedAt": "2026-12-12T00:00:45.687Z",
+  "overview": null,
+  "highlights": [
+    {
+      "title": "黄仁勋宣布英伟达对海外区域云“只租不卖”，Vera Rubin 须披露最终用户",
+      "summary": "当地时间 12 月 10 日，黄仁勋在国会闭门听证会的书面陈述中宣布，对海外区域云服务商交付 AI 基础设施时改为“只租不卖”：英伟达保留整机终身所有权，定期实地检查并部署 Fleet Intelligence 追踪 GPU 身份与位置。",
+      "sourceName": "AI前线 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247670205&idx=1&sn=970a30bbce4baa44055b5ec885201cc7&chksm=fa09de641042d0a2caa9bfb912526718484be5920d6e4186f1c56b954c8d427c388d64c61a68&scene=126&sessionid=1796991324#rd",
+      "itemId": "lwb30vjf8u68mpun5bpe78c0v",
+      "available": true
+    },
+    {
+      "title": "Anthropic 风险报告更新首曝内部 Model 7，跨过自动化 AI 研发红线并将下代预训练推迟至 2027 年 1 月",
+      "summary": "Anthropic 于 12 月 11 日发布《AI 研发风险更新》与《对齐风险更新》两份报告，首次披露内部代号 Model 7 的模型已在内部部署数周，并称其跨过 RSP 中「关键领域自动化 AI 研发」警戒阈值，将该项灾难性风险评级从 8 月的「低」上调为「不确定」。",
+      "sourceName": "机智流 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDgzMA==&mid=2247570882&idx=1&sn=d9faec2c21008a80b4e62ed2d47cf92b&chksm=cfc14b33f5bf52b9473fbae451f8e4ad34e033e5b224b64ef5835e3785d85e929bebaf756383&scene=126&sessionid=1796964332#rd",
+      "itemId": "mr3dfww49f724u1218jge01oj",
+      "available": true
+    },
+    {
+      "title": "Nvidia CEO 黄仁勋在美众议院情报委员会承认芯片流向中国，并就「判断失误」道歉",
+      "summary": "Nvidia CEO 黄仁勋 12 月 10 日在美国众议院常设情报委员会闭门听证中承认，公司芯片「不幸被转运至中国」，并就其与 Megaspeed 前 CEO Alice Huang 的私人关系及设备处理方式所反映的「判断失误」道歉。",
+      "sourceName": "Método Crítico",
+      "sourceUrl": "https://metodocritico.com.ar/2026/12/10/jensen-huang-reconocio-ante-comision-inteligencia-camara-ee-uu/",
+      "itemId": "bjx85hve8uw2bp77axnk79dwk",
+      "available": true
+    }
+  ],
+  "sections": [
+    {
+      "label": "多模态基础模型与架构",
+      "summary": null,
+      "items": [
+        {
+          "title": "OpenAI 发布 GPT-6.3 Astra：原生理解音频与视频，可自主工作超 24 小时",
+          "summary": "OpenAI 于本周五发布 GPT-6.3 Astra，新增原生音频与视频理解，不再依赖语音转写和抽帧，并演示了从 AI 生成的网球比赛视频中结合击球声重建球的三维轨迹；同时 Codex 和 Responses API 引入持久模式，可对同一任务连续工作数小时乃至超过 24 小时。",
+          "sourceName": "Olhar Digital",
+          "sourceUrl": "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/novo-modelo-da-openai-consegue-analisar-videos-e-relacionar-sons-a-movimentos/",
+          "itemId": "euc56p7e3h1bbwjes6srp9xgu",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "通用 AI 模型与机制研究",
+      "summary": null,
+      "items": [
+        {
+          "title": "Quanta 梳理 12 月初 AI 在数学领域的连环进展：从不变子空间反例到 abc 猜想",
+          "summary": "Quanta Magazine 汇总了 12 月初 AI 模型在数学多个分支上的密集产出：12 月 2 日 Anthropic 给出不变子空间问题的无限维反例。",
+          "sourceName": "Quanta Magazine · Artificial Intelligence",
+          "sourceUrl": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+          "itemId": "hfizhuoaji8obddf6kzpjn0hu",
+          "available": true
+        },
+        {
+          "title": "丘成桐谈AI证明黎曼猜想：最兴奋也最危险的时代",
+          "summary": "据财经杂志报道，丘成桐公开谈及AI对数学研究的冲击，称听到黎曼猜想被证明的消息非常兴奋，认为数学进入新纪元，同时警告学术界受到的冲击会越来越多、越来越快。",
+          "sourceName": "快科技 AI",
+          "sourceUrl": "https://news.mydrivers.com/1/1172/1172586.htm",
+          "itemId": "pglk9wfm6p0ngmsfgim0yohd1",
+          "available": true
+        },
+        {
+          "title": "Google Research 用 Gemini 辅助在 Lean 4 中形式化证明对称 q-稳定性猜想",
+          "summary": "Google Research 发布论文与 Lean 4 仓库，证明平衡布尔函数在 q ∈ [1/2, 9]、相关系数 ρ ∈ [-1, 1] 范围内的对称 q-稳定性猜想，并给出等号成立情形；研究方案与证明架构由人类作者设计，Gemini 模型和多智能体工具提供大量辅助。",
+          "sourceName": "AlphaSignal",
+          "sourceUrl": "https://alphasignal.ai/news/google-research-uses-gemini-to-formally-prove-a-170-gib-math-conjecture",
+          "itemId": "jri44x552tjlpeh8o2me6avty",
+          "available": true
+        },
+        {
+          "title": "诺奖得主David Gross领衔评审团称OpenAI模型证明杨-米尔斯理论存在性",
+          "summary": "据凤凰网报道，由诺贝尔物理学奖得主David Gross领衔的评审团于11月12日宣布，OpenAI的内部模型证明了杨-米尔斯存在性与质量间隙难题中的“存在性”部分，模型生成了超过100万行可逐行核验的Lean代码，评审团对结果予以肯定，但坦言“尚未完全理解该证明的全部细节”。",
+          "sourceName": "凤凰网",
+          "sourceUrl": "https://tech.ifeng.com/c/8ylOxdcRc8Q",
+          "itemId": "oi1xpbeg1zcq6m4rme453rdnp",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态生成与编辑",
+      "summary": null,
+      "items": [
+        {
+          "title": "商汤开源实时交互数字人模型 SenseNova Realita，支持24小时连续生成与边播边改",
+          "summary": "商汤开源实时交互数字人生成模型 SenseNova Realita 及配套 API，可从一张参考图加语音实时生成说话、做动作的数字人，并支持在播放中通过 Motion Prompt 更新动作指令。",
+          "sourceName": "量子位 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247969629&idx=1&sn=a80a70a88ccb33559c0b92c82515e94c&chksm=e9cb19543728f625b5a36a7a2bd8ca6ebf611c97399ed54deda16cf177424da9652069268967&scene=126&sessionid=1796996752#rd",
+          "itemId": "ti7j762xrgokl9b6asnijecr6",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "具身智能与机器人",
+      "summary": null,
+      "items": [
+        {
+          "title": "伯克利、英伟达等提出 Real2Worlds2Real：Agent 自建仿真世界训练真机可用策略",
+          "summary": "加州伯克利、英伟达、UIUC 和 CMU 的研究者提出 Real2Worlds2Real，让 Agent 从真实照片或视频出发构建数字孪生，批量生成数字表亲场景，并在其中选择模仿学习、强化学习或 MPC 等方法开发策略，再把经验提炼成可复用技能。",
+          "sourceName": "机器之心 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=3&sn=f37cbf59c6063f28ac55143b62e52b7e&chksm=85c0a2621cae5381e658084a3c9a198976916f9e8b24ba4c777423ea7c05008a139d8aa26303&scene=126&sessionid=1796966121#rd",
+          "itemId": "rukb67mhf12bxwlsqw1u5k3g2",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "数据集、基准与评测",
+      "summary": null,
+      "items": [
+        {
+          "title": "Einsia.AI 与清华等发布 ProgramBench Pro：编码智能体重建 37 个真实 GUI 应用，最高 69.1 分",
+          "summary": "Einsia.AI 联合清华等机构发布 ProgramBench Pro，让编码智能体在 8 小时内从零重建 37 个成熟开源应用（合计 670,251 GitHub stars），每个任务需通过全部检查点才算通过。",
+          "sourceName": "Navers Lab Research",
+          "sourceUrl": "https://lab.einsia.ai/programbench-pro/",
+          "itemId": "omg4jl0s102k4gho6ws4we2ez",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "高效训练、推理与部署",
+      "summary": null,
+      "items": [
+        {
+          "title": "北大与阿里开源 SparkStreamer：33B 音视频生成模型可在单张 RTX 5090 运行",
+          "summary": "北京大学 MELON Group 与阿里巴巴团队联合开源流式音视频生成加速框架 SparkStreamer，在保留 MiniMax H3 完整 33B 基础权重、仅训练额外适配器的前提下，支持带相机轨迹控制的视频与 32 kHz 立体声逐块生成，每块去噪步数压缩至 4 步。",
+          "sourceName": "机器之心 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079945&idx=3&sn=d550dcd20a7f8cc425350da880d17cca&chksm=855dfa6c358160e73846b38e833c17ade6885cb4f8d4af32bda673cc56cb40faa17e2ae15a15&scene=126&sessionid=1796981440#rd",
+          "itemId": "isgy0kbedue09t4wmckgliefs",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态安全、可信与可控性",
+      "summary": null,
+      "items": [
+        {
+          "title": "Anthropic 风险报告更新首曝内部 Model 7，跨过自动化 AI 研发红线并将下代预训练推迟至 2027 年 1 月",
+          "summary": "Anthropic 于 12 月 11 日发布《AI 研发风险更新》与《对齐风险更新》两份报告，首次披露内部代号 Model 7 的模型已在内部部署数周，并称其跨过 RSP 中「关键领域自动化 AI 研发」警戒阈值，将该项灾难性风险评级从 8 月的「低」上调为「不确定」。",
+          "sourceName": "机智流 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDgzMA==&mid=2247570882&idx=1&sn=d9faec2c21008a80b4e62ed2d47cf92b&chksm=cfc14b33f5bf52b9473fbae451f8e4ad34e033e5b224b64ef5835e3785d85e929bebaf756383&scene=126&sessionid=1796964332#rd",
+          "itemId": "mr3dfww49f724u1218jge01oj",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "AI 产业与治理",
+      "summary": null,
+      "items": [
+        {
+          "title": "黄仁勋宣布英伟达对海外区域云“只租不卖”，Vera Rubin 须披露最终用户",
+          "summary": "当地时间 12 月 10 日，黄仁勋在国会闭门听证会的书面陈述中宣布，对海外区域云服务商交付 AI 基础设施时改为“只租不卖”：英伟达保留整机终身所有权，定期实地检查并部署 Fleet Intelligence 追踪 GPU 身份与位置。",
+          "sourceName": "AI前线 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247670205&idx=1&sn=970a30bbce4baa44055b5ec885201cc7&chksm=fa09de641042d0a2caa9bfb912526718484be5920d6e4186f1c56b954c8d427c388d64c61a68&scene=126&sessionid=1796991324#rd",
+          "itemId": "lwb30vjf8u68mpun5bpe78c0v",
+          "available": true
+        },
+        {
+          "title": "Nvidia CEO 黄仁勋在美众议院情报委员会承认芯片流向中国，并就「判断失误」道歉",
+          "summary": "Nvidia CEO 黄仁勋 12 月 10 日在美国众议院常设情报委员会闭门听证中承认，公司芯片「不幸被转运至中国」，并就其与 Megaspeed 前 CEO Alice Huang 的私人关系及设备处理方式所反映的「判断失误」道歉。",
+          "sourceName": "Método Crítico",
+          "sourceUrl": "https://metodocritico.com.ar/2026/12/10/jensen-huang-reconocio-ante-comision-inteligencia-camara-ee-uu/",
+          "itemId": "bjx85hve8uw2bp77axnk79dwk",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "title": "英国 AISI 评测：Kimi K3.1 Pro 在模拟网络攻击任务上与 Claude Mythos 5 相当",
+      "summary": "英国 AI 安全研究所（AISI）12 月 10 日公布，Moonshot AI 的开放权重模型 Kimi K3.1 Pro 在其新设的三个模拟网络中与 Anthropic 的 Claude Mythos 5 成绩相当：23 阶段的「Doing Life」中 Kimi 10 次完走 3 次、Mythos 5 完走 2 次。",
+      "sourceName": "innovaTopia",
+      "sourceUrl": "https://innovatopia.jp/ai/ai-news/122818/",
+      "itemId": "f958zzmr5d52fdstyigrz52b5",
+      "available": true
+    },
+    {
+      "title": "Nscale 暂停西弗吉尼亚 Anthropic 数据中心建设，融资未落地前 Anthropic 可终止约 446 亿美元协议",
+      "summary": "Nscale 于 12 月 9 日起分阶段放缓西弗吉尼亚 Point Pleasant 的 Monarch Compute Campus 施工，原因是项目全额融资尚未到位；据 Bloomberg 报道，若 Nscale 未能完成融资或按期上线，Anthropic 可终止该站点约 446 亿美元的协议，数百名工人受影响。",
+      "sourceName": "TechTimes",
+      "sourceUrl": "https://www.techtimes.com/articles/332498/20261211/nscale-pauses-anthropic-data-center-build-reported-exit-clause-hinges-financing-close.htm",
+      "itemId": "gj1cx7imdc63cd2i7tp1vf8ha",
+      "available": true
+    },
+    {
+      "title": "Unsloth 支持直接加载 GGUF 做 LoRA 微调，8GB 显存可训 35B MoE 模型",
+      "summary": "Unsloth 新增直接加载 GGUF 模型进行 LoRA 微调的能力，底座权重保持量化、按需解码，官方指南称 Qwen4-35B-A3B 在 UD-Q4_K_XL 量化下用 8GB 显存、至少 32GB 系统内存并配合 SSD offload 即可运行。",
+      "sourceName": "AlphaSignal",
+      "sourceUrl": "https://alphasignal.ai/news/unsloth-now-fine-tunes-35b-models-on-8gb-consumer-gpus",
+      "itemId": "lwyhj4vkh6qi7991m46tbvkap",
+      "available": true
+    },
+    {
+      "title": "Decagon 如何构建 adherence-bench：评测客服智能体的流程遵循",
+      "summary": "Decagon 介绍其自建的 adherence-bench，用 5 家合成公司的 100 个任务评测面向客户的智能体是否在整段对话中选择并遵循正确流程，任务、harness 与评分代码已在 GitHub 开源，榜单在 adherencebench.com。",
+      "sourceName": "Decagon",
+      "sourceUrl": "https://decagon.ai/blog/how-we-built-adherence-bench",
+      "itemId": "our5m28cek5rgt2uwqq4qgr0f",
+      "available": true
+    },
+    {
+      "title": "南洋理工、微软等提出 SEEK：不改模型参数，让机器人从执行记录中积累能力",
+      "summary": "南洋理工大学、微软研究院和新加坡国立大学的研究者提出 SEEK，不改底层模型参数、不用示范，把每次尝试中沉淀的可执行程序（SEPP）和动作效果记录（PAEB）跨尝试保留下来，程序处理不了时再调用通用模型修改程序。",
+      "sourceName": "PaperWeekly · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724516&idx=2&sn=e3e8c056be3d716fafd436904eb2e4ce&chksm=978793495b572e87b26764073db546c98d77040e14341f928118b6a7d3de4ff2030e58ad835b&scene=126&sessionid=1797025485#rd",
+      "itemId": "psvdql81kwaha1ggp9qyw7tnh",
+      "available": true
+    },
+    {
+      "title": "智源、北大发布 StreamDLM：首个扩散语言流式视频理解模型，4B 版首字延迟 97.5 ms",
+      "summary": "北京智源人工智能研究院（BAAI）与北京大学联合发布 StreamDLM，称其为业内首个基于扩散语言的流式视频理解模型，含 4B 与 8B 两个版本，技术报告已上传 arXiv。",
+      "sourceName": "新智元 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748344&idx=1&sn=77fdb3c0758ada7239c5344e8d34bff8&chksm=f02408d33dd0820891ef91c0f57652b89e2e2200a1b9d13e4969ee7ab616108e3c8b14689547&scene=126&sessionid=1796981414#rd",
+      "itemId": "qb6cc2agkvlikpm38s7o8qx1c",
+      "available": true
+    },
+    {
+      "title": "谷歌发布 Gemini Transcribe 1、Gemini Transcribe Live 1 语音模型及 DeepMind AlphaFold Kinome",
+      "summary": "谷歌发布两款语音模型 Gemini Transcribe 1（离线批处理，单次最长8小时音频，支持93种语言）和 Gemini Transcribe Live 1（实时流式。",
+      "sourceName": "量子位 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247969629&idx=2&sn=d517f655e93aac193c3acc5fa9c3e68e&chksm=e905edf7337df2556ffb021441288c69e6271c0137ab1b38e0e6478e85e17d6834748e10ca81&scene=126&sessionid=1796996752#rd",
+      "itemId": "uhxn3w7q5n8wlidcg368dv9kz",
+      "available": true
+    },
+    {
+      "title": "Nscale 暂停 450 亿美元西弗吉尼亚数据中心园区，AI 算力债务风险集中显现",
+      "summary": "据华尔街见闻（Odaily 星球日报转载）报道，英国云服务商 Nscale 因英伟达担保的过桥融资未落地，暂停美国西弗吉尼亚州 Monarch 算力园区建设，该园区原计划支撑其与 Anthropic 的 450 亿美元算力协议。",
+      "sourceName": "Odaily星球日报",
+      "sourceUrl": "https://www.odaily.news/zh-CN/post/5214376",
+      "itemId": "wv28c15zkr6ropqmerkw5cyii",
+      "available": true
+    },
+    {
+      "title": "南洋理工开源 RoMA：不采真机数据，VLM 零样本上真机成功率 56%",
+      "summary": "南洋理工大学 S-Lab 开源 RoMA，用编程智能体在 SAPIEN 中生成 5,000 个带 check() 自动判定成败的仿真环境，对 Qwen3.8-27B 做 SFT 加 20 步在线 GRPO，训练全程不含真机数据、人类示范或外部机器人数据集。",
+      "sourceName": "新智元 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748306&idx=3&sn=a8507be6a0466ea5e7d0ceb3a981a767&chksm=f052447671c521388faa8550a26f53551017d80f2975b45e47a36d70668049939bcf61526267&scene=126&sessionid=1796950790#rd",
+      "itemId": "xcqjcpnj9kof3ka7ppp5scg12",
+      "available": true
+    },
+    {
+      "title": "CollusionBench：监控模型能否识别 AI 智能体串通",
+      "summary": "卡内基梅隆大学研究者在 Snorkel AI 的 Open Benchmarks Grants 支持下构建了 CollusionBench，用协作编码、安全审查、评估者分配和请求过滤四类任务，测试前沿模型作为监控者能否从智能体团队的历史记录中发现串通行为。",
+      "sourceName": "Snorkel AI",
+      "sourceUrl": "https://snorkel.ai/blog/collusionbench-agent-collusion-detection/",
+      "itemId": "up95urgiamrmw2fufmhl38jzu",
+      "available": true
+    }
+  ]
+}

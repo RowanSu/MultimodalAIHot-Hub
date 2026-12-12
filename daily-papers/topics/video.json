@@ -1,5 +1,86 @@
 [
   {
+    "id": "arxiv:2612.17232",
+    "kind": "arxiv",
+    "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+    "titleZh": "EfficientStream：面向移动设备的实时流式视频理解",
+    "line": "EfficientStream通过缓存上下文、磁盘换出旧块与时间校正训练，在移动端实现低延迟流式视频问答。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.17232",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-11T04:25:22.323305+00:00",
+    "url": "https://arxiv.org/abs/2612.17232",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.17232",
+    "authors": [
+      "Ahmed Heakl",
+      "Abdelrahman Elsayed",
+      "Rana Zayed",
+      "Abdelrahman M. Shaker",
+      "Fahad Shahbaz Khan",
+      "Salman Khan"
+    ],
+    "arxivId": "2612.17232",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "streaming",
+        "zh": "实时理解",
+        "en": "Streaming"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.17232",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T06:14:40.001Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.17232",
+        "upvotes": 2,
+        "observedAt": "2026-12-12T04:25:44.323Z"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "1db5c2571d69c676e54c5f9dab41f4f6"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-11T06:14:40.001Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-12"
+  },
+  {
     "id": "title:7f73413d4b2a37ab0c2b1b151d63b105ff7d6baede5eb84aaa6d2f535d33fcf3",
     "kind": "arxiv",
     "title": "A Principled Optimal Transport Framework for Frame Selection in Long Video Understanding",

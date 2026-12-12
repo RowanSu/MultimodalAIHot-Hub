@@ -1,5 +1,349 @@
 [
   {
+    "id": "arxiv:2612.16321",
+    "kind": "arxiv",
+    "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+    "titleZh": "JoyAI-Retail-VL：电商原生多模态基础模型",
+    "line": "提出面向电商的27B/35B-A3B/4B多模态模型家族，通过数据、渐进训练与异步基础设施兼顾领域能力与效率。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.16321",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-11T04:25:27.591875+00:00",
+    "url": "https://arxiv.org/abs/2612.16321",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.16321",
+    "authors": [
+      "Sule Bai",
+      "Ximan Liu",
+      "Shi-Yu Tian",
+      "Guoqing Yang",
+      "Yong Liu",
+      "Tianrui Zhu",
+      "Yeda Wang",
+      "Chengzhi Gao",
+      "Weishan Bi",
+      "Yipeng Sun",
+      "Simiu Gu",
+      "Zheng Li",
+      "Zhida Jiang",
+      "Junhua Shu",
+      "Yang Pei",
+      "Chengzhi Huang",
+      "Xiyu Liu",
+      "Liangxu Zhang",
+      "Long Zhang",
+      "Xuhui Xia",
+      "Zhaolong Xing",
+      "Zhen Chen",
+      "Jinbao Xue",
+      "Ke Zhang"
+    ],
+    "arxivId": "2612.16321",
+    "conferenceUrl": null,
+    "domains": [
+      "industry"
+    ],
+    "scenarios": [
+      {
+        "id": "app-inspection",
+        "zh": "工业质检",
+        "en": "Industrial Inspection"
+      },
+      {
+        "id": "app-retail",
+        "zh": "电商零售",
+        "en": "Commerce & Retail"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      },
+      {
+        "id": "industrial-anomaly",
+        "zh": "工业异常",
+        "en": "Industrial Anomalies"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.16321",
+        "likes": 1,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T05:13:43.738Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.16321",
+        "upvotes": 32,
+        "observedAt": "2026-12-12T07:11:02.003Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "1856bcaa73af3bb1dab9f9bc711941bf"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 41,
+          "upvotes": 32,
+          "observedAt": "2026-12-12T07:11:02.003Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 89,
+          "upvotes": 32,
+          "observedAt": "2026-12-12T07:11:02.003Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-11T05:13:43.738Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "title:817343a896a9bf7ed2294c3d545c8f8e4e36147556fa49f15cf4fb6e01afc620",
+    "kind": "conference",
+    "title": "A ero V erifier: A Typed Spatial Verifier for Frozen Vision-Language Models in Aerial Visual Question Answering",
+    "titleZh": "AeroVerifier：面向航空视觉问答中冻结视觉语言模型的类型化空间验证器",
+    "line": "提出AeroVerifier，将空间视觉问答拆解为可检查的类型化程序，在3D证据上验证并反馈给冻结VLM，提升回答准确率。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:35.963849+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1125.pdf",
+    "site": "https://mmaihot.com/papers/title%3A817343a896a9bf7ed2294c3d545c8f8e4e36147556fa49f15cf4fb6e01afc620",
+    "authors": [
+      "Jinfeng Chen",
+      "Mengfan Yang",
+      "Jianyu Zhu",
+      "Zhicheng Zhou",
+      "Jing Liang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.1125.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1125.pdf",
+        "matched": false,
+        "checkedAt": "2026-12-07T02:07:53.203Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T02:07:53.203Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "5a4de1c6ae25c89dd54d43823bf7562d"
+      },
+      "abstractCheckedAt": "2026-12-06T05:09:01.709465+00:00"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "title:6dd935fc2e362908ec9a192dbe5c8132c67cd17367390fbc9b397737d1eb8db5",
+    "kind": "conference",
+    "title": "A nchor S eg: Language Grounded Query Banks for Reasoning Segmentation",
+    "titleZh": "AnchorSeg：基于语言锚定查询库的推理分割",
+    "line": "AnchorSeg将推理分割重构为以语言锚定查询库为条件的结构化生成，解耦语义推理与空间定位，在ReasonSeg上取得最优结果。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:27:29.852111+00:00",
+    "url": "https://aclanthology.org/2026.acl-long.938.pdf",
+    "site": "https://mmaihot.com/papers/title%3A6dd935fc2e362908ec9a192dbe5c8132c67cd17367390fbc9b397737d1eb8db5",
+    "authors": [
+      "Rui Qian",
+      "Chuanhang Deng",
+      "Qiang Huang",
+      "Jian Xiong",
+      "Mingxuan Li",
+      "Yingbo Zhou",
+      "Wei Zhai",
+      "Jintao Chen",
+      "Dejing Dou"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.acl-long.938.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.acl-long.938.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T15:19:06.757Z",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/",
+        "attemptedAt": "2026-12-07T15:19:06.757Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "5ad36d8e9d1cf8208f6316bc13504df1"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "title:0734c6abd3f26532a340ce9bbbbcf688f1b97e229c7a447c082dffed51f2d405",
+    "kind": "conference",
+    "title": "A ra VQA : Building a New A rabic Factoid Visual Question Answering Dataset from W ikipedia",
+    "titleZh": "AraVQA：从Wikipedia构建新的阿拉伯语事实型视觉问答数据集",
+    "line": "利用Wikipedia模板标签与LLM合成5万余条阿拉伯语事实型视觉问答数据，并构建更具挑战性的基准。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:51.671701+00:00",
+    "url": "https://aclanthology.org/2026.acl-long.91.pdf",
+    "site": "https://mmaihot.com/papers/title%3A0734c6abd3f26532a340ce9bbbbcf688f1b97e229c7a447c082dffed51f2d405",
+    "authors": [
+      "Sultan Alrowili",
+      "Younes Samih",
+      "Abed Alhakim Freihat",
+      "Mathan Kumar Eswaran"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.acl-long.91.pdf",
+    "domains": [
+      "science"
+    ],
+    "scenarios": [
+      {
+        "id": "app-discovery",
+        "zh": "科研发现",
+        "en": "Scientific Discovery"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.acl-long.91.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-06T10:57:09.207Z",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/",
+        "attemptedAt": "2026-12-06T10:57:09.207Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "4f4968aed2f19bda083ad31d6e8b7bc7"
+      },
+      "abstractCheckedAt": "2026-12-06T05:05:28.858035+00:00"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-12"
+  },
+  {
     "id": "arxiv:2612.13820",
     "kind": "arxiv",
     "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",

@@ -1,5 +1,625 @@
 [
   {
+    "id": "arxiv:2611.40926",
+    "kind": "arxiv",
+    "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+    "titleZh": "Youtu-VL 2.0：以模态感知容量、路由与记忆释放原生多模态智能",
+    "line": "提出原生多模态MoE架构Youtu-VL 2.0，通过模态感知路由与记忆机制预训练32B模型并在多类基准取得强性能。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2611.40926",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T10:25:53.189482+00:00",
+    "url": "https://arxiv.org/abs/2611.40926",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.40926",
+    "authors": [
+      "Qinglong Zhang",
+      "Yun Liu",
+      "Yunjia Xi",
+      "Junru Lu",
+      "Lingfeng Qiao",
+      "Xinyi Dai",
+      "Qianwen Zhang",
+      "Haoyu Cao",
+      "Di Yin",
+      "Qiang Lin",
+      "Xing Sun",
+      "Yinghui Li",
+      "Jiarui Qin",
+      "Yinsong Liu",
+      "Deqiang Jiang",
+      "Yunhang Shen",
+      "Ke Li",
+      "Xin Li",
+      "Yongheng Zhang",
+      "Biao Liu",
+      "Daixian Liu",
+      "Ao Shen",
+      "Xianjie Liu",
+      "Qian Cao",
+      "Xueyan Wu",
+      "Guotao Liang",
+      "Yucheng Zhou",
+      "Hang Zheng",
+      "Renting Rui",
+      "Qingyao Li",
+      "Yanshu Li",
+      "Zhuoshi Pan",
+      "Yingqi Shi",
+      "Jiayi Kuang",
+      "Tianxiang Jiang",
+      "Yilin Long"
+    ],
+    "arxivId": "2611.40926",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.40926",
+        "likes": 1,
+        "views": 15,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T14:10:59.553Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.40926",
+        "upvotes": 32,
+        "observedAt": "2026-12-12T07:11:02.003Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 94,
+          "upvotes": 32,
+          "observedAt": "2026-12-12T07:11:02.003Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-01T14:10:59.553Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "title:87d7762f9264ae0c72109c8b08fb53906b17b9fa45a2544791e7b5be71eefc38",
+    "kind": "arxiv",
+    "title": "A Unified Image and Video Encoder for Multimodal LLMs",
+    "titleZh": "面向多模态LLM的统一图像与视频编码器",
+    "line": "提出统一视觉编码器FuxViT，以联合时空预训练和帧选择注意力高效处理图像至小时级视频。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=9MSdZWbWLg",
+    "site": "https://mmaihot.com/papers/title%3A87d7762f9264ae0c72109c8b08fb53906b17b9fa45a2544791e7b5be71eefc38",
+    "authors": [
+      "Tongtian Yue",
+      "Zikang Liu",
+      "Longteng Guo",
+      "Handong Li",
+      "Zhibin Wang",
+      "Jun Fu",
+      "Zijia Zhao",
+      "Xianing Chen",
+      "Jun Song",
+      "Cheng Yu",
+      "Bo Zheng",
+      "Jing Liu"
+    ],
+    "arxivId": "2601.03127",
+    "conferenceUrl": "https://openreview.net/pdf?id=9MSdZWbWLg",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2601.03127",
+        "likes": 34,
+        "views": 488,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T21:11:19.075Z"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=9MSdZWbWLg",
+        "arxivId": "2601.03127",
+        "matched": true,
+        "sourceId": "154993",
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "attemptedAt": "2026-12-12T03:29:57.983Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2601.03127",
+        "upvotes": 8,
+        "observedAt": "2026-12-12T03:30:08.145Z"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "bdd14a533452008287b2c4261b26dd67"
+      },
+      "alphaXivCheckedAt": "2026-12-07T21:11:19.075Z",
+      "huggingfaceLookup": {
+        "found": true,
+        "checkedAt": "2026-12-12T03:30:08.145Z"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "title:2b7b3a9f57310eafea85a2488afdbb35f635d4ea88c91a376c70ba6d760be982",
+    "kind": "conference",
+    "title": "A Unified Spectral Theory of Multimodal Losses",
+    "titleZh": "多模态损失的统一谱理论",
+    "line": "论文用统一谱分析比较四类多模态训练目标，揭示对比对齐、匹配预测与潜空间预测收敛到同一跨模态解，而token生成不同。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=37eNHfTSDD",
+    "site": "https://mmaihot.com/papers/title%3A2b7b3a9f57310eafea85a2488afdbb35f635d4ea88c91a376c70ba6d760be982",
+    "authors": [
+      "Yu-Ang Cheng",
+      "Sixuan Chen",
+      "Zhouyang Lu",
+      "Xizheng Yu",
+      "Grégoire Dhimoïla",
+      "Thomas Serre"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=37eNHfTSDD",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=37eNHfTSDD",
+        "matched": false,
+        "sourceId": "155760",
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "attemptedAt": "2026-12-12T01:32:53.684Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "b19aaf74e626d350ab89adeb8f54ce93"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "title:1b449adb465afc1d41d22280b3bb0978e83fcbb2f8b2d469afe409fcb8ac6b4e",
+    "kind": "conference",
+    "title": "A da T ooler- V : Adaptive Tool-Use for Images and Videos",
+    "titleZh": "AdaTooler-V：面向图像与视频的自适应工具使用",
+    "line": "提出AdaTooler-V与AT-GRPO，让多模态大模型按工具收益自适应调用视觉工具，减少无效调用并提升推理表现。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:27:55.741782+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.898.pdf",
+    "site": "https://mmaihot.com/papers/title%3A1b449adb465afc1d41d22280b3bb0978e83fcbb2f8b2d469afe409fcb8ac6b4e",
+    "authors": [
+      "Chaoyang Wang",
+      "Kaituo Feng",
+      "Dongyang Chen",
+      "Zhongyu Wang",
+      "Zhixun Li",
+      "Sicheng Gao",
+      "Meng Meng",
+      "Xu Zhou",
+      "Manyuan Zhang",
+      "Yuzhang Shang",
+      "Xiangyu Yue"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.898.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.898.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T15:12:23.172Z",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/",
+        "attemptedAt": "2026-12-07T15:12:23.172Z"
+      },
+      "catalogDirection": {
+        "id": "agent",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "e71a6ae024f8d55f4f7c49e61fc34d43"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "title:482034678040cc55e3c5a6017368d7fac6f8258f82d662aef47c18ada66bea31",
+    "kind": "conference",
+    "title": "A da- D e VL : Adaptive Decoupling of Visual and Logical Reasoning Pathways for Efficient MLLM s",
+    "titleZh": "Ada-DeVL：面向高效MLLM的视觉与逻辑推理路径自适应解耦",
+    "line": "Ada-DeVL按问题复杂度自适应选择四种视觉推理路径，结合自蒸馏SFT与GRPO训练，在MMMU上以更少token取得更高准确率。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T09:09:54.914361+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.417.pdf",
+    "site": "https://mmaihot.com/papers/title%3A482034678040cc55e3c5a6017368d7fac6f8258f82d662aef47c18ada66bea31",
+    "authors": [
+      "Haoyuan Fan",
+      "Jie Zhao",
+      "Yufeng Shi",
+      "Wengang Zhou",
+      "Houqiang Li"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.417.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.417.pdf",
+        "matched": false,
+        "checkedAt": "2026-12-07T17:00:04.331Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T17:00:04.331Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "f5155000f67cd74eebac27d74b355d03"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "title:8a75fd9f74a57e410579ba15b5738642cf4f8f5286dc956df847d2db90286040",
+    "kind": "conference",
+    "title": "A dapt I nfer: Adaptive Token Pruning for Vision Language Model Inference via Dynamical Text Guidance",
+    "titleZh": "AdaptInfer：基于动态文本引导的自适应Token剪枝用于视觉语言模型推理",
+    "line": "提出AdaptInfer，用动态文本引导的视觉token剪枝与数据驱动剪枝位置调度，在减少70%预填充视觉token开销下保持Qwen2-VL平均99.4%准确率。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:35.783689+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.945.pdf",
+    "site": "https://mmaihot.com/papers/title%3A8a75fd9f74a57e410579ba15b5738642cf4f8f5286dc956df847d2db90286040",
+    "authors": [
+      "Weichen Zhang",
+      "Zhui Zhu",
+      "Ningbo Li",
+      "Shilong Tao",
+      "Hongzi Zhu",
+      "Jingao Xu",
+      "Kebin Liu",
+      "Yunhao Liu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.945.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 1,
+        "stars7d": 0,
+        "baselineAt": "2026-11-26T14:38:48.581Z",
+        "observedAt": "2026-12-04T08:05:15.865Z",
+        "repository": "weiczh02/AdaptInfer-base"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.945.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T02:09:40.513Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T02:09:40.513Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-04T09:05:15.983Z",
+        "checkedAt": "2026-12-04T08:05:15.983Z",
+        "repository": "weiczh02/AdaptInfer-base"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "d7323b3785a26c182b2ef8e2ef7d3763"
+      },
+      "abstractCheckedAt": "2026-12-06T05:09:15.555617+00:00"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "title:ae286808d5bc4391ed6126ac5682eeec45cbf7b701058fa1f21244324f9a98a1",
+    "kind": "conference",
+    "title": "A dapt MMB ench: Benchmarking Adaptive Multimodal Reasoning for Mode Selection and Reasoning Process",
+    "titleZh": "AdaptMMBench：面向模式选择与推理过程的自适应多模态推理基准",
+    "line": "提出AdaptMMBench基准，用MCC指标按模型能力边界动态判定任务难度，评测VLM自适应选择推理模式的质量与推理过程。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T09:09:56.097608+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.2318.pdf",
+    "site": "https://mmaihot.com/papers/title%3Aae286808d5bc4391ed6126ac5682eeec45cbf7b701058fa1f21244324f9a98a1",
+    "authors": [
+      "Xintong Zhang",
+      "Xiaowen Zhang",
+      "Jingrong Wu",
+      "Zhi Gao",
+      "Shilin Yan",
+      "Zhenxin Diao",
+      "Kunpeng Gao",
+      "Xuanyan Chen",
+      "Yuwei Wu",
+      "Yunde Jia",
+      "Qing Li"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.2318.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "error": "Response too large from aclanthology.org",
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.2318.pdf",
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-12T03:04:49.338Z"
+      },
+      "catalogDirection": {
+        "id": "agent",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "825bf60b4e32f2d48ea8ac2f53a727dd"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-12"
+  },
+  {
     "id": "arxiv:2612.15336",
     "kind": "arxiv",
     "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",

@@ -1,5 +1,345 @@
 [
   {
+    "id": "arxiv:2612.15931",
+    "kind": "arxiv",
+    "title": "How to Train a Frontier LLM-based ASR Model",
+    "titleZh": "如何训练基于前沿LLM的ASR模型",
+    "line": "论文端到端构建基于LLM的语音识别系统，逐阶段消融预训练、微调与强化学习设计，在10亿参数级英语ASR上取得SoTA。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "arXiv 2612.15931",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-11T04:25:27.674037+00:00",
+    "url": "https://arxiv.org/abs/2612.15931",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.15931",
+    "authors": [
+      "Shiladitya Dutta",
+      "Zakaria Aldeneh",
+      "Shaoen Qin",
+      "Loren Lugosch",
+      "Zijin Gu",
+      "Tatiana Likhomanenko"
+    ],
+    "arxivId": "2612.15931",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.15931",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T05:12:50.222Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.15931",
+        "upvotes": 2,
+        "observedAt": "2026-12-12T04:25:44.319Z"
+      },
+      "catalogDirection": {
+        "id": "audio",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "08f74a0716aefea0e50070f9a38f7488"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-11T05:12:50.222Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "title:e25de46ef1b869f9d998d75618015ebe686e1f24a02583f126ceea691c3ccc94",
+    "kind": "arxiv",
+    "title": "A Unified Audio Language Model with Text-Aligned Factorized Audio Tokenization",
+    "titleZh": "UniAudio 2.0：基于文本对齐因子化音频token化的统一音频语言模型",
+    "line": "提出FactorCodec将音频分解为分析token与重建token，构建统一理解与生成的3B音频基础模型。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=FP1dTx5VEk",
+    "site": "https://mmaihot.com/papers/title%3Ae25de46ef1b869f9d998d75618015ebe686e1f24a02583f126ceea691c3ccc94",
+    "authors": [
+      "Dongchao Yang",
+      "Yuanyuan Wang",
+      "Songxiang Liu",
+      "Dading Chong",
+      "Xixin Wu",
+      "Helen Meng"
+    ],
+    "arxivId": "2602.04683",
+    "conferenceUrl": "https://openreview.net/pdf?id=FP1dTx5VEk",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      },
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      },
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      },
+      {
+        "id": "music",
+        "zh": "音乐理解",
+        "en": "Music Understanding"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 188,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:15:42.390Z",
+        "repository": "yangdongchao/UniAudio2"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.04683",
+        "likes": 25,
+        "views": 462,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T14:13:32.921Z"
+      },
+      "paperLinks": {
+        "matched": true,
+        "sourceId": "154205"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2602.04683",
+        "upvotes": 3,
+        "observedAt": "2026-12-07T13:44:50.095Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T05:15:42.480Z",
+        "checkedAt": "2026-12-06T04:15:42.480Z",
+        "repository": "yangdongchao/UniAudio2"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "75d826256fdf848360e396848b7a0982"
+      },
+      "alphaXivCheckedAt": "2026-12-07T14:13:32.921Z",
+      "huggingfaceLookup": {
+        "found": true,
+        "checkedAt": "2026-12-07T13:36:29.213Z"
+      },
+      "conferenceAuthority": "official",
+      "conferenceSourceUrls": [
+        "https://openreview.net/forum?id=FP1dTx5VEk"
+      ],
+      "conferenceTitleAliases": [
+        "UniAudio 2.0: A Unified Audio Language Model with Text-Aligned Factorized Audio Tokenization"
+      ]
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "title:e96fb084897c1bedf0d9b692c593791dfea68c974f58ed1855a98f3fe2597ce6",
+    "kind": "conference",
+    "title": "A ffect DF : The Most Comprehensive Benchmark for Speech Deepfake Detection against Emotionally Expressive Attacks",
+    "titleZh": "AffectDF：面向情感表达攻击的语音深度伪造检测最全面基准",
+    "line": "构建约260小时情感语音深度伪造基准AffectDF，揭示现有检测系统在情感攻击下鲁棒性严重下降。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T09:09:54.828311+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.1806.pdf",
+    "site": "https://mmaihot.com/papers/title%3Ae96fb084897c1bedf0d9b692c593791dfea68c974f58ed1855a98f3fe2597ce6",
+    "authors": [
+      "Aurosweta Mahapatra",
+      "Xiutian Zhao",
+      "Shreeram Suresh Chandra",
+      "Zihan Zhang",
+      "Zongyang Du",
+      "Ismail Rasim Ulgen",
+      "Kong Aik Lee",
+      "Nicholas Andrews",
+      "Carlos Busso",
+      "Berrak Sisman"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.1806.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1806.pdf",
+        "matched": false,
+        "checkedAt": "2026-12-07T17:18:34.184Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T17:18:34.184Z"
+      },
+      "catalogDirection": {
+        "id": "audio",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "4ce484ef0b74e1c63f44e0b1178cfbff"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "title:f62f0e5e6e2bf988be0611b0e80381a81d5bb444761262508dabac034b7a55e3",
+    "kind": "conference",
+    "title": "A ny A udio-Judge: A Dynamic Rubric-Based Benchmark and Evaluator for Audio Instruction Following",
+    "titleZh": "AnyAudio-Judge：基于动态评分细则的音频指令遵循基准与评估器",
+    "line": "提出动态评分细则评估范式与双语基准AnyAudio-Judge Bench，并训练可解释的音频指令遵循评估器。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T09:09:54.547408+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.1249.pdf",
+    "site": "https://mmaihot.com/papers/title%3Af62f0e5e6e2bf988be0611b0e80381a81d5bb444761262508dabac034b7a55e3",
+    "authors": [
+      "Haitao Li",
+      "Tian Tan",
+      "Yang Yuguang",
+      "Shan Yang",
+      "Xie Chen"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.1249.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      },
+      {
+        "id": "music",
+        "zh": "音乐理解",
+        "en": "Music Understanding"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1249.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T17:20:32.107Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T17:20:32.107Z"
+      },
+      "catalogDirection": {
+        "id": "audio",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "bc0957a42a1fb46723480544a40de24e"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-12"
+  },
+  {
     "id": "title:8217ca1e06b7bc9bde7728f1f5d332a9893a23a06af4d407eb144cf309dee2dc",
     "kind": "conference",
     "title": "A Shaky Voice Is Not Always a Dodge: Benchmarking Textual and Vocal Evasion Detection in Earnings Calls",

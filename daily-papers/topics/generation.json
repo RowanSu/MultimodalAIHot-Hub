@@ -1,5 +1,464 @@
 [
   {
+    "id": "arxiv:2612.15631",
+    "kind": "arxiv",
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "titleZh": "Qwen-SVG：通过纯代码表示的统一视觉-语言-音频生成",
+    "line": "提出以可执行代码为共享表示，将视觉、语言与音频生成统一为单一代码生成问题。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.15631",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-11T04:25:27.723262+00:00",
+    "url": "https://arxiv.org/abs/2612.15631",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.15631",
+    "authors": [
+      "Zekai Zhang",
+      "Yanran Zhang",
+      "Shengming Yin",
+      "Kun Yan",
+      "Xiao Xu",
+      "Dayiheng Liu",
+      "Bo Zheng",
+      "Chenfei Wu"
+    ],
+    "arxivId": "2612.15631",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "audio-gen",
+        "zh": "音频生成",
+        "en": "Audio Generation"
+      },
+      {
+        "id": "interleaved",
+        "zh": "交错生成",
+        "en": "Interleaved"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.15631",
+        "likes": 8,
+        "views": 121,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-12T05:14:41.486Z"
+      },
+      "codeOrigin": "huggingface",
+      "alphaxivHot": {
+        "position": 11,
+        "observedAt": "2026-12-12T07:12:00.890Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.15631",
+        "upvotes": 49,
+        "observedAt": "2026-12-12T07:11:02.003Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "fa78dcd468668cc4473151764ce916c2"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W50",
+          "rank": 19,
+          "upvotes": 49,
+          "observedAt": "2026-12-12T07:11:02.003Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 44,
+          "upvotes": 49,
+          "observedAt": "2026-12-12T07:11:02.003Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-12T05:14:41.486Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "arxiv:2612.16496",
+    "kind": "arxiv",
+    "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+    "titleZh": "通过强化学习解锁组合式视觉生成",
+    "line": "提出Imago在线强化学习后训练方案，用概率加权评分奖励与场景图课程提升组合式文本到图像生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2612.16496",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-11T04:25:22.555239+00:00",
+    "url": "https://arxiv.org/abs/2612.16496",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.16496",
+    "authors": [
+      "Jialuo Li",
+      "Chieh-Yun Chen",
+      "Jiannan Huang",
+      "Min Shi",
+      "Fengzhe Zhou",
+      "Humphrey Shi"
+    ],
+    "arxivId": "2612.16496",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.16496",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T05:13:58.599Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.16496",
+        "upvotes": 3,
+        "observedAt": "2026-12-12T04:25:44.323Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "030df0f61762a8f22a9f4ad1a8fcfee7"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-11T05:13:58.599Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "arxiv:2611.38151",
+    "kind": "arxiv",
+    "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+    "titleZh": "VideoRSI：面向代码到视频生成的可验证自改进",
+    "line": "提出程序级4D验证驱动的自改进方法，提升代码到视频生成质量并逼近前沿闭源模型。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2611.38151",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T04:25:39.889898+00:00",
+    "url": "https://arxiv.org/abs/2611.38151",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.38151",
+    "authors": [
+      "Cheng Chen",
+      "Yi Tan",
+      "Tianrun Chen",
+      "Qi Guo",
+      "Xinyao Liao",
+      "Deyi Ji",
+      "Qi Zhu",
+      "Lanyun Zhu",
+      "Keyu Wen",
+      "Zhenshan Tan",
+      "Guosheng Lin",
+      "Fayao Liu"
+    ],
+    "arxivId": "2611.38151",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 317,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:17:50.567Z",
+        "repository": "Steller-Chen/VideoRSI-code"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.38151",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T05:11:06.257Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.38151",
+        "upvotes": 28,
+        "observedAt": "2026-12-11T05:11:01.893Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T05:17:50.595Z",
+        "checkedAt": "2026-12-06T04:17:50.595Z",
+        "repository": "Steller-Chen/VideoRSI-code"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-01T05:11:06.257Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "arxiv:2509.21167",
+    "kind": "arxiv",
+    "title": "A Unified Framework for Diffusion Model Unlearning with f-Divergence",
+    "titleZh": "基于f-散度的扩散模型概念遗忘统一框架",
+    "line": "将扩散模型概念遗忘的MSE目标推广到任意f-散度，并给出闭式与变分两类廉价训练目标。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:01.755176+00:00",
+    "url": "https://proceedings.mlr.press/v306/novello26a.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2509.21167",
+    "authors": [
+      "Nicola Novello",
+      "Federico Fontana",
+      "Luigi Cinque",
+      "Deniz Gunduz",
+      "Andrea M Tonello"
+    ],
+    "arxivId": "2509.21167",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/novello26a.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T15:12:18.964Z",
+        "repository": "tonellolab/f-DMU"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2509.21167",
+        "likes": 9,
+        "views": 95,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T15:18:50.224Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T16:12:19.034Z",
+        "checkedAt": "2026-12-06T15:12:19.034Z",
+        "repository": "tonellolab/f-DMU"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "cc6aa8b94d9e53ff649e90d62418e2a6"
+      },
+      "abstractCheckedAt": "2026-12-04T01:52:40.84028+00:00",
+      "alphaXivCheckedAt": "2026-12-09T15:18:50.224Z",
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-07T06:54:00.945Z"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "title:9638610b10ec1eb94600b96eb18a1ff9e9fbee38c7c391fc3112256ab3120b61",
+    "kind": "arxiv",
+    "title": "A Unified Framework for Image-to-3D Part Generation via Variable Granularity",
+    "titleZh": "面向可变粒度的图像到3D部件生成统一框架",
+    "line": "提出FlexPart统一框架，用门控自适应调制融合稀疏点、边界框与掩码等可变粒度条件，实现高一致性的图像到3D部件生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:42:53.106456+00:00",
+    "url": "https://openreview.net/pdf?id=kMbkSnVh5B",
+    "site": "https://mmaihot.com/papers/title%3A9638610b10ec1eb94600b96eb18a1ff9e9fbee38c7c391fc3112256ab3120b61",
+    "authors": [
+      "Qiwen Gu",
+      "Xin Zhou",
+      "Xiwu Chen",
+      "Zhongyang Zhu",
+      "Zhuo Zhang",
+      "Junqiao Zhao"
+    ],
+    "arxivId": "2610.31671",
+    "conferenceUrl": "https://openreview.net/pdf?id=kMbkSnVh5B",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D生成",
+        "en": "3D Generation"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 16,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:14:29.022Z",
+        "repository": "Gucci233/FlexPart"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2610.31671",
+        "likes": 15,
+        "views": 111,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T05:16:07.950Z"
+      },
+      "paperLinks": {
+        "matched": true,
+        "sourceId": "150141",
+        "projectUrl": "https://github.com/Gucci233/FlexPart"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2610.31671",
+        "upvotes": 0,
+        "observedAt": "2026-12-07T13:08:37.816Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-06T05:14:29.051Z",
+        "checkedAt": "2026-12-06T04:14:29.051Z",
+        "repository": "Gucci233/FlexPart"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "64454a2423197a1536bfe07895fe33e0"
+      },
+      "alphaXivCheckedAt": "2026-12-07T05:16:07.950Z",
+      "huggingfaceLookup": {
+        "found": true,
+        "checkedAt": "2026-12-07T13:08:37.816Z"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-12"
+  },
+  {
     "id": "arxiv:2612.14375",
     "kind": "arxiv",
     "title": "$A^2$-R1: Aesthetics Censorship Circumvention via Reinforcement Learning",

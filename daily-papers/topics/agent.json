@@ -1,5 +1,435 @@
 [
   {
+    "id": "arxiv:2611.40844",
+    "kind": "arxiv",
+    "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+    "titleZh": "JARVIS-Bench：在长期真实用户日常轨迹上评测个人智能体",
+    "line": "论文构建基于真实用户长期多模态轨迹的基准，评测54个LLM在记忆与个性化任务上的表现。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-01T10:25:53.324377+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/138895",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.40844",
+    "authors": [
+      "Weizhi Zhang",
+      "Wei-Chieh Huang",
+      "Yueqing Liang",
+      "Liwei Jiang",
+      "Zhengxiang Wang",
+      "Liangwei Yang",
+      "Zechen Li",
+      "Yuchen Wu",
+      "Haozhen Zhang",
+      "Yu Wang",
+      "Yuanchen Bei",
+      "Yue Zhou",
+      "Siqi Zhu",
+      "Henry Peng Zou",
+      "Jiahong Liu",
+      "Xinni Zhang",
+      "Paul Martin",
+      "Joseph Marvin Imperial",
+      "Yuyang Luo",
+      "Xiongxiao Xu",
+      "Baixiang Huang",
+      "Shanglin Wu",
+      "Lucas Resck",
+      "Yibo Wang",
+      "Yuqing Liu",
+      "Langzhou He",
+      "Chengze Li",
+      "Yuxin Tian",
+      "Kening Zheng",
+      "Enze Ma",
+      "Boi Huynh",
+      "Zheng Hui",
+      "Rui Yang",
+      "Tao Feng",
+      "Jie Yang",
+      "Shanghao Li",
+      "Haoran Wang",
+      "Wooseong Yang",
+      "Hanrong Zhang",
+      "Huanhuan Ma",
+      "Daye Yoon",
+      "Yaozu Wu",
+      "Shikan Lian",
+      "Xiaoqian Ruan",
+      "Fangxin Wang",
+      "Hyeonjeong Park",
+      "Hins Hu",
+      "Wenzhe Fan",
+      "Chen Wang",
+      "Yifan Wang",
+      "Jintao Huang",
+      "Yijun Wang",
+      "Haixin Wang",
+      "Yating Wu",
+      "Cheng Qian",
+      "Yifan Gu",
+      "Dongyuan Li",
+      "Song Wang",
+      "Aylin Caliskan",
+      "Jindong Wang",
+      "Xiao Luo",
+      "Yankai Chen",
+      "Kai Shu",
+      "Xue Liu",
+      "Yuexing Hao",
+      "Xiaomin Li",
+      "Philip S. Yu"
+    ],
+    "arxivId": "2611.40844",
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/138895",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.40844",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T13:11:01.918Z"
+      },
+      "paperLinks": {
+        "error": "Official paper page has no PDF link",
+        "pdfUrl": "https://neurips.cc/virtual/2026/poster/138895",
+        "arxivId": "2611.40844",
+        "matched": true,
+        "attemptedAt": "2026-12-12T01:15:15.542Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.40844",
+        "upvotes": 4,
+        "observedAt": "2026-12-12T01:15:27.780Z"
+      },
+      "catalogDirection": {
+        "id": "foundation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "7f86c8c9841044625d150ed6ae6bee61"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-01T13:11:01.918Z",
+      "huggingfaceLookup": {
+        "found": true,
+        "checkedAt": "2026-12-12T01:15:27.780Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "arxiv:2611.41659",
+    "kind": "arxiv",
+    "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+    "titleZh": "时间即定位：GUI定位能否匹敌人类效率？",
+    "line": "论文构建SS-E基准与H-GATE指标，以人类专家耗时衡量GUI定位效率，发现智能体在复杂界面与小目标上仍显著落后。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2611.41659",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T10:25:52.067282+00:00",
+    "url": "https://arxiv.org/abs/2611.41659",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.41659",
+    "authors": [
+      "Chenhao Dang",
+      "Jiahe Song",
+      "Tonghan Wang",
+      "Xiaoce Wang",
+      "Li Meng",
+      "Chuang Wang",
+      "Hengrui Kang",
+      "Zhutao Lv",
+      "Junyan Ye",
+      "Conghui He",
+      "Weijia Li"
+    ],
+    "arxivId": "2611.41659",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 26,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-04T07:31:13.610Z",
+        "repository": "DANG-ai/ScreenSpot-Efficiency-Code"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.41659",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T15:11:21.370Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.41659",
+        "upvotes": 134,
+        "observedAt": "2026-12-12T07:11:02.003Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-04T08:31:14.062Z",
+        "checkedAt": "2026-12-04T07:31:14.062Z",
+        "repository": "DANG-ai/ScreenSpot-Efficiency-Code"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 4,
+          "upvotes": 134,
+          "observedAt": "2026-12-12T07:11:02.003Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-01T15:11:21.370Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "arxiv:2611.41879",
+    "kind": "arxiv",
+    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+    "titleZh": "智能体时代的视觉：迈向递归自我改进",
+    "line": "本文系统综述视觉智能体，按任务内适应、自我进化和递归自我改进三级框架梳理其机制、基准与评测。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2611.41879",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T10:25:51.589504+00:00",
+    "url": "https://arxiv.org/abs/2611.41879",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.41879",
+    "authors": [
+      "Dong Chen",
+      "Shuai Ge",
+      "Yu Fu",
+      "Xiangyu Ren",
+      "Zhihao Zhang",
+      "Hao Wang",
+      "Changshuo Wang",
+      "Jiayi Ji",
+      "Henghui Ding",
+      "Shuting He"
+    ],
+    "arxivId": "2611.41879",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      },
+      {
+        "id": "web",
+        "zh": "网页操作",
+        "en": "Web"
+      },
+      {
+        "id": "mobile",
+        "zh": "移动操作",
+        "en": "Mobile"
+      },
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 85,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-04T07:47:05.170Z",
+        "repository": "heshuting555/Awesome-Visual-Agent"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.41879",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T16:11:17.171Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.41879",
+        "upvotes": 34,
+        "observedAt": "2026-12-12T07:11:02.003Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-04T08:47:05.382Z",
+        "checkedAt": "2026-12-04T07:47:05.382Z",
+        "repository": "heshuting555/Awesome-Visual-Agent"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 83,
+          "upvotes": 34,
+          "observedAt": "2026-12-12T07:11:02.003Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-12-01T16:11:17.171Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-12"
+  },
+  {
+    "id": "title:261c565067683df09bc999158b9fcd515ee3e0584154fdab556c746b0da0a310",
+    "kind": "conference",
+    "title": "A da R etouch: An Interleaved Vision-Language Agent for Adaptive Multi-Turn Image Retouching",
+    "titleZh": "AdaRetouch：面向自适应多轮图像修图的交错视觉语言智能体",
+    "line": "提出交错视觉语言智能体AdaRetouch，通过闭环诊断、调用工具并迭代观察实现自适应多轮图像修图。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:30.10986+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.1565.pdf",
+    "site": "https://mmaihot.com/papers/title%3A261c565067683df09bc999158b9fcd515ee3e0584154fdab556c746b0da0a310",
+    "authors": [
+      "Ziang Liu",
+      "Yongheng Zhang",
+      "Qi Wen",
+      "Kai Zhao",
+      "Jianwei Zhang",
+      "Yuezhou Dong",
+      "Yiren Hao",
+      "Bo Li",
+      "Peishan Dai",
+      "Hao Zhang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.1565.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1565.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T01:38:43.112Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T01:38:43.112Z"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "a8bc0b7918484b88d70e505457bb50ea"
+      },
+      "abstractCheckedAt": "2026-12-06T05:06:16.239902+00:00"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-12"
+  },
+  {
     "id": "arxiv:2612.15482",
     "kind": "arxiv",
     "title": "Learning to Reason over Long-Horizon Personal Visual Data",
