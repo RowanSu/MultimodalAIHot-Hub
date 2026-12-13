@@ -1,5 +1,432 @@
 [
   {
+    "id": "arxiv:2611.40816",
+    "kind": "arxiv",
+    "title": "ZoomLynx: Learning to Zoom In on What Matters",
+    "titleZh": "ZoomLynx：学习聚焦关键区域",
+    "line": "提出视觉推理智能体ZoomLynx，用单一缩放工具学习何时检查、何处缩放与何时停止，并构建Aperture-580基准。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2611.40816",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T10:25:53.361354+00:00",
+    "url": "https://arxiv.org/abs/2611.40816",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.40816",
+    "authors": [
+      "Wei Wei",
+      "Dongzi Shi",
+      "Qize Yu",
+      "Xini Ding",
+      "Hongming Chen",
+      "Wenxuan Song",
+      "Minghua He",
+      "Bohan Zhou",
+      "Jiaqi Liang",
+      "Yuran Wang",
+      "Yue Chen",
+      "Lianrui Fan",
+      "Hao Li",
+      "Xianming Liu",
+      "Haoang Li",
+      "Ping Luo",
+      "Yi Zou",
+      "Shuchang Zhou"
+    ],
+    "arxivId": "2611.40816",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 7,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-04T08:13:57.055Z",
+        "repository": "Skywalker-yqz/ZoomLynx"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.40816",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T13:11:01.152Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.40816",
+        "upvotes": 21,
+        "observedAt": "2026-12-09T05:11:02.897Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-04T09:13:57.814Z",
+        "checkedAt": "2026-12-04T08:13:57.814Z",
+        "repository": "Skywalker-yqz/ZoomLynx"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-01T13:11:01.152Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "arxiv:2611.37943",
+    "kind": "arxiv",
+    "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+    "titleZh": "Bowerbird：面向长程视觉编码的行为策略演化与内化",
+    "line": "提出Bowerbird，用步骤级评估、策略演化与内化训练视觉编码智能体，得分提升18.8%且更省token与轮次。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2611.37943",
+    "date": "2026-11-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-30T10:25:44.620027+00:00",
+    "url": "https://arxiv.org/abs/2611.37943",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.37943",
+    "authors": [
+      "Hai-Long Sun",
+      "Chenglei Wang",
+      "Jingdong Chen",
+      "Han Peng"
+    ],
+    "arxivId": "2611.37943",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      },
+      {
+        "id": "web",
+        "zh": "网页操作",
+        "en": "Web"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.37943",
+        "likes": 0,
+        "views": 2,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-11-30T14:11:19.296Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.37943",
+        "upvotes": 34,
+        "observedAt": "2026-12-13T05:11:28.450Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 86,
+          "upvotes": 34,
+          "observedAt": "2026-12-13T05:11:28.450Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-11-30T14:11:19.296Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "arxiv:2611.36706",
+    "kind": "arxiv",
+    "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+    "titleZh": "MemRSI：通过递归策略-框架演化学习自我改进的记忆智能体",
+    "line": "提出MemRSI，让记忆智能体诊断自身失败并递归修订训练框架，在多模态长期对话记忆基准上显著提升。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2611.36706",
+    "date": "2026-11-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-30T04:25:23.285128+00:00",
+    "url": "https://arxiv.org/abs/2611.36706",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.36706",
+    "authors": [
+      "Litong Liu",
+      "Tianxin Wei",
+      "Yuanchen Bei",
+      "Sikai Cheng",
+      "Xuying Ning",
+      "Zihao Li",
+      "Zhining Liu",
+      "Jiaru Zou",
+      "Haonan Wang",
+      "Zhenrui Yue",
+      "Dongqi Fu",
+      "Jianhui Sun",
+      "Haixu Ma",
+      "Yao Zhang",
+      "Qifei Wang",
+      "Ruiyi Li",
+      "Serena Li",
+      "Xiangjun Fan",
+      "Bo Peng",
+      "Weiwei Li",
+      "Lizhu Zhang"
+    ],
+    "arxivId": "2611.36706",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.36706",
+        "likes": 0,
+        "views": 5,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-11-30T09:11:04.524Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.36706",
+        "upvotes": 40,
+        "observedAt": "2026-12-13T05:11:28.450Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 67,
+          "upvotes": 40,
+          "observedAt": "2026-12-13T05:11:28.450Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-11-30T09:11:04.524Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "arxiv:2611.36517",
+    "kind": "arxiv",
+    "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+    "titleZh": "ZETA：面向前沿AAA游戏的实时AGI零号具身任务智能体",
+    "line": "提出双系统具身智能体ZETA，在GTA V中连续完成20小时主线剧情并展现跨游戏泛化能力。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2611.36517",
+    "date": "2026-11-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-30T04:25:24.819176+00:00",
+    "url": "https://arxiv.org/abs/2611.36517",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.36517",
+    "authors": [
+      "Jiahao Lu",
+      "Shicheng Fang",
+      "Jiajun Chen",
+      "Chuanyuan Tan",
+      "Chunbiao Feng",
+      "JingJing Gong",
+      "Yining Zheng",
+      "Yuxin Wang",
+      "Xipeng Qiu"
+    ],
+    "arxivId": "2611.36517",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 115,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-04T08:12:35.044Z",
+        "repository": "OpenMOSS/MOSS-ZETA"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.36517",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-11-30T08:11:16.330Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.36517",
+        "upvotes": 35,
+        "observedAt": "2026-12-13T05:11:28.450Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-04T09:12:36.522Z",
+        "checkedAt": "2026-12-04T08:12:36.522Z",
+        "repository": "OpenMOSS/MOSS-ZETA"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 82,
+          "upvotes": 35,
+          "observedAt": "2026-12-13T05:11:28.450Z"
+        }
+      },
+      "alphaXivCheckedAt": "2026-11-30T08:11:16.330Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "title:380a1ad8ed83725974d0aa9879e297143c77c39b3abc80eb0eb6021a6693f717",
+    "kind": "conference",
+    "title": "A sync W eb RL : Efficient Asynchronous Reinforcement Learning for Multi-Step Visual Web Agents",
+    "titleZh": "AsyncWebRL：面向多步视觉网页智能体的高效异步强化学习",
+    "line": "提出异步强化学习框架AsyncWebRL，通过重叠采样与梯度更新并修正GRPO归一化，提升视觉网页智能体训练效率与成功率。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T09:09:56.156302+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1352.pdf",
+    "site": "https://mmaihot.com/papers/title%3A380a1ad8ed83725974d0aa9879e297143c77c39b3abc80eb0eb6021a6693f717",
+    "authors": [
+      "Hao Bai",
+      "Rui Yang",
+      "Chenlu Ye",
+      "Spencer Whitehead",
+      "Aviral Kumar",
+      "Tong Zhang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.1352.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "web",
+        "zh": "网页操作",
+        "en": "Web"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1352.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T16:58:12.346Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T16:58:12.346Z"
+      },
+      "catalogDirection": {
+        "id": "agent",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "54261c1870e9e1ed2822022fa2a8d49c"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-13"
+  },
+  {
     "id": "arxiv:2611.40844",
     "kind": "arxiv",
     "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",

@@ -1,5 +1,261 @@
 [
   {
+    "id": "title:8ac80deed228f49759a92c09dab25c0ca2576b014c9afa09ea2f8d763c757abd",
+    "kind": "conference",
+    "title": "A rrow GEV : Grounding Events in Video via Learning the Arrow of Time",
+    "titleZh": "ArrowGEV：通过学习时间之箭在视频中定位事件",
+    "line": "提出强化学习框架ArrowGEV，利用时间之箭建模事件方向性，提升VLM的事件定位与时序方向理解能力。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:55.034559+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.1730.pdf",
+    "site": "https://mmaihot.com/papers/title%3A8ac80deed228f49759a92c09dab25c0ca2576b014c9afa09ea2f8d763c757abd",
+    "authors": [
+      "Fangxu Yu",
+      "Ziyao Lu",
+      "Liqiang Niu",
+      "Fandong Meng",
+      "Jie Zhou"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.1730.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "action-event",
+        "zh": "动作事件",
+        "en": "Actions & Events"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.1730.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-06T11:18:29.984Z",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/",
+        "attemptedAt": "2026-12-06T11:18:29.984Z"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "055e3c3280dcd2c5faf977e55ceeaa0e"
+      },
+      "multimodalEvidence": {
+        "field": "abstract",
+        "quote": "While Vision Language Models (VLMs) are increasingly employed for this task, existing approaches predominantly train models to associate events with timestamps in the forward video only.",
+        "direction": "video",
+        "sourceUrl": "https://aclanthology.org/2026.findings-acl.1730/",
+        "modalities": [
+          "vision",
+          "text"
+        ],
+        "sourceHash": "055e3c3280dcd2c5faf977e55ceeaa0e"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "title:e52805d1cb72a4e61065d53b14282ed8dcf9d6cf58c0d4be9c4967b9b86bc73e",
+    "kind": "conference",
+    "title": "A$^3$Bench: A Benchmark for Compositional Reasoning over Aggressive Interactions in Videos",
+    "titleZh": "A$^3$Bench：视频中攻击性交互组合推理基准",
+    "line": "论文提出A³Bench基准，评测MLLM能否在视频中联合识别攻击行为并正确绑定施暴者、受害者和旁观者角色。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/139138",
+    "site": "https://mmaihot.com/papers/title%3Ae52805d1cb72a4e61065d53b14282ed8dcf9d6cf58c0d4be9c4967b9b86bc73e",
+    "authors": [
+      "Austin C Baker",
+      "Raiyaan Abdullah",
+      "Daniel Z Yoffe",
+      "Shruti Vyas",
+      "Yogesh Rawat"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/139138",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "anomaly",
+        "zh": "异常理解",
+        "en": "Anomaly Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "error": "Official paper page has no PDF link",
+        "pdfUrl": "https://neurips.cc/virtual/2026/poster/139138",
+        "matched": false,
+        "attemptedAt": "2026-12-13T04:11:05.574Z"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "de697bca842aa79ddec194f9768c9c13"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "arxiv:2510.04428",
+    "kind": "arxiv",
+    "title": "A.I.R.: Enabling Adaptive, Iterative, and Reasoning-based Frame Selection For Video Question Answering",
+    "titleZh": "A.I.R.：面向视频问答的自适应、迭代与基于推理的帧选择",
+    "line": "提出无需训练的A.I.R.方法，用VLM迭代推理筛选高相关帧，提升视频问答准确率与计算效率。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:36.935152+00:00",
+    "url": "https://openreview.net/pdf?id=SZVpOKw0YD",
+    "site": "https://mmaihot.com/papers/arxiv%3A2510.04428",
+    "authors": [
+      "Yuanhao Zou",
+      "Shengji Jin",
+      "Andong Deng",
+      "Youpeng Zhao",
+      "Jun Wang",
+      "Chen Chen"
+    ],
+    "arxivId": "2510.04428",
+    "conferenceUrl": "https://openreview.net/pdf?id=SZVpOKw0YD",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "long-video",
+        "zh": "长视频",
+        "en": "Long Video"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2510.04428",
+        "likes": 14,
+        "views": 339,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T19:15:58.923Z"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=SZVpOKw0YD",
+        "arxivId": "2510.04428",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/",
+        "attemptedAt": "2026-12-12T21:12:01.415Z"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "c6733f42e04d3d5d1aa9b78169999bb5"
+      },
+      "abstractCheckedAt": "2026-12-04T02:01:37.409679+00:00",
+      "alphaXivCheckedAt": "2026-12-09T19:15:58.923Z",
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-12T21:12:07.186Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-13"
+  },
+  {
     "id": "arxiv:2612.17232",
     "kind": "arxiv",
     "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",

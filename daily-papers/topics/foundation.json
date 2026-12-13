@@ -1,5 +1,264 @@
 [
   {
+    "id": "arxiv:2611.35666",
+    "kind": "arxiv",
+    "title": "How Should We Rerank Multi-Constraint Video Search? Whole-Query Judgments, Frames, and Their Cost",
+    "titleZh": "多约束视频搜索应如何重排序？整查询判断、帧及其成本",
+    "line": "研究多约束视频搜索重排序，发现整查询判断优于逐约束拆分，帧证据增益大但成本高。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2611.35666",
+    "date": "2026-11-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-30T04:25:26.857495+00:00",
+    "url": "https://arxiv.org/abs/2611.35666",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.35666",
+    "authors": [
+      "Isaac Chung",
+      "Bolin Pan",
+      "Chen Liang",
+      "Nawal Singh",
+      "Anas Khan",
+      "Daniel Del Castillo Llano",
+      "Eran Nussinovitch"
+    ],
+    "arxivId": "2611.35666",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.35666",
+        "likes": 0,
+        "views": 2,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-13T05:16:07.740Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.35666",
+        "upvotes": 0,
+        "observedAt": "2026-12-09T04:25:57.408Z"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "9c2680fbb61b6d0fed136ef4748fac2f"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-13T05:16:07.740Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "arxiv:2611.35321",
+    "kind": "arxiv",
+    "title": "Verifying Visual Claims Step by Step for On-Policy Distillation",
+    "titleZh": "面向在线策略蒸馏的逐步视觉声明验证",
+    "line": "提出VV-OPD，逐步验证教师推理中的视觉声明并构建对比对训练学生，减少错误传播并提升推理准确率。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2611.35321",
+    "date": "2026-11-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-30T04:25:27.248822+00:00",
+    "url": "https://arxiv.org/abs/2611.35321",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.35321",
+    "authors": [
+      "Peizhen Li",
+      "Zehong Cao",
+      "Yugu Li",
+      "Jianglin Qiao",
+      "Siyi Hu",
+      "Xiao-Ming Wu",
+      "Yang Zhang"
+    ],
+    "arxivId": "2611.35321",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 30,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-04T08:12:43.309Z",
+        "repository": "lipzh5/VV-OPD"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.35321",
+        "likes": 0,
+        "views": 45,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-13T04:19:56.918Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.35321",
+        "upvotes": 19,
+        "observedAt": "2026-12-06T23:10:43.787Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-04T09:12:43.580Z",
+        "checkedAt": "2026-12-04T08:12:43.580Z",
+        "repository": "lipzh5/VV-OPD"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-13T04:19:56.918Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "arxiv:2510.26441",
+    "kind": "arxiv",
+    "title": "A-TPT: Angular Diversity Calibration Properties for Test-Time Prompt Tuning of Vision-Language Models",
+    "titleZh": "A-TPT：面向视觉语言模型测试时提示微调的角度多样性校准特性",
+    "line": "提出A-TPT，通过最大化类间文本特征最小角度距离提升VLM测试时提示微调的校准性能。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:33.838068+00:00",
+    "url": "https://openreview.net/pdf?id=VhlSBZebEw",
+    "site": "https://mmaihot.com/papers/arxiv%3A2510.26441",
+    "authors": [
+      "Shihab Aaqil Ahamed",
+      "Udaya Sampath K. Perera Miriya Thanthrige",
+      "Ranga Rodrigo",
+      "Muhammad Haris Khan"
+    ],
+    "arxivId": "2510.26441",
+    "conferenceUrl": "https://openreview.net/pdf?id=VhlSBZebEw",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "github": {
+        "stars": 8,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-04T07:20:22.335Z",
+        "repository": "MB-Shihab-Aaqil-Ahamed/A-TPT"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2510.26441",
+        "likes": 2,
+        "views": 120,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T19:16:17.850Z"
+      },
+      "githubLookup": {
+        "state": "ready",
+        "retryAt": "2026-12-04T08:20:22.466Z",
+        "checkedAt": "2026-12-04T07:20:22.466Z",
+        "repository": "MB-Shihab-Aaqil-Ahamed/A-TPT"
+      },
+      "catalogDirection": {
+        "id": "vision-language",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "6805fbb8bf1b239e864b2525c3051c05"
+      },
+      "abstractCheckedAt": "2026-12-04T02:12:57.833198+00:00",
+      "alphaXivCheckedAt": "2026-12-09T19:16:17.850Z",
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-07T05:38:52.486Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-13"
+  },
+  {
     "id": "arxiv:2611.40926",
     "kind": "arxiv",
     "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",

@@ -1,5 +1,298 @@
 [
   {
+    "id": "title:5b19431a3d48b28cefa8711e5e6c1250ae8b189d2868e65c9da9fb6fa745d838",
+    "kind": "conference",
+    "title": "A rab Voices: Mapping Standard and Dialectal A rabic Speech Technology",
+    "titleZh": "Arab Voices：标准与方言阿拉伯语语音技术图谱",
+    "line": "论文分析方言阿拉伯语数据集的方言度与音频质量，构建覆盖31个数据集、14种方言的ASR标准化框架并评测SOTA工具与多模态LLM。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:53.416584+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.575.pdf",
+    "site": "https://mmaihot.com/papers/title%3A5b19431a3d48b28cefa8711e5e6c1250ae8b189d2868e65c9da9fb6fa745d838",
+    "authors": [
+      "Peter Sullivan",
+      "AbdelRahim A. Elmadany",
+      "Alcides Alcoba Inciarte",
+      "Muhammad Abdul-Mageed"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.575.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "paperLinks": {
+        "error": "PDF has unparsed or scanned pages; full-text reading was not generated",
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.575.pdf",
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/",
+        "attemptedAt": "2026-12-12T23:48:59.912Z"
+      },
+      "catalogDirection": {
+        "id": "audio",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "d52fa483f13541b972c74b512a2186cb"
+      },
+      "multimodalEvidence": {
+        "field": "abstract",
+        "quote": "This analysis of the training splits of dialectal Arabic datasets, provides a valuable complement to existing literature surveys of dialectal Arabic.To further address inconsistencies between datasets, we also introduce Arab Voices, a standardized framework for supporting Automatic Speech Recognition in dialectal Arabic.",
+        "direction": "audio",
+        "sourceUrl": "https://aclanthology.org/2026.findings-acl.575/",
+        "modalities": [
+          "audio",
+          "text"
+        ],
+        "sourceHash": "d52fa483f13541b972c74b512a2186cb"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "title:4d831aafd5cd60941ae9e727d8dcbe3e6f552ec9c5701041b2a788bd4e54c7bf",
+    "kind": "conference",
+    "title": "A udio P rivacy: Parallel Audio Dataset for Speaker Profiling with Diverse Audio Types and Rich Attributes",
+    "titleZh": "AudioPrivacy：面向说话人画像的多类型音频与丰富属性并行数据集",
+    "line": "构建227.3小时中文并行音频数据集，揭示多属性说话人隐私泄露并证明多模态大模型可加剧风险。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:27:59.152742+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.283.pdf",
+    "site": "https://mmaihot.com/papers/title%3A4d831aafd5cd60941ae9e727d8dcbe3e6f552ec9c5701041b2a788bd4e54c7bf",
+    "authors": [
+      "Jiabei He",
+      "Yanzhe Zhang",
+      "Jiaming Zhou",
+      "Hui Wang",
+      "Haoqin Sun",
+      "Yong Qin"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.283.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.283.pdf",
+        "matched": false,
+        "checkedAt": "2026-12-07T15:16:57.843Z",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/",
+        "attemptedAt": "2026-12-07T15:16:57.843Z"
+      },
+      "catalogDirection": {
+        "id": "audio",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "6b41344c6785cf7bdb644740d7bd6f0d"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "title:6fa0b339de6732579cc5c60cc088baf9804debe7935fbce712183e819d6ccea6",
+    "kind": "conference",
+    "title": "A udio P rocess B ench: Benchmark for Identifying Process Errors in Audio-Grounded Reasoning",
+    "titleZh": "AudioProcessBench：音频接地推理中过程错误识别基准",
+    "line": "提出AudioProcessBench，用6个模型的推理轨迹分步标注，评测音频推理过程错误识别与答案选择。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T09:09:56.062219+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1686.pdf",
+    "site": "https://mmaihot.com/papers/title%3A6fa0b339de6732579cc5c60cc088baf9804debe7935fbce712183e819d6ccea6",
+    "authors": [
+      "Xiangyu Zhao",
+      "Junyu Yan",
+      "Yaling Shen",
+      "Stephanie Fong",
+      "Zimu Wang",
+      "Yiwen Jiang",
+      "Qingyang Xu",
+      "Jiahe Liu",
+      "Dominic Dwyer",
+      "Zongyuan Ge"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.1686.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "paperLinks": {
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1686.pdf",
+        "matched": true,
+        "checkedAt": "2026-12-07T17:05:04.172Z",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/",
+        "attemptedAt": "2026-12-07T17:05:04.172Z"
+      },
+      "catalogDirection": {
+        "id": "audio",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "f346c34fbd088b6aa9b30d44c2a7c6ad"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "title:5a40e7dd20a7e00115f066d43c2042e6741b7163cdd0ba6282c577dd2806f1c5",
+    "kind": "conference",
+    "title": "ABC-Emo: Belief-Catalyzed Emotional Reasoning for Multimodal Emotion Recognition in Conversation",
+    "titleZh": "ABC-Emo：信念催化情感推理的多模态对话情感识别",
+    "line": "提出ABC-Emo框架，以信念中介激活事件到情感结果的推理，融合语音、面部与上下文信念提升对话情感识别。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:34:01.002075+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=ABC-Emo%3A%20Belief-Catalyzed%20Emotional%20Reasoning%20for%20Multimodal%20Emotion%20Recognition%20in%20Conversation",
+    "site": "https://mmaihot.com/papers/title%3A5a40e7dd20a7e00115f066d43c2042e6741b7163cdd0ba6282c577dd2806f1c5",
+    "authors": [
+      "Anqi Cheng",
+      "Chengji Wang",
+      "Wangda Zhu",
+      "Tingting He",
+      "Xiangen Hu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=ABC-Emo%3A%20Belief-Catalyzed%20Emotional%20Reasoning%20for%20Multimodal%20Emotion%20Recognition%20in%20Conversation",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "error": "Official paper page has no PDF link",
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=ABC-Emo%3A%20Belief-Catalyzed%20Emotional%20Reasoning%20for%20Multimodal%20Emotion%20Recognition%20in%20Conversation",
+        "matched": false,
+        "attemptedAt": "2026-12-13T01:22:17.274Z"
+      },
+      "catalogDirection": {
+        "id": "audio",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "2dcdb5af534959ce0cbb12fb6c9aed9f"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-13"
+  },
+  {
     "id": "arxiv:2612.15931",
     "kind": "arxiv",
     "title": "How to Train a Frontier LLM-based ASR Model",

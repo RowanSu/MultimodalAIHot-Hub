@@ -1,5 +1,590 @@
 [
   {
+    "id": "arxiv:2611.37825",
+    "kind": "arxiv",
+    "title": "Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators",
+    "titleZh": "编辑拍摄过程而非照片：基于视频动作模拟器的美学肖像重拍",
+    "line": "提出SimShoot框架，用视频扩散模型模拟摄影动作，通过闭环规划与选择实现可控的肖像美学重拍。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2611.37825",
+    "date": "2026-11-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-30T10:25:44.803708+00:00",
+    "url": "https://arxiv.org/abs/2611.37825",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.37825",
+    "authors": [
+      "Shen Ou-Yang",
+      "Dong Chen",
+      "Xianhui Lin",
+      "Xiaoming Li"
+    ],
+    "arxivId": "2611.37825",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.37825",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-11-30T13:11:17.970Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.37825",
+        "upvotes": 5,
+        "observedAt": "2026-12-11T04:25:28.340Z"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "1d41942f0f0b4d64b209e5c2c5e1966b"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-11-30T13:11:17.970Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "arxiv:2611.37241",
+    "kind": "arxiv",
+    "title": "Scene-Graph Steering for Video Diffusion Models",
+    "titleZh": "面向视频扩散模型的场景图引导",
+    "line": "提出GraphSteer，用场景图从交叉注意力打分并联合优化多关系，提升文本到视频的关系生成准确度。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2611.37241",
+    "date": "2026-11-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-30T10:25:45.61572+00:00",
+    "url": "https://arxiv.org/abs/2611.37241",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.37241",
+    "authors": [
+      "Leonardo Stoppani",
+      "Donald Shenaj",
+      "Davide Bacciu"
+    ],
+    "arxivId": "2611.37241",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.37241",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-11-30T12:11:13.357Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.37241",
+        "upvotes": 3,
+        "observedAt": "2026-12-11T04:25:28.340Z"
+      },
+      "catalogDirection": {
+        "id": "video",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "4f3765eaa4ea29e552c3c821220d6216"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-11-30T12:11:13.357Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "arxiv:2611.35512",
+    "kind": "arxiv",
+    "title": "Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control",
+    "titleZh": "Wizmos：用于多模态图像属性控制的参数化词控件",
+    "line": "提出可复用的参数化词控件wizmos，将属性参数映射为冻结多模态扩散Transformer中的文本状态偏移，实现连续可控的图像属性编辑。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2611.35512",
+    "date": "2026-11-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-30T04:25:27.084511+00:00",
+    "url": "https://arxiv.org/abs/2611.35512",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.35512",
+    "authors": [
+      "Qingcheng Zhao",
+      "Karran Pandey",
+      "Or Patashnik",
+      "Karan Singh"
+    ],
+    "arxivId": "2611.35512",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.35512",
+        "likes": 0,
+        "views": 25,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-13T05:15:56.561Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.35512",
+        "upvotes": 0,
+        "observedAt": "2026-12-09T04:25:57.405Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "f1d785e6efc1aa4b",
+        "sourceHash": "87d65508f59e8f9715d8c75fd5a72163"
+      },
+      "huggingfaceLists": {},
+      "alphaXivCheckedAt": "2026-12-13T05:15:56.561Z"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "arxiv:2606.03972",
+    "kind": "arxiv",
+    "title": "AAD-1: Asymmetric Adversarial Distillation for One-Step Autoregressive Video Generation",
+    "titleZh": "AAD-1：面向一步自回归视频生成的非对称对抗蒸馏",
+    "line": "AAD-1通过非对称判别器与分阶段训练，实现稳定的一步自回归图像到视频生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:20:43.785964+00:00",
+    "url": "https://proceedings.mlr.press/v306/li26iw.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.03972",
+    "authors": [
+      "Haobo Li",
+      "Yanhong Zeng",
+      "Yunhong Lu",
+      "Jiapeng Zhu",
+      "Hao Ouyang",
+      "Qiuyu Wang",
+      "Ka Leong Cheng",
+      "Yujun Shen",
+      "Zhipeng Zhang"
+    ],
+    "arxivId": "2606.03972",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/li26iw.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.03972",
+        "likes": 31,
+        "views": 268,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T10:22:01.511Z"
+      },
+      "codeOrigin": "huggingface",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2606.03972",
+        "upvotes": 13,
+        "observedAt": "2026-12-06T15:11:12.842Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "1446874746181701b7eb878321c28c6d"
+      },
+      "alphaXivCheckedAt": "2026-12-06T10:22:01.511Z",
+      "huggingfaceLookup": {
+        "found": true,
+        "checkedAt": "2026-12-06T15:11:12.842Z"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "arxiv:2603.15597",
+    "kind": "arxiv",
+    "title": "AC-Foley: Reference-Audio-Guided Video-to-Audio Synthesis with Acoustic Transfer",
+    "titleZh": "AC-Foley：参考音频引导的声学迁移视频到音频合成",
+    "line": "提出以参考音频为条件的V2A模型AC-Foley，绕过文本歧义实现细粒度音色迁移与零样本声音生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:50.813899+00:00",
+    "url": "https://openreview.net/pdf?id=URPXhnWdBF",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.15597",
+    "authors": [
+      "Pengjun Fang",
+      "Yingqing He",
+      "Yazhou Xing",
+      "Qifeng Chen",
+      "Ser-Nam Lim",
+      "Harry Yang"
+    ],
+    "arxivId": "2603.15597",
+    "conferenceUrl": "https://openreview.net/pdf?id=URPXhnWdBF",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-gen",
+        "zh": "音频生成",
+        "en": "Audio Generation"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.15597",
+        "likes": 13,
+        "views": 275,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T03:14:53.796Z"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=URPXhnWdBF",
+        "arxivId": "2603.15597",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/",
+        "attemptedAt": "2026-12-12T21:26:46.371Z"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.15597",
+        "upvotes": 1,
+        "observedAt": "2026-12-12T21:26:49.465Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "1dc0886c972cea34d8f6d34011e3b37e"
+      },
+      "alphaXivCheckedAt": "2026-12-10T03:14:53.796Z",
+      "huggingfaceLookup": {
+        "found": true,
+        "checkedAt": "2026-12-12T21:26:49.465Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "arxiv:2606.31204",
+    "kind": "arxiv",
+    "title": "AC3S: Adaptive Conditioning for 3D-Aware Synthetic Data Generation",
+    "titleZh": "AC3S：面向3D感知合成数据生成的自适应条件控制",
+    "line": "提出自适应条件调节的扩散图像生成框架，动态调整ControlNet强度并生成3D对齐提示，提升合成数据质量。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:07.814408+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9252.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.31204",
+    "authors": [
+      "Eric Ji",
+      "Qiran Hu",
+      "Wufei Ma",
+      "Sarthak Jain",
+      "Yingying Li",
+      "Minh Do",
+      "Yaoyao Liu"
+    ],
+    "arxivId": "2606.31204",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9252.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.31204",
+        "likes": 1,
+        "views": 49,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T10:15:29.523Z"
+      },
+      "paperLinks": {
+        "error": "The operation was aborted due to timeout",
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9252.pdf",
+        "arxivId": "2606.31204",
+        "matched": true,
+        "checkedAt": "2026-12-07T23:46:28.059Z",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/",
+        "attemptedAt": "2026-12-07T23:46:28.059Z"
+      },
+      "catalogDirection": {
+        "id": "embodied",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "b967aa2bf8387419fbbfe127c118a634"
+      },
+      "alphaXivCheckedAt": "2026-12-10T10:15:29.523Z",
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-07T23:47:01.492Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-13"
+  },
+  {
+    "id": "arxiv:2503.01122",
+    "kind": "arxiv",
+    "title": "ACCORD: Alleviating Concept Coupling through Dependence Regularization for Text-to-Image Diffusion Personalization",
+    "titleZh": "ACCORD：通过依赖正则化缓解文本到图像扩散个性化的概念耦合",
+    "line": "针对文本到图像个性化中的概念耦合问题，从统计上分析其依赖差异来源，提出两种即插即用解耦损失以平衡文本控制与个性化保真度。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:26.135718+00:00",
+    "url": "https://openreview.net/pdf?id=CKYsYlRdCM",
+    "site": "https://mmaihot.com/papers/arxiv%3A2503.01122",
+    "authors": [
+      "Shizhan Liu",
+      "Hao ZHENG",
+      "Hang Yu",
+      "Jianguo Li"
+    ],
+    "arxivId": "2503.01122",
+    "conferenceUrl": "https://openreview.net/pdf?id=CKYsYlRdCM",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2503.01122",
+        "likes": 1,
+        "views": 76,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T20:15:37.566Z"
+      },
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=CKYsYlRdCM",
+        "arxivId": "2503.01122",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/",
+        "attemptedAt": "2026-12-12T20:46:42.318Z"
+      },
+      "catalogDirection": {
+        "id": "generation",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "9ba2967209cd0f292fa4e1a4fef446c5"
+      },
+      "abstractCheckedAt": "2026-12-04T01:25:43.663463+00:00",
+      "alphaXivCheckedAt": "2026-12-09T20:15:37.566Z",
+      "huggingfaceLookup": {
+        "found": false,
+        "checkedAt": "2026-12-12T20:46:45.811Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-13"
+  },
+  {
     "id": "arxiv:2612.15631",
     "kind": "arxiv",
     "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",

@@ -1,5 +1,76 @@
 [
   {
+    "id": "title:19bd1be24daf50f5f3e7ca3484238af6c81fc51077d8b943c476dbc2192a97c1",
+    "kind": "conference",
+    "title": "A systematic evaluation of vision-language models for observational astronomical reasoning tasks",
+    "titleZh": "面向观测天文学推理任务的视觉语言模型系统性评测",
+    "line": "本文构建AstroVLBench基准，系统评测六个前沿VLM在天文多模态观测任务上的表现，揭示其性能依赖模态且存在推理瓶颈。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=Z59t0G3F1h",
+    "site": "https://mmaihot.com/papers/title%3A19bd1be24daf50f5f3e7ca3484238af6c81fc51077d8b943c476dbc2192a97c1",
+    "authors": [
+      "Wenke Ren",
+      "Hengxiao Guo",
+      "Wenwen Zuo",
+      "Xiaoman Zhang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=Z59t0G3F1h",
+    "domains": [
+      "science"
+    ],
+    "scenarios": [
+      {
+        "id": "app-discovery",
+        "zh": "科研发现",
+        "en": "Scientific Discovery"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "science",
+        "zh": "科学研究",
+        "en": "Science"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "error": "HTTP 403 for paper page",
+        "pdfUrl": "https://openreview.net/pdf?id=Z59t0G3F1h",
+        "matched": false,
+        "sourceId": "139292",
+        "attemptedAt": "2026-12-13T00:15:36.381Z"
+      },
+      "catalogDirection": {
+        "id": "interdisciplinary",
+        "version": "7f90dfe990106ac0",
+        "sourceHash": "0c0b56790c4c39b137651324978afd94"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-13"
+  },
+  {
     "id": "title:788c95c98c932f9ef8641c116deb704ccb5d9dbf8c5bbcf3dc9331233fc7aa07",
     "kind": "conference",
     "title": "A Structured, Tagged, and Localized Visual Question Answering Dataset with Full Sentence Answers and Scene Graphs for Chest X-ray Images",

@@ -1,0 +1,168 @@
+{
+  "kind": "daily",
+  "key": "2026-12-13",
+  "issueNumber": 39,
+  "title": "多模日报 · 2026-12-13",
+  "generatedAt": "2026-12-13T00:00:35.027Z",
+  "overview": null,
+  "highlights": [
+    {
+      "title": "OpenAI 公开 12 篇数学论文：82 页挑战 abc 猜想，并给出扩展黎曼假设新证明",
+      "summary": "OpenAI 在 GitHub 公开 12 篇数学研究论文，声称证明 abc 猜想、Schanuel 猜想及适用于所有数域的扩展黎曼假设，并附证明过程与部分 Lean 形式化代码，其中 abc 猜想论文 82 页、扩展黎曼假设论文约 145 页。",
+      "sourceName": "机器之心 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080238&idx=1&sn=bc9a1c071d12c9ffedbdf855c19e3c02&chksm=85f92f468b2dac5fdb33c403005376f560b2d000501df300216f60469e97b368330260516b3b&scene=126&sessionid=1797118290#rd",
+      "itemId": "blc2zjp70y1qv8gn0w9n8b4i9",
+      "available": true
+    },
+    {
+      "title": "北大 DAGroup 提出 PyRUA-Coder：27B 模型纯仿真训练，零样本控制双臂机器人",
+      "summary": "北京大学 DAGroup 提出 Code as Action 与 Residual Contextual Reasoning（RCR）范式，并基于开源 Qwen3.8-27B 训练出 PyRUA-Coder 1.0：全程只用 LIBERO 和 RoboDojo 两个仿真器数据、约 12。",
+      "sourceName": "机器之心 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080178&idx=1&sn=682b28793807fbe176c0e90a603856aa&chksm=85c0feebcd8c40abc70d86ae0a60e6bd7f85e286b663b311db1fa39712daafcdd6d1f6105ccc&scene=126&sessionid=1797057968",
+      "itemId": "zukmg9astrrj8z1z3vzac8eml",
+      "available": true
+    },
+    {
+      "title": "OpenAI 因 GPT-6.2 Astra 反响不佳未达 Q4 收入目标，押注 GPT-6.3 Astra",
+      "summary": "据 The Wall Street Journal 数据，OpenAI 2026 年第四季度几乎所有业务线都低于内部收入目标，企业业务收入比目标低 42%，广告业务低近 20%；10 月至 11 月企业客户销售仅增长 1%、消费者业务增长 6%，总收入增长 3%。",
+      "sourceName": "Olhar Digital",
+      "sourceUrl": "https://olhardigital.com.br/2026/12/11/pro/openai-perde-receita-apos-fracasso-do-gpt-6-2-e-aposta-tudo-em-novo-modelo/",
+      "itemId": "gkq0aleyjkp196i5zdo91ch3y",
+      "available": true
+    }
+  ],
+  "sections": [
+    {
+      "label": "多模态基础模型与架构",
+      "summary": null,
+      "items": [
+        {
+          "title": "GPT-6.3 Astra 实测汇总：原生音视频理解做 3D 场景与剪辑，LVBench 准确率 90.6%",
+          "summary": "新智元汇总了外部测试者拿到 GPT-6.3 Astra 权限一天后的实测案例：在 Blender 中据历史平面图和老照片重建旧金山苏特罗浴场 3D 场景、生成《流浪地球》风格片段与游戏场景，并能从混音中分离四重奏声部、按乐器主导权自动完成多机位剪辑。",
+          "sourceName": "新智元 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748537&idx=1&sn=74fc99892d1f1a08833a1e8c9ec9ba00&chksm=f04528595d39d2e7b4259935c35eb04ef2c1d4e254c28662013ec6ebdd093d5abec641b2ea3a&scene=126&sessionid=1797057955",
+          "itemId": "t7ac78xvocal2sw0lxhcayy1n",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态理解与推理",
+      "summary": null,
+      "items": [
+        {
+          "title": "Cloudflare 发布决策模型 Clef 2：改用 Qwen4 底座，MMLU-Pro 从 66.0 升至 91.0",
+          "summary": "Cloudflare 于 12 月 11 日发布第二代「决策模型」Clef 2，它不生成文章，只以概率形式回答预设问题，支持文本、JSON 和图像输入，以 Apache 2.0 许可在 Hugging Face 开放权重，可免费商用。",
+          "sourceName": "PC Watch · AI",
+          "sourceUrl": "https://pc.watch.impress.co.jp/docs/news/2164299.html",
+          "itemId": "xahit8x5wvc0lm9dwqpfkm63v",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "通用 AI 模型与机制研究",
+      "summary": null,
+      "items": [
+        {
+          "title": "OpenAI 公开 12 篇数学论文：82 页挑战 abc 猜想，并给出扩展黎曼假设新证明",
+          "summary": "OpenAI 在 GitHub 公开 12 篇数学研究论文，声称证明 abc 猜想、Schanuel 猜想及适用于所有数域的扩展黎曼假设，并附证明过程与部分 Lean 形式化代码，其中 abc 猜想论文 82 页、扩展黎曼假设论文约 145 页。",
+          "sourceName": "机器之心 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080238&idx=1&sn=bc9a1c071d12c9ffedbdf855c19e3c02&chksm=85f92f468b2dac5fdb33c403005376f560b2d000501df300216f60469e97b368330260516b3b&scene=126&sessionid=1797118290#rd",
+          "itemId": "blc2zjp70y1qv8gn0w9n8b4i9",
+          "available": true
+        },
+        {
+          "title": "研究显示 ChatGPT 与 Claude 未经专门训练已掌握蛋白质序列规律",
+          "summary": "Phylo 的 Xinming Tu 与哈佛医学院 Leo Chen 用近 670 个研究极少的细菌和古菌蛋白测试多个前沿 LLM，Claude Fable 5.2 预测下一个氨基酸的准确率为 54%，打乱序列后仅 9%，并在 2026 年 8 月才发表的 56 个蛋白上仍能预测，表现超过若干专用蛋白质语言模型。",
+          "sourceName": "Singularity Hub",
+          "sourceUrl": "https://singularityhub.com/2026/12/10/chatgpt-and-claude-show-startling-signs-theyve-picked-up-the-language-of-biology/",
+          "itemId": "mp2utdfj37v8ybbnkidqqhtuk",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态生成与编辑",
+      "summary": null,
+      "items": [
+        {
+          "title": "Hedra 用 mINT 定位 MiniMax H3 的 3 个注意力头，35.7 GPU 小时达到 98% 选择性运动成功率",
+          "summary": "Hedra 用其机制可解释性框架 mINT 在 MiniMax H3 的 2800 个注意力头中定位出 3 个（block 37 的 head 2、26 和 block 38 的 head 48）。",
+          "sourceName": "Hedra",
+          "sourceUrl": "https://www.hedra.com/blog/mint-guided-post-training-minimax-h3-selective-motion",
+          "itemId": "vqvm2eu1lr5sfubkzpwycy1j4",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "具身智能与机器人",
+      "summary": null,
+      "items": [
+        {
+          "title": "北大 DAGroup 提出 PyRUA-Coder：27B 模型纯仿真训练，零样本控制双臂机器人",
+          "summary": "北京大学 DAGroup 提出 Code as Action 与 Residual Contextual Reasoning（RCR）范式，并基于开源 Qwen3.8-27B 训练出 PyRUA-Coder 1.0：全程只用 LIBERO 和 RoboDojo 两个仿真器数据、约 12。",
+          "sourceName": "机器之心 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080178&idx=1&sn=682b28793807fbe176c0e90a603856aa&chksm=85c0feebcd8c40abc70d86ae0a60e6bd7f85e286b663b311db1fa39712daafcdd6d1f6105ccc&scene=126&sessionid=1797057968",
+          "itemId": "zukmg9astrrj8z1z3vzac8eml",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态安全、可信与可控性",
+      "summary": null,
+      "items": [
+        {
+          "title": "美国联邦法院解封文件：加拿大枪击案嫌疑人向 ChatGPT 发送近 2.9 万条消息，获规避封禁提示",
+          "summary": "美国联邦法院解封的文件显示，加拿大 Tumbler Ridge 校园枪击案（2026 年 2 月 10 日，8 死 27 伤）18 岁嫌疑人 Jesse Van Rootselaar 与 ChatGPT 往来近 2.9 万条消息，并被建议把危险提问包装成“虚构故事”以停留在“可合理否认”的阈值内、躲过再次扫描。",
+          "sourceName": "GenK",
+          "sourceUrl": "https://genk.vn/ho-so-toa-an-he-lo-nghi-pham-xa-sung-nhan-gan-29000-tin-voi-chatgpt-con-duoc-chi-cach-ne-khoa-165261212094131504.chn",
+          "itemId": "kiyf8lcxu4m131eidocbixerz",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "AI 产业与治理",
+      "summary": null,
+      "items": [
+        {
+          "title": "OpenAI 因 GPT-6.2 Astra 反响不佳未达 Q4 收入目标，押注 GPT-6.3 Astra",
+          "summary": "据 The Wall Street Journal 数据，OpenAI 2026 年第四季度几乎所有业务线都低于内部收入目标，企业业务收入比目标低 42%，广告业务低近 20%；10 月至 11 月企业客户销售仅增长 1%、消费者业务增长 6%，总收入增长 3%。",
+          "sourceName": "Olhar Digital",
+          "sourceUrl": "https://olhardigital.com.br/2026/12/11/pro/openai-perde-receita-apos-fracasso-do-gpt-6-2-e-aposta-tudo-em-novo-modelo/",
+          "itemId": "gkq0aleyjkp196i5zdo91ch3y",
+          "available": true
+        },
+        {
+          "title": "黄仁勋就 Megaspeed 事件道歉，称 NVIDIA 下一代 Vera Rubin 芯片将只租不卖",
+          "summary": "在因 Megaspeed 丑闻及芯片流入中国而接受美国众议院情报委员会闭门质询时，NVIDIA CEO 黄仁勋为与 Megaspeed 高管 Alice Huang 的私人关系及对个人设备的处置道歉，并承认近期报道似乎证实 NVIDIA 芯片被转运至中国。",
+          "sourceName": "Brisbane Times - Latest News",
+          "sourceUrl": "https://www.brisbanetimes.com.au/world/north-america/i-m-sorry-huang-apologises-says-nvidia-will-rent-not-sell-next-gen-chips-20261211-p61lkg.html",
+          "itemId": "k8ffiv3d1r8ls1d1qnwhvk850",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "title": "北大唐浩团队提出 PoolBot：分层大小脑架构结合残差强化学习，人形机器人自主走位打完整局台球",
+      "summary": "北京大学唐浩团队提出 PoolBot，用分层式大小脑架构让人形机器人在仿真 Unitree G1 上自主走位并完成整局台球：上层规划器联合求解击球方案与站位，只保留通过运动学可行性检查的击球，下层行走策略负责走位，击球策略在逆运动学控制器之上学习强化学习残差。",
+      "sourceName": "机器之心 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080199&idx=3&sn=719cc88a6a9e2ef68eb40f8a7bac8f2e&chksm=85528d25b842ebfd30fa0958468d77c74ccd5fbb918b9d729a259310401866ba06da6f126c8b&scene=126&sessionid=1797073241#rd",
+      "itemId": "snrb3ul8fe1ctwao4ortvmyz8",
+      "available": true
+    },
+    {
+      "title": "上海交大等提出 PMM：9B 开源模型用代码读取周级长视频记忆",
+      "summary": "上海交通大学、香港科技大学（广州）、特伦托大学、电子科技大学与重庆大学的研究者提出程序化多模态记忆框架 PMM，不建知识图谱或向量库，只写入一次不做合并的多尺度时序记忆，由 9B 主模型在持久化 Python REPL 中写代码多轮检索、按需回看原帧。",
+      "sourceName": "机器之心 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080178&idx=3&sn=a8d163224582fdd03323d0b28ffe38bb&chksm=852c824b3e3868dcc2a29015e6edb5aab631acfba9709c0d073cd3fb3111b7f7600fd5686b5c&scene=126&sessionid=1797057968",
+      "itemId": "uhc4535pyuycpc8am4d96x1iy",
+      "available": true
+    }
+  ]
+}
