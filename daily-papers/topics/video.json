@@ -1,5 +1,87 @@
 [
   {
+    "id": "arxiv:2602.07625",
+    "kind": "arxiv",
+    "title": "AD-MIR: Bridging the Gap from Perception to Persuasion in Advertising Video Understanding via Structured Reasoning",
+    "titleZh": "AD-MIR：通过结构化推理弥合广告视频理解中从感知到说服的鸿沟",
+    "line": "提出两阶段框架AD-MIR，将广告视频转为结构化数据库并用推理智能体推断说服策略，在AdsQA上取得最优。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:20:42.924624+00:00",
+    "url": "https://proceedings.mlr.press/v306/xu26n.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2602.07625",
+    "authors": [
+      "Binxiao Xu",
+      "Junyu Feng",
+      "Xiaopeng Lin",
+      "Haodong Li",
+      "Zhiyuan Feng",
+      "Bohan Zeng",
+      "Shaolin Lu",
+      "Ming Lu",
+      "Qi She",
+      "Wentao Zhang"
+    ],
+    "arxivId": "2602.07625",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/xu26n.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.07625",
+        "likes": 5,
+        "views": 143,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T11:11:45.899Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 5,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:21:11.312Z",
+        "repository": "Little-Fridge/AD-MIR"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
     "id": "title:8ac80deed228f49759a92c09dab25c0ca2576b014c9afa09ea2f8d763c757abd",
     "kind": "conference",
     "title": "A rrow GEV : Grounding Events in Video via Learning the Arrow of Time",

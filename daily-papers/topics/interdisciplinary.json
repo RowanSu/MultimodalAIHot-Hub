@@ -1,5 +1,86 @@
 [
   {
+    "id": "title:598c21d6667598728e6b261af12a33785fa37ae4d51db91661bd7dc9b96db087",
+    "kind": "arxiv",
+    "title": "MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model",
+    "titleZh": "MEDA：面向医学的激活编辑用于缓解医疗大视觉语言模型幻觉",
+    "line": "提出面向医学的激活编辑方法MEDA，通过查询决定性影像表现引导与诊断原则诱导，缓解医疗大视觉语言模型幻觉。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:50.348486+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26fr/wang26fr.pdf",
+    "site": "https://mmaihot.com/papers/title%3A598c21d6667598728e6b261af12a33785fa37ae4d51db91661bd7dc9b96db087",
+    "authors": [
+      "Tianbo Wang",
+      "Yuqing Ma",
+      "Lingyan Meng",
+      "Zhange Zhang",
+      "Kewei Liao",
+      "Jian Yang",
+      "Simin Li",
+      "Jinyang Guo",
+      "Xianglong Liu"
+    ],
+    "arxivId": "2612.16740",
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26fr/wang26fr.pdf",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.16740",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T06:14:41.075Z"
+      },
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26fr/wang26fr.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
     "id": "title:19bd1be24daf50f5f3e7ca3484238af6c81fc51077d8b943c476dbc2192a97c1",
     "kind": "conference",
     "title": "A systematic evaluation of vision-language models for observational astronomical reasoning tasks",

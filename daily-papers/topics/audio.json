@@ -1,5 +1,215 @@
 [
   {
+    "id": "arxiv:2612.17066",
+    "kind": "arxiv",
+    "title": "Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention",
+    "titleZh": "通过基于前缀的注册-混合注意力适配语音基础模型用于目标说话人ASR",
+    "line": "提出FAME框架与PEMA机制，将注册语音帧前置到混合语音帧，复用预训练自注意力实现目标说话人条件化识别。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "arXiv 2612.17066",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-11T04:25:22.380241+00:00",
+    "url": "https://arxiv.org/abs/2612.17066",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.17066",
+    "authors": [
+      "Yushi Wang",
+      "Xiaobin Rong",
+      "Zeyan Song",
+      "Jun Gao",
+      "Jing Lu"
+    ],
+    "arxivId": "2612.17066",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.17066",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T06:14:37.953Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
+    "id": "title:ec4a5538acaaeaa8a4be9722120bc5b8c010c830a140558134f8166dc46083b3",
+    "kind": "arxiv",
+    "title": "AEQ -Bench: Measuring Empathy of Omni-Modal Large Models",
+    "titleZh": "AEQ-Bench：衡量全模态大模型共情能力的基准",
+    "line": "提出AEQ-Bench基准，从音频与文本输入评估全模态大模型的共情回复生成与音频共情判断能力。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:52.375209+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.1813.pdf",
+    "site": "https://mmaihot.com/papers/title%3Aec4a5538acaaeaa8a4be9722120bc5b8c010c830a140558134f8166dc46083b3",
+    "authors": [
+      "Xuan Luo",
+      "Lewei Yao",
+      "Lanqing Hong",
+      "Kai Chen",
+      "Dehua Tao",
+      "Daxin Tan",
+      "Yukun Deng",
+      "Ruifeng Xu",
+      "Jing Li"
+    ],
+    "arxivId": "2601.10513",
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.1813.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      },
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "arxivId": "2601.10513",
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.1813.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2601.10513",
+        "upvotes": 0,
+        "observedAt": "2026-12-14T00:54:26.513Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2509.01787",
+    "kind": "arxiv",
+    "title": "AHAMask: Reliable Task Specification for Large Audio Language Models Without Instructions",
+    "titleZh": "AHAMask：无需指令的大型音频语言模型可靠任务指定",
+    "line": "提出AHAMask，通过掩码解码器注意力头实现无需指令的声学任务指定，性能可比或优于指令提示。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:16.173959+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39299",
+    "site": "https://mmaihot.com/papers/arxiv%3A2509.01787",
+    "authors": [
+      "Yiwei Guo",
+      "Bohan Li",
+      "Hankun Wang",
+      "Zhihan Li",
+      "Shuai Wang",
+      "Xie Chen",
+      "Kai Yu"
+    ],
+    "arxivId": "2509.01787",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/39299",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2509.01787",
+        "likes": 12,
+        "views": 173,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T04:17:40.354Z"
+      },
+      "paperLinks": {
+        "arxivId": "2509.01787",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/39299",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
     "id": "title:5b19431a3d48b28cefa8711e5e6c1250ae8b189d2868e65c9da9fb6fa745d838",
     "kind": "conference",
     "title": "A rab Voices: Mapping Standard and Dialectal A rabic Speech Technology",

@@ -1,5 +1,66 @@
 [
   {
+    "id": "arxiv:2612.17287",
+    "kind": "arxiv",
+    "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+    "titleZh": "ATLAS：面向研究人力规模化的智能体ASR调优",
+    "line": "ATLAS构建开源智能体工作流，自动迭代ASR调优实验，在七种低资源语言上接近强基线且大幅减少人工试错。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.17287",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-11T04:25:22.191714+00:00",
+    "url": "https://arxiv.org/abs/2612.17287",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.17287",
+    "authors": [
+      "Masao Someki",
+      "Samuele Cornell",
+      "Kuang-Da Wang",
+      "Shinji Watanabe"
+    ],
+    "arxivId": "2612.17287",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.17287",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T06:14:40.724Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
     "id": "arxiv:2611.40816",
     "kind": "arxiv",
     "title": "ZoomLynx: Learning to Zoom In on What Matters",

@@ -1,5 +1,194 @@
 [
   {
+    "id": "arxiv:2611.34292",
+    "kind": "arxiv",
+    "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation",
+    "titleZh": "WebVibe：通过逆向合成与视觉自蒸馏的多模态交互式网站生成",
+    "line": "WebVibe将数据合成反转为Y→X并配合自蒸馏，使9B模型在Vision2Web L2上功能分近三倍于基座。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "arXiv 2611.34292",
+    "date": "2026-11-26",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-26T04:25:23.430694+00:00",
+    "url": "https://arxiv.org/abs/2611.34292",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.34292",
+    "authors": [
+      "Tianxiang Jiang",
+      "Sheng Xia",
+      "Yilin Long",
+      "Kanghui Tian",
+      "Linquan Wu",
+      "Yongheng Zhang",
+      "Daixian Liu",
+      "Di Yin",
+      "Yi Wang",
+      "Yu Qiao",
+      "Qinglong Zhang"
+    ],
+    "arxivId": "2611.34292",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.34292",
+        "likes": 3,
+        "views": 129,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T06:11:08.880Z"
+      },
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.34292",
+        "upvotes": 4,
+        "observedAt": "2026-12-09T10:10:52.649Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-14"
+  },
+  {
+    "id": "title:2bf6e0c1880fa8054a1a2c85cbf324ce52a1ee60ca5f7729b3883d63181c75c8",
+    "kind": "conference",
+    "title": "ADSEC: One-Step Adversarial Diffusion with Single-Stage Encoder for Extreme Image Compression",
+    "titleZh": "ADSEC：面向极端图像压缩的单阶段编码器单步对抗扩散方法",
+    "line": "提出单阶段编码器与潜空间对抗训练，对齐预训练VAE潜分布，提升单步扩散图像压缩的感知质量与解码效率。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:33:59.28834+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=ADSEC%3A%20One-Step%20Adversarial%20Diffusion%20with%20Single-Stage%20Encoder%20for%20Extreme%20Image%20Compression",
+    "site": "https://mmaihot.com/papers/title%3A2bf6e0c1880fa8054a1a2c85cbf324ce52a1ee60ca5f7729b3883d63181c75c8",
+    "authors": [
+      "Jiaxian Xu",
+      "Wei Jiang",
+      "Feng Wang",
+      "Hongwei Hu",
+      "Qi Wang",
+      "Qunshan Gu",
+      "Feng Gao",
+      "Chao Wang",
+      "Ronggang Wang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=ADSEC%3A%20One-Step%20Adversarial%20Diffusion%20with%20Single-Stage%20Encoder%20for%20Extreme%20Image%20Compression",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=ADSEC%3A%20One-Step%20Adversarial%20Diffusion%20with%20Single-Stage%20Encoder%20for%20Extreme%20Image%20Compression"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
+    "id": "title:76f516f0a15f02e3c572df1fc6460bc637bd048fbacef337f918d28209f41fc8",
+    "kind": "conference",
+    "title": "AGTI-Bench: A Human-Aligned Benchmark for Text-Aware Text-to-Image Generation",
+    "titleZh": "AGTI-Bench：面向文本感知文本到图像生成的人类对齐基准",
+    "line": "提出中英双语、多维度且与人类偏好对齐的基准AGTI-Bench，系统评测文本到图像模型的文字渲染能力。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:33:59.28834+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=AGTI-Bench%3A%20A%20Human-Aligned%20Benchmark%20for%20Text-Aware%20Text-to-Image%20Generation",
+    "site": "https://mmaihot.com/papers/title%3A76f516f0a15f02e3c572df1fc6460bc637bd048fbacef337f918d28209f41fc8",
+    "authors": [
+      "Zhichao Ma",
+      "Wang Jiarui",
+      "Xiongkuo Min"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=AGTI-Bench%3A%20A%20Human-Aligned%20Benchmark%20for%20Text-Aware%20Text-to-Image%20Generation",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=AGTI-Bench%3A%20A%20Human-Aligned%20Benchmark%20for%20Text-Aware%20Text-to-Image%20Generation"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
     "id": "arxiv:2611.37825",
     "kind": "arxiv",
     "title": "Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators",

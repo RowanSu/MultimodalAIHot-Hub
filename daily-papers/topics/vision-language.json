@@ -1,5 +1,510 @@
 [
   {
+    "id": "arxiv:2611.32172",
+    "kind": "arxiv",
+    "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+    "titleZh": "MediaStormBench-CameraLog：多模态模型能否识别相机的Log曲线？",
+    "line": "论文提出CameraLogBench基准，测试多模态模型能否仅凭画面识别相机Log曲线，发现模型严重依赖场景与品牌先验。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2611.32172",
+    "date": "2026-11-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-25T04:25:38.426347+00:00",
+    "url": "https://arxiv.org/abs/2611.32172",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.32172",
+    "authors": [
+      "Ming Ma",
+      "Wenhao Hu",
+      "Qichao Wang",
+      "Yuhao Wang",
+      "Junpeng Zhao",
+      "Qiyi Wang",
+      "Fangrui Zhang",
+      "Zhiqian Lai",
+      "Shanxin Guan",
+      "Haoyi Pei",
+      "Hongan Chen",
+      "Rui Gong"
+    ],
+    "arxivId": "2611.32172",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.32172",
+        "likes": 4,
+        "views": 265,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T12:10:57.581Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 115,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-06T04:20:26.748Z",
+        "repository": "MediaStorm-Tech/MediaStormBench"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.32172",
+        "upvotes": 52,
+        "observedAt": "2026-12-06T23:10:43.787Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2606.31054",
+    "kind": "arxiv",
+    "title": "ADAPT: Attention Dynamics Alignment with Preference Tuning for Faithful MLLMs",
+    "titleZh": "ADAPT：面向忠实MLLM的注意力动态对齐与偏好调优",
+    "line": "提出ADAPT框架，通过锚定交叉注意力、在线纠偏与偏好对齐，将主流骨干幻觉率降低40%-60%。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:59.293056+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8529.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.31054",
+    "authors": [
+      "Zhiyuan Yao",
+      "Zheren Fu",
+      "Zhixiao Zheng",
+      "Jiajun Li",
+      "Yi Tu",
+      "Zhendong Mao"
+    ],
+    "arxivId": "2606.31054",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8529.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.31054",
+        "likes": 14,
+        "views": 171,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T13:12:16.098Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "github": {
+        "stars": 59,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-04T07:25:12.169Z",
+        "repository": "yao-ustc/ADAPT"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2606.31054",
+        "upvotes": 0,
+        "observedAt": "2026-12-13T21:10:56.355Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2609.00853",
+    "kind": "arxiv",
+    "title": "ADGNet: Asymmetric Dual-text Guided Network for Infrared Small Target Detection",
+    "titleZh": "ADGNet：用于红外小目标检测的非对称双文本引导网络",
+    "line": "提出非对称双文本提示与双分支交互网络，分别引导目标与背景特征，提升红外小目标检测性能。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:00.660937+00:00",
+    "url": "https://arxiv.org/pdf/2609.00853",
+    "site": "https://mmaihot.com/papers/arxiv%3A2609.00853",
+    "authors": [
+      "Tongtong Wang (Shandong University)",
+      "Mingzhu Xu (Shandong University)",
+      "Chenglong Yu (Shandong University)",
+      "Jing Wang (Shandong University)",
+      "Xiaohui Lin (Shandong University)",
+      "Weili Guan (Harbin Institute of Technology",
+      "Shenzhen)"
+    ],
+    "arxivId": "2609.00853",
+    "conferenceUrl": "https://arxiv.org/pdf/2609.00853",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2609.00853",
+        "likes": 0,
+        "views": 41,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T00:11:49.387Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ACMMM2026"
+      },
+      "github": {
+        "stars": 12,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-04T07:27:00.734Z",
+        "repository": "iLearn-Lab/MM26-ADGNet"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2609.00853",
+        "upvotes": 0,
+        "observedAt": "2026-12-13T13:11:59.278Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
+    "id": "title:536064afe8dc7b057895ab287592a36febd6d1fae06db174cc1c3dd2888d9b74",
+    "kind": "conference",
+    "title": "ADROIT: Adaptive Decision for Reasoning-Optimized Interleaved Thought in Multimodal Reasoning",
+    "titleZh": "ADROIT：多模态推理中面向推理优化的交错思维自适应决策",
+    "line": "提出免训练框架ADROIT，通过视觉充分性触发与最优传输规划器权衡视觉插入的收益与流畅性损害，提升VLM视觉问答推理表现。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:34:00.448335+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=ADROIT%3A%20Adaptive%20Decision%20for%20Reasoning-Optimized%20Interleaved%20Thought%20in%20Multimodal%20Reasoning",
+    "site": "https://mmaihot.com/papers/title%3A536064afe8dc7b057895ab287592a36febd6d1fae06db174cc1c3dd2888d9b74",
+    "authors": [
+      "Xiping Li",
+      "Jianghong Ma"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=ADROIT%3A%20Adaptive%20Decision%20for%20Reasoning-Optimized%20Interleaved%20Thought%20in%20Multimodal%20Reasoning",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=ADROIT%3A%20Adaptive%20Decision%20for%20Reasoning-Optimized%20Interleaved%20Thought%20in%20Multimodal%20Reasoning"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
+    "id": "title:bf5eba09de6e545c58d0b6fb1c2c431243bad10ce30bbeb8577673c0ceff6521",
+    "kind": "conference",
+    "title": "AECIL: Automatic Environment Construction and Invariant Learning Towards Robust Visual Question Answering",
+    "titleZh": "AECIL：面向鲁棒视觉问答的自动环境构建与不变学习",
+    "line": "提出AECIL框架，通过动态因果掩码自动构建干预环境并结合不变优化，提升VQA的分布外泛化能力。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:33:59.28834+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=AECIL%3A%20Automatic%20Environment%20Construction%20and%20Invariant%20Learning%20Towards%20Robust%20Visual%20Question%20Answering",
+    "site": "https://mmaihot.com/papers/title%3Abf5eba09de6e545c58d0b6fb1c2c431243bad10ce30bbeb8577673c0ceff6521",
+    "authors": [
+      "Fengning Xie",
+      "Qiwen Lu",
+      "Shengbo Chen",
+      "Hong Rao"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=AECIL%3A%20Automatic%20Environment%20Construction%20and%20Invariant%20Learning%20Towards%20Robust%20Visual%20Question%20Answering",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=AECIL%3A%20Automatic%20Environment%20Construction%20and%20Invariant%20Learning%20Towards%20Robust%20Visual%20Question%20Answering"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2601.01957",
+    "kind": "arxiv",
+    "title": "AFTER: Mitigating the Object Hallucination of LVLM via Adaptive Factual-Guided Activation Editing",
+    "titleZh": "AFTER：通过自适应事实引导的激活编辑缓解LVLM的对象幻觉",
+    "line": "提出AFTER方法，用事实增强激活引导与查询自适应偏移优化编辑LVLM内部激活，显著降低对象幻觉。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:14:49.120152+00:00",
+    "url": "https://openreview.net/pdf?id=ggycXmhrrG",
+    "site": "https://mmaihot.com/papers/arxiv%3A2601.01957",
+    "authors": [
+      "Tianbo Wang",
+      "Yuqing Ma",
+      "Kewei Liao",
+      "Zhange Zhang",
+      "Simin Li",
+      "Jinyang Guo",
+      "Xianglong Liu"
+    ],
+    "arxivId": "2601.01957",
+    "conferenceUrl": "https://openreview.net/pdf?id=ggycXmhrrG",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2601.01957",
+        "likes": 10,
+        "views": 171,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T12:14:34.043Z"
+      },
+      "paperLinks": {
+        "arxivId": "2601.01957",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=ggycXmhrrG",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2603.01305",
+    "kind": "arxiv",
+    "title": "AG-VAS: Anchor-Guided Zero-Shot Visual Anomaly Segmentation with Large Multimodal Models",
+    "titleZh": "AG-VAS：基于大模型锚点引导的零样本视觉异常分割",
+    "line": "提出锚点引导框架AG-VAS，用可学习语义锚点token与语义-像素对齐模块实现零样本异常分割，在六个基准上达SOTA。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:19.068064+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qu_AG-VAS_Anchor-Guided_Zero-Shot_Visual_Anomaly_Segmentation_with_Large_Multimodal_Models_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.01305",
+    "authors": [
+      "Zhen Qu",
+      "Xian Tao",
+      "Xiaoyi Bao",
+      "Dingrong Wang",
+      "ShiChen Qu",
+      "Zhengtao Zhang",
+      "Xingang Wang"
+    ],
+    "arxivId": "2603.01305",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qu_AG-VAS_Anchor-Guided_Zero-Shot_Visual_Anomaly_Segmentation_with_Large_Multimodal_Models_CVPR_2026_paper.pdf",
+    "domains": [
+      "industry"
+    ],
+    "scenarios": [
+      {
+        "id": "app-inspection",
+        "zh": "工业质检",
+        "en": "Industrial Inspection"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "industrial-anomaly",
+        "zh": "工业异常",
+        "en": "Industrial Anomalies"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.01305",
+        "likes": 12,
+        "views": 168,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T15:11:31.781Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.01305",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qu_AG-VAS_Anchor-Guided_Zero-Shot_Visual_Anomaly_Segmentation_with_Large_Multimodal_Models_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 14,
+        "stars7d": 0,
+        "baselineAt": "2026-11-29T15:39:12.013Z",
+        "observedAt": "2026-12-06T16:13:12.563Z",
+        "repository": "xiaozhen228/AG-VAS"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
     "id": "arxiv:2612.16321",
     "kind": "arxiv",
     "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",

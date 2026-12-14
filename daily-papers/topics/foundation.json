@@ -1,5 +1,371 @@
 [
   {
+    "id": "arxiv:2611.34397",
+    "kind": "arxiv",
+    "title": "Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists",
+    "titleZh": "强起点，简配方：从多模态专家进行统一多教师在线策略蒸馏",
+    "line": "提出Uni-MOPD，用专家均匀合并初始化学生模型，再以短程在线策略蒸馏整合五个多模态领域能力。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2611.34397",
+    "date": "2026-11-26",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-26T04:25:23.33306+00:00",
+    "url": "https://arxiv.org/abs/2611.34397",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.34397",
+    "authors": [
+      "Wenzheng Chang",
+      "Taiqiang Wu",
+      "Yuqi Xu",
+      "Yongfu Zhu",
+      "Zelin Peng",
+      "Ji Zhao",
+      "Shuai Dong",
+      "Wenpu Liu",
+      "Caoyuan Ma",
+      "Xuehui Wang",
+      "Ziyue Wang",
+      "Weichu Xie",
+      "Haiyuan Wan",
+      "Ngai Wong",
+      "Tong He",
+      "Wenqi Shao",
+      "Jiaqi Wang"
+    ],
+    "arxivId": "2611.34397",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.34397",
+        "likes": 3,
+        "views": 64,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T09:10:55.270Z"
+      },
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.34397",
+        "upvotes": 14,
+        "observedAt": "2026-12-11T07:11:13.784Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2611.31397",
+    "kind": "arxiv",
+    "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+    "titleZh": "CoRe：联合学习用于理解与生成的上下文表征",
+    "line": "CoRe从零联合学习图像与文本表征，使理解与生成共享同一空间，并在理解与生成任务上均具竞争力。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2611.31397",
+    "date": "2026-11-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-25T04:25:39.552491+00:00",
+    "url": "https://arxiv.org/abs/2611.31397",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.31397",
+    "authors": [
+      "Hangke Sui",
+      "Chang Li",
+      "Yuyan Li",
+      "Mohammad Haris Baig",
+      "Daniel Ulbricht"
+    ],
+    "arxivId": "2611.31397",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.31397",
+        "likes": 6,
+        "views": 92,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T10:11:04.423Z"
+      },
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.31397",
+        "upvotes": 15,
+        "observedAt": "2026-12-11T09:10:48.346Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2611.25460",
+    "kind": "arxiv",
+    "title": "LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models",
+    "titleZh": "LoongForge-Embodied：异构具身模型统一训练框架",
+    "line": "提出原生PyTorch统一框架，通过抽象层与加速机制提升异构具身模型训练与评测效率。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2611.25460",
+    "date": "2026-11-20",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-20T04:25:35.807719+00:00",
+    "url": "https://arxiv.org/abs/2611.25460",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.25460",
+    "authors": [
+      "LoongForge Team"
+    ],
+    "arxivId": "2611.25460",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.25460",
+        "likes": 1,
+        "views": 42,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T13:10:53.196Z"
+      },
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.25460",
+        "upvotes": 3,
+        "observedAt": "2026-12-06T22:25:31.922Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
+    "id": "arxiv:2611.24578",
+    "kind": "arxiv",
+    "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+    "titleZh": "BaseRSI：通过免训练Harness内化实现基础视觉语言模型的递归自我改进",
+    "line": "提出递归Harness内化范式与ReGap/ReKey机制，免训练编辑权重使基础视觉语言模型自我改进。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2611.24578",
+    "date": "2026-11-19",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-19T04:25:26.335096+00:00",
+    "url": "https://arxiv.org/abs/2611.24578",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.24578",
+    "authors": [
+      "Mingda Zhang",
+      "Yuanhao Dong",
+      "Qiang Huang",
+      "Rui Qian",
+      "Yanjin Li",
+      "Zhenyu Liu",
+      "Xiao Huang",
+      "Zihao Yang",
+      "Jian Wang",
+      "Pinjia He",
+      "Xiaoying Tang"
+    ],
+    "arxivId": "2611.24578",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.24578",
+        "likes": 8,
+        "views": 227,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T22:19:30.420Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 52,
+        "stars7d": 48,
+        "baselineAt": "2026-11-26T14:30:42.475Z",
+        "observedAt": "2026-12-04T07:56:40.593Z",
+        "repository": "beita6969/BaseRSI"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.24578",
+        "upvotes": 81,
+        "observedAt": "2026-12-06T23:10:43.787Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
+    "id": "title:35fe80c8612d110199297a0df76c3c588d2906b59b90e705a92109fb54e93e63",
+    "kind": "conference",
+    "title": "AD-BTS: Adaptive Dual-Branch Token Sparsification via Spatial Information Density",
+    "titleZh": "AD-BTS：基于空间信息密度的自适应双分支Token稀疏化",
+    "line": "提出密度感知双分支Token稀疏化框架，按输入结构动态路由，在图表等稀疏结构输入上兼顾效率与精度。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:52:43.638425+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gao26r/gao26r.pdf",
+    "site": "https://mmaihot.com/papers/title%3A35fe80c8612d110199297a0df76c3c588d2906b59b90e705a92109fb54e93e63",
+    "authors": [
+      "Xinpei Gao",
+      "Xin Luo",
+      "Ming Liu",
+      "Chunjiang Wang",
+      "S Kevin Zhou"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gao26r/gao26r.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gao26r/gao26r.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-14"
+  },
+  {
     "id": "arxiv:2611.35666",
     "kind": "arxiv",
     "title": "How Should We Rerank Multi-Constraint Video Search? Whole-Query Judgments, Frames, and Their Cost",
