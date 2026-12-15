@@ -1,5 +1,177 @@
 [
   {
+    "id": "arxiv:2612.12662",
+    "kind": "arxiv",
+    "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+    "titleZh": "Vibrics：评估、诊断与改进视频生成流水线",
+    "line": "Vibrics构建请求特定评分标准并跨阶段诊断视频生成流水线，实现需求满足度与画质的细粒度评估与改进。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.12662",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T04:25:42.804905+00:00",
+    "url": "https://arxiv.org/abs/2612.12662",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.12662",
+    "authors": [
+      "Haowen Gao",
+      "Haoran Chen",
+      "Yuexiang Xie",
+      "Can Wang",
+      "Shasha Guo",
+      "Liang Pang",
+      "Xuanrui Lin",
+      "Zhaoyang Liu",
+      "Yaliang Li",
+      "Huawei Shen",
+      "Xueqi Cheng"
+    ],
+    "arxivId": "2612.12662",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.12662",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T05:12:19.659Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 35,
+          "upvotes": 8,
+          "observedAt": "2026-12-15T11:31:31.164Z"
+        }
+      },
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-15T10:50:33.846Z",
+        "repository": "Siaaaaaa1/vibrics-project"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.12662",
+        "upvotes": 8,
+        "observedAt": "2026-12-15T11:31:31.164Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.03282",
+    "kind": "arxiv",
+    "title": "Harnessing Intact Semantic Representation for Discrete Visual Generation",
+    "titleZh": "利用完整语义表征的离散视觉生成",
+    "line": "提出IRD框架，用自条件机制保留完整语义引导，提升离散扩散图像生成质量。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.03282",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-03T04:25:35.433641+00:00",
+    "url": "https://arxiv.org/abs/2612.03282",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.03282",
+    "authors": [
+      "Yueming Pan",
+      "Xiaolong Sun",
+      "Tianci Bi",
+      "Yongjian Zhang",
+      "Jingwen Fu",
+      "Ruoyu Feng",
+      "Shuyuan Tu",
+      "He Zhang",
+      "Chang Liu",
+      "Nanning Zheng"
+    ],
+    "arxivId": "2612.03282",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.03282",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T06:11:07.468Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 24,
+          "upvotes": 11,
+          "observedAt": "2026-12-15T11:31:31.164Z"
+        }
+      },
+      "github": {
+        "stars": 9,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-15T11:14:14.641Z",
+        "repository": "yuemingPAN/IRD"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.03282",
+        "upvotes": 11,
+        "observedAt": "2026-12-15T11:31:31.164Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-15"
+  },
+  {
     "id": "arxiv:2611.34292",
     "kind": "arxiv",
     "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation",

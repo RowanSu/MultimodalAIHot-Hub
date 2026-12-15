@@ -1,5 +1,299 @@
 [
   {
+    "id": "arxiv:2612.16368",
+    "kind": "arxiv",
+    "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+    "titleZh": "ResiSight：通过在线自蒸馏使解码器适应视觉token压缩",
+    "line": "ResiSight用双视图教师分歧加权与配对Hellinger救援，让解码器在视觉token压缩下减少幻觉。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.16368",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-11T04:25:27.573559+00:00",
+    "url": "https://arxiv.org/abs/2612.16368",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.16368",
+    "authors": [
+      "Jiatong Si",
+      "Zhengyang Liang",
+      "Zhihan Zhang",
+      "Lizi Liao"
+    ],
+    "arxivId": "2612.16368",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.16368",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T05:13:48.079Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 22,
+          "upvotes": 12,
+          "observedAt": "2026-12-15T11:31:31.164Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.16368",
+        "upvotes": 12,
+        "observedAt": "2026-12-15T11:31:31.164Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.14598",
+    "kind": "arxiv",
+    "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+    "titleZh": "VistaSpec：防止长程多模态智能体中投机解码性能退化",
+    "line": "VistaSpec通过修剪草稿缓存并校正目标特征，消除长程多模态智能体投机解码的加速退化，实现无损提速。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.14598",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-10T04:25:33.426824+00:00",
+    "url": "https://arxiv.org/abs/2612.14598",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.14598",
+    "authors": [
+      "Hengjie Zhu",
+      "Bo Wang",
+      "Dayan Wu",
+      "Xinze Liu",
+      "Peng Xu",
+      "Peng Fu",
+      "Zheng Lin",
+      "Weiping Wang"
+    ],
+    "arxivId": "2612.14598",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.14598",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T05:16:53.957Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 59,
+          "upvotes": 3,
+          "observedAt": "2026-12-15T11:31:31.164Z"
+        }
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-15T10:50:40.431Z",
+        "repository": "Senmo996/VistaSpec-official-code"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.14598",
+        "upvotes": 3,
+        "observedAt": "2026-12-15T11:31:31.164Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "title:337ade8e412893026ea111bf8a0b89934986ce6796c3a5b2d71b6874fcafaf2b",
+    "kind": "conference",
+    "title": "AIM: Learning from Modality Asymmetry via Information-Theoretic Modeling for Image-Text Retrieval",
+    "titleZh": "AIM：通过信息论建模从模态不对称中学习用于图像-文本检索",
+    "line": "提出信息论框架AIM，度量图像-文本信息缺失与歧义，经诊断-增强-优化提升检索鲁棒性。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:33:59.705006+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=AIM%3A%20Learning%20from%20Modality%20Asymmetry%20via%20Information-Theoretic%20Modeling%20for%20Image-Text%20Retrieval",
+    "site": "https://mmaihot.com/papers/title%3A337ade8e412893026ea111bf8a0b89934986ce6796c3a5b2d71b6874fcafaf2b",
+    "authors": [
+      "Zhenrong Cheng",
+      "Hengyi Cai",
+      "Yuchen Li",
+      "Hao Sun",
+      "Shuaiqiang Wang",
+      "Chunyu Yang",
+      "Dawei Yin",
+      "Yan Zhang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=AIM%3A%20Learning%20from%20Modality%20Asymmetry%20via%20Information-Theoretic%20Modeling%20for%20Image-Text%20Retrieval",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=AIM%3A%20Learning%20from%20Modality%20Asymmetry%20via%20Information-Theoretic%20Modeling%20for%20Image-Text%20Retrieval"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "title:af37001cd54f1afbf6399101edc7adb15d3ce2cb8f176b810295604bbfd1abbb",
+    "kind": "arxiv",
+    "title": "AIR: Rethinking Image-Text Offset Alignment in Multimodal Contrastive Representation Space",
+    "titleZh": "AIR：重新审视多模态对比表征空间中的图文偏移对齐",
+    "line": "系统检验图文偏移对齐假设，发现偏移错位与概念距离正相关，提出AIR迭代精炼文本偏移以提升引导精度。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=bqgwUpKHsr",
+    "site": "https://mmaihot.com/papers/title%3Aaf37001cd54f1afbf6399101edc7adb15d3ce2cb8f176b810295604bbfd1abbb",
+    "authors": [
+      "Guimeng Liu",
+      "Milad Abdollahzadeh",
+      "Ngai-Man (Man) Cheung"
+    ],
+    "arxivId": "2506.10895",
+    "conferenceUrl": "https://openreview.net/pdf?id=bqgwUpKHsr",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "arxivId": "2506.10895",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-15"
+  },
+  {
     "id": "arxiv:2611.34397",
     "kind": "arxiv",
     "title": "Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists",

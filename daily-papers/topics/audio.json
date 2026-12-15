@@ -1,5 +1,247 @@
 [
   {
+    "id": "arxiv:2612.18324",
+    "kind": "arxiv",
+    "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+    "titleZh": "WaveRL：面向大型音频语言模型表现力语音蒸馏的强化学习",
+    "line": "提出WaveRL，以波形为公共接口用强化学习将专用TTS模型的表现力蒸馏进LALM，避免共享词表与token对齐。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "arXiv 2612.18324",
+    "date": "2026-12-14",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T04:25:42.518882+00:00",
+    "url": "https://arxiv.org/abs/2612.18324",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.18324",
+    "authors": [
+      "Tianle Liang",
+      "Chong Deng",
+      "Yifu Chen",
+      "Shengpeng Ji",
+      "Yijun Chen",
+      "Jingyu Lu",
+      "Qian Chen",
+      "Xiangang Li",
+      "Xiaoda Yang",
+      "Changhao Pan",
+      "Yangzhuo Li",
+      "Fan Zhuo",
+      "Zhou Zhao"
+    ],
+    "arxivId": "2612.18324",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      },
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.18324",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T05:11:43.336Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 21,
+          "upvotes": 14,
+          "observedAt": "2026-12-15T11:31:31.164Z"
+        }
+      },
+      "github": {
+        "stars": 9,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-15T10:49:55.141Z",
+        "repository": "MM-Speech/WaveRL"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.18324",
+        "upvotes": 14,
+        "observedAt": "2026-12-15T11:31:31.164Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.10316",
+    "kind": "arxiv",
+    "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+    "titleZh": "Cloak：声学越狱击败大型音频语言模型的测试时防御",
+    "line": "提出行为声学伪装Cloak，用目标延续与行为损失优化扰动，在四种防御下显著提升LALM越狱成功率。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "arXiv 2612.10316",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T16:25:25.587842+00:00",
+    "url": "https://arxiv.org/abs/2612.10316",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.10316",
+    "authors": [
+      "Jia-Kai Dong",
+      "Zhao Xu",
+      "Tong Xie",
+      "Neiv Gupta",
+      "Cho-Jui Hsieh",
+      "Hung-yi Lee"
+    ],
+    "arxivId": "2612.10316",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.10316",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T17:14:17.405Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-15T11:14:16.531Z",
+        "repository": "snooow1029/cloak"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.10316",
+        "upvotes": 1,
+        "observedAt": "2026-12-09T23:11:10.134Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2512.16250",
+    "kind": "arxiv",
+    "title": "AMusE: Audio-Visual Benchmark and Alignment Framework for Agentic Multi-Speaker Understanding",
+    "titleZh": "AMusE：面向智能体式多说话人理解的音视频基准与对齐框架",
+    "line": "提出AMUSE基准与RAFT对齐框架，评测并提升多模态模型的多说话人音视频推理能力。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:35.63308+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chowdhury_AMusE_Audio-Visual_Benchmark_and_Alignment_Framework_for_Agentic_Multi-Speaker_Understanding_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2512.16250",
+    "authors": [
+      "Sanjoy Chowdhury",
+      "Karren D Yang",
+      "Xudong Liu",
+      "Fartash Faghri",
+      "Pavan Kumar Anasosalu Vasu",
+      "Oncel Tuzel",
+      "Dinesh Manocha",
+      "Chun-Liang Li",
+      "Raviteja Vemulapalli"
+    ],
+    "arxivId": "2512.16250",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chowdhury_AMusE_Audio-Visual_Benchmark_and_Alignment_Framework_for_Agentic_Multi-Speaker_Understanding_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2512.16250",
+        "likes": 6,
+        "views": 205,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T18:19:54.049Z"
+      },
+      "paperLinks": {
+        "arxivId": "2512.16250",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chowdhury_AMusE_Audio-Visual_Benchmark_and_Alignment_Framework_for_Agentic_Multi-Speaker_Understanding_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-15"
+  },
+  {
     "id": "arxiv:2612.17066",
     "kind": "arxiv",
     "title": "Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention",

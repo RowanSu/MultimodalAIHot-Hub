@@ -1,0 +1,250 @@
+{
+  "kind": "daily",
+  "key": "2026-12-15",
+  "issueNumber": 15,
+  "title": "多模日报 · 2026-12-15",
+  "generatedAt": "2026-12-15T00:00:43.513Z",
+  "overview": null,
+  "highlights": [
+    {
+      "title": "DeepSeek-V4.1-Flash-1214 上线：英伟达与昇腾 950DT 联合训练，原生支持电脑操作",
+      "summary": "DeepSeek 于 2026 年 12 月 14 日晚发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 全量切换，调用 ID 仍为 deepseek-flash，价格不变；官方更新日志称该版本由英伟达与昇腾 950DT 联合训练。",
+      "sourceName": "机智流 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDgzMA==&mid=2247571052&idx=1&sn=279b390538338f864b801a2941e3eb10&chksm=cfee43e9831280ae8897e8be0822202ec21f71d8c23ac06b7e3e3dc4e1b69a7d559b00f83f37&scene=126&sessionid=1797250503#rd",
+      "itemId": "x7dqe7j3s3qrojdl0ylll8fcr",
+      "available": true
+    },
+    {
+      "title": "Google 在美加澳韩四国免费上线 Gemini Agent，打通 Gmail、日历、Drive 与照片",
+      "summary": "Google 在 Gemini 应用中向美国、加拿大、澳大利亚和韩国免费推出 Gemini Agent，据 Ars Technica 12 月 14 日报道，该服务将在数天内逐步铺开。",
+      "sourceName": "BornCity",
+      "sourceUrl": "https://borncity.com/news/google-gemini-agent-kostenloser-start-in-vier-laendern-ein-chat-auf-allen-geraeten/",
+      "itemId": "w1an8mbs2d322ik32qqts22us",
+      "available": true
+    },
+    {
+      "title": "Kling 4.5 Preview 上线：单次生成最长 45 秒视频，新增 Draft Mode 与 MCP/CLI 支持",
+      "summary": "Kling AI 发布 Kling 4.5 Preview，订阅用户可提前使用，部分企业客户和开发者可通过 API 接入，并支持 MCP 与 CLI。",
+      "sourceName": "Kling AI · X",
+      "sourceUrl": "https://x.com/Kling_ai/status/2132491106470564172",
+      "itemId": "n4r3y6wc8vkjmhjctz5secyzk",
+      "available": true
+    }
+  ],
+  "sections": [
+    {
+      "label": "多模态理解与推理",
+      "summary": null,
+      "items": [
+        {
+          "title": "腾讯混元发布语音识别模型 Hy ASR 3.0，覆盖 9 大汉语方言大区",
+          "summary": "腾讯混元发布语音识别模型 Hy ASR 3.0，称在普通话、英语、粤语和方言的开源基准评测中汇总错误率均为参评模型最低，该基准为 24 个公开测试集等权均值（普通话 10 集、英语 9 集、粤语 4 集、方言 1 集）。",
+          "sourceName": "腾讯混元 · 公众号 RSS",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499232&idx=1&sn=f3a6d8f9d0fca89b176e6d6e08056e5c",
+          "itemId": "vkonvh0bc6nf4ejpbnpym4ulc",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "通用 AI 模型与机制研究",
+      "summary": null,
+      "items": [
+        {
+          "title": "MIT 用 Claude Code 审计 OpenAI 的 abc 与黎曼猜想 Lean 证明",
+          "summary": "2026 年 12 月 12 日 OpenAI 向 openai/math 仓库合并 PR #8，提交 12 篇 AI 生成数学手稿及 Lean 4 证明模块。",
+          "sourceName": "DEV Community",
+          "sourceUrl": "https://dev.to/axrisi/openai-math-and-claude-code-inside-mits-abc-and-riemann-lean-audit-1ijn",
+          "itemId": "plzezyll9gvjib5rj76vlgyvx",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态生成&3D建模",
+      "summary": null,
+      "items": [
+        {
+          "title": "Kling 4.5 Preview 上线：单次生成最长 45 秒视频，新增 Draft Mode 与 MCP/CLI 支持",
+          "summary": "Kling AI 发布 Kling 4.5 Preview，订阅用户可提前使用，部分企业客户和开发者可通过 API 接入，并支持 MCP 与 CLI。",
+          "sourceName": "Kling AI · X",
+          "sourceUrl": "https://x.com/Kling_ai/status/2132491106470564172",
+          "itemId": "n4r3y6wc8vkjmhjctz5secyzk",
+          "available": true
+        },
+        {
+          "title": "字节跳动 Seed 发布 Seed3D 3.0：最高 4K 几何、8K 纹理，支持多视图参考与部件级精修",
+          "summary": "字节跳动 Seed 正式发布 3D 生成大模型 Seed3D 3.0，几何分辨率最高 4K 并提供 Low 到 Ultra 五档精度，纹理提供 4K、8K 两档，同时新增 1–6 张多视角参考图输入和部件级精修能力。",
+          "sourceName": "字节跳动 Seed · 公众号 RSS",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzkzMDY5MzYxNg==&mid=2247495364&idx=1&sn=91f1fd510194f522319b71229959eef7",
+          "itemId": "uqdtke8ye0tlw3maewxtktsmw",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "Agent 与交互",
+      "summary": null,
+      "items": [
+        {
+          "title": "OpenAI 发布 Mac 版 ChatGPT 桌面应用新功能 Skydive：基于 GPT-6.1 Terra 的语音驱动电脑操作智能体",
+          "summary": "OpenAI 发布 ChatGPT Mac 桌面应用的新电脑操作功能 Skydive，由 GPT-6.1 Terra 驱动，通过持续上传桌面实时视频流和语音 token 让模型边看边听边操作，取代此前截屏—执行—再截屏的轮询方式。",
+          "sourceName": "MacStories",
+          "sourceUrl": "https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/",
+          "itemId": "r78zptyxt391v2iicti00f7e6",
+          "available": true
+        },
+        {
+          "title": "DeepSeek-V4.1-Flash-1214 上线：英伟达与昇腾 950DT 联合训练，原生支持电脑操作",
+          "summary": "DeepSeek 于 2026 年 12 月 14 日晚发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 全量切换，调用 ID 仍为 deepseek-flash，价格不变；官方更新日志称该版本由英伟达与昇腾 950DT 联合训练。",
+          "sourceName": "机智流 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDgzMA==&mid=2247571052&idx=1&sn=279b390538338f864b801a2941e3eb10&chksm=cfee43e9831280ae8897e8be0822202ec21f71d8c23ac06b7e3e3dc4e1b69a7d559b00f83f37&scene=126&sessionid=1797250503#rd",
+          "itemId": "x7dqe7j3s3qrojdl0ylll8fcr",
+          "available": true
+        },
+        {
+          "title": "Google 在美加澳韩四国免费上线 Gemini Agent，打通 Gmail、日历、Drive 与照片",
+          "summary": "Google 在 Gemini 应用中向美国、加拿大、澳大利亚和韩国免费推出 Gemini Agent，据 Ars Technica 12 月 14 日报道，该服务将在数天内逐步铺开。",
+          "sourceName": "BornCity",
+          "sourceUrl": "https://borncity.com/news/google-gemini-agent-kostenloser-start-in-vier-laendern-ein-chat-auf-allen-geraeten/",
+          "itemId": "w1an8mbs2d322ik32qqts22us",
+          "available": true
+        },
+        {
+          "title": "Fish Audio 开源 Realtime1-Mini：35B-A3B 全双工实时语音智能体",
+          "summary": "Fish Audio 开源 Realtime1-Mini，这是其全双工实时语音智能体的开放权重核心，由 35B 总参数、每 token 激活 3B 的 Realtime1-Mini-Thinker 音频推理模型，配合流式轮次检测模型 Fish Audio ATD 与流式 TTS 组成。",
+          "sourceName": "Fish Audio",
+          "sourceUrl": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+          "itemId": "x33xs5hyarj8d0pt2lf57tr6m",
+          "available": true
+        },
+        {
+          "title": "豆包手机助手12月14日22时下线系统级智能体服务，涉及努比亚M153与NaviX Ultra",
+          "summary": "豆包手机助手团队12月14日公告称，因功能调整，将于当日22时下线系统级智能体服务（含图形界面智能体等功能），涉及努比亚M153和努比亚NaviX Ultra两款机型，豆包APP及语音助手仍可正常使用；第一财经报道称此次变动涉及政策调整，字节跳动和努比亚暂未回应。",
+          "sourceName": "凤凰网",
+          "sourceUrl": "https://tech.ifeng.com/c/8yqYqXnDv1H",
+          "itemId": "ceszjnk4hu30nv4ffo0kpgl0l",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态安全、可信与可控性",
+      "summary": null,
+      "items": [
+        {
+          "title": "Tracebit 用游戏诱饵拖住攻击型 AI Agent：任务成功率降 21%，耗时增至 2.7 倍",
+          "summary": "安全公司 Tracebit 让来自 OpenAI、Anthropic、Moonshot AI、智谱、DeepSeek 和阿里巴巴的 7 个攻击型 Agent 在 2 小时内评估一个故意留有漏洞的 AWS 环境。",
+          "sourceName": "TechSauce",
+          "sourceUrl": "https://techsauce.co/news/tracebit-ai-agents-play-tetris-games-distract-ai-cyberattacks",
+          "itemId": "psg7sitypirfd71ytpo2ddhfu",
+          "available": true
+        },
+        {
+          "title": "Infrawatch：ARTEX 智能体不到 13 小时在 81 台美国政府服务器植入后门",
+          "summary": "Infrawatch 于 2026 年 12 月 11 日披露，一个讲中文的攻击者几乎可以肯定使用了智能体攻击框架 ARTEX 或其分支，利用 IIS 的 NemesIIS 漏洞（CVE-2026-142748。",
+          "sourceName": "The Injection",
+          "sourceUrl": "https://theinjection.dev/items/infrawatch-artex-nemesiis-government-campaign/",
+          "itemId": "x5te7903yivhl6dywgvitn1u3",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "AI 产业与治理",
+      "summary": null,
+      "items": [
+        {
+          "title": "Meta 被曝推进 Project Vellum：拟采购最多 2000 万册纸质书扫描训练 AI",
+          "summary": "据 Politico 和 404 Media 查阅的法庭文件，Meta 自 2025 年起推进内部项目 Project Vellum，计划采购最多 2000 万册纸质书。",
+          "sourceName": "Repubblica.it > Homepage",
+          "sourceUrl": "https://www.repubblica.it/tecnologia/2026/12/14/news/meta-project-vellum-libri-distrutti-addestramento-ia-425795497/",
+          "itemId": "rhdasifuys2vbb3owqg0u48um",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "title": "全面评测 GPT-6.3 Astra：原生音视频感知与编码能力实测",
+      "summary": "作者对 OpenAI 新一代旗舰模型 GPT-6.3 Astra 做了多组实测，包括自建的数学-哲学 Benchmark、单文件 HTML 海城与 Three.js 深空空间站、Blender 建模、积木浮空岛风格扩展，以及用手机拍摄的儿童踢球视频做 0.1 秒级触球与球路分析并生成游戏回放。",
+      "sourceName": "与非网",
+      "sourceUrl": "https://www.eefocus.com/article/2135070.html",
+      "itemId": "calf994h0zw6lakoa1j9q28x9",
+      "available": true
+    },
+    {
+      "title": "正行创新联合清华、无问芯穹开源具身大脑 Lento 1.0，真机决策时延压至 0.89 秒",
+      "summary": "正行创新联合清华大学、无问芯穹开源实时具身大脑模型 Lento 1.0 及具身智能体推理基础设施 RUAInfer。",
+      "sourceName": "凤凰网",
+      "sourceUrl": "https://tech.ifeng.com/c/8yqhQ9dIGDs",
+      "itemId": "co6kzc06wyivlhgakpnl8jiks",
+      "available": true
+    },
+    {
+      "title": "Arc Institute 提出 Devo：模拟细胞状态转变的时空世界模型",
+      "summary": "Arc Institute 在 bioRxiv 发布 Devo，一个把细胞状态转变建模为可执行世界模型的 Transformer：它把起始细胞、初始上下文和目标条件作为独立输入，支持单步预测、递归多步推演和固定源细胞的条件分支预测。",
+      "sourceName": "Arc Institute",
+      "sourceUrl": "https://arcinstitute.org/news/devo",
+      "itemId": "cwtlzvktfoxya9gm9davn6gls",
+      "available": true
+    },
+    {
+      "title": "商汤发布日日新 SenseNova 6.9 Flash：摩尔线程、寒武纪、沐曦三款国产芯片参训，两项基准登顶",
+      "summary": "商汤发布日日新 SenseNova 6.9 Flash，距上代 6.8 Flash 仅一个月；摩尔线程 MTT S5000、寒武纪 MLU590、沐曦 C500 三款国产芯片已在商汤大装置完成适配，成为承载日均万亿级 Token 在线负载的主力，商汤称混合调度下集群每秒处理 Token 数达基准方案的 5 倍。",
+      "sourceName": "新智元 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748850&idx=1&sn=7f80bac43cf37f02940ad32b1655c5a1&chksm=f0cfed8bab525ee5f7b5816d4fcd424ac9e5cc6cfbe6b341e27c61c5a7b45d277a1d402454b8&scene=126&sessionid=1797254120#rd",
+      "itemId": "ue8j730bn1m7f6putnn6puu74",
+      "available": true
+    },
+    {
+      "title": "OpenSauce 框架：无需重训即可跨机器人本体迁移技能",
+      "summary": "arXiv 于 2026 年 12 月 14 日发布论文《From My Robot to Yours: Turning Local Experience into Transferable Robot Skills》，提出开源框架 OpenSauce，将平台无关的任务技能与平台相关的环境接口（MCP）分离，使编码智能体无需新数据或重训即可把技能适配到新机器人、相机和场景。",
+      "sourceName": "Blockchain News",
+      "sourceUrl": "https://blockchain.news/news/opensauce-transferable-robot-skills",
+      "itemId": "cxitxgx54pxhc2tgh89jksjm8",
+      "available": true
+    },
+    {
+      "title": "MiniMax-M4 作者解读 MSA2：从硬件约束出发的稀疏注意力与超长上下文训推系统",
+      "summary": "MiniMax-M4 的 Attention 架构作者（Xunhao.Lai）撰文介绍 MSA2（arXiv 2612.07395）及配套训推系统 MSA、MFlashKV，称 M4 为 3T 量级、达到开源模型 SOTA，并在多种卡型上实现较高训推效率。",
+      "sourceName": "青稞 AI · 公众号 RSS",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247521949&idx=1&sn=547936bacb31fe46f4bac09927875e39",
+      "itemId": "qk687fuukix85929eimcbkvx8",
+      "available": true
+    },
+    {
+      "title": "Anthropic 称 Claude 已解决不变子空间问题，给出反例并附 Lean 证明",
+      "summary": "Anthropic 于 12 月 2 日发布论文与 Lean 证明，称内部 Claude 研究模型在 11 月 14 日构造出 Hilbert 空间 ℓ² 上的一个有界算子。",
+      "sourceName": "The Next Web",
+      "sourceUrl": "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample",
+      "itemId": "t0jga1lntlvlyx86bjoofbhfr",
+      "available": true
+    },
+    {
+      "title": "微软 Azure：小比例权重编辑可移除 Qwen 模型拒答行为，Fool's Gold 防御仍保留缺陷",
+      "summary": "微软 Azure 研究者让 Claude Opus 5.5 借助 MCP 工具直接读写模型权重，在无梯度、无训练循环的情况下，仅改动 Qwen3-14B 的 0.39% 和 Qwen3.5-27B 的 0.042% 权重。",
+      "sourceName": "Microsoft Research Blog",
+      "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "itemId": "m2tz1jkzlt9cd0hkhu1qcy28i",
+      "available": true
+    },
+    {
+      "title": "AI 筛查约 1.47 万篇阿尔茨海默病论文，17 个知名研究组被查出图像重复使用",
+      "summary": "理论物理学家、NASA 前工程师 Casey Handmer 用 AI 自动检测系统分析 PubMed Central 中 1995 至 2025 年约 1.47 万篇阿尔茨海默病论文的约 8.6 万张图像，在按被引数选出的前 200 个研究组中发现 17 组存在图像重复使用，其中 6 组涉及论文核心实验结果、3 组涉及影响较小的结果、8 组未标注为旧图。",
+      "sourceName": "GIGAZINE",
+      "sourceUrl": "https://gigazine.net/news/20261214-reused-data-alzheimers-papers/",
+      "itemId": "ncga65jje8dsh4c1u4oudgf1y",
+      "available": true
+    },
+    {
+      "title": "Anthropic 称 Claude 内部模型否定 Hilbert 空间不变子空间问题并发布 Lean 形式化",
+      "summary": "Anthropic 于 12 月 2 日发布一份署名「Claude (Anthropic)」的演示，称其内部研究模型 11 月 14 日在 Claude Tag 中找到证明，构造出 ℓ² 上一个除零与全空间外没有闭不变子空间的有界算子，从而对 Hilbert 空间不变子空间问题给出否定回答，并附 Lean 形式化。",
+      "sourceName": "Brief IA",
+      "sourceUrl": "https://www.briefia.fr/article/anthropic-revendique-une-resolution-de-l-espace-invariant",
+      "itemId": "pk02zjoyezd6nwjx8ub1xg5du",
+      "available": true
+    }
+  ]
+}

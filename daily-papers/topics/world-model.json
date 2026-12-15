@@ -1,0 +1,102 @@
+[
+  {
+    "id": "arxiv:2612.18985",
+    "kind": "arxiv",
+    "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+    "titleZh": "动作条件视频世界模型作为通用机器人数据平台",
+    "line": "Echo-RoboWorld将动作条件视频世界模型改造为机器人数据平台，生成带动作标注的视频用于预训练与微调。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.18985",
+    "date": "2026-12-14",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T04:25:38.444039+00:00",
+    "url": "https://arxiv.org/abs/2612.18985",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.18985",
+    "authors": [
+      "Weiyang Jin",
+      "Haoyu Wu",
+      "Songchun Zhang",
+      "Jun-hao Zhuang",
+      "Yaowei Li",
+      "Zihan Su",
+      "Yuming Li",
+      "Haoran Li",
+      "Xinyu Lian",
+      "Xiaoxiao Ma",
+      "Sihan Xu",
+      "Shuai Liu",
+      "Haoyang Huang",
+      "Zeyue Xue",
+      "Nan Duan",
+      "Xihui Liu"
+    ],
+    "arxivId": "2612.18985",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxivHot": {
+        "likes": 5,
+        "views": 107,
+        "position": 17,
+        "observedAt": "2026-12-15T11:31:35.305Z"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.18985",
+        "likes": 5,
+        "views": 78,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T07:10:47.302Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 8,
+          "upvotes": 39,
+          "observedAt": "2026-12-15T11:31:31.164Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 77,
+          "upvotes": 39,
+          "observedAt": "2026-12-15T11:31:31.164Z"
+        }
+      },
+      "github": {
+        "stars": 11,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-15T10:48:02.259Z",
+        "repository": "WayneJin0918/Echo-RoboWorld"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.18985",
+        "upvotes": 39,
+        "observedAt": "2026-12-15T11:31:31.164Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-15"
+  }
+]

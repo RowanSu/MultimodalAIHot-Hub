@@ -1,5 +1,164 @@
 [
   {
+    "id": "title:e7ba56dc61f6e3b2876538694b2372b14aaeda116fb06bb5292b42d0fec3f078",
+    "kind": "arxiv",
+    "title": "AI GAMESTORE: Scalable, Open-Ended Evaluation of Machine General Intelligence with Human Games",
+    "titleZh": "AI GAMESTORE：基于人类游戏的可扩展开放式机器通用智能评测",
+    "line": "提出AI GAMESTORE平台，用LLM与人类在环合成100款人类游戏，评测7个前沿VLM，最佳模型多数游戏得分不足人类平均10%。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:44:01.696251+00:00",
+    "url": "https://openreview.net/pdf?id=zFv5xwDcsy",
+    "site": "https://mmaihot.com/papers/title%3Ae7ba56dc61f6e3b2876538694b2372b14aaeda116fb06bb5292b42d0fec3f078",
+    "authors": [
+      "Lance Ying",
+      "Ryan Truong",
+      "Prafull Sharma",
+      "Kaiya Zhao",
+      "Nathan Cloos",
+      "Kelsey Allen",
+      "Tom Griffiths",
+      "Katie Collins",
+      "Jose Hernandez-Orallo",
+      "Phillip Isola",
+      "Samuel J Gershman",
+      "Josh Tenenbaum"
+    ],
+    "arxivId": "2602.17594",
+    "conferenceUrl": "https://openreview.net/pdf?id=zFv5xwDcsy",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      },
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.17594",
+        "likes": 23,
+        "views": 337,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T17:11:02.157Z"
+      },
+      "paperLinks": {
+        "arxivId": "2602.17594",
+        "matched": true,
+        "projectUrl": "https://neurips.cc/aigamestore.org"
+      },
+      "conferenceAuthority": "official",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2602.17594",
+        "upvotes": 9,
+        "observedAt": "2026-12-13T20:22:00.740Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "title:60de0f33903490dcbd19cebbbe3ef6969eabae9f74a9f36921e2a498ae8b3442",
+    "kind": "arxiv",
+    "title": "AIM: Adaptive Interaction in Multi-Agent Debate for Multimodal LLM Inference",
+    "titleZh": "AIM：面向多模态LLM推理的多智能体辩论自适应交互",
+    "line": "提出AIM自适应路由框架，为多智能体辩论动态选择文本、图或任务相关区域等交互模态组合，在多模态问答上兼顾准确率与token效率。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=RGMuCsE9Er",
+    "site": "https://mmaihot.com/papers/title%3A60de0f33903490dcbd19cebbbe3ef6969eabae9f74a9f36921e2a498ae8b3442",
+    "authors": [
+      "Wei Fan",
+      "JinYi Yoon",
+      "Bo Ji"
+    ],
+    "arxivId": "2611.08950",
+    "conferenceUrl": "https://openreview.net/pdf?id=RGMuCsE9Er",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      },
+      {
+        "id": "multi-agent",
+        "zh": "多智能体",
+        "en": "Multi-agent"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "projectUrl": "https://github.com/Fanwei100/AIM"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-15T10:42:21.641Z",
+        "repository": "Fanwei100/AIM"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-15"
+  },
+  {
     "id": "arxiv:2612.17287",
     "kind": "arxiv",
     "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",

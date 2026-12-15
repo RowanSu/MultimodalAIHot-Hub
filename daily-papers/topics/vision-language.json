@@ -1,5 +1,383 @@
 [
   {
+    "id": "title:d256849aba821678eda53a51f86ffada751d0ad98dba9082eb11eb39614f0ff6",
+    "kind": "conference",
+    "title": "AHEAD : Attention Head Energy-Aware Dynamics for Hallucination Mitigation in MLLM s",
+    "titleZh": "AHEAD：面向MLLM幻觉缓解的注意力头能量感知动态调整",
+    "line": "AHEAD从能量视角量化各注意力头的视觉与语言先验潜力，推理时动态调整以缓解多模态大模型幻觉。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:27:55.695296+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.425.pdf",
+    "site": "https://mmaihot.com/papers/title%3Ad256849aba821678eda53a51f86ffada751d0ad98dba9082eb11eb39614f0ff6",
+    "authors": [
+      "Jiale Chang",
+      "Ying Li",
+      "Siliang Tang",
+      "Yueting Zhuang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.425.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.425.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "doi:10.18653/v1/2026.findings-acl.425",
+    "kind": "conference",
+    "title": "AHEAD: Attention Head Energy-Aware Dynamics for Hallucination Mitigation in MLLMs",
+    "titleZh": "AHEAD：面向MLLM幻觉缓解的注意力头能量感知动态方法",
+    "line": "从能量视角分析注意力头，提出AHEAD在推理时动态调节视觉与语言先验贡献以缓解MLLM幻觉。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:30:38.85668+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.425.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2Fv1%2F2026.findings-acl.425",
+    "authors": [
+      "Jiale Chang",
+      "Ying Li",
+      "Siliang Tang",
+      "Yueting Zhuang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.425.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.425.pdf"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "title:6211b174813d3f1bcc213504de14d890e77f50c2e6e600c75db79d3416943013",
+    "kind": "conference",
+    "title": "AICA -Bench: Holistically Examining the Capabilities of VLM s in Affective Image Content Analysis",
+    "titleZh": "AICA-Bench：全面检验VLM在情感图像内容分析中的能力",
+    "line": "论文构建AICA-Bench基准评估23个VLM的情感理解、推理与生成能力，并提出免训练的GAT提示框架。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:27:56.105595+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.661.pdf",
+    "site": "https://mmaihot.com/papers/title%3A6211b174813d3f1bcc213504de14d890e77f50c2e6e600c75db79d3416943013",
+    "authors": [
+      "Dong She",
+      "Xianrong Yao",
+      "Liqun Chen",
+      "Jinghe Yu",
+      "Yang Gao",
+      "Zhanpeng Jin"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.661.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.661.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "doi:10.18653/v1/2026.findings-acl.661",
+    "kind": "conference",
+    "title": "AICA-Bench: Holistically Examining the Capabilities of VLMs in Affective Image Content Analysis",
+    "titleZh": "AICA-Bench：全面检验VLM在情感图像内容分析中的能力",
+    "line": "提出AICA-Bench基准评估23个VLM的情感理解、推理与生成能力，并设计免训练GAT提示框架弥补强度校准与描述深度不足。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:30:39.013163+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.661.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2Fv1%2F2026.findings-acl.661",
+    "authors": [
+      "Dong She",
+      "Xianrong Yao",
+      "Liqun Chen",
+      "Jinghe Yu",
+      "Yang Gao",
+      "Zhanpeng Jin"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.661.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.661.pdf"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "title:1980ff4d9dd8e5802f8eef4175a4c4e1b21eac99bae560c14dde31b6e3733df8",
+    "kind": "conference",
+    "title": "AIM - C o T : Active Information-driven Multimodal Chain-of-Thought for Vision-Language Reasoning",
+    "titleZh": "AIM-CoT：面向视觉语言推理的主动信息驱动多模态思维链",
+    "line": "提出AIM-CoT框架，通过上下文增强注意力图、主动视觉探测与动态触发改进视觉证据选择与插入，提升视觉语言推理表现。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:50.566777+00:00",
+    "url": "https://aclanthology.org/2026.acl-long.1227.pdf",
+    "site": "https://mmaihot.com/papers/title%3A1980ff4d9dd8e5802f8eef4175a4c4e1b21eac99bae560c14dde31b6e3733df8",
+    "authors": [
+      "Xiping Li",
+      "Jianghong Ma"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.acl-long.1227.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.acl-long.1227.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2602.22740",
+    "kind": "arxiv",
+    "title": "AMLRIS: Alignment-aware Masked Learning for Referring Image Segmentation",
+    "titleZh": "AMLRIS：面向指代图像分割的对齐感知掩码学习",
+    "line": "提出对齐感知掩码训练策略，过滤低对齐像素，在RefCOCO全部8个划分上取得最优指代图像分割结果。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:52.617361+00:00",
+    "url": "https://openreview.net/pdf?id=tAfew5gRmm",
+    "site": "https://mmaihot.com/papers/arxiv%3A2602.22740",
+    "authors": [
+      "Tongfei Chen",
+      "Shuo Yang",
+      "Yuguang Yang",
+      "Linlin Yang",
+      "Runtang Guo",
+      "Changbai Li",
+      "He Long",
+      "Chunyu Xie",
+      "Dawei Leng",
+      "Baochang Zhang"
+    ],
+    "arxivId": "2602.22740",
+    "conferenceUrl": "https://openreview.net/pdf?id=tAfew5gRmm",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.22740",
+        "likes": 6,
+        "views": 69,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T02:12:12.794Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "github": {
+        "stars": 5,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-15T10:48:54.216Z",
+        "repository": "pipashu1/ICLR26_AMLRIS"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-15"
+  },
+  {
     "id": "arxiv:2611.32172",
     "kind": "arxiv",
     "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
