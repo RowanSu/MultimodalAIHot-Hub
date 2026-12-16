@@ -4,6 +4,7 @@ on:
   schedule:
     # 22:40 Beijing time, after the site's 18:25 research sync.
     - cron: "40 14 * * *"
+
   workflow_dispatch:
     inputs:
       date:
