@@ -1,5 +1,215 @@
 [
   {
+    "id": "title:a39087fd2b339c14ce024bbaead271309c6e3c1aeef00548e51994064c1d4660",
+    "kind": "conference",
+    "title": "ASSET: Acquisition-Sensitive Subspace Estimation for Test-Time Adaptation of Medical VLMs",
+    "titleZh": "ASSET：面向医学VLM测试时自适应的采集敏感子空间估计",
+    "line": "提出ASSET，通过采集式增强估计敏感参数子空间并迭代更新，提升医学VLM在采集质量偏移下的目标精度。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:44:04.209912+00:00",
+    "url": "https://openreview.net/pdf?id=OZI1vf23wm",
+    "site": "https://mmaihot.com/papers/title%3Aa39087fd2b339c14ce024bbaead271309c6e3c1aeef00548e51994064c1d4660",
+    "authors": [
+      "Mohan Zhang",
+      "Zhen Tan",
+      "Songyuan Sui",
+      "Tianlong Chen"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=OZI1vf23wm",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "title:98810283a8f873c6c164b2c9d54f91e0d7012b3ce8b408dadb393370456ad951",
+    "kind": "conference",
+    "title": "ATOMIC: A Domain-Specific Vision-Language Model for Transmission Electron Microscopy",
+    "titleZh": "ATOMIC：面向透射电子显微镜的领域专用视觉语言模型",
+    "line": "提出面向材料科学TEM的领域专用VLM ATOMIC，用文献图注构建指令数据并分离视觉定位与领域上下文监督，显著缩小与GPT-4o的差距。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:11.27701+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8957.pdf",
+    "site": "https://mmaihot.com/papers/title%3A98810283a8f873c6c164b2c9d54f91e0d7012b3ce8b408dadb393370456ad951",
+    "authors": [
+      "Chong-Ren Tu",
+      "Hung-Wei Hsueh",
+      "Shu-Han Hsu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8957.pdf",
+    "domains": [
+      "science"
+    ],
+    "scenarios": [
+      {
+        "id": "app-discovery",
+        "zh": "科研发现",
+        "en": "Scientific Discovery"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "science",
+        "zh": "科学研究",
+        "en": "Science"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8957.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2511.12241",
+    "kind": "arxiv",
+    "title": "AURA: Development and Validation of an Augmented Unplanned Removal Alert System Using Synthetic ICU Videos",
+    "titleZh": "AURA：基于合成ICU视频的增强型非计划性拔管预警系统的开发与验证",
+    "line": "提出AURA系统，用文本到视频扩散生成合成ICU视频，结合姿态估计检测非计划性拔管风险。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:23.885684+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41269",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.12241",
+    "authors": [
+      "Junhyuk Seo",
+      "Hyeyoon Moon",
+      "Kyu-Hwan Jung",
+      "Namkee Oh",
+      "Taerim Kim"
+    ],
+    "arxivId": "2511.12241",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/41269",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.12241",
+        "likes": 1,
+        "views": 14,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T02:11:52.745Z"
+      },
+      "paperLinks": {
+        "arxivId": "2511.12241",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/41269",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-17"
+  },
+  {
     "id": "arxiv:2612.20086",
     "kind": "arxiv",
     "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?",

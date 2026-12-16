@@ -1,5 +1,233 @@
 [
   {
+    "id": "arxiv:2612.24271",
+    "kind": "arxiv",
+    "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+    "titleZh": "从状态到转移：重思世界动作模型中的表征对齐",
+    "line": "DRAWAM通过动态表征对齐解耦物理动态与视觉外观，利用UniLAM潜在动作空间为机器人操作提供鲁棒引导。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.24271",
+    "date": "2026-12-16",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-16T04:25:27.988281+00:00",
+    "url": "https://arxiv.org/abs/2612.24271",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.24271",
+    "authors": [
+      "Zhihao Xie",
+      "Yuanhao Wang",
+      "Jingxin Wang",
+      "Yuxin Cheng",
+      "Ziyang Ye",
+      "Haobo Li",
+      "Yanzhe Wu",
+      "Boyao Han",
+      "Evelyn Zhang",
+      "Junchao Huang",
+      "Junfeng Wu",
+      "Xinting Hu",
+      "Li Jiang"
+    ],
+    "arxivId": "2612.24271",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxivHot": {
+        "likes": 5,
+        "views": 56,
+        "position": 14,
+        "observedAt": "2026-12-16T22:10:33.285Z"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.24271",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-16T05:10:52.945Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-16",
+          "rank": 13,
+          "upvotes": 8,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 54,
+          "upvotes": 8,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.24271",
+        "upvotes": 8,
+        "observedAt": "2026-12-16T22:10:27.233Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.15909",
+    "kind": "arxiv",
+    "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
+    "titleZh": "具有潜在变换注意力的自监督相机可控世界模型",
+    "line": "提出潜在变换注意力，让潜在动作在注意力中作相对变换，实现自监督相机可控视频世界模型。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.15909",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T23:28:57.972149+00:00",
+    "url": "https://arxiv.org/abs/2612.15909",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.15909",
+    "authors": [
+      "Youngjoon Jeong",
+      "Hyunwoo Ryu",
+      "Jinwoo Kim",
+      "Thomas W. Mitchel",
+      "Floor Eijkelboom",
+      "Gihoon Kim",
+      "Takeru Miyato",
+      "Vincent Sitzmann",
+      "Taesup Kim"
+    ],
+    "arxivId": "2612.15909",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.15909",
+        "likes": 8,
+        "views": 106,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T00:10:48.415Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 8,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:16:33.381Z",
+        "repository": "joon-stack/LTA"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.15909",
+        "upvotes": 2,
+        "observedAt": "2026-12-16T08:31:26.026Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.15199",
+    "kind": "arxiv",
+    "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+    "titleZh": "DejaWorld：通过上下文动力学对齐扩展动作条件世界模型",
+    "line": "DejaWorld用上下文示例对齐动作语义，训练可跨机器人泛化的动作条件视频世界模型，并支持免微调适配新场景。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.15199",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T19:34:20.099228+00:00",
+    "url": "https://arxiv.org/abs/2612.15199",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.15199",
+    "authors": [
+      "Zheng Cao",
+      "Yuncong Yang",
+      "Jiaben Chen",
+      "Kushaan Naskar",
+      "Haoyu Zhen",
+      "Chuang Gan"
+    ],
+    "arxivId": "2612.15199",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.15199",
+        "likes": 11,
+        "views": 284,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T20:10:50.916Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 70,
+          "upvotes": 6,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.15199",
+        "upvotes": 6,
+        "observedAt": "2026-12-16T22:10:27.233Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-17"
+  },
+  {
     "id": "arxiv:2612.21728",
     "kind": "arxiv",
     "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",

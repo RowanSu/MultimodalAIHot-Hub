@@ -1,5 +1,290 @@
 [
   {
+    "id": "arxiv:2612.20218",
+    "kind": "arxiv",
+    "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+    "titleZh": "EgoShift：约束视觉语言模型自我中心空间更新中的动作捷径",
+    "line": "提出EgoShift基准，揭示视觉语言模型仅凭相机转向即可答题的动作捷径，并设计按转向几何构造的测试。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.20218",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T04:25:37.302793+00:00",
+    "url": "https://arxiv.org/abs/2612.20218",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.20218",
+    "authors": [
+      "Faisal Ahmed",
+      "John Quarles",
+      "Kevin Desai"
+    ],
+    "arxivId": "2612.20218",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.20218",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T05:10:59.564Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-16",
+          "rank": 34,
+          "upvotes": 1,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        }
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T13:10:33.750Z",
+        "repository": "UTSA-VIRLab/EgoShift"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.20218",
+        "upvotes": 1,
+        "observedAt": "2026-12-16T22:10:27.233Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2502.02339",
+    "kind": "arxiv",
+    "title": "AStar: Boosting Multimodal Reasoning with Automated Structured Thinking",
+    "titleZh": "AStar：用自动化结构化思维提升多模态推理",
+    "line": "AStar提出免训练的结构化思维方法，用检索到的思维卡引导多模态模型推理，在MathVerse上超过GPT-4o。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:06.109885+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40685",
+    "site": "https://mmaihot.com/papers/arxiv%3A2502.02339",
+    "authors": [
+      "Jinyang Wu",
+      "Mingkuan Feng",
+      "Guocheng Zhai",
+      "Shuai Zhang",
+      "Zheng Lian",
+      "Fangrui Lv",
+      "Pengpeng Shao",
+      "Ruihan Jin",
+      "Zhengqi Wen",
+      "Jianhua Tao"
+    ],
+    "arxivId": "2502.02339",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/40685",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2502.02339",
+        "likes": 50,
+        "views": 1031,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T08:12:58.499Z"
+      },
+      "paperLinks": {
+        "arxivId": "2502.02339",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/40685",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2502.02339",
+        "upvotes": 22,
+        "observedAt": "2026-12-13T08:08:54.364Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "title:d8e10fc7c4c698debc8a55adb56557588d32e5ff7c892045e6b02d289bdd58db",
+    "kind": "conference",
+    "title": "AURA: Visually Interpretable Affective Understanding via Robust Archetypes",
+    "titleZh": "AURA：通过鲁棒原型实现视觉可解释的情感理解",
+    "line": "提出基于视觉原型的AURA框架，替代语言模板进行连续情感回归，在离散与连续任务上取得最优结果。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:52:43.452164+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/hu26z/hu26z.pdf",
+    "site": "https://mmaihot.com/papers/title%3Ad8e10fc7c4c698debc8a55adb56557588d32e5ff7c892045e6b02d289bdd58db",
+    "authors": [
+      "Guanyu Hu",
+      "Dimitrios Kollias",
+      "Xinyu Yang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/hu26z/hu26z.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/hu26z/hu26z.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2508.02149",
+    "kind": "arxiv",
+    "title": "AURORA: Augmented Understanding via Structured Reasoning and Reinforcement Learning for Reference Audio-Visual Segmentation",
+    "titleZh": "AURORA：面向参考音视频分割的结构化推理与强化学习增强理解",
+    "line": "AURORA用结构化思维链提示和分割特征蒸馏损失，结合自纠正训练与GRPO强化学习，提升参考音视频分割的推理与泛化能力。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:20.874868+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37714",
+    "site": "https://mmaihot.com/papers/arxiv%3A2508.02149",
+    "authors": [
+      "Ziyang Luo",
+      "Nian Liu",
+      "Fahad Shahbaz Khan",
+      "Junwei Han"
+    ],
+    "arxivId": "2508.02149",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37714",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2508.02149",
+        "likes": 6,
+        "views": 109,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T03:14:05.994Z"
+      },
+      "paperLinks": {
+        "arxivId": "2508.02149",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37714",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-17"
+  },
+  {
     "id": "arxiv:2612.19433",
     "kind": "arxiv",
     "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",

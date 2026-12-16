@@ -1,5 +1,101 @@
 [
   {
+    "id": "arxiv:2612.24502",
+    "kind": "arxiv",
+    "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+    "titleZh": "TileStream：面向离线与流式视频理解的编解码器引导全模态模型",
+    "line": "TileStream用codec位成本自适应分块减少视觉token，在一个因果一秒窗口中交错视觉瓦片、对齐音频与文本，同时支持离线视频问答和流式音视频交互。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.24502",
+    "date": "2026-12-16",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-16T04:25:27.881667+00:00",
+    "url": "https://arxiv.org/abs/2612.24502",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.24502",
+    "authors": [
+      "Kaichen Zhang",
+      "Wei Liu",
+      "Wei Huang",
+      "Peixian Chen",
+      "Weibo Gu",
+      "Xing Sun",
+      "Xiaojuan Qi"
+    ],
+    "arxivId": "2612.24502",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "streaming",
+        "zh": "实时理解",
+        "en": "Streaming"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.24502",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-16T06:10:23.871Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-16",
+          "rank": 11,
+          "upvotes": 10,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 49,
+          "upvotes": 10,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        }
+      },
+      "github": {
+        "stars": 5,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T16:10:29.589Z",
+        "repository": "kcz358/TileStream"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.24502",
+        "upvotes": 10,
+        "observedAt": "2026-12-16T22:10:27.233Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-17"
+  },
+  {
     "id": "arxiv:2612.20721",
     "kind": "arxiv",
     "title": "BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception",

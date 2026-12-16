@@ -1,5 +1,88 @@
 [
   {
+    "id": "arxiv:2511.11299",
+    "kind": "arxiv",
+    "title": "AUVIC: Adversarial Unlearning of Visual Concepts for Multi-modal Large Language Models",
+    "titleZh": "AUVIC：面向多模态大语言模型的视觉概念对抗遗忘",
+    "line": "提出AUVIC对抗扰动遗忘框架，精准移除MLLM目标视觉概念并构建VCUBench评测基准。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:06:58.415911+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40272",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.11299",
+    "authors": [
+      "Haokun Chen",
+      "Jianing Li",
+      "Yao Zhang",
+      "Jinhe Bi",
+      "Yan Xia",
+      "Jindong Gu",
+      "Volker Tresp"
+    ],
+    "arxivId": "2511.11299",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/40272",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.11299",
+        "likes": 19,
+        "views": 207,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T10:12:15.694Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:54:12.374Z",
+        "repository": "HaokunChen245/AUVIC"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2511.11299",
+        "upvotes": 0,
+        "observedAt": "2026-12-13T11:36:32.562Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-17"
+  },
+  {
     "id": "arxiv:2510.08457",
     "kind": "arxiv",
     "title": "ARES: Multimodal Adaptive Reasoning via Difficulty-Aware Token-Level Entropy Shaping",

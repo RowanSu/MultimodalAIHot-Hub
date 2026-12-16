@@ -1,5 +1,307 @@
 [
   {
+    "id": "title:9e7af89ee0b536ac3e8b7ae733086d712cfb4a7d1e54924a47550ab0e2e9e951",
+    "kind": "arxiv",
+    "title": "ATIR : Towards Audio-Text Interleaved Contextual Retrieval",
+    "titleZh": "ATIR：迈向音频-文本交错上下文检索",
+    "line": "论文提出音频-文本交错上下文检索任务ATIR，构建统一四类任务的基准，并基于MLLM训练模型与token压缩机制。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:45.397039+00:00",
+    "url": "https://aclanthology.org/2026.acl-long.1006.pdf",
+    "site": "https://mmaihot.com/papers/title%3A9e7af89ee0b536ac3e8b7ae733086d712cfb4a7d1e54924a47550ab0e2e9e951",
+    "authors": [
+      "Tong Zhao",
+      "Chenghao Zhang",
+      "Yutao Zhu",
+      "Zhicheng Dou"
+    ],
+    "arxivId": "2604.20267",
+    "conferenceUrl": "https://aclanthology.org/2026.acl-long.1006.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "arxivId": "2604.20267",
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.acl-long.1006.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "title:403f767c1a9ba94202866ba3d65b06775fd8774291ab532cb4ffa3e244e21d15",
+    "kind": "conference",
+    "title": "AU -Harness: An Open-Source Toolkit for Efficient and Unified Evaluation of A udio LLM s",
+    "titleZh": "AU-Harness：用于高效统一评测Audio LLM的开源工具包",
+    "line": "提出AU-Harness评测框架，将Audio LLM评测处理时间降低77%，并支持多轮对话与标准化比较。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T09:09:56.152498+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1338.pdf",
+    "site": "https://mmaihot.com/papers/title%3A403f767c1a9ba94202866ba3d65b06775fd8774291ab532cb4ffa3e244e21d15",
+    "authors": [
+      "Hoang H Nguyen",
+      "Sidharth Surapaneni",
+      "Akshay Kalkunte Suresh",
+      "Jash Mehta",
+      "Aman Tiwari",
+      "Oluwanifemi Bamgbose",
+      "Khyati Mahajan",
+      "Jash Shah",
+      "Shruthan Radhakrishna",
+      "Sathwik Tejaswi Madhusudhan",
+      "Vikas Yadav",
+      "Sai Rajeswar"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.1338.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      },
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1338.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "github": {
+        "stars": 75,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:05:51.125Z",
+        "repository": "ServiceNow/AU-Harness"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "doi:10.18653/2026.findings-emnlp.1338",
+    "kind": "conference",
+    "title": "AU-Harness: An Open-Source Toolkit for Efficient and Unified Evaluation of AudioLLMs",
+    "titleZh": "AU-Harness：面向AudioLLM高效统一评测的开源工具包",
+    "line": "提出AU-Harness评测框架，将AudioLLM评测处理时间减少77%，并支持多轮对话分析。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:32.789533+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1338.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2F2026.findings-emnlp.1338",
+    "authors": [
+      "Hoang H Nguyen",
+      "Sidharth Surapaneni",
+      "Akshay Kalkunte Suresh",
+      "Jash Mehta",
+      "Aman Tiwari",
+      "Oluwanifemi Bamgbose",
+      "Khyati Mahajan",
+      "Jash Shah",
+      "Shruthan Radhakrishna",
+      "Sathwik Tejaswi Madhusudhan",
+      "Vikas Yadav",
+      "Sai Rajeswar"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.1338.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      },
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1338.pdf"
+      },
+      "github": {
+        "stars": 75,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:05:51.125Z",
+        "repository": "ServiceNow/AU-Harness"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "title:96113d39bd5e6b6cb79337a5a37122ed364889016b1500d6dc3479a31b0034fb",
+    "kind": "arxiv",
+    "title": "AUDITA : A New Dataset to Audit Humans vs. AI Skill at Audio QA",
+    "titleZh": "AUDITA：用于审计人类与AI音频问答能力的新数据集",
+    "line": "提出AUDITA真实音频问答基准，人类平均准确率32.13%，而先进音频问答模型不足8.86%。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:54.934545+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.1292.pdf",
+    "site": "https://mmaihot.com/papers/title%3A96113d39bd5e6b6cb79337a5a37122ed364889016b1500d6dc3479a31b0034fb",
+    "authors": [
+      "Tasnim Kabir",
+      "Dmytro Kurdydyk",
+      "Aadi Palnitkar",
+      "Liam Dorn",
+      "Ahmed Haj Ahmed",
+      "Jordan Lee Boyd-Graber"
+    ],
+    "arxivId": "2604.21766",
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.1292.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "arxivId": "2604.21766",
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.1292.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:36:25.290Z",
+        "repository": "Pinafore/audio_data"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2604.21766",
+        "upvotes": 0,
+        "observedAt": "2026-12-14T00:54:16.305Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-17"
+  },
+  {
     "id": "arxiv:2612.20156",
     "kind": "arxiv",
     "title": "Irodori-TTS v5 Technical Report",

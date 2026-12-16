@@ -1,5 +1,464 @@
 [
   {
+    "id": "arxiv:2612.15996",
+    "kind": "arxiv",
+    "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+    "titleZh": "Edge-Expert VLA：面向视觉-语言-动作模型的高效多视角集成",
+    "line": "EE-VLA为额外相机配备轻量视觉专家，各输出单token直接驱动动作生成，在多视角操作任务中保持性能并大幅降低计算。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.15996",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-11T04:25:27.661071+00:00",
+    "url": "https://arxiv.org/abs/2612.15996",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.15996",
+    "authors": [
+      "Sohyun An",
+      "Jieyu Lin",
+      "Anxhelo Diko",
+      "Ziyun Li",
+      "Vikas Natesh",
+      "Gianmarco Ottavi",
+      "Ennio Salemi",
+      "Cho-Jui Hsieh",
+      "Yuchen Cui",
+      "Chiao Liu",
+      "Barbara De Salvo",
+      "Stefano Ambrogio"
+    ],
+    "arxivId": "2612.15996",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.15996",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T05:13:03.756Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-16",
+          "rank": 8,
+          "upvotes": 15,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 34,
+          "upvotes": 15,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.15996",
+        "upvotes": 15,
+        "observedAt": "2026-12-16T22:10:27.233Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.17324",
+    "kind": "arxiv",
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "titleZh": "PhysHow：将程序性知识落地为物理经验",
+    "line": "PhysHow用编码智能体把书面操作指南转成可验证仿真环境，让机器人通过试错获得物理经验并提升操作成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.17324",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T17:15:38.840365+00:00",
+    "url": "https://arxiv.org/abs/2612.17324",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.17324",
+    "authors": [
+      "Jieneng Chen",
+      "Ruihong Shen",
+      "Chengxin Qian",
+      "Evans Han",
+      "Haowen Zhou",
+      "Sean Wu",
+      "Joshua B. Tenenbaum",
+      "Zhanpeng He",
+      "James Zou",
+      "Jiajun Wu"
+    ],
+    "arxivId": "2612.17324",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.17324",
+        "likes": 24,
+        "views": 241,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T18:10:34.382Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 35,
+          "upvotes": 15,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        }
+      },
+      "github": {
+        "stars": 12,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:18:59.643Z",
+        "repository": "PhysHow/PhysHow"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.17324",
+        "upvotes": 15,
+        "observedAt": "2026-12-16T22:10:27.233Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.14377",
+    "kind": "arxiv",
+    "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+    "titleZh": "MobileRUA：面向家庭移动操作的智能体框架",
+    "line": "提出MobileRUA框架，用空间提示、离线语言先验与两级原语驱动M-LLM完成家庭移动操作，无需逐任务训练。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.14377",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T19:34:21.868725+00:00",
+    "url": "https://arxiv.org/abs/2612.14377",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.14377",
+    "authors": [
+      "Zetian Song",
+      "Yijin Wang",
+      "Qize Yu",
+      "Yue Chen",
+      "Minghua He",
+      "Wenxuan Song",
+      "Hongming Chen",
+      "Yan Qin",
+      "Lianrui Fan",
+      "Haocheng Tang",
+      "Lihui Niu",
+      "Shiyu Huang",
+      "Haoang Li",
+      "Ping Luo",
+      "Jiaqi Zhang",
+      "Siwei Ma",
+      "Wen Gao"
+    ],
+    "arxivId": "2612.14377",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-home",
+        "zh": "居家服务",
+        "en": "Home Assistance"
+      },
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.14377",
+        "likes": 12,
+        "views": 251,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T20:10:49.189Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 89,
+          "upvotes": 38,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        }
+      },
+      "github": {
+        "stars": 56,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:37:49.652Z",
+        "repository": "kaname-madoka18/MobileRUA"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.14377",
+        "upvotes": 38,
+        "observedAt": "2026-12-16T22:10:27.233Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "title:3df1b5ce56077fbe0abeb2d6e14d9150dc6ae365277736efb814cc8e89139882",
+    "kind": "arxiv",
+    "title": "ATI-VLA: Action-Centric Predictive Vision–Language–Action Models via Actionable Alignment Then Adaptive Injection",
+    "titleZh": "ATI-VLA：先可操作对齐再自适应注入的以动作为中心预测式视觉-语言-动作模型",
+    "line": "提出ATI-VLA，用共享码本对齐预测观测与动作表征并自适应注入动作解码，提升机器人操作性能与收敛速度。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:43:11.592525+00:00",
+    "url": "https://openreview.net/pdf?id=PgXh7Sncl1",
+    "site": "https://mmaihot.com/papers/title%3A3df1b5ce56077fbe0abeb2d6e14d9150dc6ae365277736efb814cc8e89139882",
+    "authors": [
+      "Yijie Zhu",
+      "Rui Shao",
+      "Jie He",
+      "Wei Li",
+      "Bo Zhao",
+      "Yelin Wang",
+      "Xiaochen Yuan",
+      "Tao Tan",
+      "Miao Zhang",
+      "Xiaojiang Peng",
+      "Zitong YU"
+    ],
+    "arxivId": "2610.01741",
+    "conferenceUrl": "https://openreview.net/pdf?id=PgXh7Sncl1",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2610.01741",
+        "likes": 11,
+        "views": 177,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T13:16:59.675Z"
+      },
+      "paperLinks": {
+        "arxivId": "2610.01741",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "projectUrl": "https://jiutian-vl.github.io/ATI-VLA-page/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "title:17bfc5aa3a2cd1822f1b26d65cddd8aa5b71472d55f363babe3a43685a15cced",
+    "kind": "arxiv",
+    "title": "AURA: Multi-modal Shared Autonomy for Urban Navigation",
+    "titleZh": "AURA：面向城市导航的多模态共享自主框架",
+    "line": "提出AURA多模态共享自主框架，将城市导航分解为人类高层指令与AI底层控制，使接管频率降低超44%。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:31:02.381066+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_AURA_Multi-modal_Shared_Autonomy_for_Urban_Navigation_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3A17bfc5aa3a2cd1822f1b26d65cddd8aa5b71472d55f363babe3a43685a15cced",
+    "authors": [
+      "Yukai Ma",
+      "Honglin He",
+      "Selina Song",
+      "Wayne Wu",
+      "Bolei Zhou"
+    ],
+    "arxivId": "2604.01659",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_AURA_Multi-modal_Shared_Autonomy_for_Urban_Navigation_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2604.01659",
+        "likes": 7,
+        "views": 156,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T16:13:06.587Z"
+      },
+      "paperLinks": {
+        "arxivId": "2604.01659",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_AURA_Multi-modal_Shared_Autonomy_for_Urban_Navigation_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-17"
+  },
+  {
     "id": "arxiv:2612.22772",
     "kind": "arxiv",
     "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",

@@ -1,5 +1,804 @@
 [
   {
+    "id": "arxiv:2612.18943",
+    "kind": "arxiv",
+    "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+    "titleZh": "Qwen-Image-2.1：一个通用、快速且强大的开放图像生成基础模型",
+    "line": "提出统一文生图、图像编辑与透明生成的开放基础模型，并用混合粒度注意力实现6.70倍加速。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.18943",
+    "date": "2026-12-14",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T17:15:25.94511+00:00",
+    "url": "https://arxiv.org/abs/2612.18943",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.18943",
+    "authors": [
+      "Shengming Yin",
+      "Zhening Liu",
+      "Ningyuan Tang",
+      "Zekai Zhang",
+      "Yanran Zhang",
+      "Chenyang Zhu",
+      "Kun Yan",
+      "Xiao Xu",
+      "Jiahao Li",
+      "Kaiyuan Gao",
+      "Yuxiang Chen",
+      "Jie Zhang",
+      "Xiaoyue Chen",
+      "Zikai Zhou",
+      "Lihan Jiang",
+      "Donghao Zhou",
+      "Shuo Cao",
+      "Zihao Liu",
+      "Binxuan Zhao",
+      "Jiahao Wang",
+      "Qihang Ai",
+      "Rui Song",
+      "Yitong Wang",
+      "Zhendong Wang",
+      "Yan Shu",
+      "Zhouyang Li",
+      "Niantong Li",
+      "Weixu Qiao",
+      "Guangzheng Hu",
+      "Hu Wei",
+      "Yanan Wang",
+      "Bing Zhao",
+      "Yunfei Mao",
+      "Siyu Wang",
+      "Hongqing Chen",
+      "Chang Si",
+      "Zhixiang Ruan",
+      "Xing Wang",
+      "Langshi Chen",
+      "Man Yuan",
+      "Deqing Li",
+      "Yujia Wu",
+      "Keyue Jiang",
+      "Xingrui Wang",
+      "Kuan Zhou",
+      "Yu Wu",
+      "Hao Meng",
+      "Xiaofei Sun",
+      "Na Ni",
+      "Zenan Liu",
+      "Tingkun Wen",
+      "Xiaoxiao Xu",
+      "Lin Qu",
+      "Dayiheng Liu",
+      "An Yang",
+      "Fei Zong",
+      "Hongzhu Shi",
+      "Hai Xu",
+      "Wei Wang",
+      "Yichang Zhang",
+      "Jiamang Wang",
+      "Lionel M. Ni",
+      "Heung-Yeung Shum",
+      "Bo Zheng",
+      "Chenfei Wu"
+    ],
+    "arxivId": "2612.18943",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.18943",
+        "likes": 40,
+        "views": 397,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T19:10:16.237Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 25,
+          "upvotes": 24,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        }
+      },
+      "github": {
+        "stars": 2364,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:16:07.445Z",
+        "repository": "QwenLM/Qwen-Image-2.1"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.18943",
+        "upvotes": 24,
+        "observedAt": "2026-12-16T22:10:27.233Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.17181",
+    "kind": "arxiv",
+    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+    "titleZh": "3D Coding：基础、表示、方法、基准与应用",
+    "line": "论文统一形式化3D coding，梳理其表示、生成方法与基准，并提出检验设计意图保持的反事实评测协议。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.17181",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T17:15:31.207741+00:00",
+    "url": "https://arxiv.org/abs/2612.17181",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.17181",
+    "authors": [
+      "Junwei He",
+      "Hongbo Ma",
+      "Qinfeng Xiao",
+      "Jiakui Hu",
+      "Heyuan Li",
+      "Xiangchen Yin",
+      "Meng Luo",
+      "Runyi Yang",
+      "Liaoyuan Fan",
+      "Yapeng Mi",
+      "Song Wang",
+      "Yanjun Zhao",
+      "Yuanhao Su",
+      "Xiao Cui",
+      "Jie Huang",
+      "Zhe Cao",
+      "Dubing Chen",
+      "Sibo Wang",
+      "Shuangkang Fang",
+      "Guanting Dong",
+      "Guanyu Jiang",
+      "Rui Huang",
+      "Yiwu Zhong",
+      "Xiaoguang Han",
+      "Chenfanfu Jiang",
+      "Houqiang Li",
+      "Ping Luo",
+      "Marc Pollefeys",
+      "Luc Van Gool"
+    ],
+    "arxivId": "2612.17181",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      },
+      {
+        "id": "code-presentation",
+        "zh": "代码生成演示",
+        "en": "Code as Presentation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.17181",
+        "likes": 36,
+        "views": 361,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T18:10:35.479Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 15,
+          "upvotes": 108,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        }
+      },
+      "github": {
+        "stars": 265,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:38:23.804Z",
+        "repository": "Halley-Lab/Awesome-3D-Coding"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.17181",
+        "upvotes": 108,
+        "observedAt": "2026-12-16T22:10:27.233Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.17346",
+    "kind": "arxiv",
+    "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+    "titleZh": "Code as Pixels：用语言模型程序改进图像扩散",
+    "line": "免训练框架让编码智能体在像素空间用Python程序编辑中间图，冻结扩散模型仅重绘改动区域，实现精确可控生成与无漂移多轮编辑。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.17346",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T17:15:31.207741+00:00",
+    "url": "https://arxiv.org/abs/2612.17346",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.17346",
+    "authors": [
+      "Hongyang Du",
+      "Yunfei Xie",
+      "Cheng Wan",
+      "Xiaoyan Cong",
+      "Shihang Gui",
+      "Shitian Zhao",
+      "Vitor Guizilini",
+      "Chen Wei",
+      "Junjie Ye",
+      "Yue Wang"
+    ],
+    "arxivId": "2612.17346",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.17346",
+        "likes": 85,
+        "views": 854,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T18:10:35.914Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 68,
+          "upvotes": 44,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        }
+      },
+      "github": {
+        "stars": 311,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:38:25.921Z",
+        "repository": "Hongyang-Du/code_as_pixels"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.17346",
+        "upvotes": 44,
+        "observedAt": "2026-12-16T22:10:27.233Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.16349",
+    "kind": "arxiv",
+    "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+    "titleZh": "Frame Attention：面向高效视频扩散的帧感知稀疏注意力",
+    "line": "Frame Attention利用帧内空间注意力模板重建稀疏注意力中被丢弃的块，在约10%精确注意力下生成质量接近稠密注意力且端到端加速1.7倍。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.16349",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T23:15:22.850836+00:00",
+    "url": "https://arxiv.org/abs/2612.16349",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.16349",
+    "authors": [
+      "Jusen Du",
+      "Yuyang Zhao",
+      "Yu Cheng",
+      "Song Han",
+      "Han Cai"
+    ],
+    "arxivId": "2612.16349",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.16349",
+        "likes": 32,
+        "views": 344,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T00:10:47.911Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 47,
+          "upvotes": 11,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        }
+      },
+      "github": {
+        "stars": 17,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:16:34.385Z",
+        "repository": "JusenD/FrameAttention"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.16349",
+        "upvotes": 11,
+        "observedAt": "2026-12-16T22:10:27.233Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.16782",
+    "kind": "arxiv",
+    "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+    "titleZh": "Grog3D：从稀疏视角生成完整场景的3D接地生成",
+    "line": "Grog3D将前馈重建器预测的点云作为条件引导体素生成器，从稀疏无位姿图像生成完整带纹理场景网格。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.16782",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T17:15:25.94511+00:00",
+    "url": "https://arxiv.org/abs/2612.16782",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.16782",
+    "authors": [
+      "Chinmay Talegaonkar",
+      "Roman Shapovalov",
+      "Andrea Vedaldi",
+      "Tom Monnier"
+    ],
+    "arxivId": "2612.16782",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.16782",
+        "likes": 14,
+        "views": 140,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T18:10:40.916Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 83,
+          "upvotes": 4,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.16782",
+        "upvotes": 4,
+        "observedAt": "2026-12-16T22:10:27.233Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.15910",
+    "kind": "arxiv",
+    "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+    "titleZh": "StruC：基于轮廓隐流的结构化SVG生成",
+    "line": "StruC通过结构化轮廓表示与隐流模型，从栅格图像生成可编辑SVG，在结构恢复和可编辑性上优于基线。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.15910",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T19:34:21.868725+00:00",
+    "url": "https://arxiv.org/abs/2612.15910",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.15910",
+    "authors": [
+      "Mingrui Zhao",
+      "Pengkai Zhu",
+      "Sunil Hadap",
+      "Seungbae Bang"
+    ],
+    "arxivId": "2612.15910",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.15910",
+        "likes": 0,
+        "views": 31,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T20:10:49.642Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 95,
+          "upvotes": 37,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.15910",
+        "upvotes": 37,
+        "observedAt": "2026-12-16T22:10:27.233Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2612.14777",
+    "kind": "arxiv",
+    "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+    "titleZh": "Object Anchor：面向实例中心的生成式视频渲染扩展",
+    "line": "提出以物体锚点与InstRoPE实现跨视角一致的生成式视频渲染，并构建HyperScene数据集。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.14777",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T17:15:31.207741+00:00",
+    "url": "https://arxiv.org/abs/2612.14777",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.14777",
+    "authors": [
+      "Liujia Ma",
+      "Yiming Hao",
+      "Jiewen Xiao",
+      "Yuantao Chen",
+      "Mutian Xu",
+      "Xiaoguang Han"
+    ],
+    "arxivId": "2612.14777",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.14777",
+        "likes": 0,
+        "views": 60,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T18:10:38.818Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 22,
+          "upvotes": 97,
+          "observedAt": "2026-12-16T22:10:27.233Z"
+        }
+      },
+      "github": {
+        "stars": 23,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:37:51.621Z",
+        "repository": "GenuX-Tech/ObjectAnchor"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.14777",
+        "upvotes": 97,
+        "observedAt": "2026-12-16T22:10:27.233Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "title:3d78c008a2f034bbec7899e765211200fec32e5332559dc96c57dc951648e9f3",
+    "kind": "conference",
+    "title": "ATP-Bench: Towards the Agentic Tool Planning for MLLM Interleaved Generation",
+    "titleZh": "ATP-Bench：面向MLLM交错生成的智能体式工具规划基准",
+    "line": "论文提出ATP-Bench基准与多智能体评判系统，评测MLLM在交错图文生成中的工具规划能力。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T10:06:30.800085+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1635.pdf",
+    "site": "https://mmaihot.com/papers/title%3A3d78c008a2f034bbec7899e765211200fec32e5332559dc96c57dc951648e9f3",
+    "authors": [
+      "Yinuo Liu",
+      "Zi Qian",
+      "Heng Zhou",
+      "Jiahao Zhang",
+      "Yajie Zhang",
+      "Zhihang Li",
+      "Mengyu Zhou",
+      "Erchao Zhao",
+      "Xiaoxi Jiang",
+      "Guanjun Jiang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1635.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "interleaved",
+        "zh": "交错生成",
+        "en": "Interleaved"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1635.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-17"
+  },
+  {
+    "id": "arxiv:2602.09534",
+    "kind": "arxiv",
+    "title": "AUHead: Realistic Emotional Talking Head Generation via Action Units Control",
+    "titleZh": "AUHead：基于动作单元控制的真实感情绪说话头生成",
+    "line": "AUHead分两阶段从语音解耦动作单元，并用扩散模型生成情绪可控的说话头视频。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:14:48.776592+00:00",
+    "url": "https://openreview.net/pdf?id=dmzlAUkulz",
+    "site": "https://mmaihot.com/papers/arxiv%3A2602.09534",
+    "authors": [
+      "Jiayi Lyu",
+      "Leigang Qu",
+      "Wenjing Zhang",
+      "Hanyu Jiang",
+      "Kai Liu",
+      "Zhenglin Zhou",
+      "Xiaobo Xia",
+      "Jian Xue",
+      "Tat-Seng Chua"
+    ],
+    "arxivId": "2602.09534",
+    "conferenceUrl": "https://openreview.net/pdf?id=dmzlAUkulz",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.09534",
+        "likes": 10,
+        "views": 119,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T13:11:35.168Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "github": {
+        "stars": 18,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:50:37.816Z",
+        "repository": "laura990501/AUHead_ICLR"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-17"
+  },
+  {
     "id": "arxiv:2612.20174",
     "kind": "arxiv",
     "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing",
