@@ -1,5 +1,150 @@
 [
   {
+    "id": "arxiv:2612.20156",
+    "kind": "arxiv",
+    "title": "Irodori-TTS v5 Technical Report",
+    "titleZh": "Irodori-TTS v5技术报告",
+    "line": "提出开源日语TTS模型Irodori-TTS v5，用flow matching扩散Transformer生成音频潜变量，支持零样本克隆与风格控制。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "arXiv 2612.20156",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T04:01:35.903824+00:00",
+    "url": "https://arxiv.org/abs/2612.20156",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.20156",
+    "authors": [
+      "Chihiro Arata"
+    ],
+    "arxivId": "2612.20156",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      },
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.20156",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T04:10:39.865Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 67,
+          "upvotes": 5,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        }
+      },
+      "github": {
+        "stars": 1894,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T06:15:27.291Z",
+        "repository": "Aratako/Irodori-TTS"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.20156",
+        "upvotes": 5,
+        "observedAt": "2026-12-16T07:01:18.169Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "title:f0add4feeaecb046d1266b6d607f0e6c54b7aa1d31333a810a013fe6fe191a9d",
+    "kind": "conference",
+    "title": "ANCHOR: Audio-Visually Grounded Chain-of-Thought Reasoning Benchmark",
+    "titleZh": "ANCHOR：音视频接地的链式思维推理基准",
+    "line": "提出ANCHOR基准与评测协议，要求模型给出引用关键帧、空间框和音频线索的接地推理，实验揭示九种MLLM存在答案正确但推理不接地的忠实性差距。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=a4PqqhFMnJ",
+    "site": "https://mmaihot.com/papers/title%3Af0add4feeaecb046d1266b6d607f0e6c54b7aa1d31333a810a013fe6fe191a9d",
+    "authors": [
+      "Joel Julin",
+      "Souraja Kundu",
+      "Liza Dahiya",
+      "George Z Wei",
+      "Louise Xie",
+      "Jingru Yi",
+      "Xu Zhang",
+      "Hao Yang",
+      "László Jeni"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=a4PqqhFMnJ",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "projectUrl": "https://anchorbenchmark.github.io/"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-16"
+  },
+  {
     "id": "arxiv:2612.18324",
     "kind": "arxiv",
     "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",

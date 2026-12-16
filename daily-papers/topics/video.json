@@ -1,5 +1,234 @@
 [
   {
+    "id": "arxiv:2612.20721",
+    "kind": "arxiv",
+    "title": "BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception",
+    "titleZh": "BiSeek：改造生成式视频-语言模型实现细粒度感知",
+    "line": "BiSeek通过双向上下文与结构保持读出，让生成式视频-语言模型直接输出时序与空间定位，在多个基准上领先。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.20721",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T04:25:36.516084+00:00",
+    "url": "https://arxiv.org/abs/2612.20721",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.20721",
+    "authors": [
+      "Deshui Miao",
+      "Wenzhao Gao",
+      "Xingsen Huang",
+      "Xin Li",
+      "Haijun Zhang",
+      "Ming-Hsuan Yang"
+    ],
+    "arxivId": "2612.20721",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.20721",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T06:10:53.685Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 38,
+          "upvotes": 12,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        }
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T06:14:23.964Z",
+        "repository": "yahooo-m/BiSeek"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.20721",
+        "upvotes": 12,
+        "observedAt": "2026-12-16T07:01:18.169Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "title:9a5265783ccd0bad98f07fa5feffe672a99235de4047c5b7366547c91ef13e57",
+    "kind": "conference",
+    "title": "APT: Alignment-Preserving Video Tokenizer for Non-Destructive Image-to-Video Adaptation",
+    "titleZh": "APT：面向无损图像到视频适配的对齐保持视频Tokenizer",
+    "line": "提出对齐保持视频Tokenizer APT，通过时空锚点选择与文本条件聚合压缩冗余视觉token，实现Image-LLM到长视频的无损适配。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:34:00.097432+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=APT%3A%20Alignment-Preserving%20Video%20Tokenizer%20for%20Non-Destructive%20Image-to-Video%20Adaptation",
+    "site": "https://mmaihot.com/papers/title%3A9a5265783ccd0bad98f07fa5feffe672a99235de4047c5b7366547c91ef13e57",
+    "authors": [
+      "Lishuai Gao",
+      "Yujie Zhong",
+      "Haoxian Tan",
+      "Yifan Li",
+      "Jie Hu",
+      "Zhuoliang Kang",
+      "Zan Gao",
+      "Wei Xiaoming"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=APT%3A%20Alignment-Preserving%20Video%20Tokenizer%20for%20Non-Destructive%20Image-to-Video%20Adaptation",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "long-video",
+        "zh": "长视频",
+        "en": "Long Video"
+      },
+      {
+        "id": "video-caption",
+        "zh": "描述摘要",
+        "en": "Caption & Summary"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=APT%3A%20Alignment-Preserving%20Video%20Tokenizer%20for%20Non-Destructive%20Image-to-Video%20Adaptation"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "doi:10.1609/aaai.v40i6.42406",
+    "kind": "arxiv",
+    "title": "APVR: Hour-Level Long Video Understanding with Adaptive Pivot Visual Information Retrieval",
+    "titleZh": "APVR：基于自适应关键视觉信息检索的小时级长视频理解",
+    "line": "提出免训练框架APVR，分层检索关键帧与关键token，突破记忆墙，实现小时级长视频理解并取得SOTA。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:43.902769+00:00",
+    "url": "https://doi.org/10.1609/aaai.v40i6.42406",
+    "site": "https://mmaihot.com/papers/doi%3A10.1609%2Faaai.v40i6.42406",
+    "authors": [
+      "Hong Gao",
+      "Yiming Bao",
+      "Xuezhen Tu",
+      "Bin Zhong",
+      "Linan Yue",
+      "Min-Ling Zhang"
+    ],
+    "arxivId": "2506.04953",
+    "conferenceUrl": "https://doi.org/10.1609/aaai.v40i6.42406",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "long-video",
+        "zh": "长视频",
+        "en": "Long Video"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2506.04953",
+        "likes": 8,
+        "views": 227,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T14:11:15.985Z"
+      },
+      "paperLinks": {
+        "arxivId": "2506.04953",
+        "matched": true,
+        "pdfUrl": "https://doi.org/10.1609/aaai.v40i6.42406"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-16"
+  },
+  {
     "id": "arxiv:2602.07625",
     "kind": "arxiv",
     "title": "AD-MIR: Bridging the Gap from Perception to Persuasion in Advertising Video Understanding via Structured Reasoning",

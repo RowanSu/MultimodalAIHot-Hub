@@ -1,5 +1,232 @@
 [
   {
+    "id": "arxiv:2612.20086",
+    "kind": "arxiv",
+    "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?",
+    "titleZh": "HighSchoolBench：你的多模态大模型比高中生更聪明吗？",
+    "line": "提出HighSchoolBench多模态基准，含9856道高中试题，评测22个模型发现开放题与图像题仍难。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "arXiv 2612.20086",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T04:25:37.865728+00:00",
+    "url": "https://arxiv.org/abs/2612.20086",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.20086",
+    "authors": [
+      "Krishna Rani",
+      "Jennifer D'Souza"
+    ],
+    "arxivId": "2612.20086",
+    "conferenceUrl": null,
+    "domains": [
+      "education"
+    ],
+    "scenarios": [
+      {
+        "id": "app-education",
+        "zh": "教育辅导",
+        "en": "Education & Tutoring"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "education",
+        "zh": "教育学习",
+        "en": "Education"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.20086",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T05:10:55.200Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 88,
+          "upvotes": 2,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        }
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T06:14:22.305Z",
+        "repository": "sciknoworg/HighSchoolBench"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.20086",
+        "upvotes": 2,
+        "observedAt": "2026-12-16T07:01:18.169Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.18167",
+    "kind": "arxiv",
+    "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
+    "titleZh": "MolParser-2-Evolving：无需人工标注的自演化OCSR系统",
+    "line": "提出自演化OCSR系统MolParser-2-Evo，利用文献大规模推理发现难例，无需人工标注即可联合进化分子表示、训练数据与识别模型。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "arXiv 2612.18167",
+    "date": "2026-12-14",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T17:15:25.94511+00:00",
+    "url": "https://arxiv.org/abs/2612.18167",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.18167",
+    "authors": [
+      "Xi Fang",
+      "Chaozheng Huang"
+    ],
+    "arxivId": "2612.18167",
+    "conferenceUrl": null,
+    "domains": [
+      "science"
+    ],
+    "scenarios": [
+      {
+        "id": "app-discovery",
+        "zh": "科研发现",
+        "en": "Scientific Discovery"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "science",
+        "zh": "科学研究",
+        "en": "Science"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.18167",
+        "likes": 1,
+        "views": 5,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T18:10:42.147Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 74,
+          "upvotes": 4,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        }
+      },
+      "github": {
+        "stars": 42,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T06:15:21.182Z",
+        "repository": "dptech-corp/MolParser"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.18167",
+        "upvotes": 4,
+        "observedAt": "2026-12-16T07:01:18.169Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "title:d9b75886db0ba152117f15409a05d6f9abd669ce49b759e145acbb28512bba61",
+    "kind": "conference",
+    "title": "ASF-Tune: Adaptive Spatial-Frequency Tuning for Change Detection",
+    "titleZh": "ASF-Tune：面向变化检测的自适应空间-频率微调",
+    "line": "提出自适应空间-频率适配器与文本锚定语义对比损失，以极少参数将视觉基础模型适配到遥感变化检测。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:34:00.774818+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=ASF-Tune%3A%20Adaptive%20Spatial-Frequency%20Tuning%20for%20Change%20Detection",
+    "site": "https://mmaihot.com/papers/title%3Ad9b75886db0ba152117f15409a05d6f9abd669ce49b759e145acbb28512bba61",
+    "authors": [
+      "Huijie Liang",
+      "Xiaoqin Zhang",
+      "Jianwei Zheng",
+      "Qingshuai Wang",
+      "Yuchao Feng"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=ASF-Tune%3A%20Adaptive%20Spatial-Frequency%20Tuning%20for%20Change%20Detection",
+    "domains": [
+      "remote-sensing"
+    ],
+    "scenarios": [
+      {
+        "id": "app-environment",
+        "zh": "环境监测",
+        "en": "Environmental Monitoring"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "remote-sensing",
+        "zh": "遥感地理",
+        "en": "Geospatial"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=ASF-Tune%3A%20Adaptive%20Spatial-Frequency%20Tuning%20for%20Change%20Detection"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-16"
+  },
+  {
     "id": "title:598c21d6667598728e6b261af12a33785fa37ae4d51db91661bd7dc9b96db087",
     "kind": "arxiv",
     "title": "MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model",

@@ -1,5 +1,93 @@
 [
   {
+    "id": "arxiv:2612.21728",
+    "kind": "arxiv",
+    "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+    "titleZh": "AuxGeoWAM：面向世界动作模型的辅助几何去噪",
+    "line": "训练时以ground-truth XYZ点图作辅助几何监督，推理时移除几何分支，LIBERO达99.25%、RoboTwin 2.0达93.17%。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.21728",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T07:01:35.41406+00:00",
+    "url": "https://arxiv.org/abs/2612.21728",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.21728",
+    "authors": [
+      "ZhiYuan Feng",
+      "Zhenhua Liu",
+      "Yu Deng",
+      "Jianfeng Xiang",
+      "Sicheng Xu",
+      "Qixiu Li",
+      "Sen Ye",
+      "Chengbo Yuan",
+      "Zelong Lv",
+      "Lin Luo",
+      "Jiaolong Yang",
+      "Baining Guo"
+    ],
+    "arxivId": "2612.21728",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxivHot": {
+        "likes": 1,
+        "views": 55,
+        "position": 15,
+        "observedAt": "2026-12-16T07:01:21.384Z"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.21728",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T07:10:49.271Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 12,
+          "upvotes": 44,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 68,
+          "upvotes": 44,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.21728",
+        "upvotes": 44,
+        "observedAt": "2026-12-16T07:01:18.169Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-16"
+  },
+  {
     "id": "arxiv:2612.18985",
     "kind": "arxiv",
     "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",

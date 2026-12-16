@@ -1,5 +1,96 @@
 [
   {
+    "id": "arxiv:2512.05111",
+    "kind": "arxiv",
+    "title": "ARM-Thinker: Reinforcing Multimodal Generative Reward Models with Agentic Tool Use and Visual Reasoning",
+    "titleZh": "ARM-Thinker：以智能体工具使用与视觉推理强化多模态生成式奖励模型",
+    "line": "提出可自主调用外部工具验证判断的多模态奖励模型ARM-Thinker，并用多阶段强化学习联合优化工具调用与判断准确率。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:19.836748+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ding_ARM-Thinker_Reinforcing_Multimodal_Generative_Reward_Models_with_Agentic_Tool_Use_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2512.05111",
+    "authors": [
+      "Shengyuan Ding",
+      "Xinyu Fang",
+      "Ziyu Liu",
+      "Yuhang Zang",
+      "Yuhang Cao",
+      "Xiangyu Zhao",
+      "Haodong Duan",
+      "Xiaoyi Dong",
+      "Jianze Liang",
+      "Bin Wang",
+      "Conghui He",
+      "Dahua Lin",
+      "Jiaqi Wang"
+    ],
+    "arxivId": "2512.05111",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ding_ARM-Thinker_Reinforcing_Multimodal_Generative_Reward_Models_with_Agentic_Tool_Use_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2512.05111",
+        "likes": 40,
+        "views": 739,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T04:11:19.105Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 199,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T06:56:49.871Z",
+        "repository": "InternLM/ARM-Thinker"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2512.05111",
+        "upvotes": 50,
+        "observedAt": "2026-12-13T04:18:06.217Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-16"
+  },
+  {
     "id": "title:e7ba56dc61f6e3b2876538694b2372b14aaeda116fb06bb5292b42d0fec3f078",
     "kind": "arxiv",
     "title": "AI GAMESTORE: Scalable, Open-Ended Evaluation of Machine General Intelligence with Human Games",

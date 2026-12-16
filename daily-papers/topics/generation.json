@@ -1,5 +1,223 @@
 [
   {
+    "id": "arxiv:2612.20174",
+    "kind": "arxiv",
+    "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing",
+    "titleZh": "MTVEdit-Bench：多轮视频编辑中可编辑性与音画质量基准评测",
+    "line": "论文提出多轮视频编辑基准MTVEdit-Bench与训练方法MTVEdit，追踪编辑成功率和音画质量累积漂移。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.20174",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T04:21:27.615579+00:00",
+    "url": "https://arxiv.org/abs/2612.20174",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.20174",
+    "authors": [
+      "Lovart Research",
+      ":",
+      "Haofan Wang",
+      "Song Wu",
+      "Tianyu Lao",
+      "Yichen Gong"
+    ],
+    "arxivId": "2612.20174",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.20174",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T06:11:07.183Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 34,
+          "upvotes": 14,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.20174",
+        "upvotes": 14,
+        "observedAt": "2026-12-16T07:01:18.169Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.18685",
+    "kind": "arxiv",
+    "title": "Mosaic4D: Ray-Anchored 4D Mesh Generation",
+    "titleZh": "Mosaic4D：射线锚定的4D网格生成",
+    "line": "Mosaic4D按帧相机射线锚定各自包围盒并联合求解，从视频生成高质量4D网格，在大变形基准上取得最优。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.18685",
+    "date": "2026-12-14",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T20:01:23.128653+00:00",
+    "url": "https://arxiv.org/abs/2612.18685",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.18685",
+    "authors": [
+      "Robin Borth",
+      "Matthias Nießner"
+    ],
+    "arxivId": "2612.18685",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.18685",
+        "likes": 0,
+        "views": 2,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T20:10:41.046Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 71,
+          "upvotes": 4,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        }
+      },
+      "github": {
+        "stars": 41,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T06:15:26.271Z",
+        "repository": "robinborth/Mosaic4D"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.18685",
+        "upvotes": 4,
+        "observedAt": "2026-12-16T07:01:18.169Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "title:3306995799a79a7b3e2358d97a186191f82cd2c7e7bafd1889a1879e92e2255a",
+    "kind": "conference",
+    "title": "ARVAR: Accelerating Visual Autoregressive Model via Attention Retrospect",
+    "titleZh": "ARVAR：通过注意力回溯加速视觉自回归模型",
+    "line": "分析VAR注意力规律并提出免训练加速方法ARVAR，在HART和Infinity上分别实现1.56倍和3.01倍加速。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T10:06:30.299289+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2002.pdf",
+    "site": "https://mmaihot.com/papers/title%3A3306995799a79a7b3e2358d97a186191f82cd2c7e7bafd1889a1879e92e2255a",
+    "authors": [
+      "Jiedong Zhuang",
+      "Lu Lu",
+      "Ming Dai",
+      "Jian Chen",
+      "Qiang Liu",
+      "Haoji Hu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2002.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2002.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-16"
+  },
+  {
     "id": "arxiv:2612.12662",
     "kind": "arxiv",
     "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",

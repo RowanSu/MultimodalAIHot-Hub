@@ -1,5 +1,256 @@
 [
   {
+    "id": "arxiv:2612.19433",
+    "kind": "arxiv",
+    "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+    "titleZh": "OpenOCRv2技术报告：迈向开源通用OCR系统的2.0时代",
+    "line": "OpenOCRv2结合大规模自动数据引擎与轻量检测识别模型，在35项OCR任务上实现领先性能并保持快速推理。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.19433",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T03:21:24.960994+00:00",
+    "url": "https://arxiv.org/abs/2612.19433",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.19433",
+    "authors": [
+      "Xingsong Ye",
+      "Yongkun Du",
+      "Yuchen Su",
+      "Yanglin Huang",
+      "Zhixian Li",
+      "Cong Xu",
+      "Leyu Zhou",
+      "Conghan Yue",
+      "Zuxuan Wu",
+      "Yu-Gang Jiang",
+      "Zhineng Chen"
+    ],
+    "arxivId": "2612.19433",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      },
+      {
+        "id": "document",
+        "zh": "文档OCR",
+        "en": "Documents & OCR"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.19433",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T04:10:40.287Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 13,
+          "upvotes": 41,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 78,
+          "upvotes": 41,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        }
+      },
+      "github": {
+        "stars": 16,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T06:14:20.764Z",
+        "repository": "YesianRohn/OpenOCRv2"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.19433",
+        "upvotes": 41,
+        "observedAt": "2026-12-16T07:01:18.169Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2603.07394",
+    "kind": "arxiv",
+    "title": "AQuA: Toward Strategic Response Generation for Ambiguous Visual Questions",
+    "titleZh": "AQuA：面向歧义视觉问题的策略性回答生成",
+    "line": "论文构建按歧义程度分级的AQuA数据集，并微调VLM使其能识别歧义并选择恰当回答策略。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:05.540422+00:00",
+    "url": "https://openreview.net/pdf?id=7b1MpD6IF8",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.07394",
+    "authors": [
+      "Jihyoung Jang",
+      "Hyounghun Kim"
+    ],
+    "arxivId": "2603.07394",
+    "conferenceUrl": "https://openreview.net/pdf?id=7b1MpD6IF8",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.07394",
+        "likes": 3,
+        "views": 49,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T22:12:19.297Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.07394",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=7b1MpD6IF8",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.07394",
+        "upvotes": 0,
+        "observedAt": "2026-12-13T08:38:30.225Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2410.01733",
+    "kind": "arxiv",
+    "title": "ASCIIEval: Benchmarking Models' Visual Perception in Text Strings via ASCII Art",
+    "titleZh": "ASCIIEval：基于ASCII艺术的模型文本串视觉感知基准评测",
+    "line": "构建ASCIIEval基准，评测LLM与MLLM在ASCII艺术中的视觉感知，发现开源MLLM与专有模型差距超20%。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:31.223856+00:00",
+    "url": "https://openreview.net/pdf?id=qg7zOTPtg6",
+    "site": "https://mmaihot.com/papers/arxiv%3A2410.01733",
+    "authors": [
+      "Qi Jia",
+      "Xiang Yue",
+      "Shanshan Huang",
+      "Ziheng Qin",
+      "Yizhu Liu",
+      "Bill Yuchen Lin",
+      "Yang You",
+      "Guangtao Zhai"
+    ],
+    "arxivId": "2410.01733",
+    "conferenceUrl": "https://openreview.net/pdf?id=qg7zOTPtg6",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2410.01733",
+        "likes": 7,
+        "views": 125,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T19:16:59.610Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "github": {
+        "stars": 16,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T06:08:43.105Z",
+        "repository": "JiaQiSJTU/VisionInText"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2410.01733",
+        "upvotes": 0,
+        "observedAt": "2026-12-14T06:11:07.932Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-16"
+  },
+  {
     "id": "title:d256849aba821678eda53a51f86ffada751d0ad98dba9082eb11eb39614f0ff6",
     "kind": "conference",
     "title": "AHEAD : Attention Head Energy-Aware Dynamics for Hallucination Mitigation in MLLM s",

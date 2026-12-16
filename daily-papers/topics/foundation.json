@@ -1,5 +1,423 @@
 [
   {
+    "id": "arxiv:2510.08457",
+    "kind": "arxiv",
+    "title": "ARES: Multimodal Adaptive Reasoning via Difficulty-Aware Token-Level Entropy Shaping",
+    "titleZh": "ARES：基于难度感知token级熵整形的多模态自适应推理",
+    "line": "ARES提出两阶段训练框架，按题目难度动态分配探索量，在数学、逻辑与多模态基准上兼顾性能与推理效率。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:08.861167+00:00",
+    "url": "https://openreview.net/pdf?id=2g945Ngc7l",
+    "site": "https://mmaihot.com/papers/arxiv%3A2510.08457",
+    "authors": [
+      "Shuang Chen",
+      "Hangyu Guo",
+      "Yimeng Ye",
+      "Shijue Huang",
+      "Wenbo Hu",
+      "Jiayu Chen",
+      "Manyuan Zhang",
+      "Haoxi Li",
+      "Song Guo",
+      "Nanyun Peng"
+    ],
+    "arxivId": "2510.08457",
+    "conferenceUrl": "https://openreview.net/pdf?id=2g945Ngc7l",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2510.08457",
+        "likes": 25,
+        "views": 476,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T21:21:57.454Z"
+      },
+      "paperLinks": {
+        "arxivId": "2510.08457",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=2g945Ngc7l",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "github": {
+        "stars": 23,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T05:19:48.894Z",
+        "repository": "shawn0728/ARES"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2510.08457",
+        "upvotes": 14,
+        "observedAt": "2026-12-14T06:13:41.010Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2603.23311",
+    "kind": "arxiv",
+    "title": "ARGENT: Adaptive Hierarchical Image-Text Representations",
+    "titleZh": "ARGENT：自适应层次化图文表征",
+    "line": "提出自适应蕴含损失与范数正则化防止双曲VLM锥体坍缩，并设计角度概率蕴含评测协议，在分类、检索与层次指标上均超越SOTA。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:04.44023+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/11589.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.23311",
+    "authors": [
+      "Chuong Huynh",
+      "Hossein Souri",
+      "Abhinav Kumar",
+      "Vitali Petsiuk",
+      "Deen Dayal Mohan",
+      "Suren Kumar"
+    ],
+    "arxivId": "2603.23311",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/11589.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.23311",
+        "likes": 5,
+        "views": 102,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T11:12:08.184Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.23311",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/11589.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "title:9ddcfa15589dc85e51e3227132e7c026a77fe47a559df1f9883d2e575211e492",
+    "kind": "arxiv",
+    "title": "ARK: A Dual-Axis Multimodal Retrieval Benchmark along Reasoning and Knowledge",
+    "titleZh": "ARK：面向推理与知识的双轴多模态检索基准",
+    "line": "提出ARK双轴多模态检索基准，从知识领域与推理技能评估26个检索器，发现细粒度视觉与空间推理仍是瓶颈。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=3BQmlx6S58",
+    "site": "https://mmaihot.com/papers/title%3A9ddcfa15589dc85e51e3227132e7c026a77fe47a559df1f9883d2e575211e492",
+    "authors": [
+      "Yijie Lin",
+      "Guofeng Ding",
+      "Haochen Zhou",
+      "Haobin Li",
+      "Mouxing Yang",
+      "Xi Peng"
+    ],
+    "arxivId": "2602.09839",
+    "conferenceUrl": "https://openreview.net/pdf?id=3BQmlx6S58",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.09839",
+        "likes": 7,
+        "views": 94,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T21:11:19.315Z"
+      },
+      "paperLinks": {
+        "arxivId": "2602.09839",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "projectUrl": "https://huggingface.co/spaces/XLearning-SCU/ARK-Bench-Leaderboard"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2602.09839",
+        "upvotes": 0,
+        "observedAt": "2026-12-13T03:04:47.287Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2510.02677",
+    "kind": "arxiv",
+    "title": "ARMs: Adaptive Red-Teaming Agent against Multimodal Models with Plug-and-Play Attacks",
+    "titleZh": "ARMs：面向多模态模型的自适应红队智能体与即插即用攻击",
+    "line": "提出自适应红队智能体ARMs，通过多步编排与分层记忆自动优化多模态攻击策略，显著提升VLM攻击成功率并构建安全数据集。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:15.475182+00:00",
+    "url": "https://openreview.net/pdf?id=wQ4OykcxaV",
+    "site": "https://mmaihot.com/papers/arxiv%3A2510.02677",
+    "authors": [
+      "Zhaorun Chen",
+      "Xun Liu",
+      "Mintong Kang",
+      "Jiawei Zhang",
+      "Minzhou Pan",
+      "Shuang Yang",
+      "Bo Li"
+    ],
+    "arxivId": "2510.02677",
+    "conferenceUrl": "https://openreview.net/pdf?id=wQ4OykcxaV",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2510.02677",
+        "likes": 13,
+        "views": 389,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T21:21:01.727Z"
+      },
+      "paperLinks": {
+        "arxivId": "2510.02677",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=wQ4OykcxaV",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2510.02677",
+        "upvotes": 0,
+        "observedAt": "2026-12-13T08:23:46.344Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2506.14766",
+    "kind": "arxiv",
+    "title": "ASCD: Attention-Steerable Contrastive Decoding for Reducing Hallucination in MLLM",
+    "titleZh": "ASCD：注意力可引导的对比解码以减少MLLM幻觉",
+    "line": "提出ASCD，在解码时正向放大文本中心注意力头、负向抑制关键视觉token，无需训练即可降低多模态大模型幻觉。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:07.778646+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38000",
+    "site": "https://mmaihot.com/papers/arxiv%3A2506.14766",
+    "authors": [
+      "Yujun Wang",
+      "Aniri",
+      "Jinhe Bi",
+      "Soren Pirk",
+      "Yunpu Ma"
+    ],
+    "arxivId": "2506.14766",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38000",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2506.14766",
+        "likes": 25,
+        "views": 436,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T08:12:36.941Z"
+      },
+      "paperLinks": {
+        "arxivId": "2506.14766",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38000",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2506.14766",
+        "upvotes": 0,
+        "observedAt": "2026-12-13T08:13:53.904Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-16"
+  },
+  {
     "id": "arxiv:2612.16368",
     "kind": "arxiv",
     "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",

@@ -1,5 +1,770 @@
 [
   {
+    "id": "arxiv:2612.22772",
+    "kind": "arxiv",
+    "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
+    "titleZh": "DIRECT：以运动扩散实现直接的文本驱动人形机器人控制",
+    "line": "DIRECT将文本驱动人形控制建模为运动扩散，用复合去噪器隐式学习闭环动作，无需独立跟踪器，训练算力降低超1000倍。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.22772",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T08:21:36.36264+00:00",
+    "url": "https://arxiv.org/abs/2612.22772",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.22772",
+    "authors": [
+      "Zichong Meng",
+      "Zeyu Han",
+      "Huaizu Jiang"
+    ],
+    "arxivId": "2612.22772",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.22772",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T09:11:06.195Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 92,
+          "upvotes": 2,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        }
+      },
+      "github": {
+        "stars": 4,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T06:13:52.642Z",
+        "repository": "neu-3dvi/DIRECT"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.22772",
+        "upvotes": 2,
+        "observedAt": "2026-12-16T07:01:18.169Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.19892",
+    "kind": "arxiv",
+    "title": "Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data",
+    "titleZh": "Ego-MINT：从自我中心人类与机器人数据学习通用操作策略",
+    "line": "Ego-MINT将人类手部映射为虚拟夹爪，用共享行为词表与流匹配专家训练VLA策略，在多任务与分布外操作上优于基线。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.19892",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T04:25:38.967562+00:00",
+    "url": "https://arxiv.org/abs/2612.19892",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.19892",
+    "authors": [
+      "Renming Huang",
+      "Junxi Lai",
+      "Panpan Cai",
+      "Cewu Lu"
+    ],
+    "arxivId": "2612.19892",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.19892",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T05:10:51.819Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 81,
+          "upvotes": 3,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.19892",
+        "upvotes": 3,
+        "observedAt": "2026-12-16T07:01:18.169Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.22658",
+    "kind": "arxiv",
+    "title": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation",
+    "titleZh": "ScaleMore：扩展面向机器人操作的物体运动表征",
+    "line": "ScaleMore以物体为中心的时空运动表征替代像素生成，经大规模运动预训练与运动-动作联合后训练提升机器人操作泛化。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.22658",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T07:10:37.188546+00:00",
+    "url": "https://arxiv.org/abs/2612.22658",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.22658",
+    "authors": [
+      "Shouwang Huang",
+      "Zihui Zhang",
+      "Jinxi Li",
+      "Hao Li",
+      "Yafei Yang",
+      "Peng Yun",
+      "Jianan Wang",
+      "Bo Yang"
+    ],
+    "arxivId": "2612.22658",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.22658",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T07:10:48.440Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 54,
+          "upvotes": 7,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.22658",
+        "upvotes": 7,
+        "observedAt": "2026-12-16T07:01:18.169Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.20074",
+    "kind": "arxiv",
+    "title": "Self-Shot In-Context Learning for Robot-Use Agents",
+    "titleZh": "面向机器人使用智能体的自拍上下文学习",
+    "line": "提出Self-Shot，让机器人智能体从执行与复盘中自建示范，无需专家数据即可提升零样本上下文学习表现。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.20074",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T04:25:37.953333+00:00",
+    "url": "https://arxiv.org/abs/2612.20074",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.20074",
+    "authors": [
+      "Qihao Zhao",
+      "Zeyang Guan",
+      "Yangyu Huang",
+      "Yalun Dai",
+      "Lingao Xiao",
+      "Rui Gong",
+      "Haozhe Du",
+      "Xuehui Yu",
+      "Hao Li",
+      "Yunqi Cao",
+      "Luming Zhan",
+      "Ye Lu",
+      "Haowen Bai",
+      "Scarlett Li",
+      "Kim-Hui Yap"
+    ],
+    "arxivId": "2612.20074",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.20074",
+        "likes": 1,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T05:10:54.240Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 58,
+          "upvotes": 6,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        }
+      },
+      "github": {
+        "stars": 5,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T06:17:47.497Z",
+        "repository": "ai-nuts/self-shot-code"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.20074",
+        "upvotes": 6,
+        "observedAt": "2026-12-16T07:01:18.169Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.18396",
+    "kind": "arxiv",
+    "title": "$Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+    "titleZh": "$\\Sigma$-0：从任意演示学习人形机器人灵巧全身操作",
+    "line": "提出$\\Sigma$-0，用头、根、腕位姿与指尖位置统一异构演示，实现跨采集系统的人形全身灵巧操作策略学习。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.18396",
+    "date": "2026-12-14",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T17:15:25.94511+00:00",
+    "url": "https://arxiv.org/abs/2612.18396",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.18396",
+    "authors": [
+      "Sheng Yin",
+      "Rui Li",
+      "Jiabao Tang",
+      "Yingzhu Wang",
+      "Hanfang Liang",
+      "Qingyao Xu",
+      "Zibo Zhou",
+      "Jiayue Du",
+      "Weixin Li",
+      "Yue Hu",
+      "Yunhong Wang",
+      "Siheng Chen"
+    ],
+    "arxivId": "2612.18396",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.18396",
+        "likes": 0,
+        "views": 9,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T18:10:42.537Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 68,
+          "upvotes": 5,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.18396",
+        "upvotes": 5,
+        "observedAt": "2026-12-16T07:01:18.169Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.19038",
+    "kind": "arxiv",
+    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "titleZh": "ArcheOne-3D：在野外对任意3D对象进行定位",
+    "line": "ArcheOne-3D是3D原生MLLM，从自然语言指令直接输出度量3D框，并构建858K图像、8.50M指令对的大规模数据集。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.19038",
+    "date": "2026-12-14",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T04:25:38.306965+00:00",
+    "url": "https://arxiv.org/abs/2612.19038",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.19038",
+    "authors": [
+      "Dingkang Liang",
+      "Sifan Tu",
+      "Yilin Zhao",
+      "Luofei Tan",
+      "Xin Zhou",
+      "Xianjin Wu",
+      "Yiran Guan",
+      "Xiang Bai"
+    ],
+    "arxivId": "2612.19038",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.19038",
+        "likes": 0,
+        "views": 50,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T07:10:47.572Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 5,
+          "upvotes": 71,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 34,
+          "upvotes": 71,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        }
+      },
+      "github": {
+        "stars": 69,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T06:33:06.512Z",
+        "repository": "ArcheOne-AI/ArcheOne-3D"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.19038",
+        "upvotes": 71,
+        "observedAt": "2026-12-16T07:01:18.169Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "arxiv:2612.18043",
+    "kind": "arxiv",
+    "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+    "titleZh": "从练习到恢复，学会练习：通过真实到仿真练习实现装配恢复的递归自我改进",
+    "line": "RePract用真实到仿真再到真实的递归练习循环学习精密装配失败恢复，仿真迁移成功率71.7%。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.18043",
+    "date": "2026-12-14",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T17:15:25.94511+00:00",
+    "url": "https://arxiv.org/abs/2612.18043",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.18043",
+    "authors": [
+      "Zhiling Chen",
+      "Jingzhan Ge",
+      "Guanxiang Jing",
+      "Ruimin Chen",
+      "Mohsen Imani",
+      "Farhad Imani"
+    ],
+    "arxivId": "2612.18043",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.18043",
+        "likes": 0,
+        "views": 9,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T18:10:41.423Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 83,
+          "upvotes": 3,
+          "observedAt": "2026-12-16T07:01:18.169Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.18043",
+        "upvotes": 3,
+        "observedAt": "2026-12-16T07:01:18.169Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "title:9a3a978b13c6e5c9434cab3ae53280162ea9812d4e227b57a31f828e9bce3cf9",
+    "kind": "arxiv",
+    "title": "APIVOT: Adaptive Planning with Interleaved Vision-Language Thoughts",
+    "titleZh": "APIVOT：自适应交错视觉-语言思维规划",
+    "line": "提出APIVOT，一种自适应交错语言与视觉思维的VLM规划器，通过后训练选择性生成想象未来状态验证几何可行性，提升长程机器人规划效率与性能。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=TrMEmzHHdo",
+    "site": "https://mmaihot.com/papers/title%3A9a3a978b13c6e5c9434cab3ae53280162ea9812d4e227b57a31f828e9bce3cf9",
+    "authors": [
+      "Emily Jin",
+      "Joy Hsu",
+      "Yiqing Xu",
+      "Weiyu Liu",
+      "Nick Haber",
+      "Jiajun Wu"
+    ],
+    "arxivId": "2607.08024",
+    "conferenceUrl": "https://openreview.net/pdf?id=TrMEmzHHdo",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2607.08024",
+        "likes": 10,
+        "views": 145,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T21:11:20.801Z"
+      },
+      "paperLinks": {
+        "matched": true,
+        "projectUrl": "https://emilyzjin.github.io/projects/apivot.html"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "github": {
+        "stars": 8,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T05:57:21.536Z",
+        "repository": "emilyzjin/adaptive_planning"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-16"
+  },
+  {
+    "id": "title:f3d1ea3527d8a4212219f337849138df4e003efb9ebdc00a8ff7d5c091e11929",
+    "kind": "conference",
+    "title": "AR-Nav Benchmark: Augmented Reality Navigation with Vision and Language",
+    "titleZh": "AR-Nav基准：融合视觉与语言的增强现实导航",
+    "line": "提出AR-Nav基准与AR-VLM²、ARN-Pilot等模块，提升多楼层室内与室外AR导航的定位与语义理解能力。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:29.919568+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38849",
+    "site": "https://mmaihot.com/papers/title%3Af3d1ea3527d8a4212219f337849138df4e003efb9ebdc00a8ff7d5c091e11929",
+    "authors": [
+      "Liqi Yan",
+      "Yihao Wu",
+      "Chenyi Xu",
+      "Chao Yang",
+      "Jianhui Zhang",
+      "Pan Li"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38849",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38849",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-16"
+  },
+  {
     "id": "arxiv:2612.17541",
     "kind": "arxiv",
     "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
