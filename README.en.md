@@ -10,9 +10,7 @@ The website collects and organizes research news, papers, and conference results
 
 ## Use it with an Agent
 
-Clone or download this repository and give your Agent its local path.
-
-Ask it to read [the Agent guide](docs/agent.md) and the [daily brief](skills/multimodal-daily-brief/SKILL.md), [paper scout](skills/multimodal-paper-scout/SKILL.md), or [related work](skills/multimodal-related-work/SKILL.md) skill. For example:
+Clone or download this repository and give your Agent its local path. Ask it to read [the Agent guide](docs/agent.md) and the [daily brief](skills/multimodal-daily-brief/SKILL.md), [paper scout](skills/multimodal-paper-scout/SKILL.md), or [related work](skills/multimodal-related-work/SKILL.md) skill. For example:
 
 > Read my local Multimodal AI HOT Hub at `<path>`. Find recent video understanding papers in the daily archive, include original paper links and recommendation dates, and identify where the archive ends.
 
