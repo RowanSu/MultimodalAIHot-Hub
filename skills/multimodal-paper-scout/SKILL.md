@@ -5,7 +5,9 @@ description: Find multimodal research papers and daily recommendations in the lo
 
 Use this Hub's `daily-papers/` archives, not `reference/aisafetyhot/`.
 
-Locate the Hub root from this skill's path, then read `topics.json` for the current provisional direction IDs. Run `node <hub-root>/scripts/read-papers.mjs --topic video --q reasoning --limit 10` for a direction or keyword query, or `--date YYYY-MM-DD` for a recommendation day. Paths are relative to the script, so it can run from any working directory.
+Locate the Hub root from this skill's path, then read `topics.json` for the current provisional direction IDs.
+
+Run `node <hub-root>/scripts/read-papers.mjs --topic video --q reasoning --limit 10` for a direction or keyword query, or `--date YYYY-MM-DD` for a recommendation day. Paths are relative to the script, so it can run from any working directory.
 
 If live MCP is connected, discover tools and use `multimodal_get_research_topics`, `multimodal_get_papers` or `multimodal_get_daily_papers`. Connection details are in `docs/agent.md` at the Hub root. Do not require MCP for local archive reading.
 

@@ -10,7 +10,9 @@ Web サイトは研究ニュース、論文、会議の成果を収集・整理�
 
 ## Agent から使う
 
-このリポジトリをクローンまたはダウンロードし、ローカルのパスを Agent に渡します。[Agent ガイド](docs/agent.md)と[日報スキル](skills/multimodal-daily-brief/SKILL.md)、[論文探索スキル](skills/multimodal-paper-scout/SKILL.md)、または[関連研究スキル](skills/multimodal-related-work/SKILL.md)を読ませてください。
+このリポジトリをクローンまたはダウンロードし、ローカルのパスを Agent に渡します。
+
+[Agent ガイド](docs/agent.md)と[日報スキル](skills/multimodal-daily-brief/SKILL.md)、[論文探索スキル](skills/multimodal-paper-scout/SKILL.md)、または[関連研究スキル](skills/multimodal-related-work/SKILL.md)を読ませてください。
 
 > ローカルの Multimodal AI HOT Hub（パス：`<path>`）から、最近推薦された動画理解の論文を探してください。原論文へのリンクと推薦日を示し、アーカイブの範囲も説明してください。
 

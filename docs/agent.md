@@ -2,7 +2,9 @@
 
 ## 本地文件
 
-把此 Hub 目录交给 Agent，按 `skills/` 中的技能读取。本地文件读取无需持续连接 GitHub。读取日报可从 `daily/README.md` 选择日期，读取论文可使用 `node scripts/read-papers.mjs`。无数据时如实报告。不要读取 `reference/` 当作本站内容。
+把此 Hub 目录交给 Agent，按 `skills/` 中的技能读取。本地文件读取无需持续连接 GitHub。
+
+读取日报可从 `daily/README.md` 选择日期，读取论文可使用 `node scripts/read-papers.mjs`。无数据时如实报告。不要读取 `reference/` 当作本站内容。
 
 ## 本地 MCP
 

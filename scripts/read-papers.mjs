@@ -4,7 +4,14 @@ import path from "node:path";
 import { parseArgs } from "node:util";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
-const { values } = parseArgs({ options: { date: { type: "string" }, topic: { type: "string" }, q: { type: "string" }, limit: { type: "string", default: "30" } } });
+const { values } = parseArgs({
+  options: {
+    date: { type: "string" },
+    topic: { type: "string" },
+    q: { type: "string" },
+    limit: { type: "string", default: "30" }
+  }
+});
 const limit = Number(values.limit);
 if (!Number.isInteger(limit) || limit < 1 || limit > 300) throw new Error("limit must be an integer from 1 to 300");
 if (values.date && (!/^\d{4}-\d{2}-\d{2}$/.test(values.date) || !Number.isFinite(Date.parse(values.date)) || new Date(values.date).toISOString().slice(0, 10) !== values.date)) throw new Error("Use a valid YYYY-MM-DD date");
