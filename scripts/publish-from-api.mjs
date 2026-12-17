@@ -176,18 +176,27 @@ if (!/<!-- papers:start -->[\s\S]*?<!-- papers:end -->/.test(readme)) throw new 
 if (!/<!-- today:start -->[\s\S]*?<!-- today:end -->/.test(readme)) throw new Error("Hub README is missing today:start/end markers");
 const latestDay = [...all.keys()].sort().at(-1);
 const latest = all.get(latestDay);
-const block = [`### ${latestDay} · ${latest.length} 篇`, "", ...latest.flatMap((row, index) => [
-  `${index + 1}. **[${plain(row.title)}](${row.url})**`,
-  `   ${[plain(row.line), row.topics.map((topic) => plain(topic.name)).join(" / "), row.venue, row.date, `[站内阅读](${row.site})`].filter(Boolean).join(" · ")}`,
-])].join("\n");
+const editionPath = `daily-papers/${latestDay.slice(0, 4)}/${latestDay}`;
+const block = [
+  `**${latestDay} 推荐 · ${latest.length} 篇**　[本期清单](${editionPath}.md) · [JSON](${editionPath}.json) · [BibTeX](${editionPath}.bib) · [往期推荐](daily-papers/README.md)`,
+  "",
+  ...latest.slice(0, 3).map((row) => `- **${plain(row.topics[0]?.name || row.venue || "论文")}** · [${plain(row.titleZh || row.title)}](${row.url})`),
+  "",
+  "<details>",
+  `<summary>展开本期全部 ${latest.length} 篇论文、中文速读和原文链接</summary>`,
+  "",
+  ...latest.flatMap((row, index) => [
+    `${index + 1}. **[${plain(row.title)}](${row.url})**<br>`,
+    `   ${[plain(row.line), row.topics.map((topic) => plain(topic.name)).join(" / "), row.venue, row.date, `[站内阅读](${row.site})`].filter(Boolean).join(" · ")}`,
+  ]),
+  "",
+  "</details>",
+].join("\n");
+// A published digest can be older than both the live leaderboard and the paper edition.
 const today = latestReport ? [
-  `## 今日 5 条 · ${latestReport.key}`,
+  `**多模日报 · ${latestReport.key}**　[网站阅读](${site}/zh/daily/${latestReport.key}) · [本期归档](daily/${latestReport.key.slice(0, 4)}/${latestReport.key}.md) · [往期日报](daily/README.md)`,
   "",
-  "来自网站已发布的多模日报；点击标题阅读动态，沿来源继续核对。",
-  "",
-  ...latestReport.sections.flatMap((section) => section.items).slice(0, 5).map((item) => `- [${plain(item.title)}](${item.available && item.itemId ? `${site}/items/${encodeURIComponent(item.itemId)}` : item.sourceUrl})${item.sourceName ? ` · ${plain(item.sourceName)}` : ""}`),
-  "",
-  `[阅读完整日报](${site}/daily/${latestReport.key}) · [Hub 归档](daily/${latestReport.key.slice(0, 4)}/${latestReport.key}.md)`,
+  ...latestReport.highlights.map((item) => `- [${plain(item.title)}](${item.available && item.itemId ? `${site}/zh/items/${encodeURIComponent(item.itemId)}` : item.sourceUrl})${item.sourceName ? ` · ${plain(item.sourceName)}` : ""}`),
 ].join("\n") : "日报归档将在网站发布后自动出现在这里。";
 files.set("README.md", readme
   .replace(/<!-- today:start -->[\s\S]*?<!-- today:end -->/, () => `<!-- today:start -->\n${today}\n<!-- today:end -->`)
