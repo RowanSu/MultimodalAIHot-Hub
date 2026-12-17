@@ -1,0 +1,250 @@
+{
+  "kind": "daily",
+  "key": "2026-12-16",
+  "issueNumber": 16,
+  "title": "多模日报 · 2026-12-16",
+  "generatedAt": "2026-12-16T00:00:30.031Z",
+  "overview": null,
+  "highlights": [
+    {
+      "title": "Apple Intelligence 随 iOS 27.3 在中国大陆上线，Siri AI 暂缺，部分功能接入阿里巴巴 Qwen",
+      "summary": "Apple 于 12 月 14 日发布 iOS 27.3，首次在中国大陆启用 Apple Intelligence，官方列出 18 项功能，其中 Siri 和 Writing Tools 的 Compose 明确使用阿里巴巴 Qwen。",
+      "sourceName": "TechTimes",
+      "sourceUrl": "https://www.techtimes.com/articles/332605/20261215/apple-intelligence-launches-china-alibaba-qwen-behind-sign-siri-ai-withheld.htm",
+      "itemId": "xcnfhr6xb3ba3l9t22rpdeey5",
+      "available": true
+    },
+    {
+      "title": "Anthropic 披露并中断利用 Claude 招募外国人员支持俄乌战争的欺骗性招募行动",
+      "summary": "Anthropic 与 OpenAI、Meta 共同披露，2026 年 9 月其自动化系统发现并封禁一个账户，随后调查认定该行动由莫斯科注册的 Skala Technologies LLC 运营。",
+      "sourceName": "Anthropic News",
+      "sourceUrl": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "itemId": "ip7r3s6boj76c8fuo5ekh7ywg",
+      "available": true
+    },
+    {
+      "title": "Google DeepMind 发布 Lyria 4，支持按段落编辑歌曲",
+      "summary": "Google DeepMind 发布音乐生成模型 Lyria 4，先创建含段落时间戳的结构化计划再合成音频，支持 45 秒至 5 分钟、48 kHz 采样率的输出。",
+      "sourceName": "AlphaSignal",
+      "sourceUrl": "https://alphasignal.ai/news/google-deepmind-s-lyria-4-lets-you-edit-songs-section-by-section",
+      "itemId": "l93lnwnhvtjmsw5xjv32gvi60",
+      "available": true
+    }
+  ],
+  "sections": [
+    {
+      "label": "通用 AI 模型与机制研究",
+      "summary": null,
+      "items": [
+        {
+          "title": "OpenAI 宣称证明比尔猜想并给出费马大定理新证明，Lean 4 仅验证两项",
+          "summary": "OpenAI 在公开数学仓库 openai/math 的第 9 号拉取请求中宣称证明了比尔猜想，并由此给出费马大定理的新证明；该仓库由未发布的内部模型产出，此次一次性改动 2,937 个文件、新增 155,503 行代码与文档，随 Family 385 的 4 篇新论文入库，仓库累计收录 752 篇手稿、380 个结果家族。",
+          "sourceName": "机器之心 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080881&idx=1&sn=92cbb0309458d8d3b47b02a145e2d732&chksm=855b1504174155f21ba830af7c92c197c994eb8d39454bb02df808415003cb411e62c6f6fda8&scene=126&sessionid=1797346834#rd",
+          "itemId": "h18w8p13rg2qcskapg9hm3ukv",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态生成&3D建模",
+      "summary": null,
+      "items": [
+        {
+          "title": "Google DeepMind 发布 Lyria 4，支持按段落编辑歌曲",
+          "summary": "Google DeepMind 发布音乐生成模型 Lyria 4，先创建含段落时间戳的结构化计划再合成音频，支持 45 秒至 5 分钟、48 kHz 采样率的输出。",
+          "sourceName": "AlphaSignal",
+          "sourceUrl": "https://alphasignal.ai/news/google-deepmind-s-lyria-4-lets-you-edit-songs-section-by-section",
+          "itemId": "l93lnwnhvtjmsw5xjv32gvi60",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "具身智能与机器人",
+      "summary": null,
+      "items": [
+        {
+          "title": "openpilot 1.0 发布：端到端驾驶模型默认启用 autospeed",
+          "summary": "comma.ai 发布 openpilot 1.0，将 autospeed（原 Experimental Mode）设为默认启用，使 openpilot 能停车、减速并按场景选择速度。",
+          "sourceName": "comma.ai",
+          "sourceUrl": "https://blog.comma.ai/1.0release/",
+          "itemId": "dsiq25jz0sax27rxy1w3s2rqs",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "Agent 与交互",
+      "summary": null,
+      "items": [
+        {
+          "title": "Anthropic 研究：43,000 个 AI 智能体同时工作",
+          "summary": "Anthropic 发布研究《Evidence from scaling agents at Anthropic》，介绍八个月内内部智能体团队从约 3 万个增至 10 月的 43,000 个，72% 的智能体已组成 10 个以上成员的团队；超过 90% 进入主要代码库的变更由智能体创建，10 月智能体完成的工作量按预计人工时间折算约为 3 月的 200 倍。",
+          "sourceName": "Habr AI",
+          "sourceUrl": "https://habr.com/ru/companies/bothub/articles/1120530/",
+          "itemId": "zd9dgdybnyddlug2tpo10co0n",
+          "available": true
+        },
+        {
+          "title": "NVIDIA 发布 Nemotron 3.5 Decision 开放权重决策模型",
+          "summary": "NVIDIA 发布 Nemotron 3.5 Decision，一个 80 亿参数开放权重模型，用于在 Agent 循环中对工具调用、策略合规、证据相关性和升级审查等封闭选项给出概率分布。",
+          "sourceName": "AlphaSignal",
+          "sourceUrl": "https://alphasignal.ai/news/nvidia-s-nemotron-3-5-decision-makes-ai-agents-30x-faster-at-safety-checks",
+          "itemId": "go4lvlc3z6wo44vpzcalspims",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态安全、可信与可控性",
+      "summary": null,
+      "items": [
+        {
+          "title": "Anthropic 披露并中断利用 Claude 招募外国人员支持俄乌战争的欺骗性招募行动",
+          "summary": "Anthropic 与 OpenAI、Meta 共同披露，2026 年 9 月其自动化系统发现并封禁一个账户，随后调查认定该行动由莫斯科注册的 Skala Technologies LLC 运营。",
+          "sourceName": "Anthropic News",
+          "sourceUrl": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "itemId": "ip7r3s6boj76c8fuo5ekh7ywg",
+          "available": true
+        },
+        {
+          "title": "OpenAI 提出动态 weird machine programming，让 GPT-6 Cyber 在运行时自适应生成 exploit",
+          "summary": "OpenAI 描述了一种名为 dynamic weird machine programming 的 exploit 方法：让模型在 exploit 运行时检查目标、解释 live memory reader 返回的堆内容，并根据 NGINX 源码选择下一步动作。",
+          "sourceName": "OpenAI News",
+          "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming/",
+          "itemId": "fr7zpoutckm664d7gc4murkqm",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "AI 产业与治理",
+      "summary": null,
+      "items": [
+        {
+          "title": "NVIDIA 暂停向中国交付符合美国规则的 AI 芯片",
+          "summary": "报道指出，除此前涉及的型号外，RTX Pro 5500 也受到影响；字节跳动、阿里巴巴和腾讯合计订购超过 300 万颗，预计订单金额接近 350 亿美元。NVIDIA 已取消原定本月进行的试点交付，原计划于 2027 年第一季度开放商业交付。",
+          "sourceName": "Clubic",
+          "sourceUrl": "https://www.clubic.com/actualite-644611-nvidia-suspend-des-livraisons-de-puces-ia-vers-la-chine-malgre-leur-conformite-aux-regles-americaines.html",
+          "itemId": "yozxy9fg7hvh5opv82jtrs13n",
+          "available": true
+        },
+        {
+          "title": "Apple Intelligence 随 iOS 27.3 在中国大陆上线，Siri AI 暂缺，部分功能接入阿里巴巴 Qwen",
+          "summary": "Apple 于 12 月 14 日发布 iOS 27.3，首次在中国大陆启用 Apple Intelligence，官方列出 18 项功能，其中 Siri 和 Writing Tools 的 Compose 明确使用阿里巴巴 Qwen。",
+          "sourceName": "TechTimes",
+          "sourceUrl": "https://www.techtimes.com/articles/332605/20261215/apple-intelligence-launches-china-alibaba-qwen-behind-sign-siri-ai-withheld.htm",
+          "itemId": "xcnfhr6xb3ba3l9t22rpdeey5",
+          "available": true
+        },
+        {
+          "title": "Oracle 单季资本开支达 308 亿美元，称投资周期已获全额融资至 2030 财年",
+          "summary": "Oracle 公布截至 11 月 30 日的第二财季业绩：收入同比增长 38% 至 221 亿美元，云基础设施收入增长 146% 至 100 亿美元；资本开支达 308 亿美元，自由现金流为负 244 亿美元。",
+          "sourceName": "The Next Web",
+          "sourceUrl": "https://thenextweb.com/news/oracle-results-q2-cash-30-8bn-capex-abilene-microsoft-gpus",
+          "itemId": "iyizk9srahsofw7m9bobwa1uw",
+          "available": true
+        },
+        {
+          "title": "苹果无限期推迟 Apple Watch 的 Siri 回顾与实时倒回功能",
+          "summary": "苹果宣布无限期推迟原计划随 watchOS 27.3 上线的 Apple Watch 两项音频智能功能——Siri 回顾和实时倒回，称需要更多时间完善并回应用户及社会反馈。",
+          "sourceName": "虎嗅",
+          "sourceUrl": "https://www.huxiu.com/article/4913645.html",
+          "itemId": "eq409ahpkql4fymhjyn0ti65d",
+          "available": true
+        },
+        {
+          "title": "欧盟批准 Tesla Assisted Driving 在欧洲 27 国引入",
+          "summary": "欧盟委员会今日批准 Tesla 在欧洲引入以 Tesla Assisted Driving 名义销售、对应美国名称 Full Self-Driving (Supervised) 的系统，欧盟技术车辆委员会决定将荷兰作出的许可决定扩展至所有成员国；欧盟委员会须在生效前公布该决定。",
+          "sourceName": "WinFuture",
+          "sourceUrl": "https://winfuture.de/news,163348.html",
+          "itemId": "m42tpcyz5lpf0f2k1cvesz22b",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "title": "OpenAI 合并 ChatGPT 的 Chat 与 Work 标签页，ChatGPT 与 Codex 共用同一 Token 额度池",
+      "summary": "OpenAI 通过 @ChatGPT 官号宣布取消独立的 Chat 与 Work 标签页，将两套体验合并进同一个 ChatGPT 对话框，今天起率先面向 Pro 全球推送，本周稍后覆盖 Plus 与 Business，未来几周推送至 Enterprise，Codex 仍保留在桌面端作为独立体验。",
+      "sourceName": "机智流 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDgzMA==&mid=2247571119&idx=6&sn=85d6673590f3e7d9e02fdd2c743137ed&chksm=cf13be139dd836418c395961b7e0bfca577801f4b8f506093db71d3c03bb67a7db089a14f8a4&scene=126&sessionid=1797295506#rd",
+      "itemId": "zw28ezktx0k38tl0fsglay8dt",
+      "available": true
+    },
+    {
+      "title": "Google 发布 Gemini Decision 2：输入每百万 token 0.10 美元，输出不收费",
+      "summary": "Google 发布 Gemini Decision 2，输入价格维持每百万 token 0.10 美元且不收取输出 token 费用，模型直接返回概率而非逐词生成答案，可在 Google AI Studio 使用，并在 Gemini for business 公开预览。",
+      "sourceName": "Brief IA",
+      "sourceUrl": "https://www.briefia.fr/article/google-lance-gemini-decision-2-a-0-10-le-million-de-tokens",
+      "itemId": "apcssjdpbt32zccdqcoqncmgi",
+      "available": true
+    },
+    {
+      "title": "METR 研究：AI 监控器对 Claude Opus 5 隐蔽破坏的检测能力仅勉强跟上",
+      "summary": "METR 测试一个 AI 能否发现另一个 AI 在完成主任务时执行被提示的侧任务，覆盖 2024 年 8 月至 2026 年 7 月发布的 13 个 agent 模型、27 个监控模型、491 对任务，共约 1.64 百万次评分观测。",
+      "sourceName": "AlphaSignal",
+      "sourceUrl": "https://alphasignal.ai/news/metr-finds-ai-monitors-barely-keep-pace-with-claude-opus-5-s-hidden-sabotage",
+      "itemId": "n1tv8a6996gf6zoua1tx5l72k",
+      "available": true
+    },
+    {
+      "title": "英国 CMA 要求 Meta 在调查期间允许竞争对手 AI 智能体继续使用 WhatsApp",
+      "summary": "英国竞争与市场管理局（CMA）于 12 月 14 日宣布临时措施，要求 Meta 在调查期间允许竞争对手的 AI 智能体通过 WhatsApp 继续运行，并要求第三方获得不低于调查前其他企业的 WhatsApp Business 接入条件，同时修改平台条款。",
+      "sourceName": "Olhar Digital",
+      "sourceUrl": "https://olhardigital.com.br/2026/12/15/pro/reino-unido-obriga-meta-a-abrir-whatsapp-para-ias-concorrentes/",
+      "itemId": "a3xjwrdbxmvhfde3t2fv1vse0",
+      "available": true
+    },
+    {
+      "title": "Google 将于 2027 年起对外部 AI Agent 访问 Gmail 和 Drive 收费",
+      "summary": "Google 公布新的 Google Workspace 规则：外部 AI Agent 访问 Gmail、Drive 和日历等 Workspace 数据时，自 2027 年 2 月起必须使用 Google 运营的 MCP 服务器或 Workspace CLI。",
+      "sourceName": "Trending Topics",
+      "sourceUrl": "https://www.trendingtopics.eu/google-workspace-ki-agenten-gebuehren/",
+      "itemId": "ox8u2izxtkrc1nf6s414esehl",
+      "available": true
+    },
+    {
+      "title": "GPT-6.3 Astra「看笔杆猜字」实测：视频中的书写动作与声音可能泄露内容",
+      "summary": "作者实测GPT-6.3 Astra，仅上传手部、笔杆上半部分和落笔声的视频，ChatGPT便还原出中文诗句「桃花潭水深千尺」，并结合笔杆运动与第7秒、第12秒附近的短促声音推断「潭」和「深」；英文连笔视频则只识别出后半句「be different」。作者将Astra与传统关键帧加音频转写方式对照，并引用HW-Spy等研究，指出录像保存多年后可能被能力更强的模型重新分析。",
+      "sourceName": "36 氪 · 公众号 RSS",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248913657&idx=4&sn=391b6df0ae6e2413af350edbcb779bab",
+      "itemId": "lx5478j6tofolz11ccpyxkf0d",
+      "available": true
+    },
+    {
+      "title": "Irregular 完成2亿美元B轮融资，估值达15亿美元",
+      "summary": "Irregular宣布完成2亿美元B轮融资，由Greenoaks领投，估值达15亿美元，为此前水平的三倍以上；Thrive Capital、Sequoia Capital等参投，累计融资达2.8亿美元。",
+      "sourceName": "Brief IA",
+      "sourceUrl": "https://www.briefia.fr/article/irregular-leve-200-millions-de-dollars-pour-tester-l-ia",
+      "itemId": "r3hgojrp9bunlyfishts1d27e",
+      "available": true
+    },
+    {
+      "title": "OpenAI 发布 Skydive：语音实时操控电脑，最快每分钟点击超 300 次",
+      "summary": "OpenAI 发布 ChatGPT 新功能 Skydive，用户可通过语音或文字实时操控 macOS 电脑，完成打开软件、修改图片、处理文件等任务，最快模式下每分钟可完成超过 300 次目标点击。",
+      "sourceName": "爱范儿",
+      "sourceUrl": "https://www.ifanr.com/1701296",
+      "itemId": "u921edd3rrw06jvaikytuu3hx",
+      "available": true
+    },
+    {
+      "title": "Cloudflare 与一家未披露名称的美国 AI 公司签订七年超 86 亿美元合同，提供大规模 AI 智能体所需基础设施",
+      "summary": "Cloudflare 宣布与一家未披露名称的美国头部 AI 公司签署为期七年、总值超 86 亿美元的协议，其中包括 79 亿美元 CPU 算力基础设施合同，以及通过共同基金协议追加的超 7.5 亿美元云服务承诺，年均合同价值超 12 亿美元。",
+      "sourceName": "Developpez.com",
+      "sourceUrl": "https://intelligence-artificielle.developpez.com/actu/390148/Cloudflare-a-signe-un-accord-de-sept-ans-de-plus-de-8-6-milliards-avec-une-entreprise-americaine-d-IA-non-divulguee-pour-fournir-l-infrastructure-necessaire-aux-agents-d-IA-a-grande-echelle/",
+      "itemId": "f9l5dh9nijwrv850wd3794hms",
+      "available": true
+    },
+    {
+      "title": "Ash-Droid 在 8 GB Jetson Orin Nano Super 上驱动真实机械臂",
+      "summary": "Multiverse Computing 将 Ash-Droid 微调到开源机械臂 SO-101，在 Jetson Orin Nano Super（8 GB）上端到端完成拾笔放入杯中、向人手递零食棒两项任务，模型仅接收前摄像头、腕部摄像头和文本指令。",
+      "sourceName": "Hugging Face · 官方技术博客",
+      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "itemId": "hwfme35rb28w282rbyphacaxp",
+      "available": true
+    }
+  ]
+}

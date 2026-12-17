@@ -32,11 +32,11 @@
 <summary>🗞️ 查看最近一期日报摘录</summary>
 
 <!-- today:start -->
-**多模日报 · 2026-12-15**　[网站阅读](https://mmaihot.com/zh/daily/2026-12-15) · [本期归档](daily/2026/2026-12-15.md) · [往期日报](daily/README.md)
+**多模日报 · 2026-12-17**　[网站阅读](https://mmaihot.com/zh/daily/2026-12-17) · [本期归档](daily/2026/2026-12-17.md) · [往期日报](daily/README.md)
 
-- [DeepSeek-V4.1-Flash-1214 上线：英伟达与昇腾 950DT 联合训练，原生支持电脑操作](https://mmaihot.com/zh/items/x7dqe7j3s3qrojdl0ylll8fcr) · 机智流 · 公众号
-- [Google 在美加澳韩四国免费上线 Gemini Agent，打通 Gmail、日历、Drive 与照片](https://mmaihot.com/zh/items/w1an8mbs2d322ik32qqts22us) · BornCity
-- [Kling 4.5 Preview 上线：单次生成最长 45 秒视频，新增 Draft Mode 与 MCP/CLI 支持](https://mmaihot.com/zh/items/n4r3y6wc8vkjmhjctz5secyzk) · Kling AI · X
+- [Google DeepMind 发布网络安全专用模型 Gemini Titanium](https://mmaihot.com/zh/items/llp117rklca37lxknne66ns0s) · The Decoder
+- [Google 与 FTC 就儿童在线隐私达成 10 亿美元和解](https://mmaihot.com/zh/items/twd0xwyt3tnk074kkmgb10boo) · Brief IA
+- [Claude 限制密码分析研究引发 255 人联名反对](https://mmaihot.com/zh/items/y0qdkmb2kvuwxf7bjx1ioqq6s) · 极市平台 · 公众号
 <!-- today:end -->
 
 </details>
