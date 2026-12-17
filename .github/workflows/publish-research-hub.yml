@@ -42,7 +42,7 @@ jobs:
       - name: Commit and push Hub archives
         shell: bash
         run: |
-          git add README.md topics.json status.json daily-papers papers daily
+          git add README.md README.en.md README.ja.md topics.json status.json daily-papers papers daily
           if git diff --cached --quiet; then
             echo 'Hub archives are already current'
             exit 0

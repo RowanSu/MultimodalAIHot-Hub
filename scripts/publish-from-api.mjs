@@ -3,6 +3,7 @@ import { access, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
+import { renderPapers } from "./readme-papers.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const { values } = parseArgs({ options: {
@@ -166,41 +167,35 @@ for (const item of reportItems) {
   for (const section of report.sections) lines.push(`## ${plain(section.label)}`, "", ...(section.summary ? [plain(section.summary), ""] : []), ...section.items.flatMap(renderCitation), "");
   if (report.flashes.length) lines.push("## 快讯", "", ...report.flashes.flatMap(renderCitation), "");
   files.set(`${filename}.json`, json(published));
-  files.set(`${filename}.md`, lines.join("\n") + "\n");
+  files.set(`${filename}.md`, lines.join("\n").trimEnd() + "\n");
 }
 files.set("daily/README.md", ["# 多模日报归档", "", "以下为网站已发布的日报；点击日期阅读 Hub 文件，正文中的标题可跳到站内动态或原始来源。", "", ...reportItems.map((item) => `- [${item.key}](./${item.key.slice(0, 4)}/${item.key}.md) · ${plain(item.title)} · ${item.count} 条`), ""].join("\n"));
 for (const [topic, rows] of byTopic) files.set(`daily-papers/topics/${topic}.json`, json(rows));
 for (const { id } of directions) if (!byTopic.has(id)) files.set(`daily-papers/topics/${id}.json`, json([]));
-const readme = await readFile(path.join(out, "README.md"), "utf8");
-if (!/<!-- papers:start -->[\s\S]*?<!-- papers:end -->/.test(readme)) throw new Error("Hub README is missing papers:start/end markers");
-if (!/<!-- today:start -->[\s\S]*?<!-- today:end -->/.test(readme)) throw new Error("Hub README is missing today:start/end markers");
 const latestDay = [...all.keys()].sort().at(-1);
 const latest = all.get(latestDay);
-const editionPath = `daily-papers/${latestDay.slice(0, 4)}/${latestDay}`;
-const block = [
-  `**${latestDay} 推荐 · ${latest.length} 篇**　[本期清单](${editionPath}.md) · [JSON](${editionPath}.json) · [BibTeX](${editionPath}.bib) · [往期推荐](daily-papers/README.md)`,
-  "",
-  ...latest.slice(0, 3).map((row) => `- **${plain(row.topics[0]?.name || row.venue || "论文")}** · [${plain(row.titleZh || row.title)}](${row.url})`),
-  "",
-  "<details>",
-  `<summary>展开本期全部 ${latest.length} 篇论文、中文速读和原文链接</summary>`,
-  "",
-  ...latest.flatMap((row, index) => [
-    `${index + 1}. **[${plain(row.title)}](${row.url})**<br>`,
-    `   ${[plain(row.line), row.topics.map((topic) => plain(topic.name)).join(" / "), row.venue, row.date, `[站内阅读](${row.site})`].filter(Boolean).join(" · ")}`,
-  ]),
-  "",
-  "</details>",
-].join("\n");
 // A published digest can be older than both the live leaderboard and the paper edition.
 const today = latestReport ? [
   `**多模日报 · ${latestReport.key}**　[网站阅读](${site}/zh/daily/${latestReport.key}) · [本期归档](daily/${latestReport.key.slice(0, 4)}/${latestReport.key}.md) · [往期日报](daily/README.md)`,
   "",
   ...latestReport.highlights.map((item) => `- [${plain(item.title)}](${item.available && item.itemId ? `${site}/zh/items/${encodeURIComponent(item.itemId)}` : item.sourceUrl})${item.sourceName ? ` · ${plain(item.sourceName)}` : ""}`),
 ].join("\n") : "日报归档将在网站发布后自动出现在这里。";
-files.set("README.md", readme
-  .replace(/<!-- today:start -->[\s\S]*?<!-- today:end -->/, () => `<!-- today:start -->\n${today}\n<!-- today:end -->`)
-  .replace(/<!-- papers:start -->[\s\S]*?<!-- papers:end -->/, () => `<!-- papers:start -->\n${block}\n<!-- papers:end -->`));
+const paperBlock = /<!-- papers:start -->[\s\S]*?<!-- papers:end -->/;
+const digestBlock = /<!-- today:start -->[\s\S]*?<!-- today:end -->/;
+for (const [filename, locale] of [["README.md", "zh"], ["README.en.md", "en"], ["README.ja.md", "ja"]]) {
+  let readme = await readFile(path.join(out, filename), "utf8").catch(error => {
+    if (locale !== "zh" && error.code === "ENOENT") return null;
+    throw error;
+  });
+  if (readme === null) continue;
+  if (locale === "zh") {
+    if (!digestBlock.test(readme)) throw new Error("Hub README is missing today:start/end markers");
+    readme = readme.replace(digestBlock, () => `<!-- today:start -->\n${today}\n<!-- today:end -->`);
+  }
+  if (!paperBlock.test(readme)) throw new Error(`${filename} is missing papers:start/end markers`);
+  const block = renderPapers(latestDay, latest, locale);
+  files.set(filename, readme.replace(paperBlock, () => `<!-- papers:start -->\n${block}\n<!-- papers:end -->`));
+}
 for (const [filename, content] of files) {
   const target = path.join(out, filename);
   await mkdir(path.dirname(target), { recursive: true });
