@@ -69,3 +69,37 @@ test("archive includes each edition's citations and data, most recent first", ()
   assert.ok(catalog.indexOf(day) < catalog.indexOf("2026-12-17"));
   for (const ext of ["md", "bib", "json"]) assert.ok(catalog.includes("./2026/" + day + "." + ext));
 });
+
+test("spotlight separates daily chart rank, alphaXiv Hot and repository stars", () => {
+  const daily = (key, rank) => ({ huggingfaceLists: { daily: { key, rank } } });
+  const rows = [
+    { ...paper(1, "audio"), metrics: daily("2026-12-16", 1) },
+    { ...paper(2, "audio"), metrics: daily("2026-12-17", 9) },
+    { ...paper(3, "video"), metrics: { ...daily("2026-12-17", 3), huggingface: { url: "https://huggingface.co/papers/3" } } },
+    { ...paper(4, "agent"), metrics: { alphaxivHot: { position: 6 }, alphaxiv: { url: "https://www.alphaxiv.org/abs/4" } } },
+    paper(5, "audio", 1976),
+    paper(6, "embodied", 65),
+  ];
+  for (const locale of ["zh", "en", "ja"]) {
+    const body = renderSpotlight(day, rows, locale);
+    assert.deepEqual(body.match(/Paper \d/g), ["Paper 3", "Paper 4", "Paper 5"]);
+    assert.ok(body.includes("12/17 · #3"));
+    assert.ok(body.includes("Hot · #6"));
+    assert.ok(body.includes("★ 1,976"));
+    assert.ok(body.includes("https://huggingface.co/papers/3"));
+    assert.ok(body.includes("https://www.alphaxiv.org/abs/4"));
+    assert.ok(body.includes("https://github.com/owner/project5"));
+  }
+});
+
+test("overlapping charts show one paper, and missing or malformed ranks add no signals", () => {
+  const item = paper(1, "video", 11);
+  item.metrics.huggingfaceLists = { daily: { key: "2026-12-17", rank: 2 } };
+  item.metrics.alphaxivHot = { position: 3 };
+  const body = renderSpotlight(day, [item], "zh");
+  assert.equal(body.match(/Paper 1/g).length, 1);
+  assert.match(body, /#2.*#3.*★ 11/);
+  item.metrics.huggingfaceLists.daily.key = "<script>";
+  item.metrics.alphaxivHot.position = 0;
+  assert.doesNotMatch(renderSpotlight(day, [item], "zh"), /script|Hugging|alphaXiv|undefined/);
+});

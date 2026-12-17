@@ -1,6 +1,9 @@
 <h1 align="center"><img src="assets/logo.png" width="36" align="absmiddle" alt=""> Multimodal AI&nbsp;HOT</h1>
 
-<p align="center"><strong>追踪多模态 AI 热点，找到值得复现的论文。</strong></p>
+<p align="center">
+  <strong>多模态 AI 的热点地图与每日论文库</strong><br>
+  同一事件的报道汇成一条时间线。一次搜索，查到新闻、预印本和会议论文。
+</p>
 
 <p align="center">
   <a href="https://mmaihot.com/zh"><img src="https://img.shields.io/badge/Website-mmaihot.com-2563eb?labelColor=111c34" alt="Multimodal AI HOT"></a>
@@ -9,29 +12,37 @@
 </p>
 
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a><br>
-  <a href="#papers">每日论文</a> · <a href="#news">多模日报</a> · <a href="#agent">接入 Agent</a> · <a href="https://mmaihot.com/feed/daily.xml">RSS</a></p>
-
-<div align="center">
-
-<!-- spotlight:start -->
-| 🔥 论文与代码 · 2026-12-18 | GitHub |
-| :--- | ---: |
-| **[WeMM-Embedding-Omni：跨模态、任务与规模的嵌入前沿](<https://arxiv.org/abs/2612.15097>)** | [★&nbsp;1,976](<https://github.com/Tencent/WeMM-Embedding>) |
-| **[Loxi-Edit：面向直播视频流的实时参考引导角色替换](<https://arxiv.org/abs/2612.12697>)** | [★&nbsp;265](<https://github.com/Soul-AILab/Loxi-Edit>) |
-| **[X-Live：实时语音智能体中的并发说话与执行](<https://arxiv.org/abs/2612.14829>)** | [★&nbsp;47](<https://github.com/HengtaoWu/xlive>) |
-
-**[全部 30 条 ↓](#papers)** · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [往期推荐](daily-papers/README.md)
-<!-- spotlight:end -->
-
-</div>
+  <a href="https://mmaihot.com/zh">轨道仪</a> · <a href="https://mmaihot.com/zh/hot">热榜</a> · <a href="#papers">每日论文</a> · <a href="#news">日报</a> · <a href="#agent">Agent</a></p>
 
 <p align="center">
   <a href="https://mmaihot.com/zh"><img src="assets/overview-zh.png" width="100%" alt="中文总览。左边是近 48 小时的五件大事，右边的多模态轨道仪按研究方向展示事件和实时报道。"></a>
 </p>
 
-**226 篇报道，合成一条热点。** 点开第 4 条 [OpenAI Skydive](https://mmaihot.com/zh/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182)，沿时间线对照 51 个来源，或直接读 [MacStories 实测](https://mmaihot.com/zh/items/r78zptyxt391v2iicti00f7e6)。
+<p align="center"><sub>图中 48 小时内的 <b>941</b> 起事件里，有 <b>332</b> 起涉及多个方向。</sub></p>
 
-在[多模态轨道仪](https://mmaihot.com/zh)上点选「世界模型」，查看[近 48 小时的进展](https://mmaihot.com/zh/all?direction=world-model)，再读[相关论文](https://mmaihot.com/zh/papers?direction=world-model)。
+## 226 篇报道，一条时间线
+
+图中第 4 条 [OpenAI Skydive](https://mmaihot.com/zh/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182) 汇集了 **51 个来源**。同一来源反复报道，热榜只计算一次。点开时间线，可以只看「官方一手」，也可以对照 [MacStories 的实际测试](https://mmaihot.com/zh/items/r78zptyxt391v2iicti00f7e6)。
+
+**语音、视觉和 Agent 在哪里交汇？** Skydive 要听懂语音指令、看懂屏幕，还要操作 Mac。在[多模态轨道仪](https://mmaihot.com/zh)的「跨模态共现」中选两个方向，就能查看过去 48 小时两者共同涉及的事件数和报道。
+
+**同一方向有哪些新论文？** [搜 VLA](https://mmaihot.com/zh/search?q=VLA)，同一页就能找到[微软亚研发布的 CogACT2](https://mmaihot.com/zh/items/yrouo1qyqmr95fguckzscuryk)、[arXiv 预印本](https://mmaihot.com/zh/papers?q=VLA)和 [NeurIPS 会议论文](https://mmaihot.com/zh/conferences?venue=NeurIPS&year=2026&q=VLA)。
+
+<!-- spotlight:start -->
+## 🔥 本期论文看点 · 2026-12-18
+
+<sub>名次取自收录时的社区榜单，GitHub 显示当时的 Star 总数。日榜日期可能早于推荐日。</sub>
+
+| 社区 | 论文原文 |
+| :--- | :--- |
+| [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.25958>)<br><sub>12/17 · #3</sub> | **[超越试错：迈向可靠全模态视频生成的范式转变](<https://arxiv.org/abs/2612.25958>)** |
+| [alphaXiv](<https://www.alphaxiv.org/abs/2612.27231>)<br><sub>Hot · #6</sub> | **[噪声潜变量语义很重要：推动 VAE 用于多模态合成的重建-可扩散性前沿](<https://arxiv.org/abs/2612.27231>)** |
+| [GitHub](<https://github.com/Tencent/WeMM-Embedding>)<br><sub>★ 1,976</sub> | **[WeMM-Embedding-Omni：跨模态、任务与规模的嵌入前沿](<https://arxiv.org/abs/2612.15097>)** |
+
+**[全部 30 条 ↓](#papers)** · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [往期推荐](daily-papers/README.md)
+<!-- spotlight:end -->
+
+更多榜单　[Hugging Face 日榜](https://mmaihot.com/zh/papers?community=huggingface&hfPeriod=daily) · [alphaXiv 热门](https://mmaihot.com/zh/papers?sort=alphaxiv-hot) · [GitHub 近 7 天新增 Star](https://mmaihot.com/zh/papers?sort=github-growth)
 
 <a id="news"></a>
 
@@ -47,48 +58,14 @@
 [阅读完整日报](https://mmaihot.com/zh/daily/2026-12-17) · [本期 Markdown](daily/2026/2026-12-17.md) · [往期日报](daily/README.md) · [订阅 RSS](https://mmaihot.com/feed/daily.xml)
 <!-- today:end -->
 
-<a id="agent"></a>
-
-## 🤖 带两篇论文去组会
-
-**视频一直在播，模型怎么跟得上？** 把下面这段发给能读网页的 Agent，试试用同一个问题拆解两篇论文。
-
-```text
-读这两篇论文的摘要，比较它们如何减少实时视频处理的计算量。
-https://mmaihot.com/api/research/papers/arxiv:2612.24502
-https://mmaihot.com/api/research/papers/arxiv:2612.17232
-按输入、缓存和响应时机列一张表，附论文和代码。
-摘要没说的地方标为待核实。
-```
-
-| 论文 | 省掉了哪一步 | 代码 |
-| --- | --- | --- |
-| [TileStream](https://arxiv.org/abs/2612.24502) | 把画面中容易预测的相邻区域合成大块，减少每帧要处理的视觉 token。 | [GitHub](https://github.com/kcz358/TileStream) |
-| [EfficientStream](https://arxiv.org/abs/2612.17232) | 把旧片段的缓存写入磁盘。追问之前发生的事时，读回缓存就能省去重新编码。 | [GitHub](https://github.com/ahmedheakl/EfficientStream) |
-
-**接入 Agent**　把 `https://mmaihot.com/api/mcp` 添加到支持 Streamable HTTP 的客户端。公开只读，无需 API Key。[接入 Codex 或 Claude Code](docs/install.md) · [查看查询示例](docs/agent.md)
-
-<details>
-<summary><b>也可以离线读日报、筛论文、整理相关工作</b></summary>
-
-[下载 Hub](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip) 解压后，用本地 Agent 打开目录。按任务选择[读日报](skills/multimodal-daily-brief/SKILL.md)、[查论文](skills/multimodal-paper-scout/SKILL.md)或[整理相关工作](skills/multimodal-related-work/SKILL.md)。
-
-装有 Git 和 Node.js 24 时，也可以直接查归档里最近推荐的 5 篇视频理解论文。
-
-```sh
-git clone https://github.com/RowanSu/MultimodalAIHot-Hub.git
-cd MultimodalAIHot-Hub
-node scripts/read-papers.mjs --topic video --limit 5
-```
-
-</details>
-
 <a id="papers"></a>
 
 <!-- papers:start -->
 ## 📚 每日论文推荐 · 2026-12-18
 
 **30 条推荐 · 28 篇原文 · 7 个方向 · 16 个代码仓库**
+
+每天从近期 arXiv 新作和往期研究中选论文。点标题读原文，点「速读」可查看 AI 解读依据的是全文还是摘要。
 
 [生成与 3D 建模 8](#picks-generation) · [视频理解 5](#picks-video) · [Agent 3](#picks-agent) · [通用研究 3](#picks-foundation) · [世界模型 1](#picks-world-model) · [空间具身 4](#picks-embodied) · [音频语音 4](#picks-audio)
 
@@ -239,11 +216,19 @@ AVOC 将多模态 token 压缩重构为 top-K 检索问题，按相关性、重�
 [↑ 论文目录](#papers)
 <!-- papers:end -->
 
-## ⭐ 继续追踪你关心的方向
+<a id="agent"></a>
 
-- **看新发布**　[近 48 小时热榜](https://mmaihot.com/zh/hot)合并同一事件的报道。[实时动态](https://mmaihot.com/zh/all)按时间列出每条消息。
-- **找复现项目**　按 [GitHub 近 7 天新增 Star](https://mmaihot.com/zh/papers?sort=github-growth) 浏览论文，或从 [CVPR 2026](https://mmaihot.com/zh/conferences?venue=CVPR&year=2026) 找同一会议的工作。
-- **每天收一份**　[邮件订阅](https://mmaihot.com/zh/subscribe) · [日报 RSS](https://mmaihot.com/feed/daily.xml) · [精选动态 RSS](https://mmaihot.com/feed.xml)
+## 订阅与 Agent 接入
+
+[邮件订阅](https://mmaihot.com/zh/subscribe) · [日报 RSS](https://mmaihot.com/feed/daily.xml) · [精选动态 RSS](https://mmaihot.com/feed.xml) · [下载完整归档](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip)
+
+通过公开只读的 [MCP 服务](https://mmaihot.com/zh/agent)，Agent 可以查询热榜、追溯事件、检索论文。无需 API Key。
+
+```text
+https://mmaihot.com/api/mcp
+```
+
+[接入 Codex 或 Claude Code](docs/install.md) · [API 查询示例](docs/agent.md) · [日报技能](skills/multimodal-daily-brief/SKILL.md) · [论文检索](skills/multimodal-paper-scout/SKILL.md) · [相关工作](skills/multimodal-related-work/SKILL.md)
 
 点 **Star** 收藏这份每日清单。发现漏收的论文、失效的代码链接或解读错误，欢迎[附上原文反馈](https://mmaihot.com/zh/feedback)。
 

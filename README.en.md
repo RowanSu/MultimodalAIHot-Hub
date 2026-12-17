@@ -1,6 +1,9 @@
 <h1 align="center"><img src="assets/logo.png" width="36" align="absmiddle" alt=""> Multimodal AI&nbsp;HOT</h1>
 
-<p align="center"><strong>Five stories to catch up on multimodal AI. Daily papers with code and citations.</strong></p>
+<p align="center">
+  <strong>A 48-hour map of multimodal AI and a daily paper archive</strong><br>
+  Follow one timeline per story. See where video, speech and agents overlap.
+</p>
 
 <p align="center">
   <a href="https://mmaihot.com/en"><img src="https://img.shields.io/badge/Website-mmaihot.com-2563eb?labelColor=111c34" alt="Multimodal AI HOT"></a>
@@ -9,29 +12,37 @@
 </p>
 
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong> · <a href="README.ja.md">日本語</a><br>
-  <a href="#papers">Papers</a> · <a href="#news">Daily digest</a> · <a href="#agent">Agents</a> · <a href="https://mmaihot.com/feed/daily.xml">RSS</a></p>
-
-<div align="center">
-
-<!-- spotlight:start -->
-| 🔥 Code picks · 2026-12-18 | GitHub |
-| :--- | ---: |
-| **[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](<https://arxiv.org/abs/2612.15097>)** | [★&nbsp;1,976](<https://github.com/Tencent/WeMM-Embedding>) |
-| **[Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams](<https://arxiv.org/abs/2612.12697>)** | [★&nbsp;265](<https://github.com/Soul-AILab/Loxi-Edit>) |
-| **[X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents](<https://arxiv.org/abs/2612.14829>)** | [★&nbsp;47](<https://github.com/HengtaoWu/xlive>) |
-
-**[All 30 picks ↓](#papers)** · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [Archive](daily-papers/README.md)
-<!-- spotlight:end -->
-
-</div>
+  <a href="https://mmaihot.com/en">Map</a> · <a href="https://mmaihot.com/en/hot">News</a> · <a href="#papers">Papers</a> · <a href="#news">Digest</a> · <a href="#agent">Agents</a></p>
 
 <p align="center">
   <a href="https://mmaihot.com/en"><img src="assets/overview-en.png" width="100%" alt="The top five stories of the past 48 hours alongside the Multimodal Astrolabe and live news feed."></a>
 </p>
 
-**223 reports. One spot on the chart.** Open [OpenAI Skydive](https://mmaihot.com/en/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182), the second story above, to compare coverage from 73 sources or go straight to the [MacStories hands-on review](https://mmaihot.com/en/items/r78zptyxt391v2iicti00f7e6).
+<p align="center"><sub>In this 48-hour snapshot, <b>310</b> of <b>889</b> events spanned more than one field.</sub></p>
 
-On the [Multimodal Astrolabe](https://mmaihot.com/en), select **World Models** to see events from the past 48 hours. Follow the [live reports](https://mmaihot.com/en/all?direction=world-model) or browse [world model papers](https://mmaihot.com/en/papers?direction=world-model).
+## 223 reports, one timeline
+
+The second story above, [OpenAI Skydive](https://mmaihot.com/en/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182), brings together **73 sources**. Each source counts once toward the ranking, even if it covers the release repeatedly. Filter the timeline for official announcements or go straight to the [MacStories review](https://mmaihot.com/en/items/r78zptyxt391v2iicti00f7e6).
+
+**See where fields overlap.** Skydive listens to speech, reads the screen and operates a Mac. Select a pair of fields under **Cross-modal** on the [overview](https://mmaihot.com/en) to see how many events they shared over the past 48 hours and open a report.
+
+**Search news and papers together.** [Search VLA](https://mmaihot.com/en/search?q=VLA) to find [Microsoft Research’s CogACT2 announcement](https://mmaihot.com/en/items/yrouo1qyqmr95fguckzscuryk), [arXiv preprints](https://mmaihot.com/en/papers?q=VLA) and [NeurIPS papers](https://mmaihot.com/en/conferences?venue=NeurIPS&year=2026&q=VLA) on the same page.
+
+<!-- spotlight:start -->
+## 🔥 Paper highlights · 2026-12-18
+
+<sub>Ranks and star counts are snapshots. A daily chart may predate the picks.</sub>
+
+| Source | Paper |
+| :--- | :--- |
+| [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.25958>)<br><sub>12/17 · #3</sub> | **[Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](<https://arxiv.org/abs/2612.25958>)** |
+| [alphaXiv](<https://www.alphaxiv.org/abs/2612.27231>)<br><sub>Hot · #6</sub> | **[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](<https://arxiv.org/abs/2612.27231>)** |
+| [GitHub](<https://github.com/Tencent/WeMM-Embedding>)<br><sub>★ 1,976</sub> | **[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](<https://arxiv.org/abs/2612.15097>)** |
+
+**[All 30 picks ↓](#papers)** · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [Archive](daily-papers/README.md)
+<!-- spotlight:end -->
+
+Explore the [Hugging Face daily chart](https://mmaihot.com/en/papers?community=huggingface&hfPeriod=daily) · [alphaXiv Hot](https://mmaihot.com/en/papers?sort=alphaxiv-hot) · [GitHub stars gained in 7 days](https://mmaihot.com/en/papers?sort=github-growth)
 
 <a id="news"></a>
 
@@ -47,48 +58,14 @@ On the [Multimodal Astrolabe](https://mmaihot.com/en), select **World Models** t
 [Read this issue](https://mmaihot.com/en/daily/2026-12-17) · [All digests](https://mmaihot.com/en/daily) · [Daily RSS](https://mmaihot.com/feed/daily.xml)
 <!-- today:end -->
 
-<a id="agent"></a>
-
-## 🤖 Bring two papers to your reading group
-
-**How does a model keep up with a live video stream?** Give this prompt to an agent with web access.
-
-```text
-Compare the abstracts. What work does each model skip in a live stream?
-https://mmaihot.com/api/research/papers/arxiv:2612.24502
-https://mmaihot.com/api/research/papers/arxiv:2612.17232
-Make a table of inputs, caching and response timing. Link to both papers
-and their code. Flag anything the abstracts leave open.
-```
-
-| Paper | What changes | Code |
-| --- | --- | --- |
-| [TileStream](https://arxiv.org/abs/2612.24502) | Merges predictable regions into larger tiles so each frame needs fewer visual tokens. | [GitHub](https://github.com/kcz358/TileStream) |
-| [EfficientStream](https://arxiv.org/abs/2612.17232) | Caches older chunks on disk. A question about the past can reuse that cache without encoding the frames again. | [GitHub](https://github.com/ahmedheakl/EfficientStream) |
-
-**For regular searches**, add `https://mmaihot.com/api/mcp` to a client that supports Streamable HTTP. The tools are read-only and require no API key. [MCP setup and API examples](https://mmaihot.com/en/agent)
-
-<details>
-<summary><b>Search the archive offline</b></summary>
-
-[Download the Hub](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip) and open the extracted folder with a local agent. Pick a skill to [summarize a digest](skills/multimodal-daily-brief/SKILL.md), [find papers](skills/multimodal-paper-scout/SKILL.md) or [compare related work](skills/multimodal-related-work/SKILL.md).
-
-With Git and Node.js 24, run the following commands to find five recent video papers.
-
-```sh
-git clone https://github.com/RowanSu/MultimodalAIHot-Hub.git
-cd MultimodalAIHot-Hub
-node scripts/read-papers.mjs --topic video --limit 5
-```
-
-</details>
-
 <a id="papers"></a>
 
 <!-- papers:start -->
 ## 📚 Daily paper picks · 2026-12-18
 
 **30 picks · 28 distinct papers · 7 topics · 16 GitHub repos**
+
+Each edition pairs recent arXiv papers with earlier work. Titles open the originals. The overview labels AI guides based on the full paper or just the abstract.
 
 [Generation &amp; 3D 8](#picks-generation) · [Video Understanding 5](#picks-video) · [Agents 3](#picks-agent) · [General Research 3](#picks-foundation) · [World Models 1](#picks-world-model) · [Spatial &amp; Embodied AI 4](#picks-embodied) · [Audio &amp; Speech 4](#picks-audio)
 
@@ -211,11 +188,19 @@ node scripts/read-papers.mjs --topic video --limit 5
 [↑ All topics](#papers)
 <!-- papers:end -->
 
-## ⭐ Follow a research topic
+<a id="agent"></a>
 
-- **Track a release** on the [48-hour chart](https://mmaihot.com/en/hot) or follow individual reports in the [live feed](https://mmaihot.com/en/all).
-- **Find implementations** by [GitHub stars gained in the past week](https://mmaihot.com/en/papers?sort=github-growth) or browse [CVPR 2026 papers](https://mmaihot.com/en/conferences?venue=CVPR&year=2026).
-- **Subscribe** by [email](https://mmaihot.com/en/subscribe), [daily RSS](https://mmaihot.com/feed/daily.xml) or [selected stories](https://mmaihot.com/feed.xml).
+## Subscriptions and agent access
+
+[Email](https://mmaihot.com/en/subscribe) · [Daily RSS](https://mmaihot.com/feed/daily.xml) · [Selected stories](https://mmaihot.com/feed.xml) · [Download the archive](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip)
+
+Connect an agent to the public [MCP service](https://mmaihot.com/en/agent) to track stories, inspect timelines and search papers. The tools are read-only and require no API key.
+
+```text
+https://mmaihot.com/api/mcp
+```
+
+[Setup](docs/install.md) · [API examples](docs/agent.md) · [Daily brief](skills/multimodal-daily-brief/SKILL.md) · [Paper search](skills/multimodal-paper-scout/SKILL.md) · [Related work](skills/multimodal-related-work/SKILL.md)
 
 Star the repository to find the next edition. For missing papers, broken links or corrections, [send feedback with a source](https://mmaihot.com/en/feedback).
 

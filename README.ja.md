@@ -1,6 +1,9 @@
 <h1 align="center"><img src="assets/logo.png" width="36" align="absmiddle" alt=""> Multimodal AI&nbsp;HOT</h1>
 
-<p align="center"><strong>マルチモーダル AI の注目ニュース 5 件と、コードや引用情報を添えた毎日の論文リスト。</strong></p>
+<p align="center">
+  <strong>マルチモーダル AI の最新動向を示すマップと毎日の論文リスト</strong><br>
+  動画、音声、エージェントにまたがる動きを捉え、ニュースと論文をまとめて検索できます。
+</p>
 
 <p align="center">
   <a href="https://mmaihot.com/zh"><img src="https://img.shields.io/badge/Website-mmaihot.com-2563eb?labelColor=111c34" alt="Multimodal AI HOT"></a>
@@ -9,62 +12,37 @@
 </p>
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <strong>日本語</strong><br>
-  <a href="#papers">論文</a> · <a href="#news">日報</a> · <a href="#agent">エージェント</a> · <a href="https://mmaihot.com/feed/daily.xml">RSS</a></p>
+  <a href="https://mmaihot.com/zh">マップ</a> · <a href="https://mmaihot.com/zh/hot">速報</a> · <a href="#papers">論文</a> · <a href="#news">日報</a> · <a href="#agent">MCP</a></p>
 
-<div align="center">
+## 分野を横断して動向を追う
+
+[OpenAI Skydive](https://mmaihot.com/zh/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182) は音声の指示を聞き、画面を読み取って Mac を操作します。複数のメディアの報道を一つの時系列で追い、公式発表と [MacStories のレビュー](https://mmaihot.com/zh/items/r78zptyxt391v2iicti00f7e6)を読み比べられます。
+
+**分野のつながり**　[マップ](https://mmaihot.com/zh)の「跨模态共现」で 2 つの分野を選ぶと、過去 48 時間に両方の分野に関わった出来事の数と記事を確認できます。
+
+**ニュースと論文の横断検索**　[VLA で検索](https://mmaihot.com/zh/search?q=VLA)すると、[CogACT2 の発表](https://mmaihot.com/zh/items/yrouo1qyqmr95fguckzscuryk)、プレプリント、NeurIPS の論文をまとめて探せます。
 
 <!-- spotlight:start -->
-| 🔥 コード付き論文 · 2026-12-18 | GitHub |
-| :--- | ---: |
-| **[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](<https://arxiv.org/abs/2612.15097>)** | [★&nbsp;1,976](<https://github.com/Tencent/WeMM-Embedding>) |
-| **[Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams](<https://arxiv.org/abs/2612.12697>)** | [★&nbsp;265](<https://github.com/Soul-AILab/Loxi-Edit>) |
-| **[X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents](<https://arxiv.org/abs/2612.14829>)** | [★&nbsp;47](<https://github.com/HengtaoWu/xlive>) |
+## 🔥 注目論文 · 2026-12-18
+
+<sub>順位とスター数は収録時点の値です。ランキングの日付と推薦日は異なる場合があります。</sub>
+
+| サイト | 論文 |
+| :--- | :--- |
+| [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.25958>)<br><sub>12/17 · #3</sub> | **[Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](<https://arxiv.org/abs/2612.25958>)** |
+| [alphaXiv](<https://www.alphaxiv.org/abs/2612.27231>)<br><sub>Hot · #6</sub> | **[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](<https://arxiv.org/abs/2612.27231>)** |
+| [GitHub](<https://github.com/Tencent/WeMM-Embedding>)<br><sub>★ 1,976</sub> | **[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](<https://arxiv.org/abs/2612.15097>)** |
 
 **[全 30 件を見る ↓](#papers)** · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [過去の推薦](daily-papers/README.md)
 <!-- spotlight:end -->
 
-</div>
+[Hugging Face の日別ランキング](https://mmaihot.com/zh/papers?community=huggingface&hfPeriod=daily) · [alphaXiv の人気論文](https://mmaihot.com/zh/papers?sort=alphaxiv-hot) · [GitHub の週間スター増加数](https://mmaihot.com/zh/papers?sort=github-growth)
 
 <a id="news"></a>
 
-## 🗞️ ニュースから論文へ
+## 🗞️ マルチモーダル AI 日報
 
-[中国語版](https://mmaihot.com/zh)と[英語版](https://mmaihot.com/en)で、過去 48 時間の注目ニュースを読めます。[世界モデルのニュース](https://mmaihot.com/zh/all?direction=world-model)を選ぶと、同じ分野の[論文](https://mmaihot.com/zh/papers?direction=world-model)も探せます。
-
-[日報](https://mmaihot.com/zh/daily) · [過去の日報](daily/README.md) · [学会論文](https://mmaihot.com/zh/conferences) · [日報の RSS](https://mmaihot.com/feed/daily.xml)
-
-<a id="agent"></a>
-
-## 🤖 輪読会で 2 本の論文を比べる
-
-ウェブを閲覧できるエージェントに次の依頼を送ってみてください。
-
-```text
-次の論文の要旨を読み、どの計算を省くのか比較してください。
-https://mmaihot.com/api/research/papers/arxiv:2612.24502
-https://mmaihot.com/api/research/papers/arxiv:2612.17232
-入力、キャッシュ、応答のタイミングを表にし、原文とコードのリンクを添えてください。
-要旨で確認できない点には「未確認」と記してください。
-```
-
-[TileStream](https://arxiv.org/abs/2612.24502) は予測しやすい領域をまとめて視覚トークンを減らします。[EfficientStream](https://arxiv.org/abs/2612.17232) は過去の映像のキャッシュをディスクから読み戻し、再エンコードを省きます。
-
-Streamable HTTP 対応のクライアントには `https://mmaihot.com/api/mcp` を登録できます。読み取り専用で API キーは不要です。[接続方法](https://mmaihot.com/en/agent)
-
-<details>
-<summary>オフラインで論文を検索する</summary>
-
-[Hub をダウンロード](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip)し、展開したフォルダーをエージェントで開きます。[日報の要約](skills/multimodal-daily-brief/SKILL.md)、[論文検索](skills/multimodal-paper-scout/SKILL.md)、[関連研究の整理](skills/multimodal-related-work/SKILL.md)の 3 つのスキルがあります。
-
-Git と Node.js 24 を使うと、動画理解の推薦論文を 5 本検索できます。
-
-```sh
-git clone https://github.com/RowanSu/MultimodalAIHot-Hub.git
-cd MultimodalAIHot-Hub
-node scripts/read-papers.mjs --topic video --limit 5
-```
-
-</details>
+[中国語版](https://mmaihot.com/zh/daily) · [英語版](https://mmaihot.com/en/daily) · [過去の日報](daily/README.md) · [日報 RSS](https://mmaihot.com/feed/daily.xml)
 
 <a id="papers"></a>
 
@@ -72,6 +50,8 @@ node scripts/read-papers.mjs --topic video --limit 5
 ## 📚 毎日のおすすめ論文 · 2026-12-18
 
 **30 件の推薦 · 28 本の論文 · 7 分野 · 16 件のリポジトリ**
+
+最近の arXiv 論文に加え、過去の研究も紹介します。タイトルから原文へ移動できます。英語版では AI 解説の根拠が全文か要旨かを確認できます。
 
 [生成と 3D 8](#picks-generation) · [動画理解 5](#picks-video) · [エージェント 3](#picks-agent) · [基礎研究 3](#picks-foundation) · [世界モデル 1](#picks-world-model) · [空間理解と身体性 4](#picks-embodied) · [音声・音響 4](#picks-audio)
 
@@ -193,6 +173,18 @@ node scripts/read-papers.mjs --topic video --limit 5
 
 [↑ 分野一覧](#papers)
 <!-- papers:end -->
+
+<a id="agent"></a>
+
+## エージェント連携
+
+[公開 MCP サービス](https://mmaihot.com/en/agent)から話題のニュースや論文を検索できます。読み取り専用で API キーは不要です。
+
+```text
+https://mmaihot.com/api/mcp
+```
+
+[設定方法](docs/install.md) · [日報の要約](skills/multimodal-daily-brief/SKILL.md) · [論文検索](skills/multimodal-paper-scout/SKILL.md) · [関連研究の整理](skills/multimodal-related-work/SKILL.md)
 
 ## アーカイブ
 

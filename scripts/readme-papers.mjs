@@ -2,20 +2,23 @@
 const labels = {
   zh: {
     title: "每日论文推荐", picks: "条推荐", originals: "篇原文", topics: "个方向", repos: "个代码仓库",
-    code: "论文与代码", list: "英文原题与完整作者", archive: "往期推荐",
+    spotlight: "本期论文看点", signal: "社区", paper: "论文原文", list: "英文原题与完整作者", archive: "往期推荐",
     read: "速读", back: "论文目录", other: "其他", more: "更多论文",
+    guide: "每天从近期 arXiv 新作和往期研究中选论文。点标题读原文，点「速读」可查看 AI 解读依据的是全文还是摘要。",
     note: "序号对应原清单，同一篇原文合并展示。★ 为收录时的 GitHub Star 数。",
   },
   en: {
     title: "Daily paper picks", picks: "picks", originals: "distinct papers", topics: "topics", repos: "GitHub repos",
-    code: "Code picks", list: "Full author list", archive: "Archive",
+    spotlight: "Paper highlights", signal: "Source", paper: "Paper", list: "Full author list", archive: "Archive",
     read: "Overview", back: "All topics", other: "Other", more: "More papers",
+    guide: "Each edition pairs recent arXiv papers with earlier work. Titles open the originals. The overview labels AI guides based on the full paper or just the abstract.",
     note: "Numbers follow the original list. Shared links are grouped together. Stars reflect the count at indexing.",
   },
   ja: {
     title: "毎日のおすすめ論文", picks: "件の推薦", originals: "本の論文", topics: "分野", repos: "件のリポジトリ",
-    code: "コード付き論文", list: "著者一覧", archive: "過去の推薦",
+    spotlight: "注目論文", signal: "サイト", paper: "論文", list: "著者一覧", archive: "過去の推薦",
     read: "英語で読む", back: "分野一覧", other: "その他", more: "この分野の論文",
+    guide: "最近の arXiv 論文に加え、過去の研究も紹介します。タイトルから原文へ移動できます。英語版では AI 解説の根拠が全文か要旨かを確認できます。",
     note: "分野別に掲載しています。番号は元の推薦リストに対応し、同じ原文はまとめています。★ は収録時のスター数です。",
   },
 };
@@ -62,30 +65,59 @@ function indexPapers(rows) {
   return [...originals.values()];
 }
 
+// A chart position and a repository star count describe different things.
+// Preserve each source's own scale, and never mix ranks from different HF daily charts.
 export function renderSpotlight(day, rows, locale) {
   const t = labels[locale];
   const base = `daily-papers/${day.slice(0, 4)}/${day}`;
   const all = { zh: `全部 ${rows.length} 条 ↓`, en: `All ${rows.length} picks ↓`, ja: `全 ${rows.length} 件を見る ↓` }[locale];
-  const lines = [];
-  const topicsSeen = new Set();
-  const projects = new Set();
-  const candidates = indexPapers(rows)
-    .flatMap(({ paper, repos }) => [...repos.values()].map(repo => ({ paper, repo })))
-    .sort((a, b) => (b.repo.stars ?? 0) - (a.repo.stars ?? 0));
-  for (const { paper, repo } of candidates) {
-    const topic = paper.topics[0]?.slug;
-    const key = repo.repository.toLowerCase();
-    if (topicsSeen.has(topic) || projects.has(key)) continue;
-    topicsSeen.add(topic);
-    projects.add(key);
-    if (lines.length === 0) {
-      lines.push(`| 🔥 ${t.code} · ${day} | GitHub |`, "| :--- | ---: |");
-    }
-    const code = repoLink(repo);
-    lines.push(`| **${link(title(paper, locale), paper.url)}** | ${code} |`);
-    if (projects.size === 3) break;
+  const originals = indexPapers(rows);
+  const leads = new Map();
+  const include = (item, signal) => {
+    if (!leads.has(item)) leads.set(item, []);
+    leads.get(item).push(signal);
+  };
+  const daily = item => item.paper.metrics?.huggingfaceLists?.daily;
+  const alpha = item => item.paper.metrics?.alphaxivHot?.position;
+  const validRank = n => Number.isInteger(n) && n > 0;
+  const hf = originals.filter(item => validRank(daily(item)?.rank) && /^\d{4}-\d{2}-\d{2}$/.test(daily(item).key))
+    .sort((a, b) => daily(b).key.localeCompare(daily(a).key) || daily(a).rank - daily(b).rank)[0];
+  if (hf) {
+    const { key, rank } = daily(hf);
+    include(hf, link("Hugging&nbsp;Face", hf.paper.metrics.huggingface?.url) + `<br><sub>${key.slice(5).replace("-", "/")} · #${rank}</sub>`);
   }
-  if (lines.length) lines.push("");
+  const hot = originals.filter(item => validRank(alpha(item))).sort((a, b) => alpha(a) - alpha(b))[0];
+  if (hot) {
+    include(hot, link("alphaXiv", hot.paper.metrics.alphaxiv?.url) + `<br><sub>Hot · #${alpha(hot)}</sub>`);
+  }
+  const projects = originals.flatMap(item => [...item.repos.values()].map(repo => ({ item, repo })))
+    .sort((a, b) => (b.repo.stars ?? 0) - (a.repo.stars ?? 0));
+  const topicsSeen = new Set();
+  const reposSeen = new Set();
+  for (const { item, repo } of projects) {
+    if (leads.size === 3) break;
+    const topic = item.paper.topics[0]?.slug;
+    const key = repo.repository.toLowerCase();
+    if (topicsSeen.has(topic) || reposSeen.has(key)) continue;
+    topicsSeen.add(topic);
+    reposSeen.add(key);
+    const stars = Number.isInteger(repo.stars) && repo.stars > 0 ? `<br><sub>★ ${repo.stars.toLocaleString("en-US")}</sub>` : "";
+    include(item, link("GitHub", "https://github.com/" + repo.repository) + stars);
+  }
+
+  const lines = [];
+  if (leads.size) {
+    const note = {
+      zh: "名次取自收录时的社区榜单，GitHub 显示当时的 Star 总数。日榜日期可能早于推荐日。",
+      en: "Ranks and star counts are snapshots. A daily chart may predate the picks.",
+      ja: "順位とスター数は収録時点の値です。ランキングの日付と推薦日は異なる場合があります。",
+    }[locale];
+    lines.push(`## 🔥 ${t.spotlight} · ${day}`, "", `<sub>${note}</sub>`, "", `| ${t.signal} | ${t.paper} |`, "| :--- | :--- |");
+    for (const [{ paper }, signals] of leads) {
+      lines.push(`| ${signals.join("<br>")} | **${link(title(paper, locale), paper.url)}** |`);
+    }
+    lines.push("");
+  }
   lines.push(`**[${all}](#papers)** · [BibTeX](${base}.bib) · [JSON](${base}.json) · [${t.archive}](daily-papers/README.md)`);
   return lines.join("\n");
 }
@@ -115,6 +147,7 @@ export function renderPapers(day, rows, locale, site = "https://mmaihot.com") {
   const lines = [
     `## 📚 ${t.title} · ${day}`, "",
     `**${stats.join(" · ")}**`, "",
+    t.guide, "",
     [...groups.values()].map(g => `[${g.name} ${g.items.length}](#picks-${g.slug})`).join(" · "), "",
     `[${t.list}](${base}.md) · [BibTeX](${base}.bib) · [JSON](${base}.json) · [${t.archive}](daily-papers/README.md)`, "",
     `<sub>${t.note}</sub>`, "",
