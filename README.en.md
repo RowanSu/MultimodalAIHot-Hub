@@ -63,7 +63,7 @@ Explore the [Hugging Face daily chart](https://mmaihot.com/en/papers?community=h
 <!-- papers:start -->
 ## 📚 Daily paper picks · 2026-12-18
 
-**30 picks · 28 distinct papers · 7 topics · 16 GitHub repos**
+**30 picks · 28 distinct papers · 7 topics · 17 GitHub repos**
 
 Each edition pairs recent arXiv papers with earlier work. Titles open the originals. The overview labels AI guides based on the full paper or just the abstract.
 
@@ -81,7 +81,7 @@ Each edition pairs recent arXiv papers with earlier work. Titles open the origin
 <sub>Lionel Deng et al. · arXiv 2612.25958 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.25958>) · [GitHub ★&nbsp;6](<https://github.com/DAGroup-PKU/PixVerse-Omni>)</sub>
 
 `02` **[Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](<https://arxiv.org/abs/2612.27215>)**<br>
-<sub>Chao Liu et al. · arXiv 2612.27215 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27215>)</sub>
+<sub>Chao Liu et al. · arXiv 2612.27215 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27215>) · [GitHub ★&nbsp;1,155](<https://github.com/NVlabs/FastGen>)</sub>
 
 `07` **[IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing](<https://arxiv.org/abs/2612.25016>)**<br>
 <sub>Yidong Huang et al. · arXiv 2612.25016 · 2026-12-16 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.25016>)</sub>
