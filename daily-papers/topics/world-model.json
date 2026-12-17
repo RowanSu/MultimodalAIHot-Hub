@@ -1,5 +1,93 @@
 [
   {
+    "id": "arxiv:2612.24998",
+    "kind": "arxiv",
+    "title": "Grounding Dexterous World Action Models in Physical Representations",
+    "titleZh": "基于物理表征的灵巧世界动作模型",
+    "line": "提出Sage-DexMan，通过视频、3D点流、手部拓扑与动作联合预测及物理约束，解决灵巧手操作中视频与动作对应关系欠定的问题。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.24998",
+    "date": "2026-12-16",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-16T10:25:28.871845+00:00",
+    "url": "https://arxiv.org/abs/2612.24998",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.24998",
+    "authors": [
+      "Chaojian Shi",
+      "Xulan Qiu",
+      "Hangxu Liu",
+      "Kaipeng Fang",
+      "Xuekun Jiang",
+      "Jinghao Yan",
+      "Jiafei Cao",
+      "Zhaoyang Lyu",
+      "Jiarong Xu",
+      "Yunsong Zhou"
+    ],
+    "arxivId": "2612.24998",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.24998",
+        "likes": 0,
+        "views": 6,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-16T11:10:35.832Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-17",
+          "rank": 16,
+          "upvotes": 9,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 68,
+          "upvotes": 9,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        }
+      },
+      "github": {
+        "stars": 4,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T06:11:18.531Z",
+        "repository": "Sage-PhysicalAI/Sage-DexMan"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.24998",
+        "upvotes": 9,
+        "observedAt": "2026-12-17T18:01:32.644Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-18"
+  },
+  {
     "id": "arxiv:2612.24271",
     "kind": "arxiv",
     "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",

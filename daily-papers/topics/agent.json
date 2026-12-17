@@ -1,5 +1,346 @@
 [
   {
+    "id": "arxiv:2612.26255",
+    "kind": "arxiv",
+    "title": "JevAgent: Bringing Decision Models into Agent Systems",
+    "titleZh": "JevAgent：将决策模型引入智能体系统",
+    "line": "JevAgent用单步前向决策替代LLM思维链，在BALROG、AndroidControl和AndroidWorld上取得领先表现。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.26255",
+    "date": "2026-12-17",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-17T04:25:46.122353+00:00",
+    "url": "https://arxiv.org/abs/2612.26255",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.26255",
+    "authors": [
+      "Tao Zhang",
+      "Ziqi Zhang",
+      "Zongyang Ma",
+      "Kang Rong",
+      "Yuxin Yang",
+      "Nian Liu",
+      "Bing Li",
+      "Chunfeng Yuan",
+      "Dongnuan Cai",
+      "Yifan Sun",
+      "Fengyun Rao",
+      "Jing Lyu",
+      "Weiming Hu"
+    ],
+    "arxivId": "2612.26255",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      },
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.26255",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-17T05:11:14.209Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-17",
+          "rank": 20,
+          "upvotes": 5,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 97,
+          "upvotes": 5,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        }
+      },
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T06:10:47.313Z",
+        "repository": "taoszhang/JevAgent"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.26255",
+        "upvotes": 5,
+        "observedAt": "2026-12-17T18:01:32.644Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.14829",
+    "kind": "arxiv",
+    "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
+    "titleZh": "X-Live：实时语音智能体中的并发说话与执行",
+    "line": "X-Live提出双分支全双工语音智能体，并行生成对话与工具控制，实现边说边异步执行任务。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.14829",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T19:34:20.099228+00:00",
+    "url": "https://arxiv.org/abs/2612.14829",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.14829",
+    "authors": [
+      "Hengtao Wu",
+      "Zhanxun Liu",
+      "Ningkai Wu",
+      "Yifan Duan",
+      "Xie Chen"
+    ],
+    "arxivId": "2612.14829",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      },
+      {
+        "id": "voice-agent",
+        "zh": "语音Agent",
+        "en": "Voice Agents"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.14829",
+        "likes": 3,
+        "views": 64,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T20:10:50.082Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 88,
+          "upvotes": 7,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        }
+      },
+      "github": {
+        "stars": 47,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T06:11:21.140Z",
+        "repository": "HengtaoWu/xlive"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.14829",
+        "upvotes": 7,
+        "observedAt": "2026-12-17T18:01:32.644Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "title:f8b2483be83bd01ac301fe17eca15ae4ccf7af4289a411adfa76b2c36d4048ce",
+    "kind": "conference",
+    "title": "AVA : Attentive VLM Agent for Mastering S tar C raft II",
+    "titleZh": "AVA：用于精通《星际争霸II》的专注型VLM智能体",
+    "line": "提出AVACraft多模态基准，在《星际争霸II》中统一评测MARL与VLM智能体的复杂决策能力。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:53.788845+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.208.pdf",
+    "site": "https://mmaihot.com/papers/title%3Af8b2483be83bd01ac301fe17eca15ae4ccf7af4289a411adfa76b2c36d4048ce",
+    "authors": [
+      "Weiyu Ma",
+      "Yuqian Fu",
+      "Zecheng Zhang",
+      "Bernard Ghanem",
+      "Guohao Li"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.208.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      },
+      {
+        "id": "multi-agent",
+        "zh": "多智能体",
+        "en": "Multi-agent"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.208.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "github": {
+        "stars": 42,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:08:44.581Z",
+        "repository": "camel-ai/VLM-Play-StarCraft2"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "doi:10.18653/v1/2026.findings-acl.208",
+    "kind": "conference",
+    "title": "AVA: Attentive VLM Agent for Mastering StarCraft II",
+    "titleZh": "AVA：用于精通《星际争霸II》的注意力VLM智能体",
+    "line": "提出AVACraft多模态基准，统一支持MARL与VLM决策，发现VLM零样本胜率达75–81%且决策更贴近人类。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:30:38.660743+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.208.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2Fv1%2F2026.findings-acl.208",
+    "authors": [
+      "Weiyu Ma",
+      "Yuqian Fu",
+      "Zecheng Zhang",
+      "Bernard Ghanem",
+      "Guohao Li"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.208.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      },
+      {
+        "id": "multi-agent",
+        "zh": "多智能体",
+        "en": "Multi-agent"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.208.pdf"
+      },
+      "github": {
+        "stars": 42,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:08:44.581Z",
+        "repository": "camel-ai/VLM-Play-StarCraft2"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-18"
+  },
+  {
     "id": "arxiv:2512.05111",
     "kind": "arxiv",
     "title": "ARM-Thinker: Reinforcing Multimodal Generative Reward Models with Agentic Tool Use and Visual Reasoning",

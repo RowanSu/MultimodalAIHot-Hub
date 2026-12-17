@@ -1,5 +1,397 @@
 [
   {
+    "id": "arxiv:2612.26075",
+    "kind": "arxiv",
+    "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+    "titleZh": "Harmonizing Past and Present: 基于互补On-Policy自蒸馏的流式视频理解",
+    "line": "提出StreamDuo框架，通过历史语义描述与实时帧的互补特权信息自蒸馏，解决流式视频理解中历史记忆与实时感知的冲突。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.26075",
+    "date": "2026-12-17",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-17T04:25:46.173185+00:00",
+    "url": "https://arxiv.org/abs/2612.26075",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.26075",
+    "authors": [
+      "Junwei Chen",
+      "Jinrui Zhang",
+      "Zhiyuan Qi",
+      "Lei Zhang"
+    ],
+    "arxivId": "2612.26075",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "streaming",
+        "zh": "实时理解",
+        "en": "Streaming"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.26075",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-17T05:11:10.625Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-17",
+          "rank": 4,
+          "upvotes": 41,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 17,
+          "upvotes": 41,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 81,
+          "upvotes": 41,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        }
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T06:10:44.807Z",
+        "repository": "PolyU-VCLab/StreamDuo"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.26075",
+        "upvotes": 41,
+        "observedAt": "2026-12-17T18:01:32.644Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.15490",
+    "kind": "arxiv",
+    "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+    "titleZh": "StreamJIT：面向及时主动视频交互的双工推理",
+    "line": "提出双工推理架构StreamJIT，将答案准备与通知投递解耦，实现低延迟主动视频交互。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.15490",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T17:15:25.94511+00:00",
+    "url": "https://arxiv.org/abs/2612.15490",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.15490",
+    "authors": [
+      "Xuyi Yang",
+      "Xiaohan Wang",
+      "Wenhao Zhang",
+      "Chenlong Wang",
+      "Ziyu Xu",
+      "Hohin Kwan",
+      "Zheng Ji",
+      "Songlin Yang",
+      "Anyi Rao"
+    ],
+    "arxivId": "2612.15490",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "streaming",
+        "zh": "实时理解",
+        "en": "Streaming"
+      },
+      {
+        "id": "anomaly",
+        "zh": "异常理解",
+        "en": "Anomaly Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.15490",
+        "likes": 1,
+        "views": 68,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T18:10:39.866Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 32,
+          "upvotes": 25,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        }
+      },
+      "github": {
+        "stars": 16,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T06:11:11.009Z",
+        "repository": "YXY0807/StreamJIT"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.15490",
+        "upvotes": 25,
+        "observedAt": "2026-12-17T18:01:32.644Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "title:8fbbeca527b9a919b01c195b947bb86073096b96652b19419764a76e960bfe1a",
+    "kind": "conference",
+    "title": "AV-SyncME: Physics-Driven Audio-Visual Gating for In-the-Wild Micro-Expression Spotting",
+    "titleZh": "AV-SyncME：面向自然场景微表情检测的物理驱动音视频门控",
+    "line": "提出物理驱动音视频门控框架AV-SyncME，利用无标签声画一致性抑制语音伪影，在ConvoInsight-DB上取得最优微表情检测性能。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:33:58.890172+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=AV-SyncME%3A%20Physics-Driven%20Audio-Visual%20Gating%20for%20In-the-Wild%20Micro-Expression%20Spotting",
+    "site": "https://mmaihot.com/papers/title%3A8fbbeca527b9a919b01c195b947bb86073096b96652b19419764a76e960bfe1a",
+    "authors": [
+      "Yigui Feng",
+      "Qinglin Wang",
+      "Yang Liu",
+      "Jie Liu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=AV-SyncME%3A%20Physics-Driven%20Audio-Visual%20Gating%20for%20In-the-Wild%20Micro-Expression%20Spotting",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "anomaly",
+        "zh": "异常理解",
+        "en": "Anomaly Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=AV-SyncME%3A%20Physics-Driven%20Audio-Visual%20Gating%20for%20In-the-Wild%20Micro-Expression%20Spotting"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "title:5ef7accea4911ad8a4678445d3e78badce55c4f08ddaa5738bf419bd45dc38cb",
+    "kind": "arxiv",
+    "title": "AVATAR: Reinforcement Learning to See, Hear, and Reason Over Video",
+    "titleZh": "AVATAR：通过视频进行看、听与推理的强化学习",
+    "line": "AVATAR提出离策略强化学习框架与时间优势塑形策略，提升长视频音视频推理的样本效率与准确率。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T09:05:11.685391+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kulkarni_AVATAR_Reinforcement_Learning_to_See_Hear_and_Reason_Over_Video_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3A5ef7accea4911ad8a4678445d3e78badce55c4f08ddaa5738bf419bd45dc38cb",
+    "authors": [
+      "Yogesh Kulkarni",
+      "Pooyan Fazli"
+    ],
+    "arxivId": "2508.03100",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kulkarni_AVATAR_Reinforcement_Learning_to_See_Hear_and_Reason_Over_Video_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2508.03100",
+        "likes": 32,
+        "views": 385,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T17:12:17.961Z"
+      },
+      "paperLinks": {
+        "arxivId": "2508.03100",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kulkarni_AVATAR_Reinforcement_Learning_to_See_Hear_and_Reason_Over_Video_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2508.03100",
+        "upvotes": 0,
+        "observedAt": "2026-12-14T17:10:37.997Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "title:5771bd7198036315af9087f8deafc490a312495856d3cea06f60b026e92b50cf",
+    "kind": "conference",
+    "title": "AVSC ap: Orchestrating Audio-Visual Synergy for Omni-modal Video Captioning",
+    "titleZh": "AVSCap：为全模态视频描述编排视听协同",
+    "line": "AVSCap构建三模态语料与混合奖励强化学习框架，提升视频描述中非语音音频覆盖与跨模态事件绑定。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:26.688994+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.1433.pdf",
+    "site": "https://mmaihot.com/papers/title%3A5771bd7198036315af9087f8deafc490a312495856d3cea06f60b026e92b50cf",
+    "authors": [
+      "Yanghai Wang",
+      "Jiahao Wang",
+      "Jiafu Tang",
+      "Yuanxing Zhang",
+      "Zhe Cao",
+      "Hanyan Bian",
+      "Zijie Zhang",
+      "Weiliang Luo",
+      "Zhiyu Pan",
+      "Zixuan Dong",
+      "Jiaheng Liu",
+      "Zhaoxiang Zhang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.1433.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-caption",
+        "zh": "描述摘要",
+        "en": "Caption & Summary"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1433.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-18"
+  },
+  {
     "id": "arxiv:2612.24502",
     "kind": "arxiv",
     "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",

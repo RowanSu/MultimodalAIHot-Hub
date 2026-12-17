@@ -2,7 +2,8 @@ name: Publish research Hub
 
 on:
   schedule:
-    # 22:40 Beijing time, after the site's 18:25 research sync.
+    # Beijing time. Pick up the 08:00 digest, then refresh after the 18:25 research sync.
+    - cron: "25 1 * * *"
     - cron: "40 14 * * *"
   workflow_dispatch:
     inputs:

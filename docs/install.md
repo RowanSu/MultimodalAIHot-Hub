@@ -1,21 +1,45 @@
-# 把 Multimodal AI Hot 接入本地 Agent
+# 把 Multimodal AI HOT 接入 Agent
 
-本 Hub 保存网站已发布日报和论文的离线归档及三个 Agent 技能。网站负责采集、每日挑选和实时查询；Hub 不运行网站后端。首期推荐已同步，后续由 Hub 的 GitHub Actions 每天自动更新。
+只想先试一次，可以[复制查询示例](agent.md)给能访问网页的 Agent。经常查官网数据可连接 MCP，离线工作可下载 Hub。
 
-## 使用本地归档
+## 连接官网 MCP
 
-1. 将本仓库克隆或下载到本机。
-2. 告诉 Agent 本仓库的本地路径，并请它阅读 `docs/agent.md`、`topics.json` 和需要的技能：`skills/multimodal-daily-brief/SKILL.md`、`skills/multimodal-paper-scout/SKILL.md` 或 `skills/multimodal-related-work/SKILL.md`。若客户端支持本地技能，可按客户端的安装方式添加这些技能目录。
-3. 安装 Node.js 24 后，在仓库目录运行 `node scripts/read-papers.mjs --limit 10` 验证读取。返回空结果表示归档中尚无匹配推荐，不代表网站或整个领域没有论文。
+[官网接入页](https://mmaihot.com/zh/agent)提供只读的 Streamable HTTP 服务。地址为 `https://mmaihot.com/api/mcp`，无需登录或填写 API 密钥。
 
-可直接发给本地 Agent：
+已安装 Codex 或 Claude Code 的用户，按客户端任选一条命令。
 
-> 请使用我本机的 Multimodal AI Hot Hub（路径：`<填写本机仓库路径>`）。先读 `docs/agent.md` 和 `skills/` 中的技能，再读取本地论文归档。请说明归档覆盖范围；不要把 `reference/` 中的资料当成本站内容。未经我同意，不要修改我的 Agent 全局配置。
+**Codex**
 
-更新本地归档时，在该目录执行 `git pull`。Hub 的发布工作流会从网站 API 读取已发布论文并直接提交到 GitHub，本机无需承担中转。
+```sh
+codex mcp add multimodal --url 'https://mmaihot.com/api/mcp'
+```
 
-## 实时查询
+**Claude Code**
 
-网站 API 可用时，可以选择接入 `docs/agent.md` 中的 MCP 服务，查询已公开的实时数据。本仓库 `.mcp.json` 当前使用 `http://127.0.0.1:3001/api/mcp`，只适用于与网站 API 运行在同一台机器的开发者；其他用户不能把 `127.0.0.1` 当作公共服务地址。站点上线后，应先验证公开 MCP 地址，再把文档和配置改成该地址。
+```sh
+claude mcp add --transport http multimodal 'https://mmaihot.com/api/mcp'
+```
 
-Hub 归档和 MCP 是两种读取方式：离线读取不依赖网站在线；实时查询不依赖用户自己部署数据库。两者都只读取公开内容。
+在客户端刷新工具列表，试着问一句。
+
+> 调用 `multimodal_get_research_topics`，列出视频理解和世界模型的方向 ID。
+
+如果返回 `video` 和 `world-model`，就可以继续[查论文和热点](agent.md)。
+
+## 在本地使用三个技能
+
+1. [下载 Hub 压缩包](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip)并解压，或用 Git 克隆整个仓库。
+2. 用本地 Agent 打开仓库根目录，先读 [Agent 指南](agent.md)，再按任务选择[读日报](../skills/multimodal-daily-brief/SKILL.md)、[查论文](../skills/multimodal-paper-scout/SKILL.md)或[整理相关工作](../skills/multimodal-related-work/SKILL.md)。
+3. 如果客户端支持本地技能，可添加对应的技能目录。保留完整 Hub，让技能能找到[研究方向](../topics.json)和归档文件。
+
+直接读取 Markdown 和 JSON 无需联网。装有 Node.js 24 时，可在仓库根目录检索每日推荐。
+
+```sh
+node scripts/read-papers.mjs --topic world-model --limit 5
+```
+
+脚本只搜索本地推荐。Git 用户可以运行 `git pull` 更新归档，使用压缩包的读者可重新下载。
+
+## 开发者连接本机 API
+
+仓库中的 [`.mcp.json`](../.mcp.json) 指向 `http://127.0.0.1:3001/api/mcp`，供在本机运行网站 API 的开发者使用。连接官网或离线读归档都无需修改这个文件。详见[本地开发说明](local-development.md)。

@@ -1,211 +1,233 @@
-<h1 align="center"><img src="assets/logo.png" width="40" align="absmiddle" alt=""> Multimodal AI&nbsp;HOT&nbsp;Hub</h1>
+<h1 align="center"><img src="assets/logo.png" width="36" align="absmiddle" alt=""> Multimodal AI&nbsp;HOT</h1>
+
+<p align="center"><strong>Five stories to catch up on multimodal AI. Daily papers with code and citations.</strong></p>
 
 <p align="center">
-  <strong>Multimodal AI news × Daily papers × Open source</strong><br>
-  Catch the top five stories of the past 48 hours. Pick a research topic and go straight to papers, code and BibTeX.
+  <a href="https://mmaihot.com/en"><img src="https://img.shields.io/badge/Website-mmaihot.com-2563eb?labelColor=111c34" alt="Multimodal AI HOT"></a>
+  <a href="#agent"><img src="https://img.shields.io/badge/MCP-10_tools-7c3aed?labelColor=111c34" alt="MCP · 10 tools"></a>
+  <a href="https://github.com/RowanSu/MultimodalAIHot-Hub/stargazers"><img src="https://img.shields.io/github/stars/RowanSu/MultimodalAIHot-Hub?logo=github&amp;label=Star&amp;labelColor=111c34&amp;color=f7b731" alt="GitHub Stars"></a>
 </p>
+
+<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong> · <a href="README.ja.md">日本語</a><br>
+  <a href="#papers">Papers</a> · <a href="#news">Daily digest</a> · <a href="#agent">Agents</a> · <a href="https://mmaihot.com/feed/daily.xml">RSS</a></p>
+
+<div align="center">
+
+<!-- spotlight:start -->
+| 🔥 Code picks · 2026-12-18 | GitHub |
+| :--- | ---: |
+| **[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](<https://arxiv.org/abs/2612.15097>)** | [★&nbsp;1,976](<https://github.com/Tencent/WeMM-Embedding>) |
+| **[Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams](<https://arxiv.org/abs/2612.12697>)** | [★&nbsp;265](<https://github.com/Soul-AILab/Loxi-Edit>) |
+| **[X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents](<https://arxiv.org/abs/2612.14829>)** | [★&nbsp;47](<https://github.com/HengtaoWu/xlive>) |
+
+**[All 30 picks ↓](#papers)** · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [Archive](daily-papers/README.md)
+<!-- spotlight:end -->
+
+</div>
 
 <p align="center">
-  <a href="https://mmaihot.com/en"><img src="https://img.shields.io/badge/Live-mmaihot.com-2563eb?style=for-the-badge&amp;labelColor=111c34" alt="Visit Multimodal AI HOT"></a>
-  <a href="https://mmaihot.com/en/hot"><img src="https://img.shields.io/badge/Hot-Top%2010-e84d26?style=for-the-badge&amp;labelColor=111c34" alt="Top ten stories"></a>
-  <a href="daily-papers/README.md"><img src="https://img.shields.io/badge/Papers-BibTeX-7354dc?style=for-the-badge&amp;labelColor=111c34" alt="Daily papers and BibTeX"></a>
-  <a href="https://github.com/RowanSu/MultimodalAIHot-Hub/stargazers"><img src="https://img.shields.io/github/stars/RowanSu/MultimodalAIHot-Hub?style=for-the-badge&amp;logo=github&amp;label=Star&amp;labelColor=111c34&amp;color=f7b731" alt="GitHub stars"></a>
+  <a href="https://mmaihot.com/en"><img src="assets/overview-en.png" width="100%" alt="The top five stories of the past 48 hours alongside the Multimodal Astrolabe and live news feed."></a>
 </p>
 
-<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong> · <a href="README.ja.md">日本語</a></p>
+**223 reports. One spot on the chart.** Open [OpenAI Skydive](https://mmaihot.com/en/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182), the second story above, to compare coverage from 73 sources or go straight to the [MacStories hands-on review](https://mmaihot.com/en/items/r78zptyxt391v2iicti00f7e6).
 
-<p align="center"><a href="#papers"><strong>Daily papers</strong></a> · <a href="#news">News</a> · <a href="#agent">Skills</a> · <a href="https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip">Download</a></p>
-
-<p align="center">
-  <a href="https://mmaihot.com/en"><img src="assets/overview-en.png" width="100%" alt="Multimodal AI HOT in English. The top five stories appear beside the Multimodal Astrolabe and live scan."></a>
-</p>
-
-<p align="center"><sub>73 sources. 223 reports. One story. <a href="https://mmaihot.com/en/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182">Explore the timeline behind story #2 ↗</a></sub></p>
-
-<a id="papers"></a>
-
-<!-- papers:start -->
-## 📚 Daily paper picks · 2026-12-17
-
-**30 picks · 29 distinct papers · 8 topics · 14 GitHub repos**
-
-[Full list](daily-papers/2026/2026-12-17.md) · [BibTeX](daily-papers/2026/2026-12-17.bib) · [JSON](daily-papers/2026/2026-12-17.json) · [Past editions](daily-papers/README.md)
-
-> **⭐ Most starred repositories at indexing**<br>
-> [Qwen-Image-2.1 ★ 2,364](<https://github.com/QwenLM/Qwen-Image-2.1>) · [code\_as\_pixels ★ 311](<https://github.com/Hongyang-Du/code_as_pixels>) · [Awesome-3D-Coding ★ 265](<https://github.com/Halley-Lab/Awesome-3D-Coding>)
-
-[World Models](#picks-world-model) · [Video Understanding](#picks-video) · [Vision &amp; Language](#picks-vision-language) · [Generation &amp; 3D](#picks-generation) · [Spatial &amp; Embodied AI](#picks-embodied) · [Interdisciplinary](#picks-interdisciplinary) · [Audio &amp; Speech](#picks-audio) · [General Research](#picks-foundation)
-
-<a id="picks-world-model"></a>
-
-### 🌍 World Models · 3
-
-`01` **[From States to Transitions: Revisiting Representation Alignment in World-Action Models](<https://arxiv.org/abs/2612.24271>)**<br>
-<sub>arXiv 2612.24271 · 2026-12-16 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2612.24271>)</sub>
-
-`11` **[Self-Supervised Camera-Controllable World Models with Latent Transform Attention](<https://arxiv.org/abs/2612.15909>)**<br>
-<sub>arXiv 2612.15909 · 2026-12-11 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2612.15909>) · [GitHub ★ 8](<https://github.com/joon-stack/LTA>)</sub>
-
-`13` **[DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding](<https://arxiv.org/abs/2612.15199>)**<br>
-<sub>arXiv 2612.15199 · 2026-12-10 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2612.15199>)</sub>
-
-<a id="picks-video"></a>
-
-### 🎬 Video Understanding · 1
-
-`02` **[TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](<https://arxiv.org/abs/2612.24502>)**<br>
-<sub>arXiv 2612.24502 · 2026-12-16 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2612.24502>) · [GitHub ★ 5](<https://github.com/kcz358/TileStream>)</sub>
-
-<a id="picks-vision-language"></a>
-
-### 👁️ Vision &amp; Language · 4
-
-`03` **[EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models](<https://arxiv.org/abs/2612.20218>)**<br>
-<sub>arXiv 2612.20218 · 2026-12-15 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2612.20218>) · [GitHub](<https://github.com/UTSA-VIRLab/EgoShift>)</sub>
-
-`17` **[AStar: Boosting Multimodal Reasoning with Automated Structured Thinking](<https://ojs.aaai.org/index.php/AAAI/article/view/40685>)**<br>
-<sub>AAAI 2026 · 2025-11-08 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2502.02339>)</sub>
-
-`28` **[AURA: Visually Interpretable Affective Understanding via Robust Archetypes](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/hu26z/hu26z.pdf>)**<br>
-<sub>ICML 2026 · 2026-04-30 · [Read on site](<https://mmaihot.com/en/papers/title%3Ad8e10fc7c4c698debc8a55adb56557588d32e5ff7c892045e6b02d289bdd58db>)</sub>
-
-`29` **[AURORA: Augmented Understanding via Structured Reasoning and Reinforcement Learning for Reference Audio-Visual Segmentation](<https://ojs.aaai.org/index.php/AAAI/article/view/37714>)**<br>
-<sub>AAAI 2026 · 2025-11-08 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2508.02149>)</sub>
-
-<a id="picks-generation"></a>
-
-### 🎨 Generation &amp; 3D · 9
-
-`04` **[Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model](<https://arxiv.org/abs/2612.18943>)**<br>
-<sub>arXiv 2612.18943 · 2026-12-14 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2612.18943>) · [GitHub ★ 2,364](<https://github.com/QwenLM/Qwen-Image-2.1>)</sub>
-
-`05` **[3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](<https://arxiv.org/abs/2612.17181>)**<br>
-<sub>arXiv 2612.17181 · 2026-12-11 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2612.17181>) · [GitHub ★ 265](<https://github.com/Halley-Lab/Awesome-3D-Coding>)</sub>
-
-`06` **[Code as Pixels: Language Model Programs for Better Image Diffusion](<https://arxiv.org/abs/2612.17346>)**<br>
-<sub>arXiv 2612.17346 · 2026-12-11 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2612.17346>) · [GitHub ★ 311](<https://github.com/Hongyang-Du/code_as_pixels>)</sub>
-
-`08` **[Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion](<https://arxiv.org/abs/2612.16349>)**<br>
-<sub>arXiv 2612.16349 · 2026-12-11 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2612.16349>) · [GitHub ★ 17](<https://github.com/JusenD/FrameAttention>)</sub>
-
-`09` **[Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views](<https://arxiv.org/abs/2612.16782>)**<br>
-<sub>arXiv 2612.16782 · 2026-12-11 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2612.16782>)</sub>
-
-`12` **[StruC: Structured SVG Generation via Contour Latent Flow](<https://arxiv.org/abs/2612.15910>)**<br>
-<sub>arXiv 2612.15910 · 2026-12-11 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2612.15910>)</sub>
-
-`15` **[Object Anchor:Scaling Instance-Centric Generative Video Rendering](<https://arxiv.org/abs/2612.14777>)**<br>
-<sub>arXiv 2612.14777 · 2026-12-10 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2612.14777>) · [GitHub ★ 23](<https://github.com/GenuX-Tech/ObjectAnchor>)</sub>
-
-`21` **[ATP-Bench: Towards the Agentic Tool Planning for MLLM Interleaved Generation](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1635.pdf>)**<br>
-<sub>ECCV 2026 · 2026-06-17 · [Read on site](<https://mmaihot.com/en/papers/title%3A3d78c008a2f034bbec7899e765211200fec32e5332559dc96c57dc951648e9f3>)</sub>
-
-`25` **[AUHead: Realistic Emotional Talking Head Generation via Action Units Control](<https://openreview.net/pdf?id=dmzlAUkulz>)**<br>
-<sub>ICLR 2026 · 2026-01-25 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2602.09534>) · [GitHub ★ 18](<https://github.com/laura990501/AUHead_ICLR>)</sub>
-
-<a id="picks-embodied"></a>
-
-### 🦾 Spatial &amp; Embodied AI · 5
-
-`07` **[Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models](<https://arxiv.org/abs/2612.15996>)**<br>
-<sub>arXiv 2612.15996 · 2026-12-11 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2612.15996>)</sub>
-
-`10` **[PhysHow: Grounding Procedural Knowledge into Physical Experience](<https://arxiv.org/abs/2612.17324>)**<br>
-<sub>arXiv 2612.17324 · 2026-12-11 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2612.17324>) · [GitHub ★ 12](<https://github.com/PhysHow/PhysHow>)</sub>
-
-`14` **[MobileRUA: An Agent Framework for Household Mobile Manipulation](<https://arxiv.org/abs/2612.14377>)**<br>
-<sub>arXiv 2612.14377 · 2026-12-10 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2612.14377>) · [GitHub ★ 56](<https://github.com/kaname-madoka18/MobileRUA>)</sub>
-
-`18` **[ATI-VLA: Action-Centric Predictive Vision–Language–Action Models via Actionable Alignment Then Adaptive Injection](<https://openreview.net/pdf?id=PgXh7Sncl1>)**<br>
-<sub>NeurIPS 2026 · 2026-09-24 · [Read on site](<https://mmaihot.com/en/papers/title%3A3df1b5ce56077fbe0abeb2d6e14d9150dc6ae365277736efb814cc8e89139882>)</sub>
-
-`27` **[AURA: Multi-modal Shared Autonomy for Urban Navigation](<https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_AURA_Multi-modal_Shared_Autonomy_for_Urban_Navigation_CVPR_2026_paper.pdf>)**<br>
-<sub>CVPR 2026 · 2026-02-20 · [Read on site](<https://mmaihot.com/en/papers/title%3A17bfc5aa3a2cd1822f1b26d65cddd8aa5b71472d55f363babe3a43685a15cced>)</sub>
-
-<a id="picks-interdisciplinary"></a>
-
-### 🔬 Interdisciplinary · 3
-
-`16` **[ASSET: Acquisition-Sensitive Subspace Estimation for Test-Time Adaptation of Medical VLMs](<https://openreview.net/pdf?id=OZI1vf23wm>)**<br>
-<sub>NeurIPS 2026 · 2026-09-24 · [Read on site](<https://mmaihot.com/en/papers/title%3Aa39087fd2b339c14ce024bbaead271309c6e3c1aeef00548e51994064c1d4660>)</sub>
-
-`20` **[ATOMIC: A Domain-Specific Vision-Language Model for Transmission Electron Microscopy](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8957.pdf>)**<br>
-<sub>ECCV 2026 · 2026-06-17 · [Read on site](<https://mmaihot.com/en/papers/title%3A98810283a8f873c6c164b2c9d54f91e0d7012b3ce8b408dadb393370456ad951>)</sub>
-
-`26` **[AURA: Development and Validation of an Augmented Unplanned Removal Alert System Using Synthetic ICU Videos](<https://ojs.aaai.org/index.php/AAAI/article/view/41269>)**<br>
-<sub>AAAI 2026 · 2025-11-08 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2511.12241>)</sub>
-
-<a id="picks-audio"></a>
-
-### 🎧 Audio &amp; Speech · 4
-
-`19` **[ATIR : Towards Audio-Text Interleaved Contextual Retrieval](<https://aclanthology.org/2026.acl-long.1006.pdf>)**<br>
-<sub>ACL 2026 · 2026-04-04 · [Read on site](<https://mmaihot.com/en/papers/title%3A9e7af89ee0b536ac3e8b7ae733086d712cfb4a7d1e54924a47550ab0e2e9e951>)</sub>
-
-`22` **[AU -Harness: An Open-Source Toolkit for Efficient and Unified Evaluation of A udio LLM s](<https://aclanthology.org/2026.findings-emnlp.1338.pdf>)**<br>
-<sub>EMNLP 2026 · 2026-08-20 · [Read on site](<https://mmaihot.com/en/papers/title%3A403f767c1a9ba94202866ba3d65b06775fd8774291ab532cb4ffa3e244e21d15>) · [GitHub ★ 75](<https://github.com/ServiceNow/AU-Harness>)</sub>
-
-`23` **[AU-Harness: An Open-Source Toolkit for Efficient and Unified Evaluation of AudioLLMs](<https://aclanthology.org/2026.findings-emnlp.1338.pdf>)**<br>
-<sub>EMNLP 2026 · 2026-08-20 · [Read on site](<https://mmaihot.com/en/papers/doi%3A10.18653%2F2026.findings-emnlp.1338>) · [GitHub ★ 75](<https://github.com/ServiceNow/AU-Harness>) · Same paper as #22</sub>
-
-`24` **[AUDITA : A New Dataset to Audit Humans vs. AI Skill at Audio QA](<https://aclanthology.org/2026.findings-acl.1292.pdf>)**<br>
-<sub>ACL 2026 · 2026-04-04 · [Read on site](<https://mmaihot.com/en/papers/title%3A96113d39bd5e6b6cb79337a5a37122ed364889016b1500d6dc3479a31b0034fb>) · [GitHub](<https://github.com/Pinafore/audio_data>)</sub>
-
-<a id="picks-foundation"></a>
-
-### 🧠 General Research · 1
-
-`30` **[AUVIC: Adversarial Unlearning of Visual Concepts for Multi-modal Large Language Models](<https://ojs.aaai.org/index.php/AAAI/article/view/40272>)**<br>
-<sub>AAAI 2026 · 2025-11-08 · [Read on site](<https://mmaihot.com/en/papers/arxiv%3A2511.11299>) · [GitHub](<https://github.com/HaokunChen245/AUVIC>)</sub>
-
-[↑ Back to topics](#papers)
-<!-- papers:end -->
+On the [Multimodal Astrolabe](https://mmaihot.com/en), select **World Models** to see events from the past 48 hours. Follow the [live reports](https://mmaihot.com/en/all?direction=world-model) or browse [world model papers](https://mmaihot.com/en/papers?direction=world-model).
 
 <a id="news"></a>
 
-## 🔥 Trace a story to its sources
+<!-- today:start -->
+## 🗞️ Multimodal Daily · 2026-12-17
 
-- Drag the time slider on the [top ten chart](https://mmaihot.com/en/hot) to compare the top three stories at the same hour.
-- Select **World Models** on the [Multimodal Astrolabe](https://mmaihot.com/en) to focus on one orbit. Open the [live feed](https://mmaihot.com/en/all?direction=world-model) for individual reports.
-- Read the [daily digest](https://mmaihot.com/en/daily) or browse [archived editions](daily/README.md) in Markdown and JSON. Each digest keeps its publication date.
+- [GPT-6.3 Astra multimodal tests: shredded paper, redacted screenshots, and handwriting restoration](<https://mmaihot.com/en/items/lie1418rz0y56sqn8zk9yqeed>)　<sub>AI Era</sub>
+- [Meta released Muse Image 2 and Muse Video 2 and made them available through Muse and the Meta API.](<https://mmaihot.com/en/items/es2jmwg3326if5azffes808dj>)　<sub>TestingCatalog</sub>
+- [Chelsea Finn announces that training of Physical Intelligence's π₁ multimodal model is complete](<https://mmaihot.com/en/items/j96rpcrbot11y9pqvwn6uw3rl>)　<sub>Chelsea Finn</sub>
+- [Google Releases Gemini Live 1 and Full-Duplex Gemini Live Duplex 1](<https://mmaihot.com/en/items/tw16qxl2g02d3l031cdeqnhmv>)　<sub>9to5Google</sub>
+- [Epoch AI tests the limits of mathematical reasoning scaling: experiments with GPT-6 Astra and GPT-6.2 Astra on FrontierMath Erdős](<https://mmaihot.com/en/items/wrzkyjla5g7hbou03f8t1qn6r>)　<sub>Epoch AI</sub>
 
-For a deeper read, browse [world model papers](https://mmaihot.com/en/papers?direction=world-model) or [conference proceedings](https://mmaihot.com/en/conferences). The [daily picks](https://mmaihot.com/en/papers?view=daily) target 30 recommendations per edition. Numbers follow the original list, grouped here by topic.
-
-[Topic index](daily-papers/topics/index.json) · [arXiv archive by announcement date](papers/) · [Chinese summaries](README.md#papers)
+[Read this issue](https://mmaihot.com/en/daily/2026-12-17) · [All digests](https://mmaihot.com/en/daily) · [Daily RSS](https://mmaihot.com/feed/daily.xml)
+<!-- today:end -->
 
 <a id="agent"></a>
 
-## 🤖 Plan a lab meeting with an agent
+## 🤖 Bring two papers to your reading group
 
-[Download the Hub](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip), unzip it and open the folder in your agent. Try this prompt.
+**How does a model keep up with a live video stream?** Give this prompt to an agent with web access.
 
-> Read `docs/agent.md` and the skills under `skills/`. Find three recent world model picks that predict what a robot will see after it acts.
->
-> Compare inputs, prediction targets and evaluation tasks in a table. Include original links and BibTeX. Separate recommendation dates from publication dates and flag anything you couldn't verify.
+```text
+Compare the abstracts. What work does each model skip in a live stream?
+https://mmaihot.com/api/research/papers/arxiv:2612.24502
+https://mmaihot.com/api/research/papers/arxiv:2612.17232
+Make a table of inputs, caching and response timing. Link to both papers
+and their code. Flag anything the abstracts leave open.
+```
 
-Choose a skill to [summarize a digest](skills/multimodal-daily-brief/SKILL.md), [find papers](skills/multimodal-paper-scout/SKILL.md) or [compare related work](skills/multimodal-related-work/SKILL.md). For broader coverage, search the [paper library](https://mmaihot.com/en/papers) or use the [live API, MCP and RSS feeds](https://mmaihot.com/en/agent).
+| Paper | What changes | Code |
+| --- | --- | --- |
+| [TileStream](https://arxiv.org/abs/2612.24502) | Merges predictable regions into larger tiles so each frame needs fewer visual tokens. | [GitHub](https://github.com/kcz358/TileStream) |
+| [EfficientStream](https://arxiv.org/abs/2612.17232) | Caches older chunks on disk. A question about the past can reuse that cache without encoding the frames again. | [GitHub](https://github.com/ahmedheakl/EfficientStream) |
+
+**For regular searches**, add `https://mmaihot.com/api/mcp` to a client that supports Streamable HTTP. The tools are read-only and require no API key. [MCP setup and API examples](https://mmaihot.com/en/agent)
 
 <details>
-<summary>💻 Find five world model papers from the command line</summary>
+<summary><b>Search the archive offline</b></summary>
 
-With Git and Node.js 24, you can search the local picks without an API key.
+[Download the Hub](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip) and open the extracted folder with a local agent. Pick a skill to [summarize a digest](skills/multimodal-daily-brief/SKILL.md), [find papers](skills/multimodal-paper-scout/SKILL.md) or [compare related work](skills/multimodal-related-work/SKILL.md).
+
+With Git and Node.js 24, run the following commands to find five recent video papers.
 
 ```sh
 git clone https://github.com/RowanSu/MultimodalAIHot-Hub.git
 cd MultimodalAIHot-Hub
-node scripts/read-papers.mjs --topic world-model --limit 5
+node scripts/read-papers.mjs --topic video --limit 5
 ```
-
-[GitHub Actions](.github/workflows/publish-research-hub.yml) syncs published editions daily. Run `git pull` to refresh a clone. See the [installation guide](docs/install.md) and [agent guide](docs/agent.md) for local setup.
 
 </details>
 
-## ⭐ Save the list
+<a id="papers"></a>
 
-Star this repository to find it again. For missing papers, broken links or corrections, [send feedback with a source link](https://mmaihot.com/en/feedback).
+<!-- papers:start -->
+## 📚 Daily paper picks · 2026-12-18
+
+**30 picks · 28 distinct papers · 7 topics · 16 GitHub repos**
+
+[Generation &amp; 3D 8](#picks-generation) · [Video Understanding 5](#picks-video) · [Agents 3](#picks-agent) · [General Research 3](#picks-foundation) · [World Models 1](#picks-world-model) · [Spatial &amp; Embodied AI 4](#picks-embodied) · [Audio &amp; Speech 4](#picks-audio)
+
+[Full author list](daily-papers/2026/2026-12-18.md) · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [Archive](daily-papers/README.md)
+
+<sub>Numbers follow the original list. Shared links are grouped together. Stars reflect the count at indexing.</sub>
+
+<a id="picks-generation"></a>
+
+### 🎨 Generation &amp; 3D　<sub>[More papers](https://mmaihot.com/en/papers?direction=generation) · [↑](#papers)</sub>
+
+`01` **[Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](<https://arxiv.org/abs/2612.25958>)**<br>
+<sub>Lionel Deng et al. · arXiv 2612.25958 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.25958>) · [GitHub ★&nbsp;6](<https://github.com/DAGroup-PKU/PixVerse-Omni>)</sub>
+
+`02` **[Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](<https://arxiv.org/abs/2612.27215>)**<br>
+<sub>Chao Liu et al. · arXiv 2612.27215 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27215>)</sub>
+
+`07` **[IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing](<https://arxiv.org/abs/2612.25016>)**<br>
+<sub>Yidong Huang et al. · arXiv 2612.25016 · 2026-12-16 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.25016>)</sub>
+
+`14` **[Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams](<https://arxiv.org/abs/2612.12697>)**<br>
+<sub>Dingcheng Zhen et al. · arXiv 2612.12697 · 2026-12-09 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.12697>) · [GitHub ★&nbsp;265](<https://github.com/Soul-AILab/Loxi-Edit>)</sub>
+
+`15` **[MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion](<https://arxiv.org/abs/2612.13005>)**<br>
+<sub>Minkyung Kwon et al. · arXiv 2612.13005 · 2026-12-09 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.13005>) · [GitHub ★&nbsp;40](<https://github.com/naver-ai/metro-mesh>)</sub>
+
+`16` **[AV-Edit: Multimodal Generative Sound Effect Editing via Audio-Visual Semantic Joint Control](<https://ojs.aaai.org/index.php/AAAI/article/view/39298>)**<br>
+<sub>Xinyue Guo et al. · AAAI 2026 · 2025-11-08 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2511.21146>)</sub>
+
+`23` **[AVGen-Bench: A Task-Driven Benchmark for Multi-Granular Evaluation of Text-to-Audio-Video Generation](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26t/zhou26t.pdf>)**<br>
+<sub>Ziwei Zhou et al. · ICML 2026 · 2026-04-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2604.08540>) · [GitHub ★&nbsp;39](<https://github.com/microsoft/AVGen-Bench>)</sub>
+
+`30` **[AVTok: 1D Unified Tokenization for Holistic Audio-Video Generation](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10099.pdf>)**<br>
+<sub>Trung Kien Pham et al. · ECCV 2026 · 2026-06-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2606.30811>) · [GitHub ★&nbsp;13](<https://github.com/HKUST-LongGroup/AVTok>)</sub>
+
+<a id="picks-video"></a>
+
+### 🎬 Video Understanding　<sub>[More papers](https://mmaihot.com/en/papers?direction=video) · [↑](#papers)</sub>
+
+`03` **[Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](<https://arxiv.org/abs/2612.26075>)**<br>
+<sub>Junwei Chen et al. · arXiv 2612.26075 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.26075>) · [GitHub ★&nbsp;1](<https://github.com/PolyU-VCLab/StreamDuo>)</sub>
+
+`11` **[StreamJIT: Duplex inference for Timely Proactive Video Interaction](<https://arxiv.org/abs/2612.15490>)**<br>
+<sub>Xuyi Yang et al. · arXiv 2612.15490 · 2026-12-10 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.15490>) · [GitHub ★&nbsp;16](<https://github.com/YXY0807/StreamJIT>)</sub>
+
+`18` **[AV-SyncME: Physics-Driven Audio-Visual Gating for In-the-Wild Micro-Expression Spotting](<https://2026.acmmm.org/site/technical-programme.html#:~:text=AV-SyncME%3A%20Physics-Driven%20Audio-Visual%20Gating%20for%20In-the-Wild%20Micro-Expression%20Spotting>)**<br>
+<sub>Yigui Feng et al. · ACM MM 2026 · 2026-07-09 · [Overview](<https://mmaihot.com/en/papers/title%3A8fbbeca527b9a919b01c195b947bb86073096b96652b19419764a76e960bfe1a>)</sub>
+
+`21` **[AVATAR: Reinforcement Learning to See, Hear, and Reason Over Video](<https://openaccess.thecvf.com/content/CVPR2026/papers/Kulkarni_AVATAR_Reinforcement_Learning_to_See_Hear_and_Reason_Over_Video_CVPR_2026_paper.pdf>)**<br>
+<sub>Yogesh Kulkarni, Pooyan Fazli · CVPR 2026 · 2026-02-20 · [Overview](<https://mmaihot.com/en/papers/title%3A5ef7accea4911ad8a4678445d3e78badce55c4f08ddaa5738bf419bd45dc38cb>)</sub>
+
+`29` **[AVSC ap: Orchestrating Audio-Visual Synergy for Omni-modal Video Captioning](<https://aclanthology.org/2026.emnlp-main.1433.pdf>)**<br>
+<sub>Yanghai Wang et al. · EMNLP 2026 · 2026-08-20 · [Overview](<https://mmaihot.com/en/papers/title%3A5771bd7198036315af9087f8deafc490a312495856d3cea06f60b026e92b50cf>)</sub>
+
+<a id="picks-agent"></a>
+
+### 🤖 Agents　<sub>[More papers](https://mmaihot.com/en/papers?direction=agent) · [↑](#papers)</sub>
+
+`04` **[JevAgent: Bringing Decision Models into Agent Systems](<https://arxiv.org/abs/2612.26255>)**<br>
+<sub>Tao Zhang et al. · arXiv 2612.26255 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.26255>) · [GitHub ★&nbsp;3](<https://github.com/taoszhang/JevAgent>)</sub>
+
+`13` **[X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents](<https://arxiv.org/abs/2612.14829>)**<br>
+<sub>Hengtao Wu et al. · arXiv 2612.14829 · 2026-12-10 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.14829>) · [GitHub ★&nbsp;47](<https://github.com/HengtaoWu/xlive>)</sub>
+
+`19` `20` **[AVA: Attentive VLM Agent for Mastering StarCraft II](<https://aclanthology.org/2026.findings-acl.208.pdf>)**<br>
+<sub>Weiyu Ma et al. · ACL 2026 · 2026-04-04 · [Overview 19](<https://mmaihot.com/en/papers/title%3Af8b2483be83bd01ac301fe17eca15ae4ccf7af4289a411adfa76b2c36d4048ce>) · [Overview 20](<https://mmaihot.com/en/papers/doi%3A10.18653%2Fv1%2F2026.findings-acl.208>) · [GitHub ★&nbsp;42](<https://github.com/camel-ai/VLM-Play-StarCraft2>)</sub>
+
+<a id="picks-foundation"></a>
+
+### 🧠 General Research　<sub>[More papers](https://mmaihot.com/en/papers?direction=foundation) · [↑](#papers)</sub>
+
+`05` **[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](<https://arxiv.org/abs/2612.27231>)**<br>
+<sub>Shilong Zhang et al. · arXiv 2612.27231 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27231>)</sub>
+
+`12` **[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](<https://arxiv.org/abs/2612.15097>)**<br>
+<sub>Junjie Zhou et al. · arXiv 2612.15097 · 2026-12-10 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.15097>) · [GitHub ★&nbsp;1,976](<https://github.com/Tencent/WeMM-Embedding>)</sub>
+
+`27` **[AVIS: Adaptive Test-Time Scaling for Vision–Language Models](<https://openreview.net/pdf?id=k6TG2sm2Hc>)**<br>
+<sub>Ahmadreza Jeddi et al. · NeurIPS 2026 · 2026-09-24 · [Overview](<https://mmaihot.com/en/papers/title%3Ae73589f672b42950639f9519a39b86e8c2f7f8605af31e2ccea42c618451b66f>) · [GitHub ★&nbsp;5](<https://github.com/SamsungLabs/avis>)</sub>
+
+<a id="picks-world-model"></a>
+
+### 🌍 World Models　<sub>[More papers](https://mmaihot.com/en/papers?direction=world-model) · [↑](#papers)</sub>
+
+`06` **[Grounding Dexterous World Action Models in Physical Representations](<https://arxiv.org/abs/2612.24998>)**<br>
+<sub>Chaojian Shi et al. · arXiv 2612.24998 · 2026-12-16 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.24998>) · [GitHub ★&nbsp;4](<https://github.com/Sage-PhysicalAI/Sage-DexMan>)</sub>
+
+<a id="picks-embodied"></a>
+
+### 🦾 Spatial &amp; Embodied AI　<sub>[More papers](https://mmaihot.com/en/papers?direction=embodied) · [↑](#papers)</sub>
+
+`08` **[What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models](<https://arxiv.org/abs/2612.23105>)**<br>
+<sub>Shuai Liu et al. · arXiv 2612.23105 · 2026-12-16 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.23105>) · [GitHub ★&nbsp;2](<https://github.com/choiszt/context-for-vla>)</sub>
+
+`09` **[Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies](<https://arxiv.org/abs/2612.19947>)**<br>
+<sub>Zerui Yang et al. · arXiv 2612.19947 · 2026-12-15 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.19947>)</sub>
+
+`10` **[PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](<https://arxiv.org/abs/2612.19034>)**<br>
+<sub>Sara Pieri et al. · arXiv 2612.19034 · 2026-12-14 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.19034>) · [GitHub ★&nbsp;3](<https://github.com/sarapieri/plami>)</sub>
+
+`25` `26` **[AVI-HT: Adaptive Vision-IMU Fusion for 3D Hand Tracking](<https://openreview.net/pdf?id=CzwKVs3kov>)**<br>
+<sub>Ziyi Kou et al. · NeurIPS 2026 · 2026-09-24 · [Overview 25](<https://mmaihot.com/en/papers/title%3Ac0f86739f7b04b34931495e7766d31b424f6646aa3507acda458e744006a31b3>) · [Overview 26](<https://mmaihot.com/en/papers/title%3A066df914b42928fd5876970ff7055999b3a8f89f61b8920dace454e8fe8156da>)</sub>
+
+<a id="picks-audio"></a>
+
+### 🎧 Audio &amp; Speech　<sub>[More papers](https://mmaihot.com/en/papers?direction=audio) · [↑](#papers)</sub>
+
+`17` **[AV-SSAN: Audio-Visual Selective DOA Estimation Through Explicit Multi-Band Semantic-Spatial Alignment](<https://ojs.aaai.org/index.php/AAAI/article/view/39175>)**<br>
+<sub>Yu Chen et al. · AAAI 2026 · 2025-11-08 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2507.07384>)</sub>
+
+`22` **[AVERE: Improving Audiovisual Emotion Reasoning with Preference Optimization](<https://openreview.net/pdf?id=td682AAuPr>)**<br>
+<sub>Ashutosh Chaubey et al. · ICLR 2026 · 2026-01-25 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2602.07054>)</sub>
+
+`24` **[AVI-Bench: Toward Human-like Audio-Visual Intelligence of Omni-MLLMs](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26ks/wang26ks.pdf>)**<br>
+<sub>Yaoting Wang et al. · ICML 2026 · 2026-04-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2606.07643>)</sub>
+
+`28` **[AVOC: Enhancing Hour-Level Audio-Video Understanding in Omni-Modal LLMs via Retrieval-Inspired Token Compression](<https://openreview.net/pdf?id=FW6UJyDapH>)**<br>
+<sub>Yijing Chen et al. · NeurIPS 2026 · 2026-09-24 · [Overview](<https://mmaihot.com/en/papers/title%3A75de5a12973ff6b92a998e500a526d9b9be4e366a48bb1cfd36abed69232c798>) · [GitHub ★&nbsp;1](<https://github.com/YJCX330/AVOC>)</sub>
+
+[↑ All topics](#papers)
+<!-- papers:end -->
+
+## ⭐ Follow a research topic
+
+- **Track a release** on the [48-hour chart](https://mmaihot.com/en/hot) or follow individual reports in the [live feed](https://mmaihot.com/en/all).
+- **Find implementations** by [GitHub stars gained in the past week](https://mmaihot.com/en/papers?sort=github-growth) or browse [CVPR 2026 papers](https://mmaihot.com/en/conferences?venue=CVPR&year=2026).
+- **Subscribe** by [email](https://mmaihot.com/en/subscribe), [daily RSS](https://mmaihot.com/feed/daily.xml) or [selected stories](https://mmaihot.com/feed.xml).
+
+Star the repository to find the next edition. For missing papers, broken links or corrections, [send feedback with a source](https://mmaihot.com/en/feedback).
+
+<details>
+<summary>Archive dates and downloads</summary>
+
+[GitHub Actions](.github/workflows/publish-research-hub.yml) syncs published [digests](daily/README.md) and [daily picks](daily-papers/README.md) twice a day. Each paper edition targets 30 recommendations. Its date is the recommendation date in Beijing, also recorded as `pushedOn` in each [topic file](daily-papers/topics/). The [arXiv archive](papers/) uses announcement dates. [Edition checksums](status.json) cover paper IDs.
+
+</details>
 
 ## Credits and licensing
 
-The site draws on [AIHOT](https://github.com/KKKKhazix/AIHOT) ([website](https://aihot.news)). [AISafetyHot](https://github.com/wuyoscar/AISafetyHot) ([website](https://aisafetyhot.com/zh)) inspired the archive and agent integration. Thanks to both teams for sharing their work.
+[AIHOT](https://github.com/KKKKhazix/AIHOT) inspired the website and [AISafetyHot](https://github.com/wuyoscar/AISafetyHot) inspired the archive and agent integration. Thanks to both teams for sharing their work.
 
-Multimodal AI HOT curates its own picks and readings. Original articles, papers and images belong to their respective authors and publishers. See [NOTICE.md](NOTICE.md) and [LICENSE](LICENSE) for attribution and scope.
+Multimodal AI HOT curates its own picks and readings. Articles, papers and images belong to their respective authors and publishers. See [NOTICE.md](NOTICE.md) and [LICENSE](LICENSE) for attribution and scope.

@@ -1,34 +1,71 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { renderPapers } from "./readme-papers.mjs";
+import { renderArchive, renderDigest, renderPapers, renderSpotlight } from "./readme-papers.mjs";
 
-const day = "2026-12-17";
-const paper = (n, slug) => ({
+const day = "2026-12-18";
+const paper = (n, slug, stars) => ({
   id: String(n), title: "Paper " + n, url: "https://example.org/" + n,
   site: "https://example.org/papers/" + n, topics: [{ slug, name: slug }],
+  metrics: stars === undefined ? {} : { github: { repository: "owner/project" + n, stars } },
 });
 
-test("show every archive entry in its topic, retaining original numbers and shared URLs", () => {
-  const metrics = { github: { repository: "owner/project", stars: 12 } };
-  const first = { ...paper(1, "video"), metrics };
-  const third = { ...paper(3, "video"), metrics, url: first.url };
+test("group shared PDFs while retaining both archive numbers, site records and code", () => {
+  const first = paper(1, "video", 12);
+  const third = { ...paper(3, "video"), id: "doi:3", titleZh: "论文", url: first.url };
   const rows = [first, paper(2, "audio"), third];
   for (const locale of ["zh", "en", "ja"]) {
     const body = renderPapers(day, rows, locale);
-    assert.doesNotMatch(body, /<details>|undefined|null/);
-    assert.deepEqual([...body.matchAll(/^`(\d+)`/gm)].map(m => m[1]), ["01", "03", "02"]);
-    assert.equal(body.split("https://example.org/1").length - 1, 2);
-    assert.ok(body.includes("#01"));
-    assert.ok(body.includes("daily-papers/2026/2026-12-17.bib"));
-    assert.ok(body.includes("https://github.com/owner/project"));
+    assert.doesNotMatch(body, /<details>|undefined|null|Paper 1/);
+    assert.deepEqual([...body.matchAll(/`(\d+)`/g)].map(m => m[1]), ["01", "03", "02"]);
+    assert.equal(body.split("https://example.org/1").length - 1, 1);
+    assert.match(body, /papers\/1>/);
+    assert.match(body, /papers\/3>/);
+    assert.ok(body.includes("daily-papers/2026/2026-12-18.bib"));
+    assert.ok(body.includes("https://github.com/owner/project1"));
+    assert.ok(body.includes(locale === "zh" ? "论文" : "Paper 3"));
   }
   assert.match(renderPapers(day, rows, "zh"), /3 条推荐 · 2 篇原文 · 2 个方向 · 1 个代码仓库/);
 });
 
-test("preserve fragments and keep multi-line titles and external markup inside the paper entry", () => {
-  const row = { ...paper(1, "video"), url: "https://example.org/p#section", title: "[A]\n# B", line: "<details>摘要</details>" };
+test("spotlight shows up to three different topics and repositories, including projects with no stars", () => {
+  const rows = [paper(1, "video", 2), paper(2, "video", 40), paper(3, "audio", 11),
+    paper(4, "embodied", 5), paper(5, "agent", 0), paper(6, "generation")];
+  rows[3].metrics.github.repository = "Owner/Project3";
+  const body = renderSpotlight(day, rows, "en");
+  assert.deepEqual(body.match(/Paper \d/g), ["Paper 2", "Paper 3", "Paper 5"]);
+  assert.match(body, /All 6 picks/);
+  assert.doesNotMatch(renderSpotlight(day, [paper(1, "video")], "zh"), /GitHub|🔥/);
+  assert.match(renderSpotlight(day, [...rows, paper(7, "foundation", 100)], "ja"), /Paper 7/);
+  assert.doesNotMatch(renderSpotlight(day, [...rows, paper(7, "foundation", 100)], "ja"), /Paper 5/);
+});
+
+test("preserve fragments and keep external markup inside the paper entry", () => {
+  const row = { ...paper(1, "video", 1), url: "https://example.org/p#section", title: "[A]\n# B | C", line: "<details>摘要</details>" };
   const body = renderPapers(day, [row], "zh");
   assert.ok(body.includes("https://example.org/p#section"));
   assert.ok(body.includes("&lt;details&gt;"));
-  assert.doesNotMatch(body, /^# B|<details>|高星仓库|30 条推荐/m);
+  assert.doesNotMatch(body, /^# B|<details>|30 条推荐/m);
+  assert.ok(renderSpotlight(day, [row], "zh").includes("B \\| C"));
+});
+
+test("digest uses its own date and locale, avoids repeated stories and falls back to original sources", () => {
+  const story = n => ({ title: "Item " + n, available: true, itemId: String(n) });
+  const report = {
+    key: "2026-12-17",
+    sections: [{ items: [story(1), story(2)] }, { items: [story(3)] }, { items: [] }],
+    highlights: [story(1), { ...story(4), available: false, sourceUrl: "https://example.org/4" }, story(5), story(6), story(7)],
+  };
+  const body = renderDigest(report, "en", "https://site.example");
+  assert.deepEqual(body.match(/Item \d/g), ["Item 1", "Item 3", "Item 4", "Item 5", "Item 6"]);
+  assert.ok(body.includes("https://site.example/en/daily/2026-12-17"));
+  assert.ok(body.includes("https://example.org/4"));
+  assert.match(renderDigest(null, "zh", "https://site.example"), /网站发布后/);
+  assert.doesNotMatch(renderDigest({ ...report, sections: [], highlights: [] }, "en", "https://site.example"), /Item|undefined/);
+});
+
+test("archive includes each edition's citations and data, most recent first", () => {
+  const catalog = renderArchive(new Map([["2026-12-17", [paper(1, "audio")]], [day, [paper(2, "video")]]]));
+  assert.match(catalog, /2 期 · 2 条推荐/);
+  assert.ok(catalog.indexOf(day) < catalog.indexOf("2026-12-17"));
+  for (const ext of ["md", "bib", "json"]) assert.ok(catalog.includes("./2026/" + day + "." + ext));
 });

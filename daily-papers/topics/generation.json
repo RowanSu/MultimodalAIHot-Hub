@@ -1,5 +1,718 @@
 [
   {
+    "id": "arxiv:2612.25958",
+    "kind": "arxiv",
+    "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+    "titleZh": "超越试错：迈向可靠全模态视频生成的范式转变",
+    "line": "提出PixVerse-Omni统一多模态架构，以稀疏注意力与MoE实现90秒2K视频生成编辑，推理成本降低约60%并登顶多项评测。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.25958",
+    "date": "2026-12-17",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-17T04:25:46.21914+00:00",
+    "url": "https://arxiv.org/abs/2612.25958",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.25958",
+    "authors": [
+      "Lionel Deng",
+      "Muyuan Lin",
+      "Jason Chen",
+      "Muyao Chen",
+      "Xiran Chen",
+      "Yinuo Chen",
+      "Jingyi Chi",
+      "Xinyue Deng",
+      "Yuanshu Hu",
+      "Henry Huang",
+      "Yuchen Jia",
+      "Zeyu Jiang",
+      "Power Law",
+      "Nan Li",
+      "Wenxi Li",
+      "Xiaoyu Li",
+      "Jack Lin",
+      "Chengyu Liu",
+      "Ethan Liu",
+      "Jingyi Liu",
+      "Xiaoran Liu",
+      "Yiran Liu",
+      "Yuanxi Luo",
+      "Jensen Ma",
+      "Zhixia Pan",
+      "Zimo Qu",
+      "Yuchen Ren",
+      "Limpid Si",
+      "Jasper Tian",
+      "Ruoxi Tian",
+      "Chenyu Wang",
+      "Xuanchen Wang",
+      "Yiran Wang",
+      "Chenxi Xu",
+      "Zimo Xu",
+      "Yiran Ye",
+      "Kevin Zhang",
+      "Ryan Zhang",
+      "Zixuan Zhang",
+      "Jingran Zhou",
+      "Snow Yuri",
+      "Daquan Zhou",
+      "Changhu Wang"
+    ],
+    "arxivId": "2612.25958",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      },
+      {
+        "id": "audio-gen",
+        "zh": "音频生成",
+        "en": "Audio Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.25958",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-17T05:11:07.396Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-17",
+          "rank": 3,
+          "upvotes": 53,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 13,
+          "upvotes": 53,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 55,
+          "upvotes": 53,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        }
+      },
+      "github": {
+        "stars": 6,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T07:10:41.611Z",
+        "repository": "DAGroup-PKU/PixVerse-Omni"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.25958",
+        "upvotes": 53,
+        "observedAt": "2026-12-17T18:01:32.644Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.27215",
+    "kind": "arxiv",
+    "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+    "titleZh": "面向少步自回归视频生成的因果并行解码蒸馏",
+    "line": "提出Causal PDD单阶段蒸馏框架，匹配因果教师轨迹与双向教师分布，提升少步自回归视频生成的长时一致性与多样性。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.27215",
+    "date": "2026-12-17",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-17T05:10:36.13827+00:00",
+    "url": "https://arxiv.org/abs/2612.27215",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.27215",
+    "authors": [
+      "Chao Liu",
+      "Ying Shen",
+      "Shaowei Liu",
+      "Julius Berner",
+      "Amirmojtaba Sabour",
+      "Liyuan Zhu",
+      "Alex Trevithick",
+      "Rafał Karp",
+      "Enting Liu",
+      "Shalini De Mello",
+      "Ismini Lourentzou",
+      "Arash Vahdat"
+    ],
+    "arxivId": "2612.27215",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.27215",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-17T05:10:47.400Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-17",
+          "rank": 15,
+          "upvotes": 9,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 67,
+          "upvotes": 9,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.27215",
+        "upvotes": 9,
+        "observedAt": "2026-12-17T18:01:32.644Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.25016",
+    "kind": "arxiv",
+    "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+    "titleZh": "IDEdit：面向忠实视频编辑的IDentity保持后训练方法",
+    "line": "提出4D保持评分IDEdit，用于可靠评估视频编辑中的外观与时空结构保持，并通过数据筛选和强化微调提升编辑保真度。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.25016",
+    "date": "2026-12-16",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-16T10:25:28.865648+00:00",
+    "url": "https://arxiv.org/abs/2612.25016",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.25016",
+    "authors": [
+      "Yidong Huang",
+      "Subhojyoti Mukherjee",
+      "Krishna Kumar Singh",
+      "Trung Bui",
+      "Branislav Kveton",
+      "Yong Jae Lee",
+      "Mohit Bansal"
+    ],
+    "arxivId": "2612.25016",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.25016",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-16T11:10:38.916Z"
+      },
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.25016",
+        "upvotes": 3,
+        "observedAt": "2026-12-17T16:25:36.034Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.12697",
+    "kind": "arxiv",
+    "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+    "titleZh": "Loxi-Edit：面向直播视频流的实时参考引导角色替换",
+    "line": "提出1.3B四步自回归扩散模型，用单张参考图实时替换直播视频人物并保持动作与外观一致。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.12697",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T17:15:25.94511+00:00",
+    "url": "https://arxiv.org/abs/2612.12697",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.12697",
+    "authors": [
+      "Dingcheng Zhen",
+      "Qian Qiao",
+      "Bo Hu",
+      "Tan Yu",
+      "Xinsheng Wang"
+    ],
+    "arxivId": "2612.12697",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.12697",
+        "likes": 0,
+        "views": 12,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T18:10:39.325Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 265,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T10:10:45.231Z",
+        "repository": "Soul-AILab/Loxi-Edit"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.12697",
+        "upvotes": 4,
+        "observedAt": "2026-12-17T06:10:31.175Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.13005",
+    "kind": "arxiv",
+    "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+    "titleZh": "MetroMesh：基于几何锚定掩码体素补全的稀疏航拍视图城市网格生成",
+    "line": "MetroMesh用掩码体素补全与几何锚定条件，从稀疏航拍视图分块生成带纹理城市网格。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.13005",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T17:15:31.207741+00:00",
+    "url": "https://arxiv.org/abs/2612.13005",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.13005",
+    "authors": [
+      "Minkyung Kwon",
+      "Youngjin Shin",
+      "Jooho Son",
+      "Sangoh Kim",
+      "Seungryong Kim",
+      "Jin-Hwa Kim"
+    ],
+    "arxivId": "2612.13005",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.13005",
+        "likes": 1,
+        "views": 60,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T18:10:38.247Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 66,
+          "upvotes": 48,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        }
+      },
+      "github": {
+        "stars": 40,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T06:11:37.211Z",
+        "repository": "naver-ai/metro-mesh"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.13005",
+        "upvotes": 48,
+        "observedAt": "2026-12-17T18:01:32.644Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2511.21146",
+    "kind": "arxiv",
+    "title": "AV-Edit: Multimodal Generative Sound Effect Editing via Audio-Visual Semantic Joint Control",
+    "titleZh": "AV-Edit：基于视听语义联合控制的多模态生成式音效编辑",
+    "line": "提出AV-Edit，用视听文本联合语义对视频音轨做细粒度音效编辑，并构建专用评测数据集，取得领先性能。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:16.164449+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39298",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.21146",
+    "authors": [
+      "Xinyue Guo",
+      "Xiaoran Yang",
+      "Lipan Zhang",
+      "Jianxuan Yang",
+      "Zhao Wang",
+      "Jian Luan"
+    ],
+    "arxivId": "2511.21146",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/39298",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      },
+      {
+        "id": "audio-gen",
+        "zh": "音频生成",
+        "en": "Audio Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.21146",
+        "likes": 12,
+        "views": 256,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T04:17:44.572Z"
+      },
+      "paperLinks": {
+        "arxivId": "2511.21146",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/39298",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2604.08540",
+    "kind": "arxiv",
+    "title": "AVGen-Bench: A Task-Driven Benchmark for Multi-Granular Evaluation of Text-to-Audio-Video Generation",
+    "titleZh": "AVGen-Bench：面向文本到音视频生成多粒度评测的任务驱动基准",
+    "line": "提出任务驱动的T2AV生成基准AVGen-Bench与多粒度评测框架，揭示音视频美学强而语义可靠性弱的差距。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:16.115771+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26t/zhou26t.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2604.08540",
+    "authors": [
+      "Ziwei Zhou",
+      "Zeyuan Lai",
+      "Rui Wang",
+      "Yifan Yang",
+      "Zhen Xing",
+      "Yuqing Yang",
+      "Qi Dai",
+      "Lili Qiu",
+      "Chong Luo"
+    ],
+    "arxivId": "2604.08540",
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26t/zhou26t.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "audio-gen",
+        "zh": "音频生成",
+        "en": "Audio Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2604.08540",
+        "likes": 13,
+        "views": 310,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T15:16:45.021Z"
+      },
+      "paperLinks": {
+        "arxivId": "2604.08540",
+        "matched": true,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26t/zhou26t.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 39,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:00:55.318Z",
+        "repository": "microsoft/AVGen-Bench"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2604.08540",
+        "upvotes": 4,
+        "observedAt": "2026-12-14T08:11:22.391Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2606.30811",
+    "kind": "arxiv",
+    "title": "AVTok: 1D Unified Tokenization for Holistic Audio-Video Generation",
+    "titleZh": "AVTok：面向整体音视频生成的1D统一token化",
+    "line": "AVTok用共享编解码器与模态专属查询将音视频对编码为统一一维token，支持重建与多种音视频生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:08.575601+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10099.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.30811",
+    "authors": [
+      "Trung Kien Pham",
+      "I -Chieh Chen",
+      "Qifeng Chen",
+      "Long Chen"
+    ],
+    "arxivId": "2606.30811",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10099.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "audio-gen",
+        "zh": "音频生成",
+        "en": "Audio Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.30811",
+        "likes": 11,
+        "views": 120,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T10:15:11.126Z"
+      },
+      "paperLinks": {
+        "arxivId": "2606.30811",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10099.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "github": {
+        "stars": 13,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:03:23.106Z",
+        "repository": "HKUST-LongGroup/AVTok"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2606.30811",
+        "upvotes": 6,
+        "observedAt": "2026-12-13T21:27:17.912Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-18"
+  },
+  {
     "id": "arxiv:2612.18943",
     "kind": "arxiv",
     "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",

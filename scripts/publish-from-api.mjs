@@ -3,7 +3,7 @@ import { access, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
-import { renderPapers } from "./readme-papers.mjs";
+import { renderArchive, renderDigest, renderPapers, renderSpotlight } from "./readme-papers.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const { values } = parseArgs({ options: {
@@ -126,7 +126,7 @@ const files = new Map([
   ["topics.json", json(directions)],
   ["daily-papers/pushed.json", json([...seen].sort())],
   ["daily-papers/topics/index.json", json(directions.map(({ id, zh, en }) => ({ slug: id, name: zh, nameEn: en, count: byTopic.get(id)?.length ?? 0 })))],
-  ["daily-papers/README.md", [`# Multimodal AI Hot · 每日论文`, "", ...[...all].sort(([a], [b]) => b.localeCompare(a)).map(([day, rows]) => `- [${day}](./${day.slice(0, 4)}/${day}.md) · ${rows.length} 篇`), ""].join("\n")],
+  ["daily-papers/README.md", renderArchive(all)],
   ["status.json", json({ site, days: Object.fromEntries([...all].sort().map(([day, rows]) => {
     const ids = rows.map((row) => row.id).sort();
     return [day, { count: ids.length, ids, idsSha256: createHash("sha256").update(ids.join("\n")).digest("hex") }];
@@ -175,11 +175,7 @@ for (const { id } of directions) if (!byTopic.has(id)) files.set(`daily-papers/t
 const latestDay = [...all.keys()].sort().at(-1);
 const latest = all.get(latestDay);
 // A published digest can be older than both the live leaderboard and the paper edition.
-const today = latestReport ? [
-  `**多模日报 · ${latestReport.key}**　[网站阅读](${site}/zh/daily/${latestReport.key}) · [本期归档](daily/${latestReport.key.slice(0, 4)}/${latestReport.key}.md) · [往期日报](daily/README.md)`,
-  "",
-  ...latestReport.highlights.map((item) => `- [${plain(item.title)}](${item.available && item.itemId ? `${site}/zh/items/${encodeURIComponent(item.itemId)}` : item.sourceUrl})${item.sourceName ? ` · ${plain(item.sourceName)}` : ""}`),
-].join("\n") : "日报归档将在网站发布后自动出现在这里。";
+const spotlightBlock = /<!-- spotlight:start -->[\s\S]*?<!-- spotlight:end -->/;
 const paperBlock = /<!-- papers:start -->[\s\S]*?<!-- papers:end -->/;
 const digestBlock = /<!-- today:start -->[\s\S]*?<!-- today:end -->/;
 for (const [filename, locale] of [["README.md", "zh"], ["README.en.md", "en"], ["README.ja.md", "ja"]]) {
@@ -188,12 +184,31 @@ for (const [filename, locale] of [["README.md", "zh"], ["README.en.md", "en"], [
     throw error;
   });
   if (readme === null) continue;
-  if (locale === "zh") {
-    if (!digestBlock.test(readme)) throw new Error("Hub README is missing today:start/end markers");
+  if (locale !== "ja") {
+    if (!digestBlock.test(readme)) throw new Error(`${filename} is missing today:start/end markers`);
+    let report = latestReport;
+    if (locale === "en" && latestReport) {
+      try {
+        const translated = await get(`/api/site/reports/daily/${latestReport.key}?lang=en`);
+        if (translated.key !== latestReport.key || translated.kind !== "daily" ||
+            !Array.isArray(translated.sections) || !Array.isArray(translated.highlights)) {
+          throw new Error("Unexpected English digest");
+        }
+        report = translated;
+      } catch (error) {
+        // A delayed translation must not block the daily paper archive.
+        console.warn("English digest unavailable, linking to the issue:", error.message);
+        report = { key: latestReport.key, sections: [], highlights: [] };
+      }
+    }
+    const today = renderDigest(report, locale, site);
     readme = readme.replace(digestBlock, () => `<!-- today:start -->\n${today}\n<!-- today:end -->`);
   }
+  if (!spotlightBlock.test(readme)) throw new Error(`${filename} is missing spotlight:start/end markers`);
+  const spotlight = renderSpotlight(latestDay, latest, locale);
+  readme = readme.replace(spotlightBlock, () => `<!-- spotlight:start -->\n${spotlight}\n<!-- spotlight:end -->`);
   if (!paperBlock.test(readme)) throw new Error(`${filename} is missing papers:start/end markers`);
-  const block = renderPapers(latestDay, latest, locale);
+  const block = renderPapers(latestDay, latest, locale, site);
   files.set(filename, readme.replace(paperBlock, () => `<!-- papers:start -->\n${block}\n<!-- papers:end -->`));
 }
 for (const [filename, content] of files) {

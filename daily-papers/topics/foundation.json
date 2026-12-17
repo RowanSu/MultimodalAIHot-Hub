@@ -1,5 +1,284 @@
 [
   {
+    "id": "arxiv:2612.27231",
+    "kind": "arxiv",
+    "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+    "titleZh": "噪声潜变量语义很重要：推动VAE用于多模态合成的重建-可扩散性前沿",
+    "line": "提出噪声语义学习对齐噪声潜变量与预训练表征，突破VAE重建与可扩散性权衡，提升图像、视频和语音生成质量。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.27231",
+    "date": "2026-12-17",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-17T06:10:31.809183+00:00",
+    "url": "https://arxiv.org/abs/2612.27231",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.27231",
+    "authors": [
+      "Shilong Zhang",
+      "Shoufa Chen",
+      "Yatai Ji",
+      "Hui Ding",
+      "Wei Peng",
+      "Fanny Yang",
+      "Lu Guo",
+      "Mindi Yuan",
+      "Wei Liu",
+      "Ping Luo"
+    ],
+    "arxivId": "2612.27231",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxivHot": {
+        "likes": 3,
+        "views": 43,
+        "position": 6,
+        "observedAt": "2026-12-17T18:01:35.871Z"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.27231",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-17T06:10:42.837Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-17",
+          "rank": 18,
+          "upvotes": 6,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 90,
+          "upvotes": 6,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.27231",
+        "upvotes": 6,
+        "observedAt": "2026-12-17T18:01:32.644Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.15097",
+    "kind": "arxiv",
+    "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+    "titleZh": "WeMM-Embedding-Omni：跨模态、任务与规模的嵌入前沿",
+    "line": "WeMM-Embedding-Omni以0.9B–35B-A3B模型族统一文本、图像、音频与音视频嵌入，35B-A3B在MMEB-v3达65.4。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.15097",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T19:34:21.868725+00:00",
+    "url": "https://arxiv.org/abs/2612.15097",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.15097",
+    "authors": [
+      "Junjie Zhou",
+      "Ke Mei",
+      "Lei Li",
+      "Tianyi Wang",
+      "Qijie Wei",
+      "Guanyou He",
+      "Jinjing Huang",
+      "Chen Ling",
+      "Rihong Qiu",
+      "Feng Lin",
+      "Fengyun Rao",
+      "Jing Lyu"
+    ],
+    "arxivId": "2612.15097",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.15097",
+        "likes": 4,
+        "views": 122,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T20:10:49.424Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 43,
+          "upvotes": 63,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        }
+      },
+      "github": {
+        "stars": 1976,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T13:10:42.218Z",
+        "repository": "Tencent/WeMM-Embedding"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.15097",
+        "upvotes": 63,
+        "observedAt": "2026-12-17T18:01:32.644Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "title:e73589f672b42950639f9519a39b86e8c2f7f8605af31e2ccea42c618451b66f",
+    "kind": "arxiv",
+    "title": "AVIS: Adaptive Test-Time Scaling for Vision–Language Models",
+    "titleZh": "AVIS：面向视觉语言模型的自适应测试时扩展",
+    "line": "AVIS提出轻量策略，按查询自适应调节视觉上下文剪枝与推理搜索次数，在图像和视频推理基准上改善精度与计算权衡。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=k6TG2sm2Hc",
+    "site": "https://mmaihot.com/papers/title%3Ae73589f672b42950639f9519a39b86e8c2f7f8605af31e2ccea42c618451b66f",
+    "authors": [
+      "Ahmadreza Jeddi",
+      "Minh Le",
+      "Amirhossein Kazerouni",
+      "Hakki Karaimer",
+      "Hue Nguyen",
+      "Iqbal Mohomed",
+      "Michael Brudno",
+      "Alex Levinshtein",
+      "Kosta Derpanis",
+      "Babak Taati",
+      "Radek Grzeszczuk"
+    ],
+    "arxivId": "2606.11576",
+    "conferenceUrl": "https://openreview.net/pdf?id=k6TG2sm2Hc",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.11576",
+        "likes": 7,
+        "views": 179,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T21:11:20.300Z"
+      },
+      "paperLinks": {
+        "matched": true,
+        "projectUrl": "https://avis-vlm.github.io/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "github": {
+        "stars": 5,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:44:09.451Z",
+        "repository": "SamsungLabs/avis"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-18"
+  },
+  {
     "id": "arxiv:2511.11299",
     "kind": "arxiv",
     "title": "AUVIC: Adversarial Unlearning of Visual Concepts for Multi-modal Large Language Models",

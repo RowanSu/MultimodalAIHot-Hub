@@ -1,27 +1,20 @@
 # 网站到 Hub 的自动发布
 
-网站由站主本地部署；本 Hub 仓库的 `.github/workflows/publish-research-hub.yml` 独立运行。它在北京时间每天 22:40 执行，也可在 GitHub Actions 手动运行并指定推荐日期。工作流从网站公开论文和日报 API 读取已发布内容，再提交归档到本仓库的 `main`。不经过站主电脑，不部署网站，不采集新论文，也不调用模型。
+[Publish research Hub](../.github/workflows/publish-research-hub.yml) 每天计划在北京时间 09:25 和 22:40 运行。早上同步 08:00 发布的日报和当日论文，晚间再检查新增或补全的内容。GitHub Actions 的实际启动时间可能延后。
 
-导出脚本保存在本 Hub 的 `scripts/publish-from-api.mjs`，只读取已部署网站的 API，不检出网站代码仓库。网站的部署方式不因此改变。
+[发布脚本](../scripts/publish-from-api.mjs) 读取官网公开 API，生成归档和 README。有文件变化时，工作流才使用仓库的 `GITHUB_TOKEN` 提交到 `main`。同步不依赖网站源码或本地数据库。
 
-## 一次性设置
+## 需要补发时
 
-在 **Hub 仓库 `RowanSu/MultimodalAIHot-Hub`** 的 Settings → Secrets and variables → Actions 中设置：
+在本仓库的 **Actions → Publish research Hub → Run workflow** 中填写已有推荐的日期，格式为 `YYYY-MM-DD`。留空时使用北京时间当天。
 
-| 名称 | 类型 | 值 |
-| --- | --- | --- |
-| `HUB_SOURCE_BASIC_AUTH` | Repository secret | 当前 Nginx Basic Auth 的 `用户名:密码`；只给导出步骤读取，不写入代码或归档 |
+- 重跑会更新指定日期的论文、引用与索引。当天还未发布推荐时，脚本会先退出，避免写入空清单。
+- 首页的 `spotlight` 和 `papers` 区块都取最近一期论文。回填旧期会保留新一期的展示。
+- `today` 区块单独使用官网最近一期日报的日期。中英文标题来自各自版本的日报。英文接口暂不可用时，英文页保留当期链接。
+- 检查 [日报](../daily/README.md)、[论文](../daily-papers/README.md)、[期次校验值](../status.json) 和工作流日志。
 
-Hub 的 GitHub Actions 使用本仓库的 `GITHUB_TOKEN` 写入归档，不需要另建 Hub 写入 token。若仓库的 Actions 权限被限制为只读，需要在 Settings → Actions → General 中允许工作流读写仓库内容。
+## 运行环境
 
-网站目前返回 HTTP 401；保留 Basic Auth 时只需设置 `HUB_SOURCE_BASIC_AUTH`。网站地址 `https://mmaihot.com` 已写在工作流里，不需要 `HUB_SITE_URL`。两个仓库可继续保持私有；之前创建的 `WEBSITE_SOURCE_TOKEN` 已不再使用，可以从 Hub Secrets 中删除。当前网页 GitHub 链接只对有 Hub 读取权限的账号开放；仓库公开前，匿名访客看到链接但无法进入。
+公开接口无需密钥。若自建站点启用了 Basic Auth，可在仓库的 Actions Secrets 配置 `HUB_SOURCE_BASIC_AUTH`。工作流仅在导出步骤中使用它。
 
-首次配置完成后，在 Hub 仓库 Actions → **Publish research Hub** → **Run workflow**，输入网站确实已有每日推荐的日期。成功后检查 `daily-papers/YYYY/YYYY-MM-DD.json`、`daily/YYYY/YYYY-MM-DD.md`、`status.json`、README 动态区块与运行日志。没有该期已发布推荐时，导出器会明确失败，不会生成假数据。同日重跑会更新该期归档；回填旧期不会把 README 切回旧期。
-
-## 对外开放前
-
-- 核实网站链接、实际归档和 Agent 安装步骤能以无权限访客身份访问；公开仓库后，其他人才可以克隆 Hub 并离线读取。
-- 根目录 `LICENSE` 已将本站新增文字内容署名为 Multimodal AI HOT；原站资料和第三方内容的许可边界见 `NOTICE.md`。网站公开前核对各类内容的授权范围，尤其是代码与技能的发布许可。
-- 网站的 Basic Auth 可在设计完成后移除；移除后删除 `HUB_SOURCE_BASIC_AUTH` Secret 即可。首次公开前还需检查归档中没有凭据、私有笔记或原站历史数据。
-
-本地 `scripts/sync-local.mjs` 只用于开发和手动调试，自动发布不依赖它。
+本地开发可参考[本地开发说明](local-development.md)。归档和第三方内容的许可范围见 [NOTICE.md](../NOTICE.md)。

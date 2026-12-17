@@ -1,5 +1,329 @@
 [
   {
+    "id": "arxiv:2507.07384",
+    "kind": "arxiv",
+    "title": "AV-SSAN: Audio-Visual Selective DOA Estimation Through Explicit Multi-Band Semantic-Spatial Alignment",
+    "titleZh": "AV-SSAN：通过显式多频带语义-空间对齐的音视频选择性声源方向估计",
+    "line": "提出跨实例音视频定位任务与多频带语义-空间对齐网络，无需空间配对数据即可选择性估计声源方向。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:12.857195+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39175",
+    "site": "https://mmaihot.com/papers/arxiv%3A2507.07384",
+    "authors": [
+      "Yu Chen",
+      "Hongxu Zhu",
+      "Jiadong Wang",
+      "Kainan Chen",
+      "Xinyuan Qian"
+    ],
+    "arxivId": "2507.07384",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/39175",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2507.07384",
+        "likes": 2,
+        "views": 46,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T06:14:53.388Z"
+      },
+      "paperLinks": {
+        "arxivId": "2507.07384",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/39175",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2602.07054",
+    "kind": "arxiv",
+    "title": "AVERE: Improving Audiovisual Emotion Reasoning with Preference Optimization",
+    "titleZh": "AVERE：通过偏好优化改进音视频情感推理",
+    "line": "论文提出EmoReAlM基准与AVEm-DPO偏好优化方法，缓解音视频情感理解中的虚假关联与幻觉，零样本相对提升6-19%。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:10:57.277766+00:00",
+    "url": "https://openreview.net/pdf?id=td682AAuPr",
+    "site": "https://mmaihot.com/papers/arxiv%3A2602.07054",
+    "authors": [
+      "Ashutosh Chaubey",
+      "Jiacheng Pang",
+      "Maksim Siniukov",
+      "Mohammad Soleymani"
+    ],
+    "arxivId": "2602.07054",
+    "conferenceUrl": "https://openreview.net/pdf?id=td682AAuPr",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.07054",
+        "likes": 6,
+        "views": 108,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T22:12:44.385Z"
+      },
+      "paperLinks": {
+        "arxivId": "2602.07054",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=td682AAuPr",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2602.07054",
+        "upvotes": 1,
+        "observedAt": "2026-12-13T08:34:54.692Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2606.07643",
+    "kind": "arxiv",
+    "title": "AVI-Bench: Toward Human-like Audio-Visual Intelligence of Omni-MLLMs",
+    "titleZh": "AVI-Bench：面向全模态MLLM的类人视听智能评测",
+    "line": "提出AVI-Bench基准，从感知、理解、推理三阶段评测全模态大模型的视听联合智能并揭示其局限。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:12:07.511375+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26ks/wang26ks.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.07643",
+    "authors": [
+      "Yaoting Wang",
+      "Ziyi Zhang",
+      "Wenming Tu",
+      "Shaoxuan Xu",
+      "Wenjie Du",
+      "Cheng Liang",
+      "Weijun Wang",
+      "Yuanchao Li",
+      "Guangyao Li",
+      "Hao Fei",
+      "Yuanchun Li",
+      "Henghui Ding",
+      "Yunxin Liu"
+    ],
+    "arxivId": "2606.07643",
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26ks/wang26ks.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.07643",
+        "likes": 14,
+        "views": 204,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T18:15:40.958Z"
+      },
+      "paperLinks": {
+        "arxivId": "2606.07643",
+        "matched": true,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26ks/wang26ks.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2606.07643",
+        "upvotes": 0,
+        "observedAt": "2026-12-14T08:11:59.342Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "title:75de5a12973ff6b92a998e500a526d9b9be4e366a48bb1cfd36abed69232c798",
+    "kind": "arxiv",
+    "title": "AVOC: Enhancing Hour-Level Audio-Video Understanding in Omni-Modal LLMs via Retrieval-Inspired Token Compression",
+    "titleZh": "AVOC：通过检索启发的token压缩增强全模态LLM的小时级音视频理解",
+    "line": "AVOC将多模态token压缩重构为top-K检索问题，按相关性、重要性和多样性筛选token，提升长音视频理解性能。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=FW6UJyDapH",
+    "site": "https://mmaihot.com/papers/title%3A75de5a12973ff6b92a998e500a526d9b9be4e366a48bb1cfd36abed69232c798",
+    "authors": [
+      "Yijing Chen",
+      "Wenhui Tan",
+      "Xiaoyi Yu",
+      "Yuyue Wang",
+      "Xin Cheng",
+      "Kaisi Guan",
+      "Hao Jiang",
+      "Xiangyang Li",
+      "Guojie Zhu",
+      "Ruihua Song"
+    ],
+    "arxivId": "2606.24286",
+    "conferenceUrl": "https://openreview.net/pdf?id=FW6UJyDapH",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.24286",
+        "likes": 12,
+        "views": 191,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T21:11:20.553Z"
+      },
+      "paperLinks": {
+        "matched": true,
+        "projectUrl": "https://github.com/YJCX330/AVOC"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:49:44.793Z",
+        "repository": "YJCX330/AVOC"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-18"
+  },
+  {
     "id": "title:9e7af89ee0b536ac3e8b7ae733086d712cfb4a7d1e54924a47550ab0e2e9e951",
     "kind": "arxiv",
     "title": "ATIR : Towards Audio-Text Interleaved Contextual Retrieval",

@@ -1,5 +1,416 @@
 [
   {
+    "id": "arxiv:2612.23105",
+    "kind": "arxiv",
+    "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+    "titleZh": "规划器应告诉动作模型什么？VLA模型中上下文条件化的实证研究",
+    "line": "系统研究VLA模型中文本上下文条件化的四个层级，发现仅未观测信息有效且冗余上下文可致成功率下降最多91点。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.23105",
+    "date": "2026-12-16",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-16T04:25:28.34506+00:00",
+    "url": "https://arxiv.org/abs/2612.23105",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.23105",
+    "authors": [
+      "Shuai Liu",
+      "Jiawei Gu",
+      "Li Siyao",
+      "Lingdong Kong",
+      "Jingkang Yang",
+      "Ziwei Liu"
+    ],
+    "arxivId": "2612.23105",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.23105",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-16T05:10:30.122Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-17",
+          "rank": 10,
+          "upvotes": 17,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 43,
+          "upvotes": 17,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        }
+      },
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T06:10:42.514Z",
+        "repository": "choiszt/context-for-vla"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.23105",
+        "upvotes": 17,
+        "observedAt": "2026-12-17T18:01:32.644Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.19947",
+    "kind": "arxiv",
+    "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+    "titleZh": "知道何时停止：面向视觉-语言-动作策略的风险受控内部停止",
+    "line": "论文发现VLA策略达成目标后常自我破坏，提出复用隐藏状态的风险受控停止头，在5%风险预算下提升保持成功率并缩短执行时间。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.19947",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T04:25:38.482794+00:00",
+    "url": "https://arxiv.org/abs/2612.19947",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.19947",
+    "authors": [
+      "Zerui Yang",
+      "Quan Xue",
+      "Weikang Guo",
+      "Haolin Ruan",
+      "Chaorui Zhang",
+      "Xiyuan Wang",
+      "Xueyan Niu",
+      "Guangcheng Song",
+      "Weixi Zhang",
+      "Wei Han",
+      "Bo Bai"
+    ],
+    "arxivId": "2612.19947",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.19947",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T05:10:53.120Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-17",
+          "rank": 25,
+          "upvotes": 3,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.19947",
+        "upvotes": 3,
+        "observedAt": "2026-12-17T18:01:32.644Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "arxiv:2612.19034",
+    "kind": "arxiv",
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+    "titleZh": "PLAMI：面向长时程操作的高效机器人智能体",
+    "line": "PLAMI以规划-监控-干预框架协调冻结VLA策略，在长时程机器人操作中兼顾成功率与推理效率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.19034",
+    "date": "2026-12-14",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T04:25:38.344746+00:00",
+    "url": "https://arxiv.org/abs/2612.19034",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.19034",
+    "authors": [
+      "Sara Pieri",
+      "Paul Pacaud",
+      "Josef Sivic",
+      "Shizhe Chen",
+      "Cordelia Schmid"
+    ],
+    "arxivId": "2612.19034",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.19034",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T06:11:28.899Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-17",
+          "rank": 19,
+          "upvotes": 5,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 96,
+          "upvotes": 5,
+          "observedAt": "2026-12-17T18:01:32.644Z"
+        }
+      },
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T08:10:45.150Z",
+        "repository": "sarapieri/plami"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.19034",
+        "upvotes": 5,
+        "observedAt": "2026-12-17T18:01:32.644Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "title:c0f86739f7b04b34931495e7766d31b424f6646aa3507acda458e744006a31b3",
+    "kind": "arxiv",
+    "title": "AVI-HT: Adaptive Vision-IMU Fusion for 3D Gloved Hand Tracking",
+    "titleZh": null,
+    "line": null,
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:43:04.856918+00:00",
+    "url": "https://openreview.net/pdf?id=CzwKVs3kov",
+    "site": "https://mmaihot.com/papers/title%3Ac0f86739f7b04b34931495e7766d31b424f6646aa3507acda458e744006a31b3",
+    "authors": [],
+    "arxivId": "2605.21714",
+    "conferenceUrl": "https://openreview.net/pdf?id=CzwKVs3kov",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.21714",
+        "likes": 4,
+        "views": 96,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T14:13:31.934Z"
+      },
+      "paperLinks": {
+        "arxivId": "2605.21714",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=CzwKVs3kov",
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2605.21714",
+        "upvotes": 0,
+        "observedAt": "2026-12-13T03:17:23.527Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-18"
+  },
+  {
+    "id": "title:066df914b42928fd5876970ff7055999b3a8f89f61b8920dace454e8fe8156da",
+    "kind": "arxiv",
+    "title": "AVI-HT: Adaptive Vision-IMU Fusion for 3D Hand Tracking",
+    "titleZh": "AVI-HT：面向3D手部跟踪的自适应视觉-IMU融合",
+    "line": "提出自适应视觉-IMU融合方法跟踪3D手部姿态，在遮挡严重的手物交互场景中显著降低关键点误差与接触丢失。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=CzwKVs3kov",
+    "site": "https://mmaihot.com/papers/title%3A066df914b42928fd5876970ff7055999b3a8f89f61b8920dace454e8fe8156da",
+    "authors": [
+      "Ziyi Kou",
+      "Ankit Kumar",
+      "Mia Huang",
+      "Taylor Niehues",
+      "Vatsal Mehta",
+      "Ergys Ristani",
+      "Li Guan"
+    ],
+    "arxivId": "2605.21714",
+    "conferenceUrl": "https://openreview.net/pdf?id=CzwKVs3kov",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.21714",
+        "likes": 4,
+        "views": 96,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T14:13:31.934Z"
+      },
+      "paperLinks": {
+        "arxivId": "2605.21714",
+        "matched": true
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2605.21714",
+        "upvotes": 0,
+        "observedAt": "2026-12-13T03:17:23.527Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-18"
+  },
+  {
     "id": "arxiv:2612.15996",
     "kind": "arxiv",
     "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
