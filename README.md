@@ -46,9 +46,9 @@
 
 1. [Mistral 与 NVIDIA 发布 Mistral 5 Nano/Flash 开放权重模型](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>51 个来源 · 68 篇报道</sub>
 2. [Anthropic 发布 Claude Conjectures 猜想目录并提供最高 1 亿美元验证资助](<https://mmaihot.com/zh/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>50 个来源 · 72 篇报道</sub>
-3. [Google 发布 Gemini Helium 接替 Hydrogen](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>29 个来源 · 35 篇报道</sub>
-4. [Anthropic 为 Claude 推出 Quick Write 听写与实时翻译 Beta](<https://mmaihot.com/zh/story/ddcbd795-3364-4a5c-b67e-32b35fbd7347>)　<sub>37 个来源 · 51 篇报道</sub>
-5. [Google 支付 10 亿美元和解 FTC 儿童隐私指控](<https://mmaihot.com/zh/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>52 个来源 · 88 篇报道</sub>
+3. [Google 发布 Gemini Helium 接替 Hydrogen 成为默认模型](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>32 个来源 · 39 篇报道</sub>
+4. [Google 支付 10 亿美元和解 FTC 儿童隐私指控](<https://mmaihot.com/zh/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>51 个来源 · 89 篇报道</sub>
+5. [Anthropic 为 Claude 推出 Quick Write 听写与实时翻译 Beta](<https://mmaihot.com/zh/story/ddcbd795-3364-4a5c-b67e-32b35fbd7347>)　<sub>37 个来源 · 51 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
