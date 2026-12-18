@@ -1,5 +1,264 @@
 [
   {
+    "id": "arxiv:2612.15943",
+    "kind": "arxiv",
+    "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+    "titleZh": "向前看，一次说清：从特权求解器计划蒸馏潜在推理用于长程视觉谜题",
+    "line": "PLAR将游戏引擎与精确求解器的特权计划蒸馏为视觉智能体的潜在多步前瞻推理，每步仅用10个latent即在未见难题上达60%成功率。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.15943",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-11T04:25:27.670771+00:00",
+    "url": "https://arxiv.org/abs/2612.15943",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.15943",
+    "authors": [
+      "Amirhossein Abaskohi",
+      "Yuhang He",
+      "Neel Joshi",
+      "Peter West",
+      "Giuseppe Carenini",
+      "Vibhav Vineet"
+    ],
+    "arxivId": "2612.15943",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.15943",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T05:12:50.682Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T20:10:43.285Z",
+        "repository": "AmirAbaskohi/PLAR"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.15943",
+        "upvotes": 3,
+        "observedAt": "2026-12-18T04:25:34.697Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2612.13193",
+    "kind": "arxiv",
+    "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+    "titleZh": "Robota-RSI：面向机器人使用智能体的统一预训练、整合与后训练框架",
+    "line": "提出Robota-RSI框架，用执行反馈自动迭代机器人使用智能体的指令与工具，并在多任务与真机上验证迁移效果。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.13193",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T19:34:20.099228+00:00",
+    "url": "https://arxiv.org/abs/2612.13193",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.13193",
+    "authors": [
+      "Yunze Liu",
+      "Jing Wang",
+      "Jin Cao",
+      "Haonan Ge",
+      "Wenkun He",
+      "Zhuoyang Zhang",
+      "Dantong Niu",
+      "Yunong Liu",
+      "Boyi Li",
+      "Zhen Dong",
+      "Yuke Zhu",
+      "Linxi \"Jim\" Fan",
+      "Song Han",
+      "Han Cai"
+    ],
+    "arxivId": "2612.13193",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.13193",
+        "likes": 49,
+        "views": 516,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T20:10:49.867Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 71,
+          "upvotes": 15,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        }
+      },
+      "github": {
+        "stars": 77,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T06:11:14.328Z",
+        "repository": "robota-ai/robota"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.13193",
+        "upvotes": 15,
+        "observedAt": "2026-12-18T18:41:17.978Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "title:3717d0159e0b3b8093a6905bf53fdc2e65203d2a5db6dfc8d11b77cb4fa60230",
+    "kind": "arxiv",
+    "title": "AWM : Answerable Working Memory for Long-Document VQA Agents",
+    "titleZh": "AWM：面向长文档VQA智能体的可回答工作记忆",
+    "line": "提出仅凭工作记忆可回答性诊断，并用AWM-GRPO奖励训练长文档VQA智能体，提升答案准确率。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:32.599436+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1915.pdf",
+    "site": "https://mmaihot.com/papers/title%3A3717d0159e0b3b8093a6905bf53fdc2e65203d2a5db6dfc8d11b77cb4fa60230",
+    "authors": [
+      "Dongzhuoran Zhou",
+      "Yuqicheng Zhu",
+      "Yule Liu",
+      "Zhen Yang",
+      "Rui Lu",
+      "Yuxiao Dong",
+      "Jie Tang",
+      "Evgeny Kharlamov"
+    ],
+    "arxivId": "2608.25618",
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.1915.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2608.25618",
+        "likes": 4,
+        "views": 116,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T04:10:37.457Z"
+      },
+      "paperLinks": {
+        "arxivId": "2608.25618",
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1915.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:15:17.309Z",
+        "repository": "DongzhuoranZhou/AWM"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-19"
+  },
+  {
     "id": "arxiv:2612.26255",
     "kind": "arxiv",
     "title": "JevAgent: Bringing Decision Models into Agent Systems",

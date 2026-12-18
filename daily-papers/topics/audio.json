@@ -1,5 +1,137 @@
 [
   {
+    "id": "arxiv:2605.18168",
+    "kind": "arxiv",
+    "title": "Acoustic Interference: A New Paradigm Weaponizing Acoustic Latent Semantic for Universal Jailbreak against Large Audio Language Models",
+    "titleZh": "声学干扰：利用声学潜在语义对大型音频语言模型实现通用越狱的新范式",
+    "line": "论文提出声学干扰攻击，利用内容无害但含特定声学潜在语义的音频作为通用越狱触发器，使恶意文本查询绕过大型音频语言模型的安全对齐。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:47.314966+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26cf/wang26cf.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2605.18168",
+    "authors": [
+      "Yanyun Wang",
+      "Yu Huang",
+      "Zi Liang",
+      "Xixin Wu",
+      "Li Liu"
+    ],
+    "arxivId": "2605.18168",
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26cf/wang26cf.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.18168",
+        "likes": 4,
+        "views": 77,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T13:11:44.112Z"
+      },
+      "paperLinks": {
+        "arxivId": "2605.18168",
+        "matched": true,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26cf/wang26cf.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "title:9953b1c3a76dbafbbc216cdcf4c2e55d8e24b7c58995228c4cd11dc39e8c9bbf",
+    "kind": "conference",
+    "title": "AcousticBench: Measuring Acoustic Perception in Large Audio Language Models",
+    "titleZh": "AcousticBench：测量大型音频语言模型的声学感知能力",
+    "line": "提出3200题二选一基准AcousticBench，隔离评测大型音频语言模型的非词汇声学感知，发现无模型达到人类水平。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T03:05:33.829527+00:00",
+    "url": "https://openreview.net/pdf?id=JstO542VtE",
+    "site": "https://mmaihot.com/papers/title%3A9953b1c3a76dbafbbc216cdcf4c2e55d8e24b7c58995228c4cd11dc39e8c9bbf",
+    "authors": [
+      "Anirudh Rahul",
+      "Arth Vidyarthi",
+      "Michael Horgan",
+      "Suyash Jaju",
+      "Yuhao Zhou"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=JstO542VtE",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      },
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-19"
+  },
+  {
     "id": "arxiv:2507.07384",
     "kind": "arxiv",
     "title": "AV-SSAN: Audio-Visual Selective DOA Estimation Through Explicit Multi-Band Semantic-Spatial Alignment",

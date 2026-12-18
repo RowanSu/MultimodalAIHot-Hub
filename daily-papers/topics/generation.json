@@ -1,5 +1,590 @@
 [
   {
+    "id": "arxiv:2612.27478",
+    "kind": "arxiv",
+    "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
+    "titleZh": "PixelPrism：高效高分辨率像素扩散与高质量预览",
+    "line": "提出双分支像素扩散框架，在保持预览一致性的同时将高分辨率文本生成图像采样速度提升2.1至7.3倍。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.27478",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:29.364809+00:00",
+    "url": "https://arxiv.org/abs/2612.27478",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.27478",
+    "authors": [
+      "Lehan Yang",
+      "Haitian Zheng",
+      "Zhifei Zhang",
+      "Daniel Lin",
+      "Yiwei Hu",
+      "Xin Lin",
+      "Zhe Lin",
+      "Sheng Li"
+    ],
+    "arxivId": "2612.27478",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.27478",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T05:10:31.296Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 37,
+          "upvotes": 3,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        }
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T07:10:30.099Z",
+        "repository": "Hansxsourse/PixelPrism"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.27478",
+        "upvotes": 3,
+        "observedAt": "2026-12-18T18:41:17.978Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2612.29130",
+    "kind": "arxiv",
+    "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+    "titleZh": "StereoGraft: 免训练文本到立体视频生成方法",
+    "line": "提出免训练方法StereoGraft，利用深度引导潜在扭曲从左视图分支右视图并以donor chain保持双视图一致，实现可控立体视频生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.29130",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T07:21:14.833483+00:00",
+    "url": "https://arxiv.org/abs/2612.29130",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.29130",
+    "authors": [
+      "Israel Ben David",
+      "Noam Issachar",
+      "Matan Levy",
+      "Dani Lischinski"
+    ],
+    "arxivId": "2612.29130",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.29130",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T08:10:33.609Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 14,
+          "upvotes": 16,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 62,
+          "upvotes": 16,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        }
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T08:10:36.116Z",
+        "repository": "IsraelBenDavid/StereoGraft"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.29130",
+        "upvotes": 16,
+        "observedAt": "2026-12-18T18:41:17.978Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2612.27258",
+    "kind": "arxiv",
+    "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+    "titleZh": "Understudy：基于参考早期审计与升级修复的无训练文本到图像生成IP保护方法",
+    "line": "提出无训练方法Understudy，通过早期审计与升级修复防止文本到图像模型生成受保护IP，同时保留无关输出。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.27258",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:29.477187+00:00",
+    "url": "https://arxiv.org/abs/2612.27258",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.27258",
+    "authors": [
+      "Akio Hayakawa",
+      "Masato Ishii",
+      "Takashi Shibuya",
+      "Yuki Mitsufuji"
+    ],
+    "arxivId": "2612.27258",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.27258",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T05:10:28.919Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 36,
+          "upvotes": 3,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        }
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T07:10:28.575Z",
+        "repository": "SonyResearch/Understudy"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.27258",
+        "upvotes": 3,
+        "observedAt": "2026-12-18T18:41:17.978Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2603.12575",
+    "kind": "arxiv",
+    "title": "AccelAes: Accelerating Diffusion Transformers for Training-Free Aesthetic-Enhanced Image Generation",
+    "titleZh": "AccelAes：加速Diffusion Transformer的免训练美学增强图像生成",
+    "line": "提出免训练框架AccelAes，利用美学感知的时空稀疏化加速DiT文本到图像生成并提升美学质量。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:56.978793+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6955.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.12575",
+    "authors": [
+      "Xuanhua Yin",
+      "Chuanzhi Xu",
+      "Haoxian Zhou",
+      "Boyu Wei",
+      "Weidong Cai"
+    ],
+    "arxivId": "2603.12575",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6955.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.12575",
+        "likes": 5,
+        "views": 69,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T14:21:55.871Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:55:22.651Z",
+        "repository": "xuanhuayin/AccelAes"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "title:22c2f89083481a2214871444f7c5dad6b2a4ca635bc7616c00aafcb2f031bb49",
+    "kind": "conference",
+    "title": "Accelerated Image Editing via Consistency-Aware Source Token Pruning",
+    "titleZh": "基于一致性感知源Token剪枝的加速图像编辑",
+    "line": "TokenDrop将源图像token影响转为闭式采样更新并自适应剪枝冗余token，在保持编辑一致性的同时加速文本图像编辑推理。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=mrTRzrrt4V",
+    "site": "https://mmaihot.com/papers/title%3A22c2f89083481a2214871444f7c5dad6b2a4ca635bc7616c00aafcb2f031bb49",
+    "authors": [
+      "Jeongsol Kim",
+      "Jong Chul Ye",
+      "Yufei Wang",
+      "Jian Wang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=mrTRzrrt4V",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2603.05503",
+    "kind": "arxiv",
+    "title": "Accelerating Text-to-Video Generation with Calibrated Sparse Attention",
+    "titleZh": "用校准稀疏注意力加速文本到视频生成",
+    "line": "CalibAtt通过离线校准识别稳定的块级稀疏模式，免训练加速视频扩散模型，端到端最高提速1.58倍。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:06.427365+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1429.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.05503",
+    "authors": [
+      "Shai Yehezkel",
+      "Shahar Yadin",
+      "Noam Elata",
+      "Yaron Ostrovsky-Berman",
+      "Bahjat Kawar"
+    ],
+    "arxivId": "2603.05503",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1429.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.05503",
+        "likes": 18,
+        "views": 246,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T10:15:57.387Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.05503",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1429.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2604.00530",
+    "kind": "arxiv",
+    "title": "AceTone: Bridging Words and Colors for Conditional Image Grading",
+    "titleZh": "AceTone：连接文字与色彩的条件图像调色",
+    "line": "AceTone将调色建模为生成式色彩变换，用VLM预测3D-LUT token并经强化学习对齐美学，实现文本或参考图引导的调色。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:32.487375+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_AceTone_Bridging_Words_and_Colors_for_Conditional_Image_Grading_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2604.00530",
+    "authors": [
+      "Tianren Ma",
+      "Mingxiang Liao",
+      "Xijin Zhang",
+      "Qixiang Ye"
+    ],
+    "arxivId": "2604.00530",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_AceTone_Bridging_Words_and_Colors_for_Conditional_Image_Grading_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2604.00530",
+        "likes": 5,
+        "views": 100,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T19:22:23.956Z"
+      },
+      "paperLinks": {
+        "arxivId": "2604.00530",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_AceTone_Bridging_Words_and_Colors_for_Conditional_Image_Grading_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "title:2153da706678eb90f0983c0d26a9cb50e666cc5e93952655b7b69870dfaef3ec",
+    "kind": "conference",
+    "title": "Achieving Subcategorical Erasure in Text-to-Image Models",
+    "titleZh": "在文本到图像模型中实现子类别擦除",
+    "line": "提出SURE方法，仅用单一父类别作为目标，从文本到图像扩散模型中擦除整个子类别并保持模型效用。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:04.776326+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6326.pdf",
+    "site": "https://mmaihot.com/papers/title%3A2153da706678eb90f0983c0d26a9cb50e666cc5e93952655b7b69870dfaef3ec",
+    "authors": [
+      "Pranav Singh Chib",
+      "Pravendra Singh"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6326.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6326.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-19"
+  },
+  {
     "id": "arxiv:2612.25958",
     "kind": "arxiv",
     "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",

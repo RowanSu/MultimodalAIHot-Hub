@@ -1,5 +1,247 @@
 [
   {
+    "id": "arxiv:2612.29360",
+    "kind": "arxiv",
+    "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+    "titleZh": "上下文学习作为深度剪枝恢复排练",
+    "line": "利用上下文学习作为隐式权重更新来预测深度剪枝后修复质量，在五个语言模型上优于现有准则，并扩展到视觉语言模型。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.29360",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T08:21:22.284855+00:00",
+    "url": "https://arxiv.org/abs/2612.29360",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.29360",
+    "authors": [
+      "Geewook Kim",
+      "Sangdoo Yun"
+    ],
+    "arxivId": "2612.29360",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.29360",
+        "likes": 0,
+        "views": 5,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T09:10:33.554Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 22,
+          "upvotes": 9,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 95,
+          "upvotes": 9,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        }
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T09:10:35.847Z",
+        "repository": "naver-ai/ICL4DepthPruning"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.29360",
+        "upvotes": 9,
+        "observedAt": "2026-12-18T18:41:17.978Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2511.11106",
+    "kind": "arxiv",
+    "title": "AccKV: Towards Efficient Audio-Video LLMs Inference via Adaptive-Focusing and Cross-Calibration KV Cache Optimization",
+    "titleZh": "AccKV：通过自适应聚焦与交叉校准KV Cache优化实现高效音视频LLM推理",
+    "line": "提出AccKV框架，按层自适应聚焦关键模态并跨模态校准KV cache，在保持准确率的同时提升音视频LLM推理效率。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:20.75418+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37467",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.11106",
+    "authors": [
+      "Zhonghua Jiang",
+      "Kui Chen",
+      "Kunxi Li",
+      "Keting Yin",
+      "Yiyun Zhou",
+      "Zhaode Wang",
+      "Chengfei Lv",
+      "Shengyu Zhang"
+    ],
+    "arxivId": "2511.11106",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37467",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.11106",
+        "likes": 7,
+        "views": 147,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T03:14:20.103Z"
+      },
+      "paperLinks": {
+        "arxivId": "2511.11106",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37467",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2606.24156",
+    "kind": "arxiv",
+    "title": "Accelerating Multimodal Large Language Models with Prior-Corrected Token Reduction",
+    "titleZh": "基于先验校正的token削减加速多模态大语言模型",
+    "line": "提出无需训练的PriorTR，通过分离模型先验与任务条件注意力来削减视觉token，提升MLLM精度与效率的权衡。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:11.170541+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2299.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.24156",
+    "authors": [
+      "Zengjie Chen",
+      "Yuxiang Cai",
+      "Jingcai Guo",
+      "Taotao Cai",
+      "Jianwei Yin",
+      "Zhi Chen"
+    ],
+    "arxivId": "2606.24156",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2299.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.24156",
+        "likes": 13,
+        "views": 188,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T09:19:36.600Z"
+      },
+      "paperLinks": {
+        "arxivId": "2606.24156",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2299.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "github": {
+        "stars": 11,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:03:14.771Z",
+        "repository": "CodeChildCZJ/PriorTR"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-19"
+  },
+  {
     "id": "arxiv:2612.27231",
     "kind": "arxiv",
     "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",

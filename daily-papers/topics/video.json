@@ -1,5 +1,235 @@
 [
   {
+    "id": "arxiv:2606.02724",
+    "kind": "arxiv",
+    "title": "AVTrack: Audio-Visual Tracking in Human-centric Complex Scenes",
+    "titleZh": "AVTrack：以人为中心的复杂场景音视频跟踪",
+    "line": "提出AVTrack音视频实例分割数据集，覆盖相机运动与遮挡等复杂场景，揭示现有方法性能显著下降。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:12:43.970113+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26lr/wang26lr.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.02724",
+    "authors": [
+      "Yaoting Wang",
+      "Yun Zhou",
+      "Zipei Zhang",
+      "Henghui Ding"
+    ],
+    "arxivId": "2606.02724",
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26lr/wang26lr.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "tracking",
+        "zh": "定位跟踪",
+        "en": "Tracking"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.02724",
+        "likes": 4,
+        "views": 85,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T16:12:08.881Z"
+      },
+      "paperLinks": {
+        "arxivId": "2606.02724",
+        "matched": true,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26lr/wang26lr.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2510.10395",
+    "kind": "arxiv",
+    "title": "AVoCaDO: An Audiovisual Video Captioner Driven by Temporal Orchestration",
+    "titleZh": "AVoCaDO：由时序编排驱动的音视频视频描述器",
+    "line": "提出AVoCaDO音视频视频描述器，通过两阶段后训练实现视听事件时序对齐的描述生成。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:09.793999+00:00",
+    "url": "https://openreview.net/pdf?id=vjEl1PuIDE",
+    "site": "https://mmaihot.com/papers/arxiv%3A2510.10395",
+    "authors": [
+      "Xinlong Chen",
+      "Yue Ding",
+      "Weihong Lin",
+      "Jingyun Hua",
+      "Linli Yao",
+      "Yang Shi",
+      "Bozhou Li",
+      "Yuanxing Zhang",
+      "Qiang Liu",
+      "Pengfei Wan",
+      "Liang Wang",
+      "Tieniu Tan"
+    ],
+    "arxivId": "2510.10395",
+    "conferenceUrl": "https://openreview.net/pdf?id=vjEl1PuIDE",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-caption",
+        "zh": "描述摘要",
+        "en": "Caption & Summary"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2510.10395",
+        "likes": 29,
+        "views": 569,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T21:21:54.939Z"
+      },
+      "paperLinks": {
+        "arxivId": "2510.10395",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=vjEl1PuIDE",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "github": {
+        "stars": 42,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:00:16.729Z",
+        "repository": "AVoCaDO-Captioner/AVoCaDO"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2510.10395",
+        "upvotes": 32,
+        "observedAt": "2026-12-14T06:13:48.737Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "title:0c8dd3ae69265e8eef1d7117349f85612bd74de9be9e245480037d9047c46762",
+    "kind": "conference",
+    "title": "Accuracy Without Grounding: Measuring the Visual Dependency Gap in Video LLM Benchmarks",
+    "titleZh": "无依据的准确率：衡量视频LLM基准中的视觉依赖差距",
+    "line": "提出视觉依赖差距指标，在20个视频LLM上揭示基准准确率与真实视觉依赖脱节。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:33:59.28834+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Accuracy%20Without%20Grounding%3A%20Measuring%20the%20Visual%20Dependency%20Gap%20in%20Video%20LLM%20Benchmarks",
+    "site": "https://mmaihot.com/papers/title%3A0c8dd3ae69265e8eef1d7117349f85612bd74de9be9e245480037d9047c46762",
+    "authors": [
+      "Jae Joong Lee"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Accuracy%20Without%20Grounding%3A%20Measuring%20the%20Visual%20Dependency%20Gap%20in%20Video%20LLM%20Benchmarks",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Accuracy%20Without%20Grounding%3A%20Measuring%20the%20Visual%20Dependency%20Gap%20in%20Video%20LLM%20Benchmarks"
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:10:48.506Z",
+        "repository": "JaeLee18/accuracy-without-grounding"
+      },
+      "codeOrigin": "paper"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-19"
+  },
+  {
     "id": "arxiv:2612.26075",
     "kind": "arxiv",
     "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",

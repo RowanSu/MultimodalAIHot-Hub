@@ -1,5 +1,499 @@
 [
   {
+    "id": "arxiv:2612.27404",
+    "kind": "arxiv",
+    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+    "titleZh": "COOK-E：超越单任务，面向长时厨房任务中的人机协作",
+    "line": "提出COOK-E人机协作厨房评测基准，评估前沿具身智能体与VLA模型，发现人机团队表现不及人类单独完成。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.27404",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T03:41:08.695456+00:00",
+    "url": "https://arxiv.org/abs/2612.27404",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.27404",
+    "authors": [
+      "Jin Hyeon Kim",
+      "Seonghu Jeon",
+      "Hyunkoo Lee",
+      "Tongmin Kim",
+      "Junsu Kim",
+      "MinSeo Kim",
+      "Jiwon Kang",
+      "Junhyeok Choi",
+      "Suhwan Choi",
+      "Jaeyoon Jung",
+      "Woojin Cheong",
+      "Jaeeun Lee",
+      "Kyochul Jang",
+      "Jisang Han",
+      "Hyeongmin Lee",
+      "Yuke Zhu",
+      "Danfei Xu",
+      "Jiajun Wu",
+      "Marc Pollefeys",
+      "Sunghwan Hong",
+      "Youngjae Yu",
+      "Seungryong Kim",
+      "Yunsung Lee"
+    ],
+    "arxivId": "2612.27404",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.27404",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T04:10:17.674Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 5,
+          "upvotes": 46,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 18,
+          "upvotes": 46,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 69,
+          "upvotes": 46,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        }
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T04:10:22.277Z",
+        "repository": "worv-ai/COOK-E"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.27404",
+        "upvotes": 46,
+        "observedAt": "2026-12-18T18:41:17.978Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2612.29037",
+    "kind": "arxiv",
+    "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+    "titleZh": "DirectAct：动作专家无需去噪即可直接预测动作块",
+    "line": "提出DirectAct方法，将投影动作内容嵌入设为零，直接监督完整动作块，单步前向预测替代迭代去噪，在两种架构上验证性能与效率优势。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.29037",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:28.891717+00:00",
+    "url": "https://arxiv.org/abs/2612.29037",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.29037",
+    "authors": [
+      "Yuanhao Guo",
+      "Junhao Tan",
+      "Hejun Zhang",
+      "Boxuan Dong",
+      "Bin Xiao",
+      "Junyi Hu",
+      "Zhenxiong Tan",
+      "Weihao Yu"
+    ],
+    "arxivId": "2612.29037",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.29037",
+        "likes": 1,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T06:10:49.914Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 15,
+          "upvotes": 16,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 63,
+          "upvotes": 16,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        }
+      },
+      "github": {
+        "stars": 6,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T07:10:27.575Z",
+        "repository": "iPPLab/DirectAct"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.29037",
+        "upvotes": 16,
+        "observedAt": "2026-12-18T18:41:17.978Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2612.24235",
+    "kind": "arxiv",
+    "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+    "titleZh": "ARISE：通过迭代阶段进化排练机器人动作",
+    "line": "提出ARISE，用VLM在执行前审查机器人TCP轨迹并借助自进化阶段技能树修正动作，在多个机器人基准上显著提升成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.24235",
+    "date": "2026-12-16",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-16T04:25:28.00604+00:00",
+    "url": "https://arxiv.org/abs/2612.24235",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.24235",
+    "authors": [
+      "Mu Huang",
+      "Yubin Hu",
+      "Liangjun Xing",
+      "Kerui Ren",
+      "Tao Lu",
+      "Bo Dai",
+      "Yinghao Xu"
+    ],
+    "arxivId": "2612.24235",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.24235",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-16T05:10:50.195Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 19,
+          "upvotes": 13,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 76,
+          "upvotes": 13,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        }
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T05:10:31.413Z",
+        "repository": "Wrioste/ARISE"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.24235",
+        "upvotes": 13,
+        "observedAt": "2026-12-18T18:41:17.978Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2612.21677",
+    "kind": "arxiv",
+    "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+    "titleZh": "ActAlign：面向可泛化视觉-语言-动作模型的动作感知表征对齐",
+    "line": "ActAlign用动作嵌入作稠密监督对齐VLM表征，并共享动作解码器，提升VLA性能与泛化。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.21677",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T10:25:36.263279+00:00",
+    "url": "https://arxiv.org/abs/2612.21677",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.21677",
+    "authors": [
+      "Yiyuan Yang",
+      "Guodong Long",
+      "Xiangpeng Yang",
+      "Dikai Liu",
+      "Qinghua Lu",
+      "Jing Jiang"
+    ],
+    "arxivId": "2612.21677",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.21677",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T11:11:25.772Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 12,
+          "upvotes": 17,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 57,
+          "upvotes": 17,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        }
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T09:10:36.816Z",
+        "repository": "Lydia-yang/ActAlign"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.21677",
+        "upvotes": 17,
+        "observedAt": "2026-12-18T18:41:17.978Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2612.17766",
+    "kind": "arxiv",
+    "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+    "titleZh": "重新思考基于扩散机器人策略的在线强化学习中的探索",
+    "line": "提出PACE-GRPO，从输出空间、时序一致和窗口化三方面结构化探索，提升扩散机器人策略的在线RL后训练效果。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.17766",
+    "date": "2026-12-14",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T04:25:39.207104+00:00",
+    "url": "https://arxiv.org/abs/2612.17766",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.17766",
+    "authors": [
+      "Zeeshan Khan",
+      "Javier Alejandro Lopetegui Gonzalez",
+      "Paul Pacaud",
+      "Shizhe Chen",
+      "Cordelia Schmid"
+    ],
+    "arxivId": "2612.17766",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.17766",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T05:11:45.182Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 28,
+          "upvotes": 5,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        }
+      },
+      "github": {
+        "stars": 6,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T09:10:35.307Z",
+        "repository": "zeeshank95/PACE-GRPO"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.17766",
+        "upvotes": 5,
+        "observedAt": "2026-12-18T18:41:17.978Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-19"
+  },
+  {
     "id": "arxiv:2612.23105",
     "kind": "arxiv",
     "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",

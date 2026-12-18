@@ -1,5 +1,153 @@
 [
   {
+    "id": "title:b70727e4fde8951243587e109dec80cf51056aadb0e0337a3d8952712aaf8cc7",
+    "kind": "conference",
+    "title": "Abstract the Layout, Focus the Detail: A Dual-Granularity Representation Framework for Zero-Shot 3D Visual Grounding",
+    "titleZh": "抽象布局，聚焦细节：面向零样本3D视觉定位的双粒度表示框架",
+    "line": "论文提出WildDepth多模态数据集与基准，用于动物深度估计、行为检测和3D重建，发现远距离MDE模型性能显著下降。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:18.317202+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12553.pdf",
+    "site": "https://mmaihot.com/papers/title%3Ab70727e4fde8951243587e109dec80cf51056aadb0e0337a3d8952712aaf8cc7",
+    "authors": [
+      "Zeyuan Lin",
+      "Hanxuan Li",
+      "Chen He",
+      "Ruiping Wang",
+      "Zhaoxiang Liu",
+      "Xilin Chen"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12553.pdf",
+    "domains": [
+      "science",
+      "remote-sensing"
+    ],
+    "scenarios": [
+      {
+        "id": "app-environment",
+        "zh": "环境监测",
+        "en": "Environmental Monitoring"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "science",
+        "zh": "科学研究",
+        "en": "Science"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12553.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2602.04081",
+    "kind": "arxiv",
+    "title": "Abstraction Induces the Brain Alignment of Language and Speech Models",
+    "titleZh": "抽象化驱动语言与语音模型的大脑对齐",
+    "line": "研究发现语言与语音模型的中层表征因内在维度峰值而具备高语义抽象，从而最好地预测大脑响应。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:11.88949+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/cheng26l/cheng26l.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2602.04081",
+    "authors": [
+      "Emily Cheng",
+      "Aditya R. Vaidya",
+      "Richard Antonello"
+    ],
+    "arxivId": "2602.04081",
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/cheng26l/cheng26l.pdf",
+    "domains": [
+      "science"
+    ],
+    "scenarios": [
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "science",
+        "zh": "科学研究",
+        "en": "Science"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.04081",
+        "likes": 2,
+        "views": 53,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T15:17:25.229Z"
+      },
+      "paperLinks": {
+        "arxivId": "2602.04081",
+        "matched": true,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/cheng26l/cheng26l.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:00:48.253Z",
+        "repository": "chengemily1/brain-id-abstract"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-19"
+  },
+  {
     "id": "title:a39087fd2b339c14ce024bbaead271309c6e3c1aeef00548e51994064c1d4660",
     "kind": "conference",
     "title": "ASSET: Acquisition-Sensitive Subspace Estimation for Test-Time Adaptation of Medical VLMs",

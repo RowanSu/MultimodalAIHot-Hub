@@ -1,5 +1,345 @@
 [
   {
+    "id": "arxiv:2612.29449",
+    "kind": "arxiv",
+    "title": "AMoMo: The Future as a Query for World Motion Models",
+    "titleZh": "AMoMo：以未来为查询的世界运动模型",
+    "line": "AMoMo利用未来token查询单张RGB图像与语言指令，预测接触点和后续度量3D运动，无需生成未来图像。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.29449",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T10:01:26.556831+00:00",
+    "url": "https://arxiv.org/abs/2612.29449",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.29449",
+    "authors": [
+      "Xiaoqian Liang",
+      "Hongyuan Chen",
+      "Yongshan Zhu",
+      "Binbin Huang",
+      "Anpei Chen"
+    ],
+    "arxivId": "2612.29449",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxivHot": {
+        "likes": 5,
+        "views": 33,
+        "position": 20,
+        "observedAt": "2026-12-18T18:41:22.505Z"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.29449",
+        "likes": 5,
+        "views": 22,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T10:10:35.478Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 50,
+          "upvotes": 1,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.29449",
+        "upvotes": 1,
+        "observedAt": "2026-12-18T18:41:17.978Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2612.28590",
+    "kind": "arxiv",
+    "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+    "titleZh": "RoboForcing：跨具身的流式动作条件世界模型",
+    "line": "提出RoboForcing，用MoE扩散Transformer联合训练人类与机器人交互视频，以2D轨迹表示动作，实现高效流式动作可控视频生成。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.28590",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:29.011559+00:00",
+    "url": "https://arxiv.org/abs/2612.28590",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.28590",
+    "authors": [
+      "Runjia Qian",
+      "Yunhan Zhou",
+      "Fan Wu",
+      "Jiaxing Li",
+      "Fan Xie",
+      "Zile Wang",
+      "Guanjie Chen",
+      "Kai Zou",
+      "Yaokun Li",
+      "Zidong Wang",
+      "Jihai Zhang",
+      "Yunyi Li",
+      "Xingyu Lai",
+      "Bolun Wang",
+      "Zexiang Liu",
+      "Yuzhong Wu",
+      "Fei Kang",
+      "Mengyin An",
+      "Hua Xue",
+      "Boyi Jiang",
+      "Yaohui Wang",
+      "Yang Liu",
+      "Yangguang Li"
+    ],
+    "arxivId": "2612.28590",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.28590",
+        "likes": 1,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T06:10:38.303Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 10,
+          "upvotes": 21,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 46,
+          "upvotes": 21,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        }
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T09:10:36.315Z",
+        "repository": "UNIA0735/roboforcing-code"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.28590",
+        "upvotes": 21,
+        "observedAt": "2026-12-18T18:41:17.978Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2612.29238",
+    "kind": "arxiv",
+    "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+    "titleZh": "WorldAtlas：面向世界智能的统一大规模世界生成基准",
+    "line": "WorldAtlas提出统一基准评测世界生成模型，在视觉质量、时空一致性、物理合理性与可控性上发现感知保真与世界一致性存在张力。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.29238",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T06:01:10.357876+00:00",
+    "url": "https://arxiv.org/abs/2612.29238",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.29238",
+    "authors": [
+      "Juanxi Tian",
+      "Jiadong Hou",
+      "Xin Lin",
+      "Baiang Li",
+      "Boxue Yang",
+      "Hanqing Wang",
+      "Zhenhao Zhang",
+      "Haitian Zheng",
+      "Zhifei Zhang",
+      "Truong Nguyen",
+      "Jianfei Yang",
+      "Yeying Jin",
+      "Ming-Hsuan Yang",
+      "Felix Heide",
+      "Wei Xiong",
+      "Enze Xie",
+      "Wanhua Li"
+    ],
+    "arxivId": "2612.29238",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxivHot": {
+        "likes": 2,
+        "views": 45,
+        "position": 9,
+        "observedAt": "2026-12-18T18:41:22.505Z"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.29238",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T06:10:33.403Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 3,
+          "upvotes": 56,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        },
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 15,
+          "upvotes": 56,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 54,
+          "upvotes": 56,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        }
+      },
+      "github": {
+        "stars": 166,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T06:10:37.458Z",
+        "repository": "OpenEnvision/WorldAtlas"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.29238",
+        "upvotes": 56,
+        "observedAt": "2026-12-18T18:41:17.978Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-19"
+  },
+  {
+    "id": "arxiv:2612.26425",
+    "kind": "arxiv",
+    "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+    "titleZh": "相关性不等于一致性：重新思考世界模型作为机器人策略评测器",
+    "line": "提出TwinTrial配对评测协议与Ego-100k世界模型，发现世界模型策略排序准确但近半数逐例判定错误，揭示相关性与一致性的差距。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.26425",
+    "date": "2026-12-17",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-17T04:25:46.089385+00:00",
+    "url": "https://arxiv.org/abs/2612.26425",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.26425",
+    "authors": [
+      "Qin Zhao",
+      "Haobo Li",
+      "Yanhong Zeng",
+      "Xinyang Wang",
+      "Zeyu Lou",
+      "Yujun Shen",
+      "Bo Dai"
+    ],
+    "arxivId": "2612.26425",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.26425",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-17T06:10:45.134Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 31,
+          "upvotes": 4,
+          "observedAt": "2026-12-18T18:41:17.978Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.26425",
+        "upvotes": 4,
+        "observedAt": "2026-12-18T18:41:17.978Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-19"
+  },
+  {
     "id": "arxiv:2612.24998",
     "kind": "arxiv",
     "title": "Grounding Dexterous World Action Models in Physical Representations",

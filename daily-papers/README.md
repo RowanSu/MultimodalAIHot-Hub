@@ -1,6 +1,6 @@
 # Multimodal AI HOT · 每日论文
 
-**18 期 · 504 条推荐**　[本期速读](../README.md#papers) · [按推荐日下载](#dates) · [arXiv 公告日归档](../papers/README.md)
+**19 期 · 534 条推荐**　[本期速读](../README.md#papers) · [按推荐日下载](#dates) · [arXiv 公告日归档](../papers/README.md)
 
 <a id="topics"></a>
 
@@ -8,63 +8,71 @@
 
 各方向列出最近推荐的 3 篇不同原文。点击标题读论文，点击 JSON 获取该方向的全部记录。
 
-[生成与 3D 建模](#topic-generation) · [视频理解](#topic-video) · [Agent](#topic-agent) · [通用研究](#topic-foundation) · [世界模型](#topic-world-model) · [空间具身](#topic-embodied) · [音频语音](#topic-audio) · [图文理解](#topic-vision-language) · [交叉学科](#topic-interdisciplinary)
-
-<a id="topic-generation"></a>
-
-### 生成与 3D 建模　<sub>[117 条 · JSON](topics/generation.json)</sub>
-
-- 2026-12-18 · [超越试错：迈向可靠全模态视频生成的范式转变](<https://arxiv.org/abs/2612.25958>) · [GitHub ★&nbsp;6](<https://github.com/DAGroup-PKU/PixVerse-Omni>)
-- 2026-12-18 · [面向少步自回归视频生成的因果并行解码蒸馏](<https://arxiv.org/abs/2612.27215>)
-- 2026-12-18 · [IDEdit：面向忠实视频编辑的 IDentity 保持后训练方法](<https://arxiv.org/abs/2612.25016>)
-
-<a id="topic-video"></a>
-
-### 视频理解　<sub>[34 条 · JSON](topics/video.json)</sub>
-
-- 2026-12-18 · [Harmonizing Past and Present: 基于互补 On-Policy 自蒸馏的流式视频理解](<https://arxiv.org/abs/2612.26075>) · [GitHub ★&nbsp;32](<https://github.com/PolyU-VCLab/StreamDuo>)
-- 2026-12-18 · [StreamJIT：面向及时主动视频交互的双工推理](<https://arxiv.org/abs/2612.15490>) · [GitHub ★&nbsp;16](<https://github.com/YXY0807/StreamJIT>)
-- 2026-12-18 · [AV-SyncME：面向自然场景微表情检测的物理驱动音视频门控](<https://2026.acmmm.org/site/technical-programme.html#:~:text=AV-SyncME%3A%20Physics-Driven%20Audio-Visual%20Gating%20for%20In-the-Wild%20Micro-Expression%20Spotting>)
-
-<a id="topic-agent"></a>
-
-### Agent　<sub>[42 条 · JSON](topics/agent.json)</sub>
-
-- 2026-12-18 · [JevAgent：将决策模型引入智能体系统](<https://arxiv.org/abs/2612.26255>) · [GitHub ★&nbsp;5](<https://github.com/taoszhang/JevAgent>)
-- 2026-12-18 · [X-Live：实时语音智能体中的并发说话与执行](<https://arxiv.org/abs/2612.14829>) · [GitHub ★&nbsp;49](<https://github.com/HengtaoWu/xlive>)
-- 2026-12-18 · [AVA：用于精通《星际争霸 II》的注意力 VLM 智能体](<https://aclanthology.org/2026.findings-acl.208.pdf>) · [GitHub ★&nbsp;42](<https://github.com/camel-ai/VLM-Play-StarCraft2>)
-
-<a id="topic-foundation"></a>
-
-### 通用研究　<sub>[77 条 · JSON](topics/foundation.json)</sub>
-
-- 2026-12-18 · [噪声潜变量语义很重要：推动 VAE 用于多模态合成的重建-可扩散性前沿](<https://arxiv.org/abs/2612.27231>)
-- 2026-12-18 · [WeMM-Embedding-Omni：跨模态、任务与规模的嵌入前沿](<https://arxiv.org/abs/2612.15097>) · [GitHub ★&nbsp;1,976](<https://github.com/Tencent/WeMM-Embedding>)
-- 2026-12-18 · [AVIS：面向视觉语言模型的自适应测试时扩展](<https://openreview.net/pdf?id=k6TG2sm2Hc>) · [GitHub ★&nbsp;5](<https://github.com/SamsungLabs/avis>)
+[世界模型](#topic-world-model) · [空间具身](#topic-embodied) · [通用研究](#topic-foundation) · [生成与 3D 建模](#topic-generation) · [Agent](#topic-agent) · [视频理解](#topic-video) · [交叉学科](#topic-interdisciplinary) · [音频语音](#topic-audio) · [图文理解](#topic-vision-language)
 
 <a id="topic-world-model"></a>
 
-### 世界模型　<sub>[9 条 · JSON](topics/world-model.json)</sub>
+### 世界模型　<sub>[13 条 · JSON](topics/world-model.json)</sub>
 
-- 2026-12-18 · [基于物理表征的灵巧世界动作模型](<https://arxiv.org/abs/2612.24998>) · [GitHub ★&nbsp;4](<https://github.com/Sage-PhysicalAI/Sage-DexMan>)
-- 2026-12-17 · [从状态到转移：重思世界动作模型中的表征对齐](<https://arxiv.org/abs/2612.24271>)
-- 2026-12-17 · [具有潜在变换注意力的自监督相机可控世界模型](<https://arxiv.org/abs/2612.15909>) · [GitHub ★&nbsp;8](<https://github.com/joon-stack/LTA>)
+- 2026-12-19 · [AMoMo：以未来为查询的世界运动模型](<https://arxiv.org/abs/2612.29449>)
+- 2026-12-19 · [RoboForcing：跨具身的流式动作条件世界模型](<https://arxiv.org/abs/2612.28590>) · [GitHub](<https://github.com/UNIA0735/roboforcing-code>)
+- 2026-12-19 · [WorldAtlas：面向世界智能的统一大规模世界生成基准](<https://arxiv.org/abs/2612.29238>) · [GitHub ★&nbsp;166](<https://github.com/OpenEnvision/WorldAtlas>)
 
 <a id="topic-embodied"></a>
 
-### 空间具身　<sub>[120 条 · JSON](topics/embodied.json)</sub>
+### 空间具身　<sub>[125 条 · JSON](topics/embodied.json)</sub>
 
-- 2026-12-18 · [规划器应告诉动作模型什么？VLA 模型中上下文条件化的实证研究](<https://arxiv.org/abs/2612.23105>) · [GitHub ★&nbsp;9](<https://github.com/choiszt/context-for-vla>)
-- 2026-12-18 · [知道何时停止：面向视觉-语言-动作策略的风险受控内部停止](<https://arxiv.org/abs/2612.19947>)
-- 2026-12-18 · [PLAMI：面向长时程操作的高效机器人智能体](<https://arxiv.org/abs/2612.19034>) · [GitHub ★&nbsp;3](<https://github.com/sarapieri/plami>)
+- 2026-12-19 · [COOK-E：超越单任务，面向长时厨房任务中的人机协作](<https://arxiv.org/abs/2612.27404>) · [GitHub ★&nbsp;1](<https://github.com/worv-ai/COOK-E>)
+- 2026-12-19 · [DirectAct：动作专家无需去噪即可直接预测动作块](<https://arxiv.org/abs/2612.29037>) · [GitHub ★&nbsp;6](<https://github.com/iPPLab/DirectAct>)
+- 2026-12-19 · [ARISE：通过迭代阶段进化排练机器人动作](<https://arxiv.org/abs/2612.24235>) · [GitHub](<https://github.com/Wrioste/ARISE>)
+
+<a id="topic-foundation"></a>
+
+### 通用研究　<sub>[80 条 · JSON](topics/foundation.json)</sub>
+
+- 2026-12-19 · [上下文学习作为深度剪枝恢复排练](<https://arxiv.org/abs/2612.29360>) · [GitHub](<https://github.com/naver-ai/ICL4DepthPruning>)
+- 2026-12-19 · [AccKV：通过自适应聚焦与交叉校准 KV Cache 优化实现高效音视频 LLM 推理](<https://ojs.aaai.org/index.php/AAAI/article/view/37467>)
+- 2026-12-19 · [基于先验校正的 token 削减加速多模态大语言模型](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2299.pdf>) · [GitHub ★&nbsp;11](<https://github.com/CodeChildCZJ/PriorTR>)
+
+<a id="topic-generation"></a>
+
+### 生成与 3D 建模　<sub>[125 条 · JSON](topics/generation.json)</sub>
+
+- 2026-12-19 · [PixelPrism：高效高分辨率像素扩散与高质量预览](<https://arxiv.org/abs/2612.27478>) · [GitHub](<https://github.com/Hansxsourse/PixelPrism>)
+- 2026-12-19 · [StereoGraft: 免训练文本到立体视频生成方法](<https://arxiv.org/abs/2612.29130>) · [GitHub ★&nbsp;1](<https://github.com/IsraelBenDavid/StereoGraft>)
+- 2026-12-19 · [Understudy：基于参考早期审计与升级修复的无训练文本到图像生成 IP 保护方法](<https://arxiv.org/abs/2612.27258>) · [GitHub](<https://github.com/SonyResearch/Understudy>)
+
+<a id="topic-agent"></a>
+
+### Agent　<sub>[45 条 · JSON](topics/agent.json)</sub>
+
+- 2026-12-19 · [向前看，一次说清：从特权求解器计划蒸馏潜在推理用于长程视觉谜题](<https://arxiv.org/abs/2612.15943>) · [GitHub ★&nbsp;2](<https://github.com/AmirAbaskohi/PLAR>)
+- 2026-12-19 · [Robota-RSI：面向机器人使用智能体的统一预训练、整合与后训练框架](<https://arxiv.org/abs/2612.13193>) · [GitHub ★&nbsp;77](<https://github.com/robota-ai/robota>)
+- 2026-12-19 · [AWM：面向长文档 VQA 智能体的可回答工作记忆](<https://aclanthology.org/2026.findings-emnlp.1915.pdf>) · [GitHub](<https://github.com/DongzhuoranZhou/AWM>)
+
+<a id="topic-video"></a>
+
+### 视频理解　<sub>[37 条 · JSON](topics/video.json)</sub>
+
+- 2026-12-19 · [AVTrack：以人为中心的复杂场景音视频跟踪](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26lr/wang26lr.pdf>)
+- 2026-12-19 · [AVoCaDO：由时序编排驱动的音视频视频描述器](<https://openreview.net/pdf?id=vjEl1PuIDE>) · [GitHub ★&nbsp;42](<https://github.com/AVoCaDO-Captioner/AVoCaDO>)
+- 2026-12-19 · [无依据的准确率：衡量视频 LLM 基准中的视觉依赖差距](<https://2026.acmmm.org/site/technical-programme.html#:~:text=Accuracy%20Without%20Grounding%3A%20Measuring%20the%20Visual%20Dependency%20Gap%20in%20Video%20LLM%20Benchmarks>) · [GitHub ★&nbsp;1](<https://github.com/JaeLee18/accuracy-without-grounding>)
+
+<a id="topic-interdisciplinary"></a>
+
+### 交叉学科　<sub>[21 条 · JSON](topics/interdisciplinary.json)</sub>
+
+- 2026-12-19 · [抽象布局，聚焦细节：面向零样本 3D 视觉定位的双粒度表示框架](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12553.pdf>)
+- 2026-12-19 · [抽象化驱动语言与语音模型的大脑对齐](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/cheng26l/cheng26l.pdf>) · [GitHub ★&nbsp;2](<https://github.com/chengemily1/brain-id-abstract>)
+- 2026-12-17 · [ASSET：面向医学 VLM 测试时自适应的采集敏感子空间估计](<https://openreview.net/pdf?id=OZI1vf23wm>)
 
 <a id="topic-audio"></a>
 
-### 音频语音　<sub>[38 条 · JSON](topics/audio.json)</sub>
+### 音频语音　<sub>[40 条 · JSON](topics/audio.json)</sub>
 
+- 2026-12-19 · [声学干扰：利用声学潜在语义对大型音频语言模型实现通用越狱的新范式](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26cf/wang26cf.pdf>)
+- 2026-12-19 · [AcousticBench：测量大型音频语言模型的声学感知能力](<https://openreview.net/pdf?id=JstO542VtE>)
 - 2026-12-18 · [AV-SSAN：通过显式多频带语义-空间对齐的音视频选择性声源方向估计](<https://ojs.aaai.org/index.php/AAAI/article/view/39175>)
-- 2026-12-18 · [AVERE：通过偏好优化改进音视频情感推理](<https://openreview.net/pdf?id=td682AAuPr>)
-- 2026-12-18 · [AVI-Bench：面向全模态 MLLM 的类人视听智能评测](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26ks/wang26ks.pdf>)
 
 <a id="topic-vision-language"></a>
 
@@ -74,14 +82,6 @@
 - 2026-12-17 · [AStar：用自动化结构化思维提升多模态推理](<https://ojs.aaai.org/index.php/AAAI/article/view/40685>)
 - 2026-12-17 · [AURA：通过鲁棒原型实现视觉可解释的情感理解](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/hu26z/hu26z.pdf>)
 
-<a id="topic-interdisciplinary"></a>
-
-### 交叉学科　<sub>[19 条 · JSON](topics/interdisciplinary.json)</sub>
-
-- 2026-12-17 · [ASSET：面向医学 VLM 测试时自适应的采集敏感子空间估计](<https://openreview.net/pdf?id=OZI1vf23wm>)
-- 2026-12-17 · [ATOMIC：面向透射电子显微镜的领域专用视觉语言模型](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8957.pdf>)
-- 2026-12-17 · [AURA：基于合成 ICU 视频的增强型非计划性拔管预警系统的开发与验证](<https://ojs.aaai.org/index.php/AAAI/article/view/41269>)
-
 <a id="dates"></a>
 
 ## 按推荐日下载
@@ -90,6 +90,7 @@
 
 | 推荐日 | 推荐数 | 本期文件 |
 | :--- | ---: | :--- |
+| [2026-12-19](./2026/2026-12-19.md) | 30 | [BibTeX](./2026/2026-12-19.bib) · [JSON](./2026/2026-12-19.json) |
 | [2026-12-18](./2026/2026-12-18.md) | 30 | [BibTeX](./2026/2026-12-18.bib) · [JSON](./2026/2026-12-18.json) |
 | [2026-12-17](./2026/2026-12-17.md) | 30 | [BibTeX](./2026/2026-12-17.bib) · [JSON](./2026/2026-12-17.json) |
 | [2026-12-16](./2026/2026-12-16.md) | 30 | [BibTeX](./2026/2026-12-16.bib) · [JSON](./2026/2026-12-16.json) |
