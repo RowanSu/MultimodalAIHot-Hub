@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-18
 
-1. [Google 发布网络安全专用模型 Gemini Titanium，48 小时发现逾百零日漏洞](<https://mmaihot.com/zh/story/b0f72aae-3f40-4d74-a8b5-232d41b4a481>)　<sub>67 个来源 · 82 篇报道</sub>
-2. [Google 支付 10 亿美元和解 FTC 儿童隐私指控](<https://mmaihot.com/zh/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>58 个来源 · 77 篇报道</sub>
-3. [Lutnick 就英伟达芯片走私出席参议院听证，称 Alice Huang 将被起诉](<https://mmaihot.com/zh/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>32 个来源 · 74 篇报道</sub>
-4. [美国四州起诉 OpenAI 等 AI 公司，要求暂停高风险模型开发](<https://mmaihot.com/zh/story/c7bb26bc-ccd0-4a2a-8678-0fcdbcb7dce7>)　<sub>51 个来源 · 63 篇报道</sub>
-5. [Mistral 5 Flash 与 Nano 开放权重预览发布，评测 40 分居中国以外开源模型首位](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>25 个来源 · 32 篇报道</sub>
+1. [Google 支付 10 亿美元和解 FTC 儿童隐私指控](<https://mmaihot.com/zh/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>60 个来源 · 80 篇报道</sub>
+2. [Google 发布网络安全专用模型 Gemini Titanium，48 小时发现逾百零日漏洞](<https://mmaihot.com/zh/story/b0f72aae-3f40-4d74-a8b5-232d41b4a481>)　<sub>67 个来源 · 83 篇报道</sub>
+3. [Lutnick 就英伟达芯片走私出席参议院听证，称 Alice Huang 将被起诉](<https://mmaihot.com/zh/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>35 个来源 · 78 篇报道</sub>
+4. [Mistral 5 Flash 与 Nano 开放权重预览发布，评测居中国以外开源模型首位](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>30 个来源 · 39 篇报道</sub>
+5. [美国四州起诉 OpenAI 等 AI 公司，要求暂停高风险模型开发](<https://mmaihot.com/zh/story/c7bb26bc-ccd0-4a2a-8678-0fcdbcb7dce7>)　<sub>52 个来源 · 64 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,17 +118,17 @@ node scripts/read-papers.mjs \
 
 本期 30 条推荐去重后共 **28 篇论文**，覆盖 7 个方向，附 16 个代码仓库。
 
-**超越试错：迈向可靠全模态视频生成的范式转变**<br>
-提出 PixVerse-Omni 统一多模态架构，以稀疏注意力与 MoE 实现 90 秒 2K 视频生成编辑，推理成本降低约 60% 并登顶多项评测。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.25958>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.25958>) · [代码](<https://github.com/DAGroup-PKU/PixVerse-Omni>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.25958>) 12/17 · #3</sub>
-
 **噪声潜变量语义很重要：推动 VAE 用于多模态合成的重建-可扩散性前沿**<br>
 提出噪声语义学习对齐噪声潜变量与预训练表征，突破 VAE 重建与可扩散性权衡，提升图像、视频和语音生成质量。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.27231>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.27231>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.27231>) Hot · #6</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.27231>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.27231>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.27231>) Hot · #5</sub>
 
 **WeMM-Embedding-Omni：跨模态、任务与规模的嵌入前沿**<br>
 WeMM-Embedding-Omni 以 0.9B–35B-A3B 模型族统一文本、图像、音频与音视频嵌入，35B-A3B 在 MMEB-v3 达 65.4。<br>
 <sub>[原文](<https://arxiv.org/abs/2612.15097>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.15097>) · [GitHub](<https://github.com/Tencent/WeMM-Embedding>) ★ 1,976</sub>
+
+**Loxi-Edit：面向直播视频流的实时参考引导角色替换**<br>
+提出 1.3B 四步自回归扩散模型，用单张参考图实时替换直播视频人物并保持动作与外观一致。<br>
+<sub>[原文](<https://arxiv.org/abs/2612.12697>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.12697>) · [GitHub](<https://github.com/Soul-AILab/Loxi-Edit>) ★ 265</sub>
 
 [完整清单与作者](daily-papers/2026/2026-12-18.md) · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json)
 <!-- spotlight:end -->
@@ -180,7 +180,7 @@ AVTok 用共享编解码器与模态专属查询将音视频对编码为统一�
 
 `03` **[Harmonizing Past and Present: 基于互补 On-Policy 自蒸馏的流式视频理解](<https://arxiv.org/abs/2612.26075>)**<br>
 提出 StreamDuo 框架，通过历史语义描述与实时帧的互补特权信息自蒸馏，解决流式视频理解中历史记忆与实时感知的冲突。<br>
-<sub>Junwei Chen et al. · arXiv 2612.26075 · 2026-12-17 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.26075>) · [GitHub ★&nbsp;1](<https://github.com/PolyU-VCLab/StreamDuo>)</sub>
+<sub>Junwei Chen et al. · arXiv 2612.26075 · 2026-12-17 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.26075>) · [GitHub ★&nbsp;32](<https://github.com/PolyU-VCLab/StreamDuo>)</sub>
 
 `11` **[StreamJIT：面向及时主动视频交互的双工推理](<https://arxiv.org/abs/2612.15490>)**<br>
 提出双工推理架构 StreamJIT，将答案准备与通知投递解耦，实现低延迟主动视频交互。<br>
@@ -206,7 +206,7 @@ AVSCap 构建三模态语料与混合奖励强化学习框架，提升视频描�
 
 `08` **[规划器应告诉动作模型什么？VLA 模型中上下文条件化的实证研究](<https://arxiv.org/abs/2612.23105>)**<br>
 系统研究 VLA 模型中文本上下文条件化的四个层级，发现仅未观测信息有效且冗余上下文可致成功率下降最多 91 点。<br>
-<sub>Shuai Liu et al. · arXiv 2612.23105 · 2026-12-16 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.23105>) · [GitHub ★&nbsp;2](<https://github.com/choiszt/context-for-vla>)</sub>
+<sub>Shuai Liu et al. · arXiv 2612.23105 · 2026-12-16 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.23105>) · [GitHub ★&nbsp;9](<https://github.com/choiszt/context-for-vla>)</sub>
 
 `09` **[知道何时停止：面向视觉-语言-动作策略的风险受控内部停止](<https://arxiv.org/abs/2612.19947>)**<br>
 论文发现 VLA 策略达成目标后常自我破坏，提出复用隐藏状态的风险受控停止头，在 5% 风险预算下提升保持成功率并缩短执行时间。<br>

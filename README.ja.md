@@ -96,14 +96,14 @@ node scripts/read-papers.mjs \
 
 論文 **28 本** · 7 分野 · 16 リポジトリ
 
-**Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.25958>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.25958>) · [コード](<https://github.com/DAGroup-PKU/PixVerse-Omni>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.25958>) 12/17 · #3</sub>
-
 **Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.27231>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.27231>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.27231>) Hot · #6</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.27231>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.27231>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.27231>) Hot · #5</sub>
 
 **WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales**<br>
 <sub>[原文](<https://arxiv.org/abs/2612.15097>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.15097>) · [GitHub](<https://github.com/Tencent/WeMM-Embedding>) ★ 1,976</sub>
+
+**Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams**<br>
+<sub>[原文](<https://arxiv.org/abs/2612.12697>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.12697>) · [GitHub](<https://github.com/Soul-AILab/Loxi-Edit>) ★ 265</sub>
 
 [全 30 件](daily-papers/2026/2026-12-18.md) · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json)
 <!-- spotlight:end -->
@@ -146,7 +146,7 @@ node scripts/read-papers.mjs \
 #### 動画理解 &nbsp; <sub>5 本 · 2 リポジトリ</sub>
 
 `03` **[Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](<https://arxiv.org/abs/2612.26075>)**<br>
-<sub>Junwei Chen et al. · arXiv 2612.26075 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.26075>) · [GitHub ★&nbsp;1](<https://github.com/PolyU-VCLab/StreamDuo>)</sub>
+<sub>Junwei Chen et al. · arXiv 2612.26075 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.26075>) · [GitHub ★&nbsp;32](<https://github.com/PolyU-VCLab/StreamDuo>)</sub>
 
 `11` **[StreamJIT: Duplex inference for Timely Proactive Video Interaction](<https://arxiv.org/abs/2612.15490>)**<br>
 <sub>Xuyi Yang et al. · arXiv 2612.15490 · 2026-12-10 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.15490>) · [GitHub ★&nbsp;16](<https://github.com/YXY0807/StreamJIT>)</sub>
@@ -167,7 +167,7 @@ node scripts/read-papers.mjs \
 #### 空間理解と身体性 &nbsp; <sub>4 本 · 2 リポジトリ</sub>
 
 `08` **[What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models](<https://arxiv.org/abs/2612.23105>)**<br>
-<sub>Shuai Liu et al. · arXiv 2612.23105 · 2026-12-16 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.23105>) · [GitHub ★&nbsp;2](<https://github.com/choiszt/context-for-vla>)</sub>
+<sub>Shuai Liu et al. · arXiv 2612.23105 · 2026-12-16 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.23105>) · [GitHub ★&nbsp;9](<https://github.com/choiszt/context-for-vla>)</sub>
 
 `09` **[Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies](<https://arxiv.org/abs/2612.19947>)**<br>
 <sub>Zerui Yang et al. · arXiv 2612.19947 · 2026-12-15 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.19947>)</sub>

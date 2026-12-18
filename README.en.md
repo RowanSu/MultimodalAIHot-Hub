@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-18
 
-1. [Google Releases Gemini Titanium, a Cybersecurity-Specific Model, Discovering More Than 100 Zero-Day Vulnerabilities in 48 Hours](<https://mmaihot.com/en/story/b0f72aae-3f40-4d74-a8b5-232d41b4a481>)　<sub>67 sources · 82 reports</sub>
-2. [Google pays \$1 billion to settle FTC children’s privacy charges](<https://mmaihot.com/en/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>58 sources · 77 reports</sub>
-3. [Lutnick testifies at Senate hearing on Nvidia chip smuggling; Alice Huang to be indicted](<https://mmaihot.com/en/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>32 sources · 74 reports</sub>
-4. [Four U.S. states sue OpenAI and other AI companies, seeking a halt to high-risk model development](<https://mmaihot.com/en/story/c7bb26bc-ccd0-4a2a-8678-0fcdbcb7dce7>)　<sub>51 sources · 63 reports</sub>
-5. [Mistral 5 Flash and Nano open-weight previews released, scoring 40 in evaluations to top open-source models outside China](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>25 sources · 32 reports</sub>
+1. [Google pays \$1 billion to settle FTC children’s privacy charges](<https://mmaihot.com/en/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>60 sources · 80 reports</sub>
+2. [Google Releases Gemini Titanium, a Cybersecurity-Specific Model, Discovering More Than 100 Zero-Day Vulnerabilities in 48 Hours](<https://mmaihot.com/en/story/b0f72aae-3f40-4d74-a8b5-232d41b4a481>)　<sub>67 sources · 83 reports</sub>
+3. [Lutnick testifies at Senate hearing on Nvidia chip smuggling; Alice Huang to be indicted](<https://mmaihot.com/en/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>35 sources · 78 reports</sub>
+4. [Mistral 5 Flash and Nano open-weight previews released, ranking first among open-source models outside China](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>30 sources · 39 reports</sub>
+5. [Four U.S. states sue OpenAI and other AI companies, seeking a halt to high-risk model development](<https://mmaihot.com/en/story/c7bb26bc-ccd0-4a2a-8678-0fcdbcb7dce7>)　<sub>52 sources · 64 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,14 +118,14 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 **28 papers** · 7 topics · 16 repositories
 
-**Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.25958>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.25958>) · [Code](<https://github.com/DAGroup-PKU/PixVerse-Omni>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.25958>) 12/17 · #3</sub>
-
 **Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.27231>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27231>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.27231>) Hot · #6</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.27231>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27231>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.27231>) Hot · #5</sub>
 
 **WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales**<br>
 <sub>[Paper](<https://arxiv.org/abs/2612.15097>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.15097>) · [GitHub](<https://github.com/Tencent/WeMM-Embedding>) ★ 1,976</sub>
+
+**Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams**<br>
+<sub>[Paper](<https://arxiv.org/abs/2612.12697>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.12697>) · [GitHub](<https://github.com/Soul-AILab/Loxi-Edit>) ★ 265</sub>
 
 [All 30 picks](daily-papers/2026/2026-12-18.md) · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json)
 <!-- spotlight:end -->
@@ -168,7 +168,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 #### Video Understanding &nbsp; <sub>5 papers · 2 repositories</sub>
 
 `03` **[Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](<https://arxiv.org/abs/2612.26075>)**<br>
-<sub>Junwei Chen et al. · arXiv 2612.26075 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.26075>) · [GitHub ★&nbsp;1](<https://github.com/PolyU-VCLab/StreamDuo>)</sub>
+<sub>Junwei Chen et al. · arXiv 2612.26075 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.26075>) · [GitHub ★&nbsp;32](<https://github.com/PolyU-VCLab/StreamDuo>)</sub>
 
 `11` **[StreamJIT: Duplex inference for Timely Proactive Video Interaction](<https://arxiv.org/abs/2612.15490>)**<br>
 <sub>Xuyi Yang et al. · arXiv 2612.15490 · 2026-12-10 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.15490>) · [GitHub ★&nbsp;16](<https://github.com/YXY0807/StreamJIT>)</sub>
@@ -189,7 +189,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 #### Spatial &amp; Embodied AI &nbsp; <sub>4 papers · 2 repositories</sub>
 
 `08` **[What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models](<https://arxiv.org/abs/2612.23105>)**<br>
-<sub>Shuai Liu et al. · arXiv 2612.23105 · 2026-12-16 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.23105>) · [GitHub ★&nbsp;2](<https://github.com/choiszt/context-for-vla>)</sub>
+<sub>Shuai Liu et al. · arXiv 2612.23105 · 2026-12-16 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.23105>) · [GitHub ★&nbsp;9](<https://github.com/choiszt/context-for-vla>)</sub>
 
 `09` **[Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies](<https://arxiv.org/abs/2612.19947>)**<br>
 <sub>Zerui Yang et al. · arXiv 2612.19947 · 2026-12-15 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.19947>)</sub>

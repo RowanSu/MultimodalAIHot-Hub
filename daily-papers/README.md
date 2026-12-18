@@ -22,7 +22,7 @@
 
 ### 视频理解　<sub>[34 条 · JSON](topics/video.json)</sub>
 
-- 2026-12-18 · [Harmonizing Past and Present: 基于互补 On-Policy 自蒸馏的流式视频理解](<https://arxiv.org/abs/2612.26075>) · [GitHub ★&nbsp;1](<https://github.com/PolyU-VCLab/StreamDuo>)
+- 2026-12-18 · [Harmonizing Past and Present: 基于互补 On-Policy 自蒸馏的流式视频理解](<https://arxiv.org/abs/2612.26075>) · [GitHub ★&nbsp;32](<https://github.com/PolyU-VCLab/StreamDuo>)
 - 2026-12-18 · [StreamJIT：面向及时主动视频交互的双工推理](<https://arxiv.org/abs/2612.15490>) · [GitHub ★&nbsp;16](<https://github.com/YXY0807/StreamJIT>)
 - 2026-12-18 · [AV-SyncME：面向自然场景微表情检测的物理驱动音视频门控](<https://2026.acmmm.org/site/technical-programme.html#:~:text=AV-SyncME%3A%20Physics-Driven%20Audio-Visual%20Gating%20for%20In-the-Wild%20Micro-Expression%20Spotting>)
 
@@ -54,7 +54,7 @@
 
 ### 空间具身　<sub>[120 条 · JSON](topics/embodied.json)</sub>
 
-- 2026-12-18 · [规划器应告诉动作模型什么？VLA 模型中上下文条件化的实证研究](<https://arxiv.org/abs/2612.23105>) · [GitHub ★&nbsp;2](<https://github.com/choiszt/context-for-vla>)
+- 2026-12-18 · [规划器应告诉动作模型什么？VLA 模型中上下文条件化的实证研究](<https://arxiv.org/abs/2612.23105>) · [GitHub ★&nbsp;9](<https://github.com/choiszt/context-for-vla>)
 - 2026-12-18 · [知道何时停止：面向视觉-语言-动作策略的风险受控内部停止](<https://arxiv.org/abs/2612.19947>)
 - 2026-12-18 · [PLAMI：面向长时程操作的高效机器人智能体](<https://arxiv.org/abs/2612.19034>) · [GitHub ★&nbsp;3](<https://github.com/sarapieri/plami>)
 
