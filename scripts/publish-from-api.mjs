@@ -3,7 +3,7 @@ import { glob, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
-import { renderQuickStart, renderArchive, renderDigest, renderPapers, renderSpotlight, renderTrending } from "./readme-papers.mjs";
+import { renderArchive, renderDigest, renderPapers, renderSpotlight, renderTrending } from "./readme-papers.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const { values } = parseArgs({ options: {
@@ -276,7 +276,6 @@ for (const { id } of directions) if (!byTopic.has(id)) files.set(`daily-papers/t
 const latestDay = [...all.keys()].sort().at(-1);
 const latest = all.get(latestDay);
 // A published digest can be older than both the live leaderboard and the paper edition.
-const quickStartBlock = /<!-- quickstart:start -->[\s\S]*?<!-- quickstart:end -->/;
 const spotlightBlock = /<!-- spotlight:start -->[\s\S]*?<!-- spotlight:end -->/;
 const paperBlock = /<!-- papers:start -->[\s\S]*?<!-- papers:end -->/;
 const digestBlock = /<!-- today:start -->[\s\S]*?<!-- today:end -->/;
@@ -319,9 +318,6 @@ for (const [filename, locale] of [["README.md", "zh"], ["README.en.md", "en"], [
       readme = readme.replace(digestBlock, () => `<!-- today:start -->\n${today}\n<!-- today:end -->`);
     }
   }
-  if (!quickStartBlock.test(readme)) throw new Error(`${filename} is missing quickstart:start/end markers`);
-  const quickStart = renderQuickStart(latestDay, latest.length, latestReportKey, locale, site);
-  readme = readme.replace(quickStartBlock, () => `<!-- quickstart:start -->\n${quickStart}\n<!-- quickstart:end -->`);
   if (!spotlightBlock.test(readme)) throw new Error(`${filename} is missing spotlight:start/end markers`);
   const spotlight = renderSpotlight(latestDay, latest, locale);
   readme = readme.replace(spotlightBlock, () => `<!-- spotlight:start -->\n${spotlight}\n<!-- spotlight:end -->`);

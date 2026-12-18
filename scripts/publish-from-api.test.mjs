@@ -20,7 +20,7 @@ async function fixture(t) {
   const read = name => readFile(path.join(out, name), "utf8");
   for (const dir of ["daily-papers", "papers", "daily"]) await mkdir(path.join(out, dir, "2026"), { recursive: true });
   await put("topics.json", []);
-  await put("README.md", ["quickstart", "spotlight", "today", "papers"]
+  await put("README.md", ["today", "spotlight", "papers"]
     .map(name => `<!-- ${name}:start -->\n<!-- ${name}:end -->`).join("\n\n"));
   await put("daily-papers/2026/2026-12-01.json", [{
     id: "first", title: "First", site: "https://site.example/papers/first", topics: [], url: "https://example.org/first",
@@ -33,9 +33,16 @@ async function fixture(t) {
 
 test("a late paper edition cannot block the digest or replace existing files with empty lists", async t => {
   const { args, put, read } = await fixture(t);
+  const templates = new Map();
+  for (const file of ["README.md", "README.en.md", "README.ja.md"]) {
+    const template = await readFile(new URL("../" + file, import.meta.url), "utf8");
+    templates.set(file, template);
+    await put(file, template);
+  }
   await put("mock.mjs", `
     globalThis.fetch = async url => {
       const date = url.pathname.split("/").at(-1);
+      if (url.pathname === "/api/site/hot") return new Response(null, { status: 503 });
       if (url.pathname.startsWith("/api/research/daily/")) return Response.json({ date, count: 0, papers: [], entries: [] });
       if (url.pathname === "/api/research/papers") {
         const late = url.searchParams.get("date") === "2026-12-01";
@@ -50,10 +57,18 @@ test("a late paper edition cannot block the digest or replace existing files wit
   `);
   await assert.rejects(run(process.execPath, [...args, "2026-11-30"]), /archives start/);
   await run(process.execPath, [...args, day]);
+  const layout = md => md.replace(/<!-- (today|spotlight|papers):start -->[\s\S]*?<!-- \1:end -->/g, "$1");
+  for (const [file, template] of templates) {
+    const published = await read(file);
+    assert.equal(layout(published), layout(template), file);
+    assert.ok(published.includes("daily-papers/2026/2026-12-01.bib"));
+    const order = ['<a id="news">', '<a id="agent">', '<a id="offline">', "<!-- spotlight:start -->", "<!-- papers:start -->"];
+    const positions = order.map(marker => published.indexOf(marker));
+    assert.ok(positions.every((pos, i) => pos >= 0 && (!i || pos > positions[i - 1])), file);
+  }
   const readme = await read("README.md");
   assert.match(readme, /多模日报 · 2026-12-02/);
   assert.match(readme, /每日论文推荐 · 2026-12-01/);
-  assert.match(readme, /daily-papers\/2026\/2026-12-01.bib/);
   assert.equal(JSON.parse(await read("daily/2026/2026-12-01.json")).issueNumber, 1);
   assert.doesNotMatch(await read("daily/README.md"), /2026-11-30/);
   assert.equal(JSON.parse(await read("papers/2026/2026-12-01.json"))[0].id, "late");

@@ -1,37 +1,125 @@
+<p align="center"><img src="assets/logo.png" width="56" alt="Multimodal AI HOT"></p>
+
+<h1 align="center">Multimodal AI&nbsp;HOT&nbsp;Hub</h1>
+
+<p align="center"><strong>マルチモーダル AI のニュース、論文、公開コードを毎日ピックアップ。</strong></p>
+
 <p align="center">
-  <a href="https://mmaihot.com/en"><img src="assets/observatory.svg" alt="Multimodal AI HOT Hub" width="100%"></a>
+  <a href="https://mmaihot.com/en"><img src="https://img.shields.io/badge/Website-mmaihot.com-2563eb" alt="Website · mmaihot.com"></a>
+  <a href="docs/agent.md"><img src="https://img.shields.io/badge/Skills-3-239466" alt="3 Agent skills"></a>
+  <a href="https://github.com/RowanSu/MultimodalAIHot-Hub/stargazers"><img src="https://img.shields.io/github/stars/RowanSu/MultimodalAIHot-Hub?style=flat" alt="GitHub stars"></a>
 </p>
 
-<p align="center"><sub><a href="README.md">简体中文</a> &nbsp;·&nbsp; <a href="README.en.md">English</a> &nbsp;·&nbsp; <strong>日本語</strong></sub></p>
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <strong>日本語</strong></p>
 
-<p align="center">
-  <strong>マルチモーダル AI の新着論文、公開コード、ニュースを毎日まとめています。</strong><br>
-  同じ出来事の報道を比較し、分野別に論文を探して、複数の日付をまたいで引用を出力できます。
-</p>
+**Multimodal AI HOT** は、同じ出来事を扱う複数の報道を時系列にまとめます。公式サイトは英語と中国語で読めます。このリポジトリには日報、論文リスト、引用データを日付別に保存しており、オフライン検索やエージェントでの利用が可能です。
 
-<!-- quickstart:start -->
-<p align="center"><strong><a href="https://mmaihot.com/en">公式サイト&nbsp;↗</a> &emsp; <a href="#papers" title="2026-12-18">おすすめ&nbsp;30&nbsp;件</a> &emsp; <a href="https://mmaihot.com/en/daily/2026-12-18" title="2026-12-18">日報（英語）</a> &emsp; <a href="https://mmaihot.com/en/hot">話題</a> &emsp; <a href="#agent">エージェント</a> &emsp; <a href="https://mmaihot.com/en/subscribe">メール購読</a></strong></p>
-<!-- quickstart:end -->
+## 使い方
 
-[英語版の画面を見る](assets/overview-en.png)　[中国語版の画面を見る](assets/overview-zh.png)　[日報一覧](daily/README.md)
+| 目的 | 公式サイトでの操作 |
+| :--- | :--- |
+| **経緯** | [注目ニュース](https://mmaihot.com/en/hot)で出来事を選び、第一報と続報を時系列で読み比べます。 |
+| **分野** | Multimodal Astrolabe で軌道を選ぶと、関連の深い分野がわかります。左下の ◈ で過去 48 時間の複数分野にまたがる話題に絞れます。 |
+| **論文** | All Papers で分野とキーワードを選択します。[動画のストリーミング理解](https://mmaihot.com/en/papers?direction=video&q=streaming)を例に、論文の解説や原文、公開コードを確認できます。 |
+| **日報** | [メール購読](https://mmaihot.com/en/subscribe)を申し込み、アドレスを確認すると最新号が届きます。 |
+
+<a id="news"></a>
+
+## 日報
+
+[英語で最新号を読む](https://mmaihot.com/en/daily)
+
+<a id="agent"></a>
+
+## エージェントでニュースを追う
+
+Codex や Claude Code を公式サイトに接続すると、注目ニュース、出来事の経緯、論文を検索できます。例えば、次のように依頼できます。
+
+> multimodal で注目ニュースの上位 5 件を調べ、それぞれの情報源の数を示して。1 位の出来事について、主な進展を時系列にまとめて、報道へのリンクを添えて。
+
+<details>
+<summary><strong>Codex または Claude Code に接続する</strong></summary>
+
+**Codex**
+
+```sh
+codex mcp add multimodal --url https://mmaihot.com/api/mcp
+```
+
+**Claude Code**
+
+```sh
+claude mcp add --transport http multimodal https://mmaihot.com/api/mcp
+```
+
+使用するクライアントのコマンドを実行し、新しいセッションで上の質問を送ってください。MCP サービスは読み取り専用で、API キーは不要です。
+
+</details>
+
+## アーカイブを使う
+
+2026 年 12 月 1 日から、[中国語の日報](daily/README.md)を発行日ごとに、[論文一覧と引用情報](daily-papers/README.md)を推薦日ごとに保存しています。過去の号を直接読むことも、手元に保存して検索することもできます。
+
+<a id="skills"></a>
+
+<details>
+<summary><strong>日報、論文検索、関連研究の整理に 3 つのスキルを使う</strong></summary>
+
+[ZIP をダウンロード](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip)して展開するか、クローンしたリポジトリを開きます。ルートから該当のスキルとアーカイブを読むようエージェントに依頼します。日報と論文の要約は中国語です。
+
+| スキル | 依頼例 |
+| :--- | :--- |
+| [日報](skills/multimodal-daily-brief/SKILL.md) | 最新号で紹介された新モデルを分野ごとに日本語でまとめ、出典を添えてください。 |
+| [論文検索](skills/multimodal-paper-scout/SKILL.md) | コードを公開している身体性 AI の論文を 5 本探し、原文と GitHub へのリンクを添えてください。 |
+| [関連研究](skills/multimodal-related-work/SKILL.md) | ストリーミング動画理解の低遅延化手法をアプローチ別に整理し、BibTeX を添えてください。 |
+
+</details>
+
+<a id="offline"></a>
+
+<details>
+<summary><strong>オフラインで検索して BibTeX を出力する</strong></summary>
+
+Git と Node.js 24 をインストールして次のコマンドを実行すると、検索結果から推薦日の新しい順に論文 3 本の引用情報を保存できます。
+
+```sh
+git clone https://github.com/RowanSu/MultimodalAIHot-Hub.git
+cd MultimodalAIHot-Hub
+node scripts/read-papers.mjs \
+  --topic video --q streaming \
+  --limit 3 --format bibtex > streaming.bib
+```
+
+別の分野を検索するには `video` を[分野 ID](topics.json) に置き換えます。`--date YYYY-MM-DD` を付けると指定日のみを検索し、`--format bibtex > streaming.bib` を省くと JSON が表示されます。
+
+</details>
+
+<details>
+<summary><strong>アーカイブの日付と更新時刻</strong></summary>
+
+日報と論文はそれぞれの公開に合わせて更新します。毎時のほか、北京時間の 00:35 と 08:35 にも新しい号を確認します。日報は [RSS](https://mmaihot.com/feed/daily.xml) でも購読できます。
+
+推薦日は論文の公開日と異なる場合があります。arXiv の論文は[告知日ごと](papers/README.md)に検索できます。会議論文の採択日は各項目を参照してください。
+
+</details>
 
 <a id="papers"></a>
 
 <!-- spotlight:start -->
-## <img src="assets/papers.svg" width="24" alt=""> おすすめ論文 · 2026-12-18
+## おすすめ論文 · 2026-12-18
 
-**30 件の推薦 · 28 本 · 7 分野 · 16 リポジトリ**
+論文 **28 本** · 7 分野 · 16 リポジトリ
 
-**[Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](<https://arxiv.org/abs/2612.25958>)**<br>
-<sub>[Hugging&nbsp;Face](<https://huggingface.co/papers/2612.25958>) 12/17 · #3 &nbsp; · &nbsp; [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.25958>) &nbsp; · &nbsp; [コード](<https://github.com/DAGroup-PKU/PixVerse-Omni>)</sub>
+**Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation**<br>
+<sub>[原文](<https://arxiv.org/abs/2612.25958>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.25958>) · [コード](<https://github.com/DAGroup-PKU/PixVerse-Omni>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.25958>) 12/17 · #3</sub>
 
-**[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](<https://arxiv.org/abs/2612.27231>)**<br>
-<sub>[alphaXiv](<https://www.alphaxiv.org/abs/2612.27231>) Hot · #6 &nbsp; · &nbsp; [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.27231>)</sub>
+**Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis**<br>
+<sub>[原文](<https://arxiv.org/abs/2612.27231>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.27231>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.27231>) Hot · #6</sub>
 
-**[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](<https://arxiv.org/abs/2612.15097>)**<br>
-<sub>[GitHub](<https://github.com/Tencent/WeMM-Embedding>) ★ 1,976 &nbsp; · &nbsp; [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.15097>)</sub>
+**WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales**<br>
+<sub>[原文](<https://arxiv.org/abs/2612.15097>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.15097>) · [GitHub](<https://github.com/Tencent/WeMM-Embedding>) ★ 1,976</sub>
 
-[全 30 件](daily-papers/2026/2026-12-18.md) · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [絞り込み](#offline) · [過去の推薦](daily-papers/README.md#dates)
+[全 30 件](daily-papers/2026/2026-12-18.md) · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json)
 <!-- spotlight:end -->
 
 <!-- papers:start -->
@@ -40,7 +128,7 @@
 <a id="picks-generation"></a>
 
 <details>
-<summary><strong>生成と 3D</strong> &nbsp; <sub>8 本 &nbsp; · &nbsp; PixVerse-Omni</sub></summary>
+<summary><strong>生成と 3D</strong> &nbsp; <sub>8 本 · 5 リポジトリ</sub></summary>
 
 `01` **[Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](<https://arxiv.org/abs/2612.25958>)**<br>
 <sub>Lionel Deng et al. · arXiv 2612.25958 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.25958>) · [GitHub ★&nbsp;6](<https://github.com/DAGroup-PKU/PixVerse-Omni>)</sub>
@@ -73,7 +161,7 @@
 <a id="picks-video"></a>
 
 <details>
-<summary><strong>動画理解</strong> &nbsp; <sub>5 本 &nbsp; · &nbsp; StreamDuo</sub></summary>
+<summary><strong>動画理解</strong> &nbsp; <sub>5 本 · 2 リポジトリ</sub></summary>
 
 `03` **[Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](<https://arxiv.org/abs/2612.26075>)**<br>
 <sub>Junwei Chen et al. · arXiv 2612.26075 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.26075>) · [GitHub ★&nbsp;1](<https://github.com/PolyU-VCLab/StreamDuo>)</sub>
@@ -94,58 +182,10 @@
 
 </details>
 
-<a id="picks-agent"></a>
-
-<details>
-<summary><strong>エージェント</strong> &nbsp; <sub>3 本 &nbsp; · &nbsp; JevAgent</sub></summary>
-
-`04` **[JevAgent: Bringing Decision Models into Agent Systems](<https://arxiv.org/abs/2612.26255>)**<br>
-<sub>Tao Zhang et al. · arXiv 2612.26255 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.26255>) · [GitHub ★&nbsp;5](<https://github.com/taoszhang/JevAgent>)</sub>
-
-`13` **[X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents](<https://arxiv.org/abs/2612.14829>)**<br>
-<sub>Hengtao Wu et al. · arXiv 2612.14829 · 2026-12-10 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.14829>) · [GitHub ★&nbsp;47](<https://github.com/HengtaoWu/xlive>)</sub>
-
-`19` `20` **[AVA: Attentive VLM Agent for Mastering StarCraft II](<https://aclanthology.org/2026.findings-acl.208.pdf>)**<br>
-<sub>Weiyu Ma et al. · ACL 2026 · 2026-04-04 · [英語で読む 19](<https://mmaihot.com/en/papers/title%3Af8b2483be83bd01ac301fe17eca15ae4ccf7af4289a411adfa76b2c36d4048ce>) · [英語で読む 20](<https://mmaihot.com/en/papers/doi%3A10.18653%2Fv1%2F2026.findings-acl.208>) · [GitHub ★&nbsp;42](<https://github.com/camel-ai/VLM-Play-StarCraft2>)</sub>
-
-[この分野の論文 ↗](https://mmaihot.com/en/papers?direction=agent)
-
-</details>
-
-<a id="picks-foundation"></a>
-
-<details>
-<summary><strong>基礎研究</strong> &nbsp; <sub>3 本 &nbsp; · &nbsp; WeMM-Embedding</sub></summary>
-
-`05` **[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](<https://arxiv.org/abs/2612.27231>)**<br>
-<sub>Shilong Zhang et al. · arXiv 2612.27231 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.27231>)</sub>
-
-`12` **[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](<https://arxiv.org/abs/2612.15097>)**<br>
-<sub>Junjie Zhou et al. · arXiv 2612.15097 · 2026-12-10 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.15097>) · [GitHub ★&nbsp;1,976](<https://github.com/Tencent/WeMM-Embedding>)</sub>
-
-`27` **[AVIS: Adaptive Test-Time Scaling for Vision–Language Models](<https://openreview.net/pdf?id=k6TG2sm2Hc>)**<br>
-<sub>Ahmadreza Jeddi et al. · NeurIPS 2026 · 2026-09-24 · [英語で読む](<https://mmaihot.com/en/papers/title%3Ae73589f672b42950639f9519a39b86e8c2f7f8605af31e2ccea42c618451b66f>) · [GitHub ★&nbsp;5](<https://github.com/SamsungLabs/avis>)</sub>
-
-[この分野の論文 ↗](https://mmaihot.com/en/papers?direction=foundation)
-
-</details>
-
-<a id="picks-world-model"></a>
-
-<details>
-<summary><strong>世界モデル</strong> &nbsp; <sub>1 本 &nbsp; · &nbsp; Sage-DexMan</sub></summary>
-
-`06` **[Grounding Dexterous World Action Models in Physical Representations](<https://arxiv.org/abs/2612.24998>)**<br>
-<sub>Chaojian Shi et al. · arXiv 2612.24998 · 2026-12-16 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.24998>) · [GitHub ★&nbsp;4](<https://github.com/Sage-PhysicalAI/Sage-DexMan>)</sub>
-
-[この分野の論文 ↗](https://mmaihot.com/en/papers?direction=world-model)
-
-</details>
-
 <a id="picks-embodied"></a>
 
 <details>
-<summary><strong>空間理解と身体性</strong> &nbsp; <sub>4 本 &nbsp; · &nbsp; context-for-vla</sub></summary>
+<summary><strong>空間理解と身体性</strong> &nbsp; <sub>4 本 · 2 リポジトリ</sub></summary>
 
 `08` **[What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models](<https://arxiv.org/abs/2612.23105>)**<br>
 <sub>Shuai Liu et al. · arXiv 2612.23105 · 2026-12-16 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.23105>) · [GitHub ★&nbsp;2](<https://github.com/choiszt/context-for-vla>)</sub>
@@ -166,7 +206,7 @@
 <a id="picks-audio"></a>
 
 <details>
-<summary><strong>音声・音響</strong> &nbsp; <sub>4 本 &nbsp; · &nbsp; AVOC</sub></summary>
+<summary><strong>音声・音響</strong> &nbsp; <sub>4 本 · 1 リポジトリ</sub></summary>
 
 `17` **[AV-SSAN: Audio-Visual Selective DOA Estimation Through Explicit Multi-Band Semantic-Spatial Alignment](<https://ojs.aaai.org/index.php/AAAI/article/view/39175>)**<br>
 <sub>Yu Chen et al. · AAAI 2026 · 2025-11-08 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2507.07384>)</sub>
@@ -184,105 +224,59 @@
 
 </details>
 
+<a id="picks-agent"></a>
+
+<details>
+<summary><strong>エージェント</strong> &nbsp; <sub>3 本 · 3 リポジトリ</sub></summary>
+
+`04` **[JevAgent: Bringing Decision Models into Agent Systems](<https://arxiv.org/abs/2612.26255>)**<br>
+<sub>Tao Zhang et al. · arXiv 2612.26255 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.26255>) · [GitHub ★&nbsp;5](<https://github.com/taoszhang/JevAgent>)</sub>
+
+`13` **[X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents](<https://arxiv.org/abs/2612.14829>)**<br>
+<sub>Hengtao Wu et al. · arXiv 2612.14829 · 2026-12-10 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.14829>) · [GitHub ★&nbsp;47](<https://github.com/HengtaoWu/xlive>)</sub>
+
+`19` `20` **[AVA: Attentive VLM Agent for Mastering StarCraft II](<https://aclanthology.org/2026.findings-acl.208.pdf>)**<br>
+<sub>Weiyu Ma et al. · ACL 2026 · 2026-04-04 · [英語で読む 19](<https://mmaihot.com/en/papers/title%3Af8b2483be83bd01ac301fe17eca15ae4ccf7af4289a411adfa76b2c36d4048ce>) · [英語で読む 20](<https://mmaihot.com/en/papers/doi%3A10.18653%2Fv1%2F2026.findings-acl.208>) · [GitHub ★&nbsp;42](<https://github.com/camel-ai/VLM-Play-StarCraft2>)</sub>
+
+[この分野の論文 ↗](https://mmaihot.com/en/papers?direction=agent)
+
+</details>
+
+<a id="picks-foundation"></a>
+
+<details>
+<summary><strong>基礎研究</strong> &nbsp; <sub>3 本 · 2 リポジトリ</sub></summary>
+
+`05` **[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](<https://arxiv.org/abs/2612.27231>)**<br>
+<sub>Shilong Zhang et al. · arXiv 2612.27231 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.27231>)</sub>
+
+`12` **[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](<https://arxiv.org/abs/2612.15097>)**<br>
+<sub>Junjie Zhou et al. · arXiv 2612.15097 · 2026-12-10 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.15097>) · [GitHub ★&nbsp;1,976](<https://github.com/Tencent/WeMM-Embedding>)</sub>
+
+`27` **[AVIS: Adaptive Test-Time Scaling for Vision–Language Models](<https://openreview.net/pdf?id=k6TG2sm2Hc>)**<br>
+<sub>Ahmadreza Jeddi et al. · NeurIPS 2026 · 2026-09-24 · [英語で読む](<https://mmaihot.com/en/papers/title%3Ae73589f672b42950639f9519a39b86e8c2f7f8605af31e2ccea42c618451b66f>) · [GitHub ★&nbsp;5](<https://github.com/SamsungLabs/avis>)</sub>
+
+[この分野の論文 ↗](https://mmaihot.com/en/papers?direction=foundation)
+
+</details>
+
+<a id="picks-world-model"></a>
+
+<details>
+<summary><strong>世界モデル</strong> &nbsp; <sub>1 本 · 1 リポジトリ</sub></summary>
+
+`06` **[Grounding Dexterous World Action Models in Physical Representations](<https://arxiv.org/abs/2612.24998>)**<br>
+<sub>Chaojian Shi et al. · arXiv 2612.24998 · 2026-12-16 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.24998>) · [GitHub ★&nbsp;4](<https://github.com/Sage-PhysicalAI/Sage-DexMan>)</sub>
+
+[この分野の論文 ↗](https://mmaihot.com/en/papers?direction=world-model)
+
+</details>
+
 <sub>同じ原文は一覧の番号を残してまとめています。日付は arXiv の告知日または採択日です。順位とスター数は収録時点の値です。</sub>
 <!-- papers:end -->
 
-<a id="news"></a>
+### 謝辞とライセンス
 
-## 日報
+サイトの基盤は [AIHOT](https://github.com/KKKKhazix/AIHOT)、アーカイブとエージェント連携は [AISafetyHot-Hub](https://github.com/wuyoscar/AISafetyHot-Hub) を参考にしました。
 
-[中国語版](https://mmaihot.com/zh/daily) · [英語版](https://mmaihot.com/en/daily) · [日報のアーカイブ](daily/README.md) · [RSS](https://mmaihot.com/feed/daily.xml)
-
-<a id="offline"></a>
-
-## 研究テーマから論文とコードを探す
-
-**動画をリアルタイムで処理するには？** [動画理解](daily-papers/README.md#topic-video)の分野で `streaming` を検索すると、別々の日に紹介された 3 つの手法を比較できます。
-
-| 論文 | 手法 | 紹介日 |
-| :--- | :--- | :--- |
-| [StreamDuo](https://arxiv.org/abs/2612.26075) · [Code](https://github.com/PolyU-VCLab/StreamDuo) | 過去の場面の説明と現在のフレームを組み合わせる | [2026-12-18](daily-papers/2026/2026-12-18.md) |
-| [TileStream](https://arxiv.org/abs/2612.24502) · [Code](https://github.com/kcz358/TileStream) | 符号化コストに応じてフレームを分割し、視覚トークンを減らす | [2026-12-17](daily-papers/2026/2026-12-17.md) |
-| [EfficientStream](https://arxiv.org/abs/2612.17232) | モバイル端末で文脈をキャッシュし、古いブロックをディスクに移す | [2026-12-12](daily-papers/2026/2026-12-12.md) |
-
-[世界モデル](daily-papers/README.md#topic-world-model) · [空間理解と身体性](daily-papers/README.md#topic-embodied) · [音声・音響](daily-papers/README.md#topic-audio) · [全分野](daily-papers/README.md#topics) · [会議論文（英語）](https://mmaihot.com/en/conferences)
-
-**BibTeX の書き出し**　1 日分の引用は[日付別の一覧](daily-papers/README.md#dates)からダウンロードできます。検索結果の最新 3 件を Zotero や LaTeX で使うには、Git と Node.js 24 で次のコマンドを実行します。
-
-```sh
-git clone https://github.com/RowanSu/MultimodalAIHot-Hub.git
-cd MultimodalAIHot-Hub
-node scripts/read-papers.mjs --topic video --q streaming --limit 3 --format bibtex > streaming.bib
-```
-
-<details>
-<summary>分野や紹介日で絞り込む方法と JSON の出力</summary>
-
-- `video` を別の[分野 ID](topics.json) に置き換えます。身体性 AI の VLA 論文なら `--topic embodied --q VLA` を指定します。
-- `--q` は英語・中国語のタイトル、要約、著者、会議名、論文 ID を検索します。紹介日を指定するには `--date 2026-12-18` を追加します。
-- `--format bibtex > streaming.bib` を省くと、ターミナルに JSON が表示されます。BibTeX では原文の URL が同じ項目をまとめます。
-- 表は 2026 年 12 月の例です。検索対象は手元のアーカイブです。`git pull` で最新の論文を取り込めます。
-
-</details>
-
-<a id="agent"></a>
-
-## エージェントで研究動向を追う
-
-Web にアクセスできるエージェントに次の文を貼り付けます。ダウンロードも API キーも不要です。
-
-```text
-https://mmaihot.com/api/research/papers.md?direction=video&q=streaming を読んでください。
-ストリーミング動画理解の論文を 3 本選び、リアルタイム処理の手法を比較してください。
-原文と公開コードへのリンクを添え、確認できない点は「不明」としてください。
-```
-
-<details>
-<summary><strong>読み取り専用の MCP に接続する</strong>　Codex や Claude Code で論文、日報、出来事の経緯を調べる</summary>
-
-**Codex**
-
-```sh
-codex mcp add multimodal --url https://mmaihot.com/api/mcp
-```
-
-**Claude Code**
-
-```sh
-claude mcp add --transport http multimodal https://mmaihot.com/api/mcp
-```
-
-ツール一覧を更新し、「multimodal で過去 48 時間に最も注目されたニュースを 5 件調べ、情報源の数と経緯をたどれるリンクを添えてください」と依頼します。他のクライアントでは [Streamable HTTP の設定手順](docs/install.md)を参照してください。
-
-</details>
-
-<a id="skills"></a>
-
-<details>
-<summary><strong>ローカルスキルを使う</strong>　日報を読む、コードを探す、関連研究を整理する</summary>
-
-[ZIP をダウンロード](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip)して展開するか、クローンしたリポジトリを開きます。ルートから該当のスキルとアーカイブを読むようエージェントに依頼します。日報と論文の要約は中国語です。
-
-| スキル | 依頼例 |
-| :--- | :--- |
-| [日報](skills/multimodal-daily-brief/SKILL.md) | 最新号で紹介された新モデルを分野ごとに日本語でまとめ、出典を添えてください。 |
-| [論文検索](skills/multimodal-paper-scout/SKILL.md) | コードを公開している身体性 AI の論文を 5 本探し、原文と GitHub へのリンクを添えてください。 |
-| [関連研究](skills/multimodal-related-work/SKILL.md) | ストリーミング動画理解の低遅延化手法をアプローチ別に整理し、BibTeX を添えてください。 |
-
-</details>
-
-[エージェント活用ガイド](docs/agent.md) · [接続手順](docs/install.md) · [公式サイトの MCP 案内（英語）](https://mmaihot.com/en/agent)
-
-## アーカイブと更新
-
-2026 年 12 月 1 日以降の[日報](daily/README.md)を発行日別に、[おすすめ論文](daily-papers/README.md)を紹介日別に保存しています。[arXiv の告知日](papers/README.md)も確認できます。データ分析には[分野別の JSON 索引](daily-papers/topics/index.json)をお使いください。
-
-[自動同期](.github/workflows/publish-research-hub.yml)は毎時と、北京時間（UTC+8）の 00:35、08:35 に実行します。日報とおすすめ論文には、それぞれ公開済みの最新号の日付を表示します。[同期の仕組み](docs/publishing.md) · [チェックサム](status.json)
-
-<p align="center"><strong>★ Star</strong> で保存すると、次回は GitHub のスター一覧から最新号を開けます。<br><a href="https://mmaihot.com/en/subscribe">メール購読</a> &nbsp; · &nbsp; <a href="https://mmaihot.com/feed/daily.xml">RSS</a> &nbsp; · &nbsp; <a href="https://mmaihot.com/en/feedback">誤りを報告</a></p>
-
-## 謝辞とライセンス
-
-サイトの基盤は [AIHOT](https://github.com/KKKKhazix/AIHOT)、アーカイブとエージェント連携は [AISafetyHot](https://github.com/wuyoscar/AISafetyHot) を参考にしました。実装と資料を公開してくださった両チームに感謝します。
-
-論文の選定と解説は Multimodal AI HOT が独自に行っています。記事、論文、画像の権利は各著者と出版社に帰属します。出典とライセンスの適用範囲は [NOTICE.md](NOTICE.md) と [LICENSE](LICENSE) をご確認ください。
+<sub>[出典](NOTICE.md)と[ライセンス](LICENSE)をご確認ください。</sub>

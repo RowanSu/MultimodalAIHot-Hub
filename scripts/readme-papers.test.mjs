@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { renderArchive, renderDigest, renderPapers, renderQuickStart, renderSpotlight, renderTrending } from "./readme-papers.mjs";
+import { renderArchive, renderDigest, renderPapers, renderSpotlight, renderTrending } from "./readme-papers.mjs";
 
 const day = "2026-12-18";
 const paper = (n, slug, stars) => ({
@@ -18,7 +18,7 @@ test("group shared PDFs while retaining both archive numbers, site records and c
     assert.doesNotMatch(body, /undefined|null|Paper 1/);
     assert.equal(body.match(/<details>/g).length, 2);
     assert.equal(body.match(/<\/details>/g).length, 2);
-    assert.match(body, /<summary>.*project1.*<\/summary>/);
+    assert.match(body, /<summary>.*1 (?:个代码仓库|repository|リポジトリ).*<\/summary>/);
     assert.deepEqual([...body.matchAll(/`(\d+)`/g)].map(m => m[1]), ["01", "03", "02"]);
     assert.equal(body.split("https://example.org/1").length - 1, 1);
     assert.match(body, /papers\/1>/);
@@ -27,7 +27,7 @@ test("group shared PDFs while retaining both archive numbers, site records and c
     assert.ok(body.includes("https://github.com/owner/project1"));
     assert.ok(body.includes(locale === "zh" ? "论文" : "Paper 3"));
   }
-  assert.match(renderSpotlight(day, rows, "zh"), /3 条推荐 · 2 篇原文 · 2 个方向 · 1 个仓库/);
+  assert.match(renderSpotlight(day, rows, "zh"), /3 条推荐去重后共 \*\*2 篇论文\*\*，覆盖 2 个方向，附 1 个代码仓库/);
 });
 
 test("spotlight shows up to three different topics and repositories, including projects with no stars", () => {
@@ -53,7 +53,7 @@ test("preserve fragments and keep external markup inside the paper entry", () =>
   assert.ok(renderSpotlight(day, [row], "zh").includes("B \\| C"));
 });
 
-test("digest uses its own date and locale, avoids repeated stories and falls back to original sources", () => {
+test("digest shows three distinct headlines and one link to the complete issue in the selected language", () => {
   const story = n => ({ title: "Item " + n, available: true, itemId: String(n) });
   const report = {
     key: "2026-12-17",
@@ -61,9 +61,9 @@ test("digest uses its own date and locale, avoids repeated stories and falls bac
     highlights: [story(1), { ...story(4), available: false, sourceUrl: "https://example.org/4" }, story(5), story(6), story(7)],
   };
   const body = renderDigest(report, "en", "https://site.example");
-  assert.deepEqual(body.match(/Item \d/g), ["Item 1", "Item 3", "Item 4", "Item 5", "Item 6"]);
+  assert.deepEqual(body.match(/Item \d/g), ["Item 1", "Item 3", "Item 4"]);
   assert.ok(body.includes("https://site.example/en/daily/2026-12-17"));
-  assert.ok(body.includes("https://example.org/4"));
+  assert.equal(body.match(/https?:\/\//g).length, 1);
   assert.match(renderDigest(null, "zh", "https://site.example"), /网站发布后/);
   assert.doesNotMatch(renderDigest({ ...report, sections: [], highlights: [] }, "en", "https://site.example"), /Item|undefined/);
 });
@@ -123,21 +123,15 @@ test("overlapping charts show one paper, and missing or malformed ranks add no s
   assert.doesNotMatch(renderSpotlight(day, [item], "zh"), /script|Hugging|alphaXiv|undefined/);
 });
 
-test("quick links use the latest published date of each archive independently", () => {
+test("citation downloads use the paper edition even when the digest is a day behind", () => {
   for (const locale of ["zh", "en", "ja"]) {
-    const links = renderQuickStart(day, 7, "2026-12-17", locale, "https://site.example");
-    assert.ok(links.includes("2026-12-17"));
-    assert.match(links, /href="#papers" title="2026-12-18">[^<]*7/);
-    assert.match(links, /href="#agent"/);
-    assert.doesNotMatch(links, /\|/);
     const spotlight = renderSpotlight(day, [paper(1, "video")], locale);
     for (const suffix of ["bib", "json", "md"]) assert.ok(spotlight.includes("daily-papers/2026/2026-12-18." + suffix));
-    assert.ok(spotlight.includes("daily-papers/README.md#dates"));
-    assert.doesNotMatch(links, /daily\/(2026\/)?2026-12-18/);
-    if (locale !== "zh") assert.ok(links.includes("https://site.example/en/daily/2026-12-17"));
-    if (locale === "zh") assert.ok(links.includes("daily/2026/2026-12-17.md"));
-    const pending = renderQuickStart(day, 7, null, locale);
-    assert.doesNotMatch(pending, /undefined|null|daily\/(2026\/)?2026-/);
+    assert.doesNotMatch(spotlight, /#offline|#agent|#papers/);
+    if (locale === "ja") continue;
+    const digest = renderDigest({ key: "2026-12-17", sections: [], highlights: [] }, locale, "https://site.example");
+    assert.ok(digest.includes(`https://site.example/${locale}/daily/2026-12-17`));
+    assert.doesNotMatch(digest, /2026-12-18/);
   }
 });
 
@@ -165,6 +159,7 @@ test("leaderboard uses the Beijing snapshot date and links five distinct story t
   for (const locale of ["zh", "en"]) {
     const body = renderTrending(board, locale, "https://site.example");
     assert.match(body, /2026-12-18/);
+    assert.ok(body.startsWith("<details>") && body.endsWith("</details>"));
     assert.deepEqual(body.match(/Story \d/g), ["Story 1", "Story 2", "Story 3", "Story 4", "Story 5"]);
     assert.ok(body.includes(`https://site.example/${locale}/story/id%2F1`));
     assert.ok(body.includes(locale === "zh" ? "7 个来源 · 12 篇报道" : "7 sources · 12 reports"));
@@ -172,5 +167,16 @@ test("leaderboard uses the Beijing snapshot date and links five distinct story t
     for (const invalid of [{ entries: [] }, { computedAt: "" }, { windowHours: 24 }]) {
       assert.equal(renderTrending({ ...board, ...invalid }, locale, "https://site.example"), null);
     }
+  }
+});
+
+test("an edition without chart data still previews three distinct papers in archive order", () => {
+  const rows = [paper(1, "audio"), paper(1, "audio"), paper(2, "video"), paper(3, "video"), paper(4, "video")];
+  for (const locale of ["zh", "en", "ja"]) {
+    const spotlight = renderSpotlight(day, rows, locale);
+    assert.deepEqual(spotlight.match(/Paper \d/g), ["Paper 1", "Paper 2", "Paper 3"]);
+    assert.doesNotMatch(spotlight, /undefined|Hugging|alphaXiv|GitHub/);
+    const groups = renderPapers(rows, locale);
+    assert.ok(groups.indexOf("picks-video") < groups.indexOf("picks-audio"));
   }
 });
