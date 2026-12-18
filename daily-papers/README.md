@@ -15,7 +15,7 @@
 ### 生成与 3D 建模　<sub>[117 条 · JSON](topics/generation.json)</sub>
 
 - 2026-12-18 · [超越试错：迈向可靠全模态视频生成的范式转变](<https://arxiv.org/abs/2612.25958>) · [GitHub ★&nbsp;6](<https://github.com/DAGroup-PKU/PixVerse-Omni>)
-- 2026-12-18 · [面向少步自回归视频生成的因果并行解码蒸馏](<https://arxiv.org/abs/2612.27215>)
+- 2026-12-18 · [面向少步自回归视频生成的因果并行解码蒸馏](<https://arxiv.org/abs/2612.27215>) · [GitHub ★&nbsp;1,155](<https://github.com/NVlabs/FastGen>)
 - 2026-12-18 · [IDEdit：面向忠实视频编辑的 IDentity 保持后训练方法](<https://arxiv.org/abs/2612.25016>)
 
 <a id="topic-video"></a>

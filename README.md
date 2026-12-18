@@ -21,7 +21,7 @@
 | 用途 | 快速开始 |
 | :--- | :--- |
 | **热点** | [近 48 小时](#trending) · [官网热榜](https://mmaihot.com/zh/hot) |
-| **日报** | [2026-12-17](daily/2026/2026-12-17.md) · [往期](daily/README.md) · [邮件订阅](https://mmaihot.com/zh/subscribe) |
+| **日报** | [2026-12-18](daily/2026/2026-12-18.md) · [往期](daily/README.md) · [邮件订阅](https://mmaihot.com/zh/subscribe) |
 | **论文** | [2026-12-18 · 30 条](#papers) · [历期推荐](daily-papers/README.md#dates) |
 | **引用** | [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [筛选导出](#offline) |
 | **Agent** | [在线 MCP](#agent) · [本地技能](#skills) · [ZIP](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip) |
@@ -42,7 +42,7 @@
 ## ⚡ 近 48 小时热点 · 2026-12-18
 
 1. [Google 发布网络安全专用模型 Gemini Titanium，48 小时发现逾百零日漏洞](<https://mmaihot.com/zh/story/b0f72aae-3f40-4d74-a8b5-232d41b4a481>)　<sub>67 个来源 · 82 篇报道</sub>
-2. [Google 支付 10 亿美元和解 FTC 儿童隐私指控](<https://mmaihot.com/zh/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>57 个来源 · 75 篇报道</sub>
+2. [Google 支付 10 亿美元和解 FTC 儿童隐私指控](<https://mmaihot.com/zh/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>58 个来源 · 76 篇报道</sub>
 3. [Lutnick 就英伟达芯片走私出席参议院听证，称 Alice Huang 将被起诉](<https://mmaihot.com/zh/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>32 个来源 · 74 篇报道</sub>
 4. [美国四州起诉 OpenAI 等 AI 公司，要求暂停高风险模型开发](<https://mmaihot.com/zh/story/c7bb26bc-ccd0-4a2a-8678-0fcdbcb7dce7>)　<sub>51 个来源 · 63 篇报道</sub>
 5. [Meta 发布 Muse Video 2 与 Muse Image 2 媒体模型](<https://mmaihot.com/zh/story/dba74662-5987-4cf5-8129-fc16ea461085>)　<sub>33 个来源 · 41 篇报道</sub>
@@ -67,15 +67,15 @@
 <a id="news"></a>
 
 <!-- today:start -->
-## 🗞️ 多模日报 · 2026-12-17
+## 🗞️ 多模日报 · 2026-12-18
 
-- [GPT-6.3 Astra 多模态测试：碎纸、打码截图与笔迹还原](<https://mmaihot.com/zh/items/lie1418rz0y56sqn8zk9yqeed>)　<sub>新智元</sub>
-- [Meta 发布 Muse Image 2 与 Muse Video 2，并通过 Muse 和 Meta API 开放](<https://mmaihot.com/zh/items/es2jmwg3326if5azffes808dj>)　<sub>TestingCatalog</sub>
-- [Chelsea Finn 宣布训练完成 Physical Intelligence 的 π₁ 多模态模型](<https://mmaihot.com/zh/items/j96rpcrbot11y9pqvwn6uw3rl>)　<sub>Chelsea Finn</sub>
-- [Google 发布 Gemini Live 1 与全双工 Gemini Live Duplex 1](<https://mmaihot.com/zh/items/tw16qxl2g02d3l031cdeqnhmv>)　<sub>9to5Google</sub>
-- [Epoch AI 测试研究数学推理扩展上限：GPT-6 Astra 与 GPT-6.2 Astra 在 FrontierMath Erdős 上的实验](<https://mmaihot.com/zh/items/wrzkyjla5g7hbou03f8t1qn6r>)　<sub>Epoch AI</sub>
+- [Mistral 发布 Mistral 5 Flash 与 Mistral 5 Nano 开放权重模型](<https://mmaihot.com/zh/items/g3djt8ybhasp6zftkley50l6u>)　<sub>AlphaSignal</sub>
+- [Anthropic 用数千个 Claude 智能体探索生命科学，公布 270 项潜在发现并资助独立验证](<https://mmaihot.com/zh/items/dtf5foeiezae61ylo4n26rbfy>)　<sub>X</sub>
+- [自变量发布 XRZero-G1 全身移动操作方案，用无本体采集数据训练跨机器人通用技能](<https://mmaihot.com/zh/items/ho04ggldwwbmy40bmwn7tikfr>)　<sub>凤凰网</sub>
+- [Meta 发布 Muse Realtime Voice 语音到语音模型](<https://mmaihot.com/zh/items/hij25rxo2rjc0pe90hrhx0mug>)　<sub>Meta AI Research</sub>
+- [TikTok因“老虎机式”成瘾算法遭欧盟创纪录的19亿欧元罚款](<https://mmaihot.com/zh/items/mhv73h0zgyokwsqu6g0nfb89p>)　<sub>cnBeta</sub>
 
-[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-17) · [本期 Markdown](daily/2026/2026-12-17.md) · [往期日报](daily/README.md) · [订阅 RSS](https://mmaihot.com/feed/daily.xml)
+[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-18) · [本期 Markdown](daily/2026/2026-12-18.md) · [往期日报](daily/README.md) · [订阅 RSS](https://mmaihot.com/feed/daily.xml)
 <!-- today:end -->
 
 <a id="agent"></a>
@@ -171,7 +171,7 @@ node scripts/read-papers.mjs --topic video --q streaming --limit 3 --format bibt
 <!-- papers:start -->
 ## 📚 每日论文推荐 · 2026-12-18
 
-**30 条推荐 · 28 篇原文 · 7 个方向 · 16 个代码仓库**
+**30 条推荐 · 28 篇原文 · 7 个方向 · 17 个代码仓库**
 
 每天从近期 arXiv 新作和往期研究中选论文。点标题读原文，点「速读」可查看 AI 解读依据的是全文还是摘要。
 
@@ -191,7 +191,7 @@ node scripts/read-papers.mjs --topic video --q streaming --limit 3 --format bibt
 
 `02` **[面向少步自回归视频生成的因果并行解码蒸馏](<https://arxiv.org/abs/2612.27215>)**<br>
 提出 Causal PDD 单阶段蒸馏框架，匹配因果教师轨迹与双向教师分布，提升少步自回归视频生成的长时一致性与多样性。<br>
-<sub>Chao Liu et al. · arXiv 2612.27215 · 2026-12-17 · [速读](<https://mmaihot.com/papers/arxiv%3A2612.27215>)</sub>
+<sub>Chao Liu et al. · arXiv 2612.27215 · 2026-12-17 · [速读](<https://mmaihot.com/papers/arxiv%3A2612.27215>) · [GitHub ★&nbsp;1,155](<https://github.com/NVlabs/FastGen>)</sub>
 
 `07` **[IDEdit：面向忠实视频编辑的 IDentity 保持后训练方法](<https://arxiv.org/abs/2612.25016>)**<br>
 提出 4D 保持评分 IDEdit，用于可靠评估视频编辑中的外观与时空结构保持，并通过数据筛选和强化微调提升编辑保真度。<br>

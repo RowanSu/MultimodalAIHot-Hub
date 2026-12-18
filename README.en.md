@@ -21,7 +21,7 @@
 | Task | Quick start |
 | :--- | :--- |
 | **Trending** | [Past 48 hours](#trending) · [Full rankings](https://mmaihot.com/en/hot) |
-| **Read** | [Daily digest · 2026-12-17](https://mmaihot.com/en/daily/2026-12-17) · [Archive](https://mmaihot.com/en/daily/archive) · [Email](https://mmaihot.com/en/subscribe) · [RSS](https://mmaihot.com/feed/daily.xml) |
+| **Read** | [Daily digest · 2026-12-18](https://mmaihot.com/en/daily/2026-12-18) · [Archive](https://mmaihot.com/en/daily/archive) · [Email](https://mmaihot.com/en/subscribe) · [RSS](https://mmaihot.com/feed/daily.xml) |
 | **Browse** | [2026-12-18 · 30 picks](#papers) · [By topic](daily-papers/README.md#topics) · [By date](daily-papers/README.md#dates) |
 | **Cite** | [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [Markdown](daily-papers/2026/2026-12-18.md) · [Export a subset](#offline) |
 | **Agents** | [Live MCP](#agent) · [Local skills](#skills) · [Download ZIP](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip) |
@@ -42,7 +42,7 @@
 ## ⚡ Trending in the past 48 hours · 2026-12-18
 
 1. [Google Releases Gemini Titanium, a Cybersecurity-Specific Model, Discovering More Than 100 Zero-Day Vulnerabilities in 48 Hours](<https://mmaihot.com/en/story/b0f72aae-3f40-4d74-a8b5-232d41b4a481>)　<sub>67 sources · 82 reports</sub>
-2. [Google pays \$1 billion to settle FTC children’s privacy charges](<https://mmaihot.com/en/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>57 sources · 75 reports</sub>
+2. [Google pays \$1 billion to settle FTC children’s privacy charges](<https://mmaihot.com/en/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>58 sources · 76 reports</sub>
 3. [Lutnick testifies at Senate hearing on Nvidia chip smuggling; Alice Huang to be indicted](<https://mmaihot.com/en/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>32 sources · 74 reports</sub>
 4. [Four U.S. states sue OpenAI and other AI companies, seeking a halt to high-risk model development](<https://mmaihot.com/en/story/c7bb26bc-ccd0-4a2a-8678-0fcdbcb7dce7>)　<sub>51 sources · 63 reports</sub>
 5. [Meta releases Muse Video 2 and Muse Image 2 media models](<https://mmaihot.com/en/story/dba74662-5987-4cf5-8129-fc16ea461085>)　<sub>33 sources · 41 reports</sub>
@@ -67,15 +67,15 @@
 <a id="news"></a>
 
 <!-- today:start -->
-## 🗞️ Multimodal Daily · 2026-12-17
+## 🗞️ Multimodal Daily · 2026-12-18
 
-- [GPT-6.3 Astra multimodal tests: shredded paper, redacted screenshots, and handwriting restoration](<https://mmaihot.com/en/items/lie1418rz0y56sqn8zk9yqeed>)　<sub>AI Era</sub>
-- [Meta released Muse Image 2 and Muse Video 2 and made them available through Muse and the Meta API.](<https://mmaihot.com/en/items/es2jmwg3326if5azffes808dj>)　<sub>TestingCatalog</sub>
-- [Chelsea Finn announces that training of Physical Intelligence's π₁ multimodal model is complete](<https://mmaihot.com/en/items/j96rpcrbot11y9pqvwn6uw3rl>)　<sub>Chelsea Finn</sub>
-- [Google Releases Gemini Live 1 and Full-Duplex Gemini Live Duplex 1](<https://mmaihot.com/en/items/tw16qxl2g02d3l031cdeqnhmv>)　<sub>9to5Google</sub>
-- [Epoch AI tests the limits of mathematical reasoning scaling: experiments with GPT-6 Astra and GPT-6.2 Astra on FrontierMath Erdős](<https://mmaihot.com/en/items/wrzkyjla5g7hbou03f8t1qn6r>)　<sub>Epoch AI</sub>
+- [Mistral releases open-weight models Mistral 5 Flash and Mistral 5 Nano](<https://mmaihot.com/en/items/g3djt8ybhasp6zftkley50l6u>)　<sub>AlphaSignal</sub>
+- [Anthropic uses thousands of Claude agents to explore the life sciences, announces 270 potential discoveries, and funds independent verification](<https://mmaihot.com/en/items/dtf5foeiezae61ylo4n26rbfy>)　<sub>X</sub>
+- [X Square Robotics releases XRZero-G1, a whole-body mobile manipulation solution that trains cross-robot generalizable skills using embodiment-free collected data](<https://mmaihot.com/en/items/ho04ggldwwbmy40bmwn7tikfr>)　<sub>Phoenix Net</sub>
+- [Meta Releases Muse Realtime Voice Speech-to-Speech Model](<https://mmaihot.com/en/items/hij25rxo2rjc0pe90hrhx0mug>)　<sub>Meta AI Research</sub>
+- [TikTok hit with record €1.9 billion EU fine over 'slot-machine' addictive algorithms](<https://mmaihot.com/en/items/mhv73h0zgyokwsqu6g0nfb89p>)　<sub>cnBeta</sub>
 
-[Read this issue](https://mmaihot.com/en/daily/2026-12-17) · [All digests](https://mmaihot.com/en/daily/archive) · [Daily RSS](https://mmaihot.com/feed/daily.xml)
+[Read this issue](https://mmaihot.com/en/daily/2026-12-18) · [All digests](https://mmaihot.com/en/daily/archive) · [Daily RSS](https://mmaihot.com/feed/daily.xml)
 <!-- today:end -->
 
 <a id="agent"></a>
@@ -167,7 +167,7 @@ The December 18, 2026 archive returned [Harmonizing Past and Present](https://ar
 <!-- papers:start -->
 ## 📚 Daily paper picks · 2026-12-18
 
-**30 picks · 28 distinct papers · 7 topics · 16 GitHub repos**
+**30 picks · 28 distinct papers · 7 topics · 17 GitHub repos**
 
 Each edition pairs recent arXiv papers with earlier work. Titles open the originals. The overview labels AI guides based on the full paper or just the abstract.
 
@@ -185,7 +185,7 @@ Each edition pairs recent arXiv papers with earlier work. Titles open the origin
 <sub>Lionel Deng et al. · arXiv 2612.25958 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.25958>) · [GitHub ★&nbsp;6](<https://github.com/DAGroup-PKU/PixVerse-Omni>)</sub>
 
 `02` **[Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](<https://arxiv.org/abs/2612.27215>)**<br>
-<sub>Chao Liu et al. · arXiv 2612.27215 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27215>)</sub>
+<sub>Chao Liu et al. · arXiv 2612.27215 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27215>) · [GitHub ★&nbsp;1,155](<https://github.com/NVlabs/FastGen>)</sub>
 
 `07` **[IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing](<https://arxiv.org/abs/2612.25016>)**<br>
 <sub>Yidong Huang et al. · arXiv 2612.25016 · 2026-12-16 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.25016>)</sub>

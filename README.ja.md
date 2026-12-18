@@ -21,7 +21,7 @@
 | 使い方 | すぐに開く |
 | :--- | :--- |
 | **話題** | [直近 48 時間のランキング（英語）](https://mmaihot.com/en/hot) |
-| **日報** | [中国語版 · 2026-12-17](daily/2026/2026-12-17.md) · [英語版](https://mmaihot.com/en/daily/2026-12-17) · [過去の日報](daily/README.md) · [RSS](https://mmaihot.com/feed/daily.xml) |
+| **日報** | [中国語版 · 2026-12-18](daily/2026/2026-12-18.md) · [英語版](https://mmaihot.com/en/daily/2026-12-18) · [過去の日報](daily/README.md) · [RSS](https://mmaihot.com/feed/daily.xml) |
 | **論文** | [2026-12-18 · 30 件](#papers) · [分野別](daily-papers/README.md#topics) · [日付別](daily-papers/README.md#dates) |
 | **引用** | [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [Markdown](daily-papers/2026/2026-12-18.md) · [絞り込み](#offline) |
 | **AI** | [MCP 検索](#agent) · [スキル](#skills) · [ZIP](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip) |
@@ -123,7 +123,7 @@ node scripts/read-papers.mjs --topic video --q streaming --limit 3 --format bibt
 <!-- papers:start -->
 ## 📚 毎日のおすすめ論文 · 2026-12-18
 
-**30 件の推薦 · 28 本の論文 · 7 分野 · 16 件のリポジトリ**
+**30 件の推薦 · 28 本の論文 · 7 分野 · 17 件のリポジトリ**
 
 最近の arXiv 論文に加え、過去の研究も紹介します。タイトルから原文へ移動できます。英語版では AI 解説の根拠が全文か要旨かを確認できます。
 
@@ -141,7 +141,7 @@ node scripts/read-papers.mjs --topic video --q streaming --limit 3 --format bibt
 <sub>Lionel Deng et al. · arXiv 2612.25958 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.25958>) · [GitHub ★&nbsp;6](<https://github.com/DAGroup-PKU/PixVerse-Omni>)</sub>
 
 `02` **[Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](<https://arxiv.org/abs/2612.27215>)**<br>
-<sub>Chao Liu et al. · arXiv 2612.27215 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.27215>)</sub>
+<sub>Chao Liu et al. · arXiv 2612.27215 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.27215>) · [GitHub ★&nbsp;1,155](<https://github.com/NVlabs/FastGen>)</sub>
 
 `07` **[IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing](<https://arxiv.org/abs/2612.25016>)**<br>
 <sub>Yidong Huang et al. · arXiv 2612.25016 · 2026-12-16 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.25016>)</sub>
