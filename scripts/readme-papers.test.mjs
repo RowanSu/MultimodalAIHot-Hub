@@ -14,17 +14,20 @@ test("group shared PDFs while retaining both archive numbers, site records and c
   const third = { ...paper(3, "video"), id: "doi:3", titleZh: "论文", url: first.url };
   const rows = [first, paper(2, "audio"), third];
   for (const locale of ["zh", "en", "ja"]) {
-    const body = renderPapers(day, rows, locale);
-    assert.doesNotMatch(body, /<details>|undefined|null|Paper 1/);
+    const body = renderPapers(rows, locale);
+    assert.doesNotMatch(body, /undefined|null|Paper 1/);
+    assert.equal(body.match(/<details>/g).length, 2);
+    assert.equal(body.match(/<\/details>/g).length, 2);
+    assert.match(body, /<summary>.*project1.*<\/summary>/);
     assert.deepEqual([...body.matchAll(/`(\d+)`/g)].map(m => m[1]), ["01", "03", "02"]);
     assert.equal(body.split("https://example.org/1").length - 1, 1);
     assert.match(body, /papers\/1>/);
     assert.match(body, /papers\/3>/);
-    assert.ok(body.includes("daily-papers/2026/2026-12-18.bib"));
+    assert.ok(renderSpotlight(day, rows, locale).includes("daily-papers/2026/2026-12-18.bib"));
     assert.ok(body.includes("https://github.com/owner/project1"));
     assert.ok(body.includes(locale === "zh" ? "论文" : "Paper 3"));
   }
-  assert.match(renderPapers(day, rows, "zh"), /3 条推荐 · 2 篇原文 · 2 个方向 · 1 个代码仓库/);
+  assert.match(renderSpotlight(day, rows, "zh"), /3 条推荐 · 2 篇原文 · 2 个方向 · 1 个仓库/);
 });
 
 test("spotlight shows up to three different topics and repositories, including projects with no stars", () => {
@@ -41,10 +44,12 @@ test("spotlight shows up to three different topics and repositories, including p
 
 test("preserve fragments and keep external markup inside the paper entry", () => {
   const row = { ...paper(1, "video", 1), url: "https://example.org/p#section", title: "[A]\n# B | C", line: "<details>摘要</details>" };
-  const body = renderPapers(day, [row], "zh");
+  const body = renderPapers([row], "zh");
   assert.ok(body.includes("https://example.org/p#section"));
   assert.ok(body.includes("&lt;details&gt;"));
-  assert.doesNotMatch(body, /^# B|<details>|30 条推荐/m);
+  assert.doesNotMatch(body, /^# B|30 条推荐/m);
+  assert.equal(body.match(/<details>/g).length, 1);
+  assert.doesNotMatch(renderSpotlight(day, [row], "zh"), /<details>|^# B/m);
   assert.ok(renderSpotlight(day, [row], "zh").includes("B \\| C"));
 });
 
@@ -92,6 +97,20 @@ test("spotlight separates daily chart rank, alphaXiv Hot and repository stars", 
   }
 });
 
+test("paper previews link to the localized reading and code without repeating a project", () => {
+  const row = { ...paper(1, "video", 10), line: "处理实时帧" };
+  row.metrics.huggingfaceLists = { daily: { key: day, rank: 1 } };
+  for (const locale of ["zh", "en", "ja"]) {
+    const language = locale === "zh" ? "zh" : "en";
+    const preview = renderSpotlight(day, [row], locale);
+    assert.equal(preview.includes(row.line), locale === "zh");
+    assert.equal(preview.match(/github.com\/owner\/project1/g).length, 1);
+    for (const body of [preview, renderPapers([row], locale)]) {
+      assert.ok(body.includes(`https://example.org/${language}/papers/1`));
+    }
+  }
+});
+
 test("overlapping charts show one paper, and missing or malformed ranks add no signals", () => {
   const item = paper(1, "video", 11);
   item.metrics.huggingfaceLists = { daily: { key: "2026-12-17", rank: 2 } };
@@ -108,13 +127,15 @@ test("quick links use the latest published date of each archive independently", 
   for (const locale of ["zh", "en", "ja"]) {
     const links = renderQuickStart(day, 7, "2026-12-17", locale, "https://site.example");
     assert.ok(links.includes("2026-12-17"));
-    assert.ok(links.includes("daily-papers/2026/2026-12-18.bib"));
-    assert.ok(links.includes("daily-papers/2026/2026-12-18.json"));
-    assert.ok(links.includes("daily-papers/README.md#dates"));
-    assert.match(links, /2026-12-18 · 7 /);
+    assert.match(links, /href="#papers" title="2026-12-18">[^<]*7/);
+    assert.match(links, /href="#agent"/);
+    assert.doesNotMatch(links, /\|/);
+    const spotlight = renderSpotlight(day, [paper(1, "video")], locale);
+    for (const suffix of ["bib", "json", "md"]) assert.ok(spotlight.includes("daily-papers/2026/2026-12-18." + suffix));
+    assert.ok(spotlight.includes("daily-papers/README.md#dates"));
     assert.doesNotMatch(links, /daily\/(2026\/)?2026-12-18/);
     if (locale !== "zh") assert.ok(links.includes("https://site.example/en/daily/2026-12-17"));
-    if (locale !== "en") assert.ok(links.includes("daily/2026/2026-12-17.md"));
+    if (locale === "zh") assert.ok(links.includes("daily/2026/2026-12-17.md"));
     const pending = renderQuickStart(day, 7, null, locale);
     assert.doesNotMatch(pending, /undefined|null|daily\/(2026\/)?2026-/);
   }

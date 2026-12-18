@@ -326,7 +326,7 @@ for (const [filename, locale] of [["README.md", "zh"], ["README.en.md", "en"], [
   const spotlight = renderSpotlight(latestDay, latest, locale);
   readme = readme.replace(spotlightBlock, () => `<!-- spotlight:start -->\n${spotlight}\n<!-- spotlight:end -->`);
   if (!paperBlock.test(readme)) throw new Error(`${filename} is missing papers:start/end markers`);
-  const block = renderPapers(latestDay, latest, locale, site);
+  const block = renderPapers(latest, locale, site);
   files.set(filename, readme.replace(paperBlock, () => `<!-- papers:start -->\n${block}\n<!-- papers:end -->`));
 }
 for (const [filename, content] of files) {

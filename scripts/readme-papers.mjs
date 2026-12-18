@@ -1,38 +1,32 @@
 // Source numbers belong to the archive. Different IDs sometimes point to the same PDF.
 const labels = {
   zh: {
-    title: "每日论文推荐", picks: "条推荐", originals: "篇原文", topics: "个方向", repos: "个代码仓库",
-    spotlight: "本期论文看点", signal: "社区", paper: "论文原文", list: "英文原题与完整作者", archive: "往期推荐",
-    read: "速读", back: "论文目录", other: "其他", more: "更多论文",
-    guide: "每天从近期 arXiv 新作和往期研究中选论文。点标题读原文，点「速读」可查看 AI 解读依据的是全文还是摘要。",
-    note: "标题日期为推荐日。每篇下方标注 arXiv 公告日或会议录用日。相同原文合并展示，保留清单序号。★ 为收录时的 Star 数。",
+    title: "每日论文推荐", picks: "条推荐", originals: "篇原文", topics: "个方向", repos: "个仓库",
+    archive: "往期", read: "速读", code: "代码", other: "其他", more: "更多论文",
+    guide: "按方向展开本期论文", note: "标题日期为推荐日，每篇标注 arXiv 公告日或会议录用日。同一原文合并展示。榜单名次与 Star 数取自收录时。",
   },
   en: {
-    title: "Daily paper picks", picks: "picks", originals: "distinct papers", topics: "topics", repos: "GitHub repos",
-    spotlight: "Paper highlights", signal: "Source", paper: "Paper", list: "Full author list", archive: "Archive",
-    read: "Overview", back: "All topics", other: "Other", more: "More papers",
-    guide: "Each edition pairs recent arXiv papers with earlier work. Titles open the originals. The overview labels AI guides based on the full paper or just the abstract.",
-    note: "The heading shows the pick date. Each paper shows its arXiv announcement or acceptance date when known. Shared links keep all list numbers. Stars reflect the count at indexing.",
+    title: "Paper picks", picks: "picks", originals: "papers", topics: "topics", repos: "repos",
+    archive: "Archive", read: "Overview", code: "Code", other: "Other", more: "More papers",
+    guide: "Browse this edition by topic", note: "Shared links keep all list numbers. Dates refer to arXiv announcements or conference acceptance. Ranks and stars reflect the time of indexing.",
   },
   ja: {
-    title: "毎日のおすすめ論文", picks: "件の推薦", originals: "本の論文", topics: "分野", repos: "件のリポジトリ",
-    spotlight: "注目論文", signal: "サイト", paper: "論文", list: "著者一覧", archive: "過去の推薦",
-    read: "英語で読む", back: "分野一覧", other: "その他", more: "この分野の論文",
-    guide: "最近の arXiv 論文に加え、過去の研究も紹介します。タイトルから原文へ移動できます。英語版では AI 解説の根拠が全文か要旨かを確認できます。",
-    note: "見出しは推薦日、各論文の日付は arXiv の告知日または採択日です。同じ原文は番号を残してまとめています。★ は収録時のスター数です。",
+    title: "おすすめ論文", picks: "件の推薦", originals: "本", topics: "分野", repos: "リポジトリ",
+    archive: "過去の推薦", read: "英語で読む", code: "コード", other: "その他", more: "この分野の論文",
+    guide: "分野別に論文を読む", note: "同じ原文は一覧の番号を残してまとめています。日付は arXiv の告知日または採択日です。順位とスター数は収録時点の値です。",
   },
 };
 
 const topics = {
-  "world-model": ["🌍", "World Models", "世界モデル"],
-  video: ["🎬", "Video Understanding", "動画理解"],
-  "vision-language": ["👁️", "Vision & Language", "画像と言語"],
-  generation: ["🎨", "Generation & 3D", "生成と 3D"],
-  embodied: ["🦾", "Spatial & Embodied AI", "空間理解と身体性"],
-  interdisciplinary: ["🔬", "Interdisciplinary", "学際研究"],
-  audio: ["🎧", "Audio & Speech", "音声・音響"],
-  foundation: ["🧠", "General Research", "基礎研究"],
-  agent: ["🤖", "Agents", "エージェント"],
+  "world-model": ["World Models", "世界モデル"],
+  video: ["Video Understanding", "動画理解"],
+  "vision-language": ["Vision & Language", "画像と言語"],
+  generation: ["Generation & 3D", "生成と 3D"],
+  embodied: ["Spatial & Embodied AI", "空間理解と身体性"],
+  interdisciplinary: ["Interdisciplinary", "学際研究"],
+  audio: ["Audio & Speech", "音声・音響"],
+  foundation: ["General Research", "基礎研究"],
+  agent: ["Agents", "エージェント"],
 };
 
 // External paper text must not close a link or start a new Markdown block.
@@ -70,12 +64,14 @@ function indexPapers(rows) {
 export function renderSpotlight(day, rows, locale) {
   const t = labels[locale];
   const base = `daily-papers/${day.slice(0, 4)}/${day}`;
-  const all = { zh: `全部 ${rows.length} 条 ↓`, en: `All ${rows.length} picks ↓`, ja: `全 ${rows.length} 件を見る ↓` }[locale];
+  const all = { zh: "完整清单", en: `All ${rows.length} picks`, ja: `全 ${rows.length} 件` }[locale];
   const originals = indexPapers(rows);
   const leads = new Map();
-  const include = (item, signal) => {
-    if (!leads.has(item)) leads.set(item, []);
-    leads.get(item).push(signal);
+  const include = (item, signal, project) => {
+    if (!leads.has(item)) leads.set(item, { signals: [], projects: new Set() });
+    const lead = leads.get(item);
+    lead.signals.push(signal);
+    if (project) lead.projects.add(project);
   };
   const daily = item => item.paper.metrics?.huggingfaceLists?.daily;
   const alpha = item => item.paper.metrics?.alphaxivHot?.position;
@@ -84,11 +80,11 @@ export function renderSpotlight(day, rows, locale) {
     .sort((a, b) => daily(b).key.localeCompare(daily(a).key) || daily(a).rank - daily(b).rank)[0];
   if (hf) {
     const { key, rank } = daily(hf);
-    include(hf, link("Hugging&nbsp;Face", hf.paper.metrics.huggingface?.url) + `<br><sub>${key.slice(5).replace("-", "/")} · #${rank}</sub>`);
+    include(hf, link("Hugging&nbsp;Face", hf.paper.metrics.huggingface?.url) + ` ${key.slice(5).replace("-", "/")} · #${rank}`);
   }
   const hot = originals.filter(item => validRank(alpha(item))).sort((a, b) => alpha(a) - alpha(b))[0];
   if (hot) {
-    include(hot, link("alphaXiv", hot.paper.metrics.alphaxiv?.url) + `<br><sub>Hot · #${alpha(hot)}</sub>`);
+    include(hot, link("alphaXiv", hot.paper.metrics.alphaxiv?.url) + ` Hot · #${alpha(hot)}`);
   }
   const projects = originals.flatMap(item => [...item.repos.values()].map(repo => ({ item, repo })))
     .sort((a, b) => (b.repo.stars ?? 0) - (a.repo.stars ?? 0));
@@ -101,67 +97,70 @@ export function renderSpotlight(day, rows, locale) {
     if (topicsSeen.has(topic) || reposSeen.has(key)) continue;
     topicsSeen.add(topic);
     reposSeen.add(key);
-    const stars = Number.isInteger(repo.stars) && repo.stars > 0 ? `<br><sub>★ ${repo.stars.toLocaleString("en-US")}</sub>` : "";
-    include(item, link("GitHub", "https://github.com/" + repo.repository) + stars);
+    const stars = Number.isInteger(repo.stars) && repo.stars > 0 ? ` ★ ${repo.stars.toLocaleString("en-US")}` : "";
+    include(item, link("GitHub", "https://github.com/" + repo.repository) + stars, key);
   }
 
-  const lines = [];
-  if (leads.size) {
-    const note = {
-      zh: "名次取自收录时的社区榜单，GitHub 显示当时的 Star 总数。日榜日期可能早于推荐日。",
-      en: "Ranks and star counts are snapshots. A daily chart may predate the picks.",
-      ja: "順位とスター数は収録時点の値です。ランキングの日付と推薦日は異なる場合があります。",
-    }[locale];
-    lines.push(`## 🔥 ${t.spotlight} · ${day}`, "", `<sub>${note}</sub>`, "", `| ${t.signal} | ${t.paper} |`, "| :--- | :--- |");
-    for (const [{ paper }, signals] of leads) {
-      lines.push(`| ${signals.join("<br>")} | **${link(title(paper, locale), paper.url)}** |`);
+  const topicCount = new Set(originals.map(item => item.paper.topics[0]?.slug ?? "other")).size;
+  const repoCount = new Set(originals.flatMap(item => [...item.repos.keys()])).size;
+  const stats = [`${rows.length} ${t.picks}`];
+  if (rows.length > originals.length) stats.push(`${originals.length} ${t.originals}`);
+  stats.push(`${topicCount} ${t.topics}`, `${repoCount} ${t.repos}`);
+  const lines = [
+    `## <img src="assets/papers.svg" width="24" alt=""> ${t.title} · ${day}`, "",
+    `**${stats.join(" · ")}**`, "",
+  ];
+  for (const [{ paper, entries, repos }, { signals, projects }] of leads) {
+    const actions = [link(t.read, readerUrl(entries[0], locale))];
+    for (const [key, repo] of repos) {
+      if (!projects.has(key)) actions.push(link(t.code, "https://github.com/" + repo.repository));
     }
-    lines.push("");
+    lines.push(`**${link(title(paper, locale), paper.url)}**<br>`);
+    if (locale === "zh" && paper.line) lines.push(reading(paper.line) + "<br>");
+    lines.push(`<sub>${[...signals, ...actions].join(" &nbsp; · &nbsp; ")}</sub>`, "");
   }
-  lines.push(`**[${all}](#papers)** · [BibTeX](${base}.bib) · [JSON](${base}.json) · [${t.archive}](daily-papers/README.md)`);
+  const filter = { zh: "筛选导出", en: "Filter", ja: "絞り込み" }[locale];
+  lines.push(`[${all}](${base}.md) · [BibTeX](${base}.bib) · [JSON](${base}.json) · [${filter}](#offline) · [${t.archive}](daily-papers/README.md#dates)`);
   return lines.join("\n");
 }
 
-export function renderPapers(day, rows, locale, site = "https://mmaihot.com") {
+function readerUrl(entry, locale) {
+  return entry.site?.replace(/\/(?:zh\/|en\/)?papers\//, locale === "zh" ? "/zh/papers/" : "/en/papers/");
+}
+
+export function renderPapers(rows, locale, site = "https://mmaihot.com") {
   const t = labels[locale];
-  const base = `daily-papers/${day.slice(0, 4)}/${day}`;
   const groups = new Map();
   const originals = indexPapers(rows);
-  const projects = new Set();
   for (const item of originals) {
     const topic = item.paper.topics[0];
     const slug = topic?.slug ?? "other";
     if (!/^[a-z0-9-]+$/.test(slug)) throw new Error("Invalid topic anchor");
     if (!groups.has(slug)) {
-      const [icon, en, ja] = Object.hasOwn(topics, slug) ? topics[slug] : ["📖", slug, slug];
+      const [en, ja] = Object.hasOwn(topics, slug) ? topics[slug] : [slug, slug];
       const zh = slug === "generation" ? "生成与 3D 建模" : topic?.name || slug;
       const name = topic ? { zh, en, ja }[locale] : t.other;
-      groups.set(slug, { slug, icon, name: text(name), items: [] });
+      groups.set(slug, { slug, name: text(name), items: [] });
     }
     groups.get(slug).items.push(item);
-    for (const repo of item.repos.keys()) projects.add(repo);
   }
-  const stats = [`${rows.length} ${t.picks}`];
-  if (originals.length < rows.length) stats.push(`${originals.length} ${t.originals}`);
-  stats.push(`${groups.size} ${t.topics}`, `${projects.size} ${t.repos}`);
-  const lines = [
-    `## 📚 ${t.title} · ${day}`, "",
-    `**${stats.join(" · ")}**`, "",
-    t.guide, "",
-    [...groups.values()].map(g => `[${g.name} ${g.items.length}](#picks-${g.slug})`).join(" · "), "",
-    `[${t.list}](${base}.md) · [BibTeX](${base}.bib) · [JSON](${base}.json) · [${t.archive}](daily-papers/README.md)`, "",
-    `<sub>${t.note}</sub>`, "",
-  ];
+  const lines = [`### ${t.guide}`, ""];
   for (const group of groups.values()) {
-    const more = group.slug === "other" ? "" : `[${t.more}](${site}/${locale === "zh" ? "zh" : "en"}/papers?direction=${group.slug}) · `;
-    lines.push(`<a id="picks-${group.slug}"></a>`, "", `### ${group.icon} ${group.name}　<sub>${more}[↑](#papers)</sub>`, "");
+    const count = group.items.length;
+    const total = { zh: `${count} 篇`, en: count === 1 ? "1 paper" : `${count} papers`, ja: `${count} 本` }[locale];
+    const more = group.slug === "other" ? "" : `[${t.more} ↗](${site}/${locale === "zh" ? "zh" : "en"}/papers?direction=${group.slug})`;
+    const projects = [...new Set(group.items.flatMap(({ repos }) =>
+      [...repos.values()].map(repo => repo.repository.split("/")[1])))].filter(name => name.length <= 24).slice(0, 2);
+    const preview = projects.length ? " &nbsp; · &nbsp; " + projects.slice(0, locale === "zh" ? 2 : 1).join(" &nbsp; / &nbsp; ") : "";
+    lines.push(`<a id="picks-${group.slug}"></a>`, "", "<details>",
+      `<summary><strong>${group.name}</strong> &nbsp; <sub>${total}${preview}</sub></summary>`, "");
     for (const { paper, entries, repos } of group.items) {
       const numbers = entries.map(entry => `\`${entry.number}\``).join(" ");
       const authors = paper.authors ?? [];
       const author = authors.length > 2 ? text(authors[0]) + " et al." : authors.map(text).join(", ");
       const meta = [author, text(paper.venue), text(paper.date)];
       for (const entry of entries) {
-        const url = locale === "zh" ? entry.site : entry.site.replace("/papers/", "/en/papers/");
+        const url = readerUrl(entry, locale);
         meta.push(link(t.read + (entries.length > 1 ? " " + entry.number : ""), url));
       }
       for (const repo of repos.values()) meta.push(repoLink(repo, "GitHub"));
@@ -169,8 +168,10 @@ export function renderPapers(day, rows, locale, site = "https://mmaihot.com") {
       if (locale === "zh" && paper.line) lines.push(reading(paper.line) + "<br>");
       lines.push(`<sub>${meta.filter(Boolean).join(" · ")}</sub>`, "");
     }
+    if (more) lines.push(more, "");
+    lines.push("</details>", "");
   }
-  lines.push(`[↑ ${t.back}](#papers)`);
+  lines.push(`<sub>${t.note}</sub>`);
   return lines.join("\n");
 }
 
@@ -194,9 +195,9 @@ export function renderTrending(board, locale, site) {
     if (stories.size === 5) break;
   }
   if (!stories.size) return null;
-  const heading = en ? "Trending in the past 48 hours" : "近 48 小时热点";
+  const heading = en ? "48h trends" : "近 48 小时热点";
   const more = en ? "Full rankings" : "完整热榜";
-  return [`## ⚡ ${heading} · ${day}`, "", ...stories.values(), "",
+  return [`## <img src="assets/trending.svg" width="24" alt=""> ${heading} · ${day}`, "", ...stories.values(), "",
     `[${more}](${site}/${locale}/hot) · [${en ? "Latest digest" : "最近一期日报"}](#news)`].join("\n");
 }
 
@@ -213,52 +214,33 @@ export function renderDigest(report, locale, site) {
     if (!key || stories.has(key) || !item.title) continue;
     const href = item.available && item.itemId ? `${site}/${locale}/items/${encodeURIComponent(item.itemId)}` : item.sourceUrl;
     const source = text(item.sourceName?.split(" · ")[0]);
-    stories.set(key, `- ${link(text(item.title), href)}${source ? "　<sub>" + source + "</sub>" : ""}`);
+    stories.set(key, `- ${link(en ? text(item.title) : reading(item.title), href)}${source ? "　<sub>" + source + "</sub>" : ""}`);
     if (stories.size === 5) break;
   }
   const links = en
     ? `[Read this issue](${latest}) · [All digests](${site}/en/daily/archive) · [Daily RSS](${site}/feed/daily.xml)`
     : `[阅读完整日报](${latest}) · [本期 Markdown](daily/${day.slice(0, 4)}/${day}.md) · [往期日报](daily/README.md) · [订阅 RSS](${site}/feed/daily.xml)`;
-  return [`## 🗞️ ${en ? "Multimodal Daily" : "多模日报"} · ${day}`, "", ...stories.values(), "", links].join("\n");
+  return [`## <img src="assets/daily.svg" width="24" alt=""> ${en ? "Daily digest" : "多模日报"} · ${day}`, "", ...stories.values(), "", links].join("\n");
 }
 
 // The digest can lag the paper edition. Never use today's date to construct a file link.
 export function renderQuickStart(day, count, digest, locale, site = "https://mmaihot.com") {
-  const path = `daily-papers/${day.slice(0, 4)}/${day}`;
-  const issue = digest ? `daily/${digest.slice(0, 4)}/${digest}.md` : "daily/README.md";
-  const english = digest ? `${site}/en/daily/${digest}` : `${site}/en/daily`;
-  const feed = `${site}/feed/daily.xml`;
-  const files = `[BibTeX](${path}.bib) · [JSON](${path}.json) · [Markdown](${path}.md)`;
-  const archive = "daily-papers/README.md";
-  const zip = "https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip";
-  const entries = {
-    zh: [
-      ["用途", "快速开始"],
-      ["热点", `[近 48 小时](#trending) · [官网热榜](${site}/zh/hot)`],
-      ["日报", `[${digest ?? "日报归档"}](${issue}) · [往期](daily/README.md) · [邮件订阅](${site}/zh/subscribe)`],
-      ["论文", `[${day} · ${count} 条](#papers) · [历期推荐](${archive}#dates)`],
-      ["引用", `[BibTeX](${path}.bib) · [JSON](${path}.json) · [筛选导出](#offline)`],
-      ["Agent", `[在线 MCP](#agent) · [本地技能](#skills) · [ZIP](${zip})`],
-    ],
-    en: [
-      ["Task", "Quick start"],
-      ["Trending", `[Past 48 hours](#trending) · [Full rankings](${site}/en/hot)`],
-      ["Read", `[Daily digest${digest ? " · " + digest : ""}](${english}) · [Archive](${site}/en/daily/archive) · [Email](${site}/en/subscribe) · [RSS](${feed})`],
-      ["Browse", `[${day} · ${count} picks](#papers) · [By topic](${archive}#topics) · [By date](${archive}#dates)`],
-      ["Cite", `${files} · [Export a subset](#offline)`],
-      ["Agents", `[Live MCP](#agent) · [Local skills](#skills) · [Download ZIP](${zip})`],
-    ],
-    ja: [
-      ["使い方", "すぐに開く"],
-      ["話題", `[直近 48 時間のランキング（英語）](${site}/en/hot)`],
-      ["日報", `[中国語版${digest ? " · " + digest : ""}](${issue}) · [英語版](${english}) · [過去の日報](daily/README.md) · [RSS](${feed})`],
-      ["論文", `[${day} · ${count} 件](#papers) · [分野別](${archive}#topics) · [日付別](${archive}#dates)`],
-      ["引用", `${files} · [絞り込み](#offline)`],
-      ["AI", `[MCP 検索](#agent) · [スキル](#skills) · [ZIP](${zip})`],
-    ],
+  const lang = locale === "zh" ? "zh" : "en";
+  const homepage = `${site}/${lang}`;
+  const chinese = digest ? `daily/${digest.slice(0, 4)}/${digest}.md` : "daily/README.md";
+  const english = digest ? `${homepage}/daily/${digest}` : `${homepage}/daily`;
+  const issue = locale === "zh" ? chinese : english;
+  const words = {
+    zh: ["打开官网 ↗", `论文精选 (${count})`, "新闻日报", "48h 热榜", "接入 Agent", "邮件订阅"],
+    en: ["Explore ↗", `${count} paper picks`, "Daily digest", "Trending", "Agents", "Subscribe"],
+    ja: ["公式サイト ↗", `おすすめ ${count} 件`, "日報（英語）", "話題", "エージェント", "メール購読"],
   }[locale];
-  const [head, ...body] = entries;
-  return [`| ${head.join(" | ")} |`, "| :--- | :--- |", ...body.map(([task, links]) => `| **${task}** | ${links} |`)].join("\n");
+  const urls = [homepage, "#papers", issue, locale === "ja" ? `${homepage}/hot` : "#trending", "#agent", `${homepage}/subscribe`];
+  const links = urls.map((url, i) => {
+    const date = i === 1 ? day : i === 2 ? digest : null;
+    return `<a href="${url}"${date ? ` title="${date}"` : ""}>${words[i].replaceAll(" ", "&nbsp;")}</a>`;
+  });
+  return `<p align="center"><strong>${links.join(" &emsp; ")}</strong></p>`;
 }
 
 export function renderArchive(editions, byTopic = new Map()) {
