@@ -60,20 +60,20 @@
         "daily": {
           "key": "2026-12-17",
           "rank": 4,
-          "upvotes": 41,
-          "observedAt": "2026-12-17T19:10:44.111Z"
+          "upvotes": 42,
+          "observedAt": "2026-12-18T00:41:39.911Z"
         },
         "weekly": {
           "key": "2026-W51",
-          "rank": 17,
-          "upvotes": 41,
-          "observedAt": "2026-12-17T19:10:44.111Z"
+          "rank": 16,
+          "upvotes": 42,
+          "observedAt": "2026-12-18T00:41:39.911Z"
         },
         "monthly": {
           "key": "2026-12",
-          "rank": 81,
-          "upvotes": 41,
-          "observedAt": "2026-12-17T19:10:44.111Z"
+          "rank": 75,
+          "upvotes": 42,
+          "observedAt": "2026-12-18T00:41:39.911Z"
         }
       },
       "github": {
@@ -85,8 +85,8 @@
       },
       "huggingface": {
         "url": "https://huggingface.co/papers/2612.26075",
-        "upvotes": 41,
-        "observedAt": "2026-12-17T19:10:44.111Z"
+        "upvotes": 42,
+        "observedAt": "2026-12-18T00:41:39.911Z"
       },
       "codeOrigin": "huggingface"
     },
@@ -165,7 +165,7 @@
           "key": "2026-W51",
           "rank": 32,
           "upvotes": 25,
-          "observedAt": "2026-12-17T19:10:44.111Z"
+          "observedAt": "2026-12-18T00:41:39.911Z"
         }
       },
       "github": {
@@ -178,7 +178,7 @@
       "huggingface": {
         "url": "https://huggingface.co/papers/2612.15490",
         "upvotes": 25,
-        "observedAt": "2026-12-17T19:10:44.111Z"
+        "observedAt": "2026-12-18T00:41:39.911Z"
       },
       "codeOrigin": "huggingface"
     },
@@ -2240,5 +2240,586 @@
     },
     "huggingFaceTrending": false,
     "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2612.04204",
+    "kind": "arxiv",
+    "title": "CORO-V: Consistent Orientations of Multiple Objects in Video",
+    "titleZh": "CORO-V：视频中多物体的一致朝向估计",
+    "line": "CORO-V利用场景上下文与跨帧旋转一致性，在视频中联合估计多物体朝向，并构建数据集与基准。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.04204",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-03T04:25:33.366199+00:00",
+    "url": "https://arxiv.org/abs/2612.04204",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.04204",
+    "authors": [
+      "Taha Koleilat",
+      "Alborz Rezazadeh Sereshkeh",
+      "Srinivas Parthasarathy",
+      "Sowndarya Sundar",
+      "Bryan A. Plummer",
+      "Kah Kuen Fu",
+      "Jim Thomas",
+      "Ahmed Abdelreheem"
+    ],
+    "arxivId": "2612.04204",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "tracking",
+        "zh": "定位跟踪",
+        "en": "Tracking"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.04204",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T09:10:40.438Z"
+      },
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.04204",
+        "upvotes": 2,
+        "observedAt": "2026-12-03T23:10:31.071Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.04349",
+    "kind": "arxiv",
+    "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+    "titleZh": "从正确视角看运动：用问题对齐的相对轨迹改进MLLM的4D理解",
+    "line": "提出Quartet4D，用与问题视角对齐的相对轨迹增强MLLM的4D问答，在DSI-Bench和VLM4D上稳定提升。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.04349",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-03T10:25:40.333307+00:00",
+    "url": "https://arxiv.org/abs/2612.04349",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.04349",
+    "authors": [
+      "Woojeong Jin",
+      "Ho-Deok Jang",
+      "Inwoong Lee",
+      "Taeoh Kim",
+      "Dongyoon Wee",
+      "Minho Shim",
+      "Seungryong Kim"
+    ],
+    "arxivId": "2612.04349",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.04349",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T11:10:49.585Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 38,
+          "upvotes": 73,
+          "observedAt": "2026-12-18T00:41:39.911Z"
+        }
+      },
+      "github": {
+        "stars": 17,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:13:02.304Z",
+        "repository": "cvlab-kaist/Quartet4D"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.04349",
+        "upvotes": 73,
+        "observedAt": "2026-12-18T00:41:39.911Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "title:1835aaa4c738c3f5d462a07a29a136e18d6676cf6aa52b9ec2f47bf3ebec4c5b",
+    "kind": "conference",
+    "title": "DeRVOS: Decoupling Consistent Trajectory Generation and Multimodal Understanding for Referring Video Object Segmentation",
+    "titleZh": "DeRVOS：解耦一致轨迹生成与多模态理解的指代视频目标分割",
+    "line": "DeRVOS将指代视频目标分割解耦为一致轨迹生成与多模态理解两支，并用轨迹对齐与隐式选择模块连接，在MeViS等基准上取得最优。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T10:25:59.452933+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Cheng_DeRVOS_Decoupling_Consistent_Trajectory_Generation_and_Multimodal_Understanding_for_Referring_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3A1835aaa4c738c3f5d462a07a29a136e18d6676cf6aa52b9ec2f47bf3ebec4c5b",
+    "authors": [
+      "Cheng, Wenxuan",
+      "Dai, Ming",
+      "Lu, Huimin",
+      "Yang, Wankou"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Cheng_DeRVOS_Decoupling_Consistent_Trajectory_Generation_and_Multimodal_Understanding_for_Referring_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "tracking",
+        "zh": "定位跟踪",
+        "en": "Tracking"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Cheng_DeRVOS_Decoupling_Consistent_Trajectory_Generation_and_Multimodal_Understanding_for_Referring_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.00917",
+    "kind": "arxiv",
+    "title": "Can VLMs Reason When to Stop for Human Safety?",
+    "titleZh": "VLM在人类安全面前能推理何时停止吗？",
+    "line": "提出VESPER视频基准，评估VLM在人类安全优先下预测伤害并决定机器人是否停止的能力，发现20个VLM均表现不佳。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-02T10:25:35.432481+00:00",
+    "url": "https://arxiv.org/pdf/2612.00917",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.00917",
+    "authors": [
+      "Ryo Hachiuma",
+      "Arun George Zachariah",
+      "Barnaby Simkin",
+      "Jibin Rajan Varghese",
+      "Fu-En Yang",
+      "Chi-Pin Huang",
+      "Yu-Chiang Frank Wang",
+      "Yusuke Hirota"
+    ],
+    "arxivId": "2612.00917",
+    "conferenceUrl": "https://arxiv.org/pdf/2612.00917",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "anomaly",
+        "zh": "异常理解",
+        "en": "Anomaly Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.00917",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T11:11:06.334Z"
+      },
+      "paperLinks": {
+        "arxivId": "2612.00917",
+        "matched": true,
+        "pdfUrl": "https://arxiv.org/pdf/2612.00917"
+      },
+      "conferenceAuthority": "official",
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.00917",
+        "upvotes": 8,
+        "observedAt": "2026-12-13T00:07:31.904Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2611.40972",
+    "kind": "arxiv",
+    "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+    "titleZh": "DriveStreamBench：评估流式驾驶视频中用户条件触发的看护与告警",
+    "line": "提出流式驾驶视频基准DriveStreamBench，按四个认知层级评估VLM能否持续监控并按用户条件触发告警，发现现有模型均未达标。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-01T10:25:53.091182+00:00",
+    "url": "https://openreview.net/pdf?id=CBbit0ejvP",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.40972",
+    "authors": [
+      "Yi Wang",
+      "Xin Zhao",
+      "Tian Meng",
+      "Rui Dai",
+      "Chi Zhang",
+      "Cui Tang",
+      "Bingzheng Liu",
+      "Fucheng Wang",
+      "Haopeng Zhang",
+      "Ruidong Ding",
+      "Yang Li",
+      "Kaikui Liu",
+      "Xiangxiang Chu"
+    ],
+    "arxivId": "2611.40972",
+    "conferenceUrl": "https://openreview.net/pdf?id=CBbit0ejvP",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      },
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "streaming",
+        "zh": "实时理解",
+        "en": "Streaming"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.40972",
+        "likes": 1,
+        "views": 4,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T14:11:01.734Z"
+      },
+      "paperLinks": {
+        "matched": true,
+        "projectUrl": "https://github.com/AMAP-ML/DriveStreamBench"
+      },
+      "conferenceAuthority": "official",
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 54,
+          "upvotes": 55,
+          "observedAt": "2026-12-18T00:41:39.911Z"
+        }
+      },
+      "github": {
+        "stars": 83,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:11:26.977Z",
+        "repository": "AMAP-ML/DriveStreamBench"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.40972",
+        "upvotes": 55,
+        "observedAt": "2026-12-18T00:41:39.911Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2611.40933",
+    "kind": "arxiv",
+    "title": "LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant",
+    "titleZh": "LiveCue：你的VLM其实是一个主动式流式助手",
+    "line": "无需训练，用简单设计组织冻结VLM的已有能力，即可在流式视频中按用户意图主动判断何时报告事件。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2611.40933",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T10:25:53.170607+00:00",
+    "url": "https://arxiv.org/abs/2611.40933",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.40933",
+    "authors": [
+      "Yuandong Yang",
+      "Xiangyu Zeng",
+      "Yuhan Zhu",
+      "Zhiqiu Zhang",
+      "Guowei Tang",
+      "Haoran Chen",
+      "Qingyi Si",
+      "Jiaqi Wang",
+      "Limin Wang"
+    ],
+    "arxivId": "2611.40933",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "action-event",
+        "zh": "动作事件",
+        "en": "Actions & Events"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "streaming",
+        "zh": "实时理解",
+        "en": "Streaming"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.40933",
+        "likes": 0,
+        "views": 9,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T11:11:06.852Z"
+      },
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.40933",
+        "upvotes": 24,
+        "observedAt": "2026-12-09T13:10:44.936Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2611.41446",
+    "kind": "arxiv",
+    "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
+    "titleZh": "ReSQue：面向流式视频KV缓存压缩的代表性代理查询",
+    "line": "ReSQue学习可复用代理查询以压缩流式视频KV缓存，在多数长视频问答设置中取得最佳或并列最佳准确率。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2611.41446",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T10:25:52.539352+00:00",
+    "url": "https://arxiv.org/abs/2611.41446",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.41446",
+    "authors": [
+      "Daehyeon Choi",
+      "Sangwoo Youn",
+      "Chanho Park",
+      "Jaihoon Kim",
+      "Phillip Y. Lee",
+      "Byung-Kwan Lee",
+      "Minhyuk Sung"
+    ],
+    "arxivId": "2611.41446",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "long-video",
+        "zh": "长视频",
+        "en": "Long Video"
+      },
+      {
+        "id": "streaming",
+        "zh": "实时理解",
+        "en": "Streaming"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.41446",
+        "likes": 1,
+        "views": 6,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T15:11:13.481Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 5,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:11:29.125Z",
+        "repository": "KAIST-Visual-AI-Group/ReSQue"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.41446",
+        "upvotes": 17,
+        "observedAt": "2026-12-07T07:11:03.001Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
   }
 ]

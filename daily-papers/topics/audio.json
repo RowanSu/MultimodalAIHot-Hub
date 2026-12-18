@@ -2590,5 +2590,238 @@
     },
     "huggingFaceTrending": true,
     "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "title:537faf7ec7bcad3d57f1ebbbc6afd897ef2be547148fb195adf043e84cba3a62",
+    "kind": "conference",
+    "title": "DASH: Dual-View Self-Distillation with Multi-Layer Hidden Representations for Robust Speech Recognition Jaeeun Baik, Ui-Hyeop Shin, Jiwon Lee, Woocheol Jeong, Hyung-Min Park",
+    "titleZh": "DASH：利用多层隐藏表示的双视图自蒸馏用于鲁棒语音识别",
+    "line": "论文提出DASH，一种利用多层隐藏表示进行双视图自蒸馏的方法，用于鲁棒语音识别。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "Interspeech 2026",
+    "date": null,
+    "dateType": "accepted",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-03T10:26:02.67243+00:00",
+    "url": "https://www.isca-archive.org/interspeech_2026/baik26_interspeech.html",
+    "site": "https://mmaihot.com/papers/title%3A537faf7ec7bcad3d57f1ebbbc6afd897ef2be547148fb195adf043e84cba3a62",
+    "authors": [],
+    "arxivId": null,
+    "conferenceUrl": "https://www.isca-archive.org/interspeech_2026/baik26_interspeech.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      }
+    ],
+    "metrics": {
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-03"
+  },
+  {
+    "id": "title:20e3cab9139ac1cbbae893d61dc6d3375a2fb7b9fa48c0407488bc165ff3f9ac",
+    "kind": "arxiv",
+    "title": "DIFFA-2: A Practical Diffusion Large Language Model for General Audio Understanding",
+    "titleZh": "DIFFA-2：面向通用音频理解的实用扩散大型语言模型",
+    "line": "提出扩散式大型音频语言模型DIFFA-2，通过升级语音编码器、双适配器与四阶段课程训练，在通用音频理解上优于DIFFA并可比自回归模型。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T22:25:47.385672+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.235.pdf",
+    "site": "https://mmaihot.com/papers/title%3A20e3cab9139ac1cbbae893d61dc6d3375a2fb7b9fa48c0407488bc165ff3f9ac",
+    "authors": [
+      "Jiaming Zhou",
+      "Xuxin Cheng",
+      "Shiwan Zhao",
+      "Yuhang Jia",
+      "Cao Liu",
+      "Ke Zeng",
+      "Xunliang Cai",
+      "Yong Qin"
+    ],
+    "arxivId": "2601.23161",
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.235.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      },
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "arxivId": "2601.23161",
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.235.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "github": {
+        "stars": 84,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:15:45.371Z",
+        "repository": "NKU-HLT/DIFFA"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2601.23161",
+        "upvotes": 10,
+        "observedAt": "2026-12-13T19:50:07.577Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-03"
+  },
+  {
+    "id": "title:6beb7a47de5b9c075453789d087dd095530ad09ca28da6743aeb656b46892740",
+    "kind": "conference",
+    "title": "DLRG@DravidianLangTech 2026: Dual-Purpose Whisper Adaptation for Tamil Dialect Identification and Dialectal Speech Recognition",
+    "titleZh": "DLRG@DravidianLangTech 2026：双用途Whisper适配用于泰米尔语方言识别与方言语音识别",
+    "line": "本文用单一泰米尔语适配的Whisper Medium模型统一完成方言识别与方言ASR两项任务。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T22:25:47.63427+00:00",
+    "url": "https://aclanthology.org/2026.dravidianlangtech-1.33.pdf",
+    "site": "https://mmaihot.com/papers/title%3A6beb7a47de5b9c075453789d087dd095530ad09ca28da6743aeb656b46892740",
+    "authors": [],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.dravidianlangtech-1.33.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      },
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.dravidianlangtech-1.33.pdf"
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:20:56.490Z",
+        "repository": "abhinavgulisetty/tamil-dialect-asr"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-03"
+  },
+  {
+    "id": "title:2fdb984e8b23a0dd5845ee556f567dbb532acc972aff4a0a0ab73ec9880a023e",
+    "kind": "conference",
+    "title": "Cross-Modal Robustness Transfer (CMRT): Training Robust Speech Translation Models Using Adversarial Text Abderrahmane Issam, Yusuf Can Semerci, Jan Scholtes, Gerasimos Spanakis",
+    "titleZh": "跨模态鲁棒性迁移（CMRT）：利用对抗文本训练鲁棒语音翻译模型",
+    "line": "论文提出跨模态鲁棒性迁移（CMRT），用对抗文本训练鲁棒语音翻译模型。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "Interspeech 2026",
+    "date": null,
+    "dateType": "accepted",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-03T10:26:02.711193+00:00",
+    "url": "https://www.isca-archive.org/interspeech_2026/issam26_interspeech.html",
+    "site": "https://mmaihot.com/papers/title%3A2fdb984e8b23a0dd5845ee556f567dbb532acc972aff4a0a0ab73ec9880a023e",
+    "authors": [],
+    "arxivId": null,
+    "conferenceUrl": "https://www.isca-archive.org/interspeech_2026/issam26_interspeech.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      }
+    ],
+    "metrics": {
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-01"
   }
 ]

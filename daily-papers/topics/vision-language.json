@@ -2890,5 +2890,647 @@
     },
     "huggingFaceTrending": false,
     "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2612.04209",
+    "kind": "arxiv",
+    "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+    "titleZh": "PaddleOCR-VL-1.8：更高精度、更快推理、更广语言覆盖的文档解析",
+    "line": "PaddleOCR-VL-1.8通过四边形版面检测与重建识别数据，提升文档解析精度、速度与语言覆盖。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.04209",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-03T04:25:33.336568+00:00",
+    "url": "https://arxiv.org/abs/2612.04209",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.04209",
+    "authors": [
+      "Cheng Cui",
+      "Zhichao Liu",
+      "Yubo Zhang",
+      "Mengjie Wang",
+      "Jiyu Zhuang",
+      "Yizhan Huang",
+      "Changda Zhou",
+      "Yannian Fu",
+      "Qunyi Xie",
+      "Xiaolong Ma",
+      "Hongbin Zhang",
+      "Yi Yang",
+      "Lei Jia"
+    ],
+    "arxivId": "2612.04209",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "document",
+        "zh": "文档OCR",
+        "en": "Documents & OCR"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.04209",
+        "likes": 0,
+        "views": 16,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T09:10:40.850Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 94537,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:13:39.310Z",
+        "repository": "PaddlePaddle/PaddleOCR"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.04209",
+        "upvotes": 17,
+        "observedAt": "2026-12-08T02:11:04.187Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.02438",
+    "kind": "arxiv",
+    "title": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
+    "titleZh": "SniffQA：对气味混合物中隐藏来源的嗅闻与推理",
+    "line": "论文提出视觉-嗅觉-语言问答基准SniffQA及仿生方法SniffTrace，在未见混合物上显著优于基线。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.02438",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-02T10:25:35.38689+00:00",
+    "url": "https://arxiv.org/abs/2612.02438",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.02438",
+    "authors": [
+      "Like Liu",
+      "Shriram Damodaran",
+      "Soumyaratna Debnath",
+      "Jiayi Sun",
+      "Lin Wang"
+    ],
+    "arxivId": "2612.02438",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.02438",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T11:11:06.748Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 7,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:11:56.710Z",
+        "repository": "EmPACTLab/SniffQA"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.02438",
+        "upvotes": 7,
+        "observedAt": "2026-12-03T04:10:30.670Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-03"
+  },
+  {
+    "id": "title:fedf1cf67c333d4944d65ba4b84ca59c6c1291339c3c7ec9d4dddeb43b1ad6d5",
+    "kind": "arxiv",
+    "title": "CrossVL: Complexity-Aware Feature Routing and Paired Curriculum for Cross-View Vision-Language Detection",
+    "titleZh": "CrossVL：面向跨视角视觉语言检测的复杂度感知特征路由与配对课程学习",
+    "line": "CrossVL用复杂度感知路径聚合与配对课程学习，提升VLM跨视角文本引导检测的鲁棒性。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T10:25:59.576893+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_CrossVL_Complexity-Aware_Feature_Routing_and_Paired_Curriculum_for_Cross-View_Vision-Language_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3Afedf1cf67c333d4944d65ba4b84ca59c6c1291339c3c7ec9d4dddeb43b1ad6d5",
+    "authors": [
+      "Zhipeng Liu",
+      "Chunbo Luo"
+    ],
+    "arxivId": "2605.09802",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_CrossVL_Complexity-Aware_Feature_Routing_and_Paired_Curriculum_for_Cross-View_Vision-Language_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.09802",
+        "likes": 2,
+        "views": 19,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T10:11:13.538Z"
+      },
+      "paperLinks": {
+        "arxivId": "2605.09802",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_CrossVL_Complexity-Aware_Feature_Routing_and_Paired_Curriculum_for_Cross-View_Vision-Language_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:12:03.812Z",
+        "repository": "1nyourlife/CrossVL"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
+  },
+  {
+    "id": "title:b46df667fd42be9f4d5b8ac7dcf39a75fa8174ff237c45e319a7bd599b1ab10b",
+    "kind": "conference",
+    "title": "CulturalMenuBench: Probing the Knowledge-Application Gap in Multimodal Culinary Reasoning",
+    "titleZh": "CulturalMenuBench：探测多模态烹饪推理中的知识-应用鸿沟",
+    "line": "提出含4870项、10种语言、18个地区的文化菜单基准，发现多模态模型识别准确率超94%但区域菜系归因最高仅56%。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T22:25:48.054962+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1875.pdf",
+    "site": "https://mmaihot.com/papers/title%3Ab46df667fd42be9f4d5b8ac7dcf39a75fa8174ff237c45e319a7bd599b1ab10b",
+    "authors": [
+      "Bo Zeng",
+      "Linfeng Gao",
+      "Peiqin Lin",
+      "Yu Zhao",
+      "Mingyan Zeng",
+      "Yu Tong",
+      "Xintong Wang",
+      "Linlong Xu",
+      "Longyue Wang",
+      "Weihua Luo",
+      "Qinggang Zhang",
+      "Jinsong Su"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.1875.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "multi-image",
+        "zh": "多图理解",
+        "en": "Multi-image"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1875.pdf"
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:52:57.728Z",
+        "repository": "BobTsang-NLP/CulturalMenuBench"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
+  },
+  {
+    "id": "title:08a02b78b405d36edacfc58d508716b03235272977183a9cf2b96aa0afafa41e",
+    "kind": "conference",
+    "title": "Culturally Grounded Image Captioning in Indigenous Languages with Vision-Language Models: Cascaded and Single-Stage Approaches",
+    "titleZh": "面向原住民语言的视觉语言模型文化接地图像描述：级联与单阶段方法",
+    "line": "论文比较级联VLM加机器翻译与PaliGemma 2单阶段微调两种原住民语言图像描述方案，发现级联方法在数据稀缺下更强。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T22:25:47.615342+00:00",
+    "url": "https://aclanthology.org/2026.americasnlp-6.23.pdf",
+    "site": "https://mmaihot.com/papers/title%3A08a02b78b405d36edacfc58d508716b03235272977183a9cf2b96aa0afafa41e",
+    "authors": [],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.americasnlp-6.23.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.americasnlp-6.23.pdf"
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:13:41.366Z",
+        "repository": "MirelleB/InclusionVLM"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
+  },
+  {
+    "id": "title:dccba2eaf047e874e3e826d2a92cf15a41b56b7590089af2a69db40d798ae3e1",
+    "kind": "conference",
+    "title": "Culturally-Aware Image Captioning for Guaraní with Multimodal Prompting: IUHoosiers at AmericasNLP 2026",
+    "titleZh": "面向Guaraní的文化感知图像描述与多模态提示：IUHoosiers在AmericasNLP 2026",
+    "line": "针对Guaraní低资源语言图像描述，用BM25检索文化语法资源注入VLM提示，无需微调即获第一。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T22:25:47.614599+00:00",
+    "url": "https://aclanthology.org/2026.americasnlp-6.21.pdf",
+    "site": "https://mmaihot.com/papers/title%3Adccba2eaf047e874e3e826d2a92cf15a41b56b7590089af2a69db40d798ae3e1",
+    "authors": [],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.americasnlp-6.21.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.americasnlp-6.21.pdf"
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:09:31.085Z",
+        "repository": "victorshi119/Cultural_Image_Captions_2026"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
+  },
+  {
+    "id": "title:748abb8ad5734a0245d9ed30bdf7f23719573785f152152be55f3aff7d27746a",
+    "kind": "conference",
+    "title": "CultureVLM: Characterizing and Improving Cultural Understanding of Vision-Language Models",
+    "titleZh": "CultureVLM：刻画并提升视觉语言模型的文化理解能力",
+    "line": "构建CultureVerse文化基准并微调出CultureVLM，显著提升视觉语言模型的跨文化理解且不损通用性能。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T22:25:48.026058+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1603.pdf",
+    "site": "https://mmaihot.com/papers/title%3A748abb8ad5734a0245d9ed30bdf7f23719573785f152152be55f3aff7d27746a",
+    "authors": [
+      "Shudong Liu",
+      "Yiqiao Jin",
+      "Cheng LI",
+      "Qingsong Wen",
+      "Lichao Sun",
+      "Haipeng Chen",
+      "Derek F. Wong",
+      "Jindong Wang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.1603.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1603.pdf"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
+  },
+  {
+    "id": "title:25b72636731ccecfc12853a9045a6376205a193e68a45dd8e1e09b053af1da0f",
+    "kind": "arxiv",
+    "title": "Cross-modal Identity Mapping: Minimizing Information Loss in Modality Conversion via Reinforcement Learning",
+    "titleZh": "跨模态身份映射：通过强化学习最小化模态转换中的信息损失",
+    "line": "提出CIM强化学习框架，以图文检索相似度衡量信息损失，无需额外标注即可提升LVLM图像描述质量。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T10:25:59.374741+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jia_Cross-modal_Identity_Mapping_Minimizing_Information_Loss_in_Modality_Conversion_via_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3A25b72636731ccecfc12853a9045a6376205a193e68a45dd8e1e09b053af1da0f",
+    "authors": [
+      "Haonan Jia",
+      "Shichao Dong",
+      "Xin Dong",
+      "Zenghui Sun",
+      "Jin Wang",
+      "Jinsong Lan",
+      "Xiaoyong Zhu",
+      "Bo Zheng",
+      "Kaifu Zhang"
+    ],
+    "arxivId": "2603.01696",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jia_Cross-modal_Identity_Mapping_Minimizing_Information_Loss_in_Modality_Conversion_via_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.01696",
+        "likes": 10,
+        "views": 127,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T17:10:56.974Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.01696",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jia_Cross-modal_Identity_Mapping_Minimizing_Information_Loss_in_Modality_Conversion_via_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 5,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:16:11.062Z",
+        "repository": "Jia-hn/CIM"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.01696",
+        "upvotes": 0,
+        "observedAt": "2026-12-13T17:11:23.795Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-01"
+  },
+  {
+    "id": "title:67ad86c7f027b47f348ee6d019e0bf9e204320cfedf2fc6b16a5cd4226648b0d",
+    "kind": "arxiv",
+    "title": "CrossHOI-Bench: A Unified Benchmark for HOI Evaluation across Vision-Language Models and HOI-Specific Methods",
+    "titleZh": "CrossHOI-Bench：跨视觉语言模型与HOI专用方法的统一HOI评测基准",
+    "line": "提出多项选择式HOI基准CrossHOI-Bench，统一评测VLM与专用方法，揭示二者互补优劣。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T10:25:59.339574+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lei_CrossHOI-Bench_A_Unified_Benchmark_for_HOI_Evaluation_across_Vision-Language_Models_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3A67ad86c7f027b47f348ee6d019e0bf9e204320cfedf2fc6b16a5cd4226648b0d",
+    "authors": [
+      "Qinqian Lei",
+      "Bo Wang",
+      "Robby T. Tan"
+    ],
+    "arxivId": "2508.18753",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lei_CrossHOI-Bench_A_Unified_Benchmark_for_HOI_Evaluation_across_Vision-Language_Models_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2508.18753",
+        "likes": 7,
+        "views": 150,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T18:11:19.977Z"
+      },
+      "paperLinks": {
+        "arxivId": "2508.18753",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lei_CrossHOI-Bench_A_Unified_Benchmark_for_HOI_Evaluation_across_Vision-Language_Models_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 6,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:20:42.449Z",
+        "repository": "ChelsieLei/CrossHOI-Bench"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-01"
   }
 ]

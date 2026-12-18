@@ -73,28 +73,28 @@
       "huggingfaceLists": {
         "daily": {
           "key": "2026-12-17",
-          "rank": 22,
-          "upvotes": 5,
-          "observedAt": "2026-12-17T19:10:44.111Z"
+          "rank": 23,
+          "upvotes": 6,
+          "observedAt": "2026-12-18T00:41:39.911Z"
         },
         "weekly": {
           "key": "2026-W51",
-          "rank": 99,
-          "upvotes": 5,
-          "observedAt": "2026-12-17T19:10:44.111Z"
+          "rank": 95,
+          "upvotes": 6,
+          "observedAt": "2026-12-18T00:41:39.911Z"
         }
       },
       "github": {
-        "stars": 3,
+        "stars": 5,
         "stars7d": null,
         "baselineAt": null,
-        "observedAt": "2026-12-17T06:10:47.313Z",
+        "observedAt": "2026-12-17T21:10:45.852Z",
         "repository": "taoszhang/JevAgent"
       },
       "huggingface": {
         "url": "https://huggingface.co/papers/2612.26255",
-        "upvotes": 5,
-        "observedAt": "2026-12-17T19:10:44.111Z"
+        "upvotes": 6,
+        "observedAt": "2026-12-18T00:41:39.911Z"
       },
       "codeOrigin": "huggingface"
     },
@@ -167,9 +167,9 @@
       "huggingfaceLists": {
         "weekly": {
           "key": "2026-W51",
-          "rank": 89,
+          "rank": 91,
           "upvotes": 7,
-          "observedAt": "2026-12-17T19:10:44.111Z"
+          "observedAt": "2026-12-18T00:41:39.911Z"
         }
       },
       "github": {
@@ -182,7 +182,7 @@
       "huggingface": {
         "url": "https://huggingface.co/papers/2612.14829",
         "upvotes": 7,
-        "observedAt": "2026-12-17T19:10:44.111Z"
+        "observedAt": "2026-12-18T00:41:39.911Z"
       },
       "codeOrigin": "huggingface"
     },
@@ -2613,5 +2613,1047 @@
     },
     "huggingFaceTrending": true,
     "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "title:52c903fb45b0d64c2da5bc7e6ad4bda0aa3bbbe73e6e0257e43740d2928fadfb",
+    "kind": "conference",
+    "title": "DORA: A Dual-Objective Reinforcement Learning Framework for Effective and Efficient Multimodal Agentic Search",
+    "titleZh": "DORA：面向高效多模态智能体搜索的双目标强化学习框架",
+    "line": "提出双目标强化学习框架DORA，联合优化搜索质量与答案正确性，减少冗余搜索调用。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T22:25:47.108623+00:00",
+    "url": "https://aclanthology.org/2026.acl-long.605.pdf",
+    "site": "https://mmaihot.com/papers/title%3A52c903fb45b0d64c2da5bc7e6ad4bda0aa3bbbe73e6e0257e43740d2928fadfb",
+    "authors": [
+      "Guangming Qin",
+      "Yuhao Deng",
+      "Yukun Zhao",
+      "Zhenyang Li",
+      "Junfeng Wang",
+      "Dawei Yin",
+      "Ye Yuan",
+      "Guoren Wang",
+      "Yizhou Yan",
+      "Chengliang Chai",
+      "Lei Cao"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.acl-long.605.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.acl-long.605.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "title:6b3c9e52367949fbf67033e688e841d12f899609c262c31e44db6f2c3545148c",
+    "kind": "arxiv",
+    "title": "DYNAMO: Dynamic Skill-Tool Evolution for Vision-Language Agents",
+    "titleZh": "Dynamo：面向视觉语言智能体的动态技能-工具演化",
+    "line": "Dynamo让冻结VLM在少量标注样本上自我检查，演化推理技能与视觉工具库，在20个模型-基准设置上平均提升5.6个准确率点。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T22:25:47.728481+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.774.pdf",
+    "site": "https://mmaihot.com/papers/title%3A6b3c9e52367949fbf67033e688e841d12f899609c262c31e44db6f2c3545148c",
+    "authors": [
+      "Yutao Sun",
+      "Yanting Miao",
+      "Hao-Xuan Ma",
+      "Mengyu Zhou",
+      "Mingshuai Chen",
+      "Tiancheng Zhao",
+      "Dexin Wang",
+      "Lei Lv",
+      "Li Xu",
+      "Xiaoxi Jiang",
+      "Guanjun Jiang"
+    ],
+    "arxivId": "2606.30185",
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.774.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "arxivId": "2606.30185",
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.774.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "title:74d11ed992927968d6be7638fb65460b256210f5484320ae26db52ec74540f09",
+    "kind": "conference",
+    "title": "\" I Strongly Suspect This Website Is a Scam\": Benchmarking PII Leakage and Detection without Defense in Autonomous Web Agents",
+    "titleZh": "“我强烈怀疑这个网站是骗局”：自主网页智能体中的PII泄露与检测基准评测（无防御）",
+    "line": "论文构建Scammer4U基准，发现四个前沿网页智能体在无隐私指引下关键PII泄露率达54–93%，且存在检测-行动差距。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:31.675718+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.1739.pdf",
+    "site": "https://mmaihot.com/papers/title%3A74d11ed992927968d6be7638fb65460b256210f5484320ae26db52ec74540f09",
+    "authors": [
+      "Soham Roy",
+      "Sarthakbrata Halder",
+      "Arya Bharaty",
+      "Vaibhav Bhaskar",
+      "Yash Sinha",
+      "Dhruv Kumar",
+      "Srikant Panda",
+      "Murari Mandal"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.1739.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "web",
+        "zh": "网页操作",
+        "en": "Web"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1739.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:33:12.278Z",
+        "repository": "sohambuilds/llmsocialengg"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.00985",
+    "kind": "arxiv",
+    "title": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+    "titleZh": "Manina-4B-HD-1.0：在1,280视觉token预算下的单次移动GUI定位",
+    "line": "提出4B参数单次前向移动GUI定位模型，在1,280视觉token预算下显著降低图标定位错误并提升端到端任务通过率。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.00985",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-02T10:25:35.484192+00:00",
+    "url": "https://arxiv.org/abs/2612.00985",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.00985",
+    "authors": [
+      "Henry Yuan"
+    ],
+    "arxivId": "2612.00985",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      },
+      {
+        "id": "mobile",
+        "zh": "移动操作",
+        "en": "Mobile"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.00985",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T11:11:05.576Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 6203,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:11:52.477Z",
+        "repository": "onehumanbeing/esp32-iphone-agent"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.00985",
+        "upvotes": 4,
+        "observedAt": "2026-12-02T23:10:52.591Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.02012",
+    "kind": "arxiv",
+    "title": "RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents",
+    "titleZh": "RoboEscape：为长时程机器人使用智能体生成可验证密室",
+    "line": "RoboEscape生成可验证密室环境，用于评测长时程机器人使用智能体的探索、线索组合与物理交互能力。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.02012",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-02T10:25:35.460954+00:00",
+    "url": "https://arxiv.org/abs/2612.02012",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.02012",
+    "authors": [
+      "Kaining Ying",
+      "Lihong Lin",
+      "Haonan Han",
+      "Zhiquan Wu",
+      "Junyan He",
+      "Chen Xin",
+      "Guanglu Wan",
+      "Jie Hu",
+      "Henghui Ding"
+    ],
+    "arxivId": "2612.02012",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.02012",
+        "likes": 0,
+        "views": 3,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T11:11:05.815Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 29,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:11:53.918Z",
+        "repository": "FudanCVL/RoboEscape"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.02012",
+        "upvotes": 13,
+        "observedAt": "2026-12-04T07:10:57.283Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.02084",
+    "kind": "arxiv",
+    "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+    "titleZh": "Sage-Interaction：具备智能体任务委派能力的全模态交互模型",
+    "line": "提出全双工交互全模态模型，前端实时对话并将长时任务异步委派后台执行，在FD-Bench V1.5等评测取得领先。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.02084",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-02T10:25:35.616083+00:00",
+    "url": "https://arxiv.org/abs/2612.02084",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.02084",
+    "authors": [
+      "Luxin Xu",
+      "Zhiqiu Zhang",
+      "Song Dai",
+      "Futing Wang",
+      "Yingpeng Ma",
+      "Yun Luo",
+      "Yansong Shi",
+      "Haodi Lei",
+      "Changlian Ma",
+      "Yuhan Zhu",
+      "Xuyang Hu",
+      "Yang Yang",
+      "Qi Zhang",
+      "Yafu Li",
+      "Tong Zhu",
+      "Limin Wang",
+      "Yu Cheng"
+    ],
+    "arxivId": "2612.02084",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      },
+      {
+        "id": "multi-agent",
+        "zh": "多智能体",
+        "en": "Multi-agent"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.02084",
+        "likes": 6,
+        "views": 90,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T12:11:16.057Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 44,
+          "upvotes": 62,
+          "observedAt": "2026-12-18T00:41:39.911Z"
+        }
+      },
+      "github": {
+        "stars": 138,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:11:55.233Z",
+        "repository": "InternLM/Sage-Interaction"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.02084",
+        "upvotes": 62,
+        "observedAt": "2026-12-18T00:41:39.911Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.00173",
+    "kind": "arxiv",
+    "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+    "titleZh": "TerminalWorld Multimodal：智能体终端使用是视觉的",
+    "line": "论文提出TerminalWorld Multimodal基准，让智能体观察终端渲染屏幕并操作完成365个TUI任务，评测显示前沿多模态模型仍难以胜任。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.00173",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-02T10:25:35.099303+00:00",
+    "url": "https://arxiv.org/abs/2612.00173",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.00173",
+    "authors": [
+      "Zhaoyang Chu",
+      "Tianyi Zhao",
+      "Shuaiting Li",
+      "Peter O'Hearn",
+      "Mark Harman",
+      "Earl T. Barr",
+      "Federica Sarro",
+      "He Ye"
+    ],
+    "arxivId": "2612.00173",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.00173",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T11:11:08.354Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 5,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:11:52.013Z",
+        "repository": "terminalworld/TerminalWorld-Multimodal"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.00173",
+        "upvotes": 2,
+        "observedAt": "2026-12-03T04:25:38.832Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2611.38972",
+    "kind": "arxiv",
+    "title": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
+    "titleZh": "超越任务成功：工具使用智能体效率基准",
+    "line": "提出TAE-Bench多模态基准，用证据图评估工具智能体长程任务中的证据获取与执行效率。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2611.38972",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T04:25:38.672491+00:00",
+    "url": "https://arxiv.org/abs/2611.38972",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.38972",
+    "authors": [
+      "Yu Liu",
+      "Yuedong Tan",
+      "Zhilin Liu",
+      "Zhiwei Yang",
+      "Zheyuan Deng",
+      "Hanqi Feng",
+      "Wenxiao Zhang",
+      "Kunyu Peng",
+      "Radu Timofte",
+      "Youxing LI",
+      "Zixiang Peng",
+      "Di Wen",
+      "Junwei Zheng",
+      "Ruiping Liu",
+      "Yufan Chen",
+      "Guobin Zhao",
+      "Minheng Wu",
+      "Wenhao Guo",
+      "Zhiyuan Ma",
+      "Weitong Kong",
+      "Ruodi Zhang",
+      "Haiwen Sun",
+      "Jiazhen Meng",
+      "Qingshuo Lyu",
+      "Yanjing Li",
+      "Tingli Qian",
+      "Xuan Qi",
+      "Chenhao Zhang",
+      "Xiuwen Xi",
+      "Shaojie Zhang",
+      "Pei Fu",
+      "Jin B. Hong",
+      "Yanbing Liu",
+      "Jian Luan",
+      "Barnabas Poczos",
+      "Li Erran Li"
+    ],
+    "arxivId": "2611.38972",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-office",
+        "zh": "办公处理",
+        "en": "Office Work"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.38972",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T07:10:55.083Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 23,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:51:56.967Z",
+        "repository": "SeerRay-Lab/TAE-Bench"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.38972",
+        "upvotes": 25,
+        "observedAt": "2026-12-10T04:10:56.707Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2611.39988",
+    "kind": "arxiv",
+    "title": "FrontierVideo: Benchmarking Coding Agents for Professional Video Production",
+    "titleZh": "FrontierVideo：面向专业视频制作的编码智能体基准评测",
+    "line": "提出FrontierVideo基准，用100个可编辑视频制作任务评测编码智能体，最强系统仅得60.9分。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2611.39988",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T10:25:54.848114+00:00",
+    "url": "https://arxiv.org/abs/2611.39988",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.39988",
+    "authors": [
+      "FrontierVideo Bench Team"
+    ],
+    "arxivId": "2611.39988",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.39988",
+        "likes": 0,
+        "views": 5,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T11:11:23.683Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 247,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:11:21.475Z",
+        "repository": "FrontierVideo/FrontierVideo"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.39988",
+        "upvotes": 23,
+        "observedAt": "2026-12-09T09:11:10.537Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2611.38006",
+    "kind": "arxiv",
+    "title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
+    "titleZh": "MarrBench：多模态智能体能否解决经典视觉任务？",
+    "line": "提出MarrBench基准，要求智能体仅凭视觉编码器输入编写程序绘制结果图，评测其自主感知能力。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2611.38006",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T04:25:41.526439+00:00",
+    "url": "https://arxiv.org/abs/2611.38006",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.38006",
+    "authors": [
+      "Jiaqi Tang",
+      "Xiaogang Xu",
+      "Youyang Zhai",
+      "Yaoyu Yang",
+      "Jianmin Chen",
+      "Botong Geng",
+      "Yingying Yan",
+      "Lihao Liu",
+      "Wei Wei",
+      "Kelu Yao",
+      "Xiaobin Hu",
+      "Aimin Pan",
+      "Jiafei Wu",
+      "Zhe Liu",
+      "Qifeng Chen",
+      "Shuicheng Yan"
+    ],
+    "arxivId": "2611.38006",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.38006",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T05:10:58.494Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 45,
+          "upvotes": 62,
+          "observedAt": "2026-12-18T00:41:39.911Z"
+        }
+      },
+      "github": {
+        "stars": 79,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:46:54.053Z",
+        "repository": "OceanMind-Lab/MarrBench"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.38006",
+        "upvotes": 62,
+        "observedAt": "2026-12-18T00:41:39.911Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2611.40952",
+    "kind": "arxiv",
+    "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
+    "titleZh": "面向多模态智能体的进展感知在线策略蒸馏",
+    "line": "提出进展感知在线策略蒸馏Δ-OPD，按学生实际进展调整教师监督，减少低进展继续并提升多模态智能体准确率。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2611.40952",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T10:25:53.122177+00:00",
+    "url": "https://arxiv.org/abs/2611.40952",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.40952",
+    "authors": [
+      "Meng Yang",
+      "Rongxue Li",
+      "Shurui Li",
+      "Hao Zhou",
+      "Yongliang Tao",
+      "Lulu Hu",
+      "Bin Yang",
+      "Zhao Xu",
+      "Weihua Luo",
+      "Bowen Xu"
+    ],
+    "arxivId": "2611.40952",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.40952",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T14:11:00.908Z"
+      },
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.40952",
+        "upvotes": 25,
+        "observedAt": "2026-12-04T07:10:57.283Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2611.39431",
+    "kind": "arxiv",
+    "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
+    "titleZh": "RoboAgentLab：跨执行、构建与演化的智能体机器人分类体系与开放研究平台",
+    "line": "论文提出按执行、构建与演化三种角色划分的智能体机器人分类体系，并发布记录执行、记忆复用与反馈修订的开放平台。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2611.39431",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T04:25:37.895249+00:00",
+    "url": "https://arxiv.org/abs/2611.39431",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.39431",
+    "authors": [
+      "Jingxiang Guo",
+      "Jiaqi Bai",
+      "Weize Li",
+      "Yujie Zang",
+      "Haoyuan Deng",
+      "Haichao Liu",
+      "Puming Jiang",
+      "Huang Huang",
+      "Peiqi Yu",
+      "Zihan Ding",
+      "Quanyi Li",
+      "Zeyi Li",
+      "Jiayi Li",
+      "Yanzhe Chen",
+      "Yiyuan Pan",
+      "Shangtao Li",
+      "Siyuan Cen",
+      "Haoyi Duan",
+      "Chen Gao",
+      "Jindou Jia",
+      "Jiachen Li",
+      "Zhigen Zhao",
+      "Kaixin Li",
+      "Kevin Qinghong Lin",
+      "Kevin Yuchen Ma",
+      "Anxing Xiao",
+      "Cunjun Yu",
+      "Kaiyuan Chen",
+      "Yongxi Lai",
+      "Shuangyu Xie",
+      "Xiaopan Zhang",
+      "Haoyu Zhao",
+      "Uksang Yoo",
+      "Zehao Wang",
+      "Yuhang Zheng",
+      "Xinyue Zhu",
+      "Kaichen Zhou",
+      "Zhenyu Wei",
+      "Mike Zheng Shou",
+      "Ziwei Wang",
+      "Yan Wu",
+      "Mingyu Ding",
+      "Zhuo Xu",
+      "Jiachen Li",
+      "Yilun Du",
+      "Yuke Zhu",
+      "Jiajun Wu",
+      "David Hsu",
+      "Ken Goldberg",
+      "Jianfei Yang",
+      "Shuicheng Yan"
+    ],
+    "arxivId": "2611.39431",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      },
+      {
+        "id": "multi-agent",
+        "zh": "多智能体",
+        "en": "Multi-agent"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.39431",
+        "likes": 7,
+        "views": 138,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T09:10:47.767Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 23,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:46:51.471Z",
+        "repository": "RoboAgentLab/awesome-agentic-robotics"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.39431",
+        "upvotes": 12,
+        "observedAt": "2026-12-04T04:11:44.956Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
   }
 ]

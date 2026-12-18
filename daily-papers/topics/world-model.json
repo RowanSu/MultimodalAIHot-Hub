@@ -59,15 +59,15 @@
       "huggingfaceLists": {
         "daily": {
           "key": "2026-12-17",
-          "rank": 16,
+          "rank": 18,
           "upvotes": 9,
-          "observedAt": "2026-12-17T19:10:44.111Z"
+          "observedAt": "2026-12-18T00:41:39.911Z"
         },
         "weekly": {
           "key": "2026-W51",
-          "rank": 68,
+          "rank": 70,
           "upvotes": 9,
-          "observedAt": "2026-12-17T19:10:44.111Z"
+          "observedAt": "2026-12-18T00:41:39.911Z"
         }
       },
       "github": {
@@ -80,7 +80,7 @@
       "huggingface": {
         "url": "https://huggingface.co/papers/2612.24998",
         "upvotes": 9,
-        "observedAt": "2026-12-17T19:10:44.111Z"
+        "observedAt": "2026-12-18T00:41:39.911Z"
       },
       "codeOrigin": "huggingface"
     },
@@ -502,5 +502,207 @@
     },
     "huggingFaceTrending": true,
     "pushedOn": "2026-12-15"
+  },
+  {
+    "id": "arxiv:2612.03426",
+    "kind": "arxiv",
+    "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
+    "titleZh": "MemE-WAM：融合多尺度上下文与潜在转移监督的记忆高效世界动作模型",
+    "line": "提出多尺度记忆与潜在转移监督的世界动作模型，在保持操作性能的同时显著降低历史计算开销。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.03426",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-03T04:25:35.093302+00:00",
+    "url": "https://arxiv.org/abs/2612.03426",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.03426",
+    "authors": [
+      "Mingxin Wang",
+      "Enyi Wang",
+      "Yikun Wang",
+      "Haoning Wu",
+      "Chuxi Xu",
+      "Bowen Jing",
+      "Bin Qian",
+      "Yingdong Hu",
+      "Yan Wang",
+      "Houde Liu"
+    ],
+    "arxivId": "2612.03426",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.03426",
+        "likes": 1,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T07:10:50.346Z"
+      },
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.03426",
+        "upvotes": 5,
+        "observedAt": "2026-12-03T23:10:31.071Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.02077",
+    "kind": "arxiv",
+    "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+    "titleZh": "LeanWAM：面向高效世界动作模型训练的轻量想象",
+    "line": "提出边界锚定稀疏深度路由，让未来token不必逐层更新，在保持视频预测目标的同时将世界动作模型训练成本最多降低2.04倍并提升任务成功率。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.02077",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-02T10:25:35.583644+00:00",
+    "url": "https://arxiv.org/abs/2612.02077",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.02077",
+    "authors": [
+      "Ruonan Yu",
+      "Junyi Hu",
+      "Zigeng Chen",
+      "Zhenxiong Tan",
+      "Heshuai Li",
+      "Weihao Yu",
+      "Songhua Liu",
+      "Xinchao Wang"
+    ],
+    "arxivId": "2612.02077",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.02077",
+        "likes": 0,
+        "views": 2,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T11:11:05.376Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 28,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:11:54.738Z",
+        "repository": "Lexie-YU/LeanWAM"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.02077",
+        "upvotes": 33,
+        "observedAt": "2026-12-15T07:10:36.522Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2611.38945",
+    "kind": "arxiv",
+    "title": "LandV: Multimodal World Modeling for Autonomous Driving via Modality-Aligned Asymmetric Dual-Stream Architecture",
+    "titleZh": "LandV：基于模态对齐非对称双流架构的自动驾驶多模态世界建模",
+    "line": "提出非对称双流世界模型LandV，联合生成视频与LiDAR并提升跨模态几何一致性。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2611.38945",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T04:25:38.777714+00:00",
+    "url": "https://arxiv.org/abs/2611.38945",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.38945",
+    "authors": [
+      "Jiasong Feng",
+      "Chen Liu",
+      "Zhanjie Zhang",
+      "Yimeng Li",
+      "Mofan Zhou",
+      "Kun Zhan",
+      "Qilong Wang"
+    ],
+    "arxivId": "2611.38945",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.38945",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T06:12:12.805Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 7,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:46:52.530Z",
+        "repository": "fjscfy/LandV"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.38945",
+        "upvotes": 1,
+        "observedAt": "2026-12-02T03:10:36.575Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
   }
 ]

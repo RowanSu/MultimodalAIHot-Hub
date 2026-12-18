@@ -1,0 +1,489 @@
+[
+  {
+    "id": "title:db37ffae27283d6d578578029d92b2dde46bd168b562ed213968540fd6924b24",
+    "kind": "conference",
+    "title": "Cross-Modal Emergent Misalignment Through Narrow-Domain Fine-Tuning",
+    "titleZh": "通过窄域微调引发的跨模态涌现失配",
+    "line": "研究多模态大模型窄域微调后的跨模态涌现失配，发现对齐仅约束行为而非消除有害知识。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T22:25:47.839144+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.2241.pdf",
+    "site": "https://mmaihot.com/papers/title%3Adb37ffae27283d6d578578029d92b2dde46bd168b562ed213968540fd6924b24",
+    "authors": [
+      "Han Zhu",
+      "Chengkun Cai",
+      "Pengcheng Wen",
+      "Yanxu Zhu",
+      "Jagmohan Chauhan",
+      "Lei Li",
+      "Yike Guo",
+      "Sirui Han"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.2241.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2241.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      }
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "title:b0e75b8b5a0b8da88c132e3433f239110ce1f0ef0a15431c2fde1d77a6852e84",
+    "kind": "conference",
+    "title": "Cross-Modal Grounding for Calibrated Confidence in Vision Language Models",
+    "titleZh": "面向视觉语言模型校准置信度的跨模态Grounding",
+    "line": "提出将文本回答grounding回视觉输入的跨模态一致性方法，校准VLM置信度，ECE最多改善96.7%。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T22:25:48.123532+00:00",
+    "url": "https://aclanthology.org/2026.groundlm-1.39.pdf",
+    "site": "https://mmaihot.com/papers/title%3Ab0e75b8b5a0b8da88c132e3433f239110ce1f0ef0a15431c2fde1d77a6852e84",
+    "authors": [],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.groundlm-1.39.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.groundlm-1.39.pdf"
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:38:59.562Z",
+        "repository": "trilokpadhi/Multimodal-Uncertainty-Quantification"
+      }
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "title:7d2fcff09aa7f0859b8cda9c994b522f02bc0ed9e94e494376ee088c17dad4c8",
+    "kind": "arxiv",
+    "title": "Cross-Modal Masked Compositional Concept Modeling for Enhancing Visio-Linguistic Compositionality",
+    "titleZh": "跨模态掩码组合概念建模以增强视觉语言组合性",
+    "line": "提出MACCO框架，通过跨模态掩码重建组合概念并联合对齐正则，显著提升视觉语言模型的组合性理解。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T22:25:47.297935+00:00",
+    "url": "https://aclanthology.org/2026.acl-long.1490.pdf",
+    "site": "https://mmaihot.com/papers/title%3A7d2fcff09aa7f0859b8cda9c994b522f02bc0ed9e94e494376ee088c17dad4c8",
+    "authors": [
+      "Wei Li",
+      "Zhen Huang",
+      "Xinmei Tian"
+    ],
+    "arxivId": "2606.13288",
+    "conferenceUrl": "https://aclanthology.org/2026.acl-long.1490.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "arxivId": "2606.13288",
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.acl-long.1490.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "github": {
+        "stars": 4,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:34:06.915Z",
+        "repository": "hiker-lw/MACCO"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2606.13288",
+        "upvotes": 0,
+        "observedAt": "2026-12-13T19:50:30.739Z"
+      },
+      "codeOrigin": "paper"
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "title:2fdb984e8b23a0dd5845ee556f567dbb532acc972aff4a0a0ab73ec9880a023e",
+    "kind": "conference",
+    "title": "Cross-Modal Robustness Transfer (CMRT): Training Robust Speech Translation Models Using Adversarial Text Abderrahmane Issam, Yusuf Can Semerci, Jan Scholtes, Gerasimos Spanakis",
+    "titleZh": "跨模态鲁棒性迁移（CMRT）：利用对抗文本训练鲁棒语音翻译模型",
+    "line": "论文提出跨模态鲁棒性迁移（CMRT），用对抗文本训练鲁棒语音翻译模型。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "Interspeech 2026",
+    "date": null,
+    "dateType": "accepted",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-11-03T10:26:02.711193+00:00",
+    "url": "https://www.isca-archive.org/interspeech_2026/issam26_interspeech.html",
+    "site": "https://mmaihot.com/papers/title%3A2fdb984e8b23a0dd5845ee556f567dbb532acc972aff4a0a0ab73ec9880a023e",
+    "authors": [],
+    "arxivId": null,
+    "conferenceUrl": "https://www.isca-archive.org/interspeech_2026/issam26_interspeech.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      }
+    ],
+    "metrics": {
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "title:0a535eee1bc3f7d80bc9e0553e1fc18da4a45ff0e53015100e7d43745f676c43",
+    "kind": "arxiv",
+    "title": "Cross-Modal Taxonomic Generalization in (Vision-) Language Models",
+    "titleZh": "（视觉）语言模型中的跨模态分类学泛化",
+    "line": "研究冻结编码器与语言模型的VLM能否仅凭语言结构恢复并泛化图像物体的上位词知识。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T22:25:47.186662+00:00",
+    "url": "https://aclanthology.org/2026.acl-long.742.pdf",
+    "site": "https://mmaihot.com/papers/title%3A0a535eee1bc3f7d80bc9e0553e1fc18da4a45ff0e53015100e7d43745f676c43",
+    "authors": [
+      "Tianyang Xu",
+      "Marcelo Sandoval-Castañeda",
+      "Karen Livescu",
+      "Greg Shakhnarovich",
+      "Kanishka Misra"
+    ],
+    "arxivId": "2603.07474",
+    "conferenceUrl": "https://aclanthology.org/2026.acl-long.742.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "arxivId": "2603.07474",
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.acl-long.742.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:13:50.924Z",
+        "repository": "sally-xu-42/cross-modal-taxonomic-gen"
+      }
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "title:25b72636731ccecfc12853a9045a6376205a193e68a45dd8e1e09b053af1da0f",
+    "kind": "arxiv",
+    "title": "Cross-modal Identity Mapping: Minimizing Information Loss in Modality Conversion via Reinforcement Learning",
+    "titleZh": "跨模态身份映射：通过强化学习最小化模态转换中的信息损失",
+    "line": "提出CIM强化学习框架，以图文检索相似度衡量信息损失，无需额外标注即可提升LVLM图像描述质量。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T10:25:59.374741+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jia_Cross-modal_Identity_Mapping_Minimizing_Information_Loss_in_Modality_Conversion_via_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3A25b72636731ccecfc12853a9045a6376205a193e68a45dd8e1e09b053af1da0f",
+    "authors": [
+      "Haonan Jia",
+      "Shichao Dong",
+      "Xin Dong",
+      "Zenghui Sun",
+      "Jin Wang",
+      "Jinsong Lan",
+      "Xiaoyong Zhu",
+      "Bo Zheng",
+      "Kaifu Zhang"
+    ],
+    "arxivId": "2603.01696",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jia_Cross-modal_Identity_Mapping_Minimizing_Information_Loss_in_Modality_Conversion_via_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.01696",
+        "likes": 10,
+        "views": 127,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T17:10:56.974Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.01696",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jia_Cross-modal_Identity_Mapping_Minimizing_Information_Loss_in_Modality_Conversion_via_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 5,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:16:11.062Z",
+        "repository": "Jia-hn/CIM"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.01696",
+        "upvotes": 0,
+        "observedAt": "2026-12-13T17:11:23.795Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false
+  },
+  {
+    "id": "title:67ad86c7f027b47f348ee6d019e0bf9e204320cfedf2fc6b16a5cd4226648b0d",
+    "kind": "arxiv",
+    "title": "CrossHOI-Bench: A Unified Benchmark for HOI Evaluation across Vision-Language Models and HOI-Specific Methods",
+    "titleZh": "CrossHOI-Bench：跨视觉语言模型与HOI专用方法的统一HOI评测基准",
+    "line": "提出多项选择式HOI基准CrossHOI-Bench，统一评测VLM与专用方法，揭示二者互补优劣。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T10:25:59.339574+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lei_CrossHOI-Bench_A_Unified_Benchmark_for_HOI_Evaluation_across_Vision-Language_Models_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3A67ad86c7f027b47f348ee6d019e0bf9e204320cfedf2fc6b16a5cd4226648b0d",
+    "authors": [
+      "Qinqian Lei",
+      "Bo Wang",
+      "Robby T. Tan"
+    ],
+    "arxivId": "2508.18753",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lei_CrossHOI-Bench_A_Unified_Benchmark_for_HOI_Evaluation_across_Vision-Language_Models_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2508.18753",
+        "likes": 7,
+        "views": 150,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T18:11:19.977Z"
+      },
+      "paperLinks": {
+        "arxivId": "2508.18753",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lei_CrossHOI-Bench_A_Unified_Benchmark_for_HOI_Evaluation_across_Vision-Language_Models_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 6,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:20:42.449Z",
+        "repository": "ChelsieLei/CrossHOI-Bench"
+      }
+    },
+    "huggingFaceTrending": false
+  }
+]

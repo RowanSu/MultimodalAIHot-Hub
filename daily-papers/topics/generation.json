@@ -109,20 +109,20 @@
         "daily": {
           "key": "2026-12-17",
           "rank": 3,
-          "upvotes": 53,
-          "observedAt": "2026-12-17T19:10:44.111Z"
+          "upvotes": 54,
+          "observedAt": "2026-12-18T00:41:39.911Z"
         },
         "weekly": {
           "key": "2026-W51",
           "rank": 13,
-          "upvotes": 53,
-          "observedAt": "2026-12-17T19:10:44.111Z"
+          "upvotes": 54,
+          "observedAt": "2026-12-18T00:41:39.911Z"
         },
         "monthly": {
           "key": "2026-12",
           "rank": 55,
-          "upvotes": 53,
-          "observedAt": "2026-12-17T19:10:44.111Z"
+          "upvotes": 54,
+          "observedAt": "2026-12-18T00:41:39.911Z"
         }
       },
       "github": {
@@ -134,8 +134,8 @@
       },
       "huggingface": {
         "url": "https://huggingface.co/papers/2612.25958",
-        "upvotes": 53,
-        "observedAt": "2026-12-17T19:10:44.111Z"
+        "upvotes": 54,
+        "observedAt": "2026-12-18T00:41:39.911Z"
       },
       "codeOrigin": "huggingface"
     },
@@ -211,27 +211,20 @@
         "daily": {
           "key": "2026-12-17",
           "rank": 15,
-          "upvotes": 9,
-          "observedAt": "2026-12-17T19:10:44.111Z"
+          "upvotes": 14,
+          "observedAt": "2026-12-18T00:41:39.911Z"
         },
         "weekly": {
           "key": "2026-W51",
-          "rank": 67,
-          "upvotes": 9,
-          "observedAt": "2026-12-17T19:10:44.111Z"
+          "rank": 53,
+          "upvotes": 14,
+          "observedAt": "2026-12-18T00:41:39.911Z"
         }
-      },
-      "github": {
-        "stars": 1155,
-        "stars7d": null,
-        "baselineAt": null,
-        "observedAt": "2026-12-17T19:10:51.234Z",
-        "repository": "NVlabs/FastGen"
       },
       "huggingface": {
         "url": "https://huggingface.co/papers/2612.27215",
-        "upvotes": 9,
-        "observedAt": "2026-12-17T19:10:44.111Z"
+        "upvotes": 14,
+        "observedAt": "2026-12-18T00:41:39.911Z"
       },
       "codeOrigin": "huggingface"
     },
@@ -302,7 +295,7 @@
       "huggingface": {
         "url": "https://huggingface.co/papers/2612.25016",
         "upvotes": 3,
-        "observedAt": "2026-12-17T16:25:36.034Z"
+        "observedAt": "2026-12-17T22:25:46.682Z"
       }
     },
     "huggingFaceTrending": true,
@@ -443,7 +436,7 @@
           "key": "2026-12",
           "rank": 66,
           "upvotes": 48,
-          "observedAt": "2026-12-17T19:10:44.111Z"
+          "observedAt": "2026-12-18T00:41:39.911Z"
         }
       },
       "github": {
@@ -456,7 +449,7 @@
       "huggingface": {
         "url": "https://huggingface.co/papers/2612.13005",
         "upvotes": 48,
-        "observedAt": "2026-12-17T19:10:44.111Z"
+        "observedAt": "2026-12-18T00:41:39.911Z"
       },
       "codeOrigin": "huggingface"
     },
@@ -8158,5 +8151,1399 @@
     },
     "huggingFaceTrending": false,
     "pushedOn": "2026-12-05"
+  },
+  {
+    "id": "arxiv:2612.03216",
+    "kind": "arxiv",
+    "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+    "titleZh": "Beers：在预训练视觉语言模型中解锁像素空间生成",
+    "line": "Beers保留预训练VLM的原生视觉编码器与语言主干，通过维度瓶颈和渐进训练实现像素空间图像生成与编辑。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.03216",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-03T04:25:35.672827+00:00",
+    "url": "https://arxiv.org/abs/2612.03216",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.03216",
+    "authors": [
+      "Yiqian Zhang",
+      "Xiangzhao Hao",
+      "Yi Song",
+      "Yichen Zhang",
+      "Zhenyu Zhang",
+      "Shijie Wang",
+      "Jiaxu Miao",
+      "Shuohuan Wang",
+      "Jun Yu",
+      "Junchi Yan"
+    ],
+    "arxivId": "2612.03216",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.03216",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T06:10:58.603Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 16,
+          "upvotes": 111,
+          "observedAt": "2026-12-18T00:41:39.911Z"
+        }
+      },
+      "github": {
+        "stars": 51,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:13:32.009Z",
+        "repository": "ernie-research/Beers"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.03216",
+        "upvotes": 111,
+        "observedAt": "2026-12-18T00:41:39.911Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.03900",
+    "kind": "arxiv",
+    "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+    "titleZh": "DiffusionPOND：面向少步扩散模型的可扩展在线强化学习",
+    "line": "提出仅依赖分布匹配的在线强化学习框架，在少步扩散生成器上实现可扩展的文生图、文生视频与音视频生成提升。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.03900",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-03T04:25:33.897024+00:00",
+    "url": "https://arxiv.org/abs/2612.03900",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.03900",
+    "authors": [
+      "Zhenglin Cheng",
+      "Peng Sun",
+      "Jun Xie",
+      "Jiacheng Liu",
+      "Jiaming Liu",
+      "Jiaqi Wang",
+      "Tao Lin"
+    ],
+    "arxivId": "2612.03900",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "audio-gen",
+        "zh": "音频生成",
+        "en": "Audio Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.03900",
+        "likes": 0,
+        "views": 18,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T08:10:56.040Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 41,
+          "upvotes": 66,
+          "observedAt": "2026-12-18T00:41:39.911Z"
+        }
+      },
+      "github": {
+        "stars": 46,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:13:38.798Z",
+        "repository": "Tencent-TEXCH/DiffusionPOND"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.03900",
+        "upvotes": 66,
+        "observedAt": "2026-12-18T00:41:39.911Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.04169",
+    "kind": "arxiv",
+    "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+    "titleZh": "DriveBlox：基于代码定义块世界与实例级记忆的驾驶视频生成",
+    "line": "提出以代码定义块世界为条件的驾驶视频扩散模型，实现精确实例放置与自车运动控制并提升长时一致性。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.04169",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-03T04:25:33.420346+00:00",
+    "url": "https://arxiv.org/abs/2612.04169",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.04169",
+    "authors": [
+      "Min-Seop Kwak",
+      "Hyelin Nam",
+      "Yunhao Luo",
+      "Praveen Abbaraju",
+      "Subrata Kumar Kundu",
+      "Seungryong Kim",
+      "Jeong Joon Park"
+    ],
+    "arxivId": "2612.04169",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.04169",
+        "likes": 0,
+        "views": 13,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T09:10:39.076Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 69,
+          "upvotes": 46,
+          "observedAt": "2026-12-18T00:41:39.911Z"
+        }
+      },
+      "github": {
+        "stars": 35,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:51:44.123Z",
+        "repository": "minseop-kwak/DriveBlox"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.04169",
+        "upvotes": 46,
+        "observedAt": "2026-12-18T00:41:39.911Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.02878",
+    "kind": "arxiv",
+    "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
+    "titleZh": "Loop2Scenic：面向多模态安全关键驾驶场景生成的闭环视觉反馈自精炼智能体框架",
+    "line": "提出闭环视觉反馈的自精炼智能体框架，从文本、图像或视频生成可执行Scenic驾驶场景，编译成功率100%、框架准确率80.2%。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.02878",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-03T04:25:36.235587+00:00",
+    "url": "https://arxiv.org/abs/2612.02878",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.02878",
+    "authors": [
+      "Yuan Gao",
+      "Chen Li",
+      "Lim Yung Loon",
+      "Finn Rasmus Schäfer",
+      "Felix Jahncke",
+      "Mattia Piccinini",
+      "Qunying Song",
+      "Sebastian Schmidt",
+      "Johannes Betz"
+    ],
+    "arxivId": "2612.02878",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.02878",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T05:11:05.780Z"
+      },
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.02878",
+        "upvotes": 4,
+        "observedAt": "2026-12-04T04:25:20.553Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.04354",
+    "kind": "arxiv",
+    "title": "Rover: Interaction-Preserving Video Reshooting",
+    "titleZh": "Rover：交互保持的视频重拍",
+    "line": "Rover通过ObjAlive数据集微调视频扩散模型，实现保持接触与动态的交互视频重拍。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.04354",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-03T10:25:40.30922+00:00",
+    "url": "https://arxiv.org/abs/2612.04354",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.04354",
+    "authors": [
+      "Chaoyue Song",
+      "Tianshi Cao",
+      "Kangxue Yin",
+      "Shengyu Huang",
+      "Tianchang Shen",
+      "Zan Gojcic",
+      "Fayao Liu",
+      "Guosheng Lin",
+      "Jiawei Ren"
+    ],
+    "arxivId": "2612.04354",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.04354",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T11:10:50.024Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 27,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:13:02.925Z",
+        "repository": "nv-tlabs/Rover"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.04354",
+        "upvotes": 12,
+        "observedAt": "2026-12-04T05:10:48.909Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.03471",
+    "kind": "arxiv",
+    "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+    "titleZh": "模拟、渲染、测量：一个能测量自身物理的视频生成智能体",
+    "line": "PhysVideo先模拟刚体运动再渲染视频，并测量生成视频的加速度等物理量以校验修复，在PhysSpec上通过率达86.3%。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.03471",
+    "date": "2026-12-03",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-03T04:25:35.015474+00:00",
+    "url": "https://arxiv.org/abs/2612.03471",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.03471",
+    "authors": [
+      "Xin Li",
+      "Yuchen Xie",
+      "Hao Jiang",
+      "Wei Chow",
+      "Jia-Wang Bian",
+      "Chau Yuen"
+    ],
+    "arxivId": "2612.03471",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.03471",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T07:10:52.002Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:51:45.677Z",
+        "repository": "LiXin97/PhysVideo"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.03471",
+        "upvotes": 4,
+        "observedAt": "2026-12-03T23:10:31.071Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2507.13428",
+    "kind": "arxiv",
+    "title": "$PhyWorldBench$: A Comprehensive Evaluation of Physical Realism in Text-to-Video Models",
+    "titleZh": "PhyWorldBench：文本到视频模型物理真实性综合评估",
+    "line": "提出PhyWorldBench基准，从基础物理到反物理场景系统评估12个文本到视频模型的物理真实性。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": {
+      "url": "https://openreview.net/forum?id=rlZeILv3fm",
+      "kind": "oral"
+    },
+    "discoveredAt": "2026-12-04T01:09:44.666503+00:00",
+    "url": "https://openreview.net/pdf?id=rlZeILv3fm",
+    "site": "https://mmaihot.com/papers/arxiv%3A2507.13428",
+    "authors": [
+      "Jing Gu",
+      "Xian Liu",
+      "Yu Zeng",
+      "Ashwin Nagarajan",
+      "Fangrui Zhu",
+      "Daniel Hong",
+      "Yue Fan",
+      "Qianqi Yan",
+      "Kaiwen Zhou",
+      "Ming-Yu Liu",
+      "Xin Eric Wang"
+    ],
+    "arxivId": "2507.13428",
+    "conferenceUrl": "https://openreview.net/pdf?id=rlZeILv3fm",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2507.13428",
+        "likes": 32,
+        "views": 842,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T04:12:54.603Z"
+      },
+      "paperLinks": {
+        "arxivId": "2507.13428",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=rlZeILv3fm",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "conferencePresentation": {
+        "url": "https://openreview.net/forum?id=rlZeILv3fm",
+        "kind": "oral"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2507.13428",
+        "upvotes": 15,
+        "observedAt": "2026-12-13T07:53:36.447Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "title:52b592d2fe0369bdfa57dccd6e041f7d288117688e19fe1675e3974dcb12e3e2",
+    "kind": "conference",
+    "title": "$\\alpha$Depth: Learning Single-Pass Soft Boundary Decomposition for Stereo Conversion",
+    "titleZh": "αDepth：面向立体转换的单次软边界分解学习",
+    "line": "提出αDepth分层表示，通过局部边界分解与循环alpha表示，实现无需人工引导的高保真立体转换。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:35.196866+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/154295",
+    "site": "https://mmaihot.com/papers/title%3A52b592d2fe0369bdfa57dccd6e041f7d288117688e19fe1675e3974dcb12e3e2",
+    "authors": [
+      "Xiang Zhang",
+      "Yang Zhang",
+      "Lukas Mehl",
+      "Karlis M Briedis",
+      "Markus Gross",
+      "Christopher Schroers"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/154295",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      },
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://neurips.cc/virtual/2026/poster/154295"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "title:b2281d66ffe482298012973804d981f8874143aacd45abd144622c42f5fd4612",
+    "kind": "arxiv",
+    "title": "DeCo: Frequency-Decoupled Pixel Diffusion for End-to-End Image Generation",
+    "titleZh": "DeCo：频率解耦的像素扩散用于端到端图像生成",
+    "line": "提出频率解耦像素扩散框架，用轻量像素解码器生成高频细节、DiT专注低频语义，提升图像生成效率与质量。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T10:25:59.404045+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_DeCo_Frequency-Decoupled_Pixel_Diffusion_for_End-to-End_Image_Generation_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3Ab2281d66ffe482298012973804d981f8874143aacd45abd144622c42f5fd4612",
+    "authors": [
+      "Zehong Ma",
+      "Longhui Wei",
+      "Shuai Wang",
+      "Shiliang Zhang",
+      "Qi Tian"
+    ],
+    "arxivId": "2511.19365",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_DeCo_Frequency-Decoupled_Pixel_Diffusion_for_End-to-End_Image_Generation_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.19365",
+        "likes": 75,
+        "views": 1434,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T17:10:52.351Z"
+      },
+      "paperLinks": {
+        "arxivId": "2511.19365",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_DeCo_Frequency-Decoupled_Pixel_Diffusion_for_End-to-End_Image_Generation_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 250,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:52:49.277Z",
+        "repository": "Zehong-Ma/DeCo"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2511.19365",
+        "upvotes": 66,
+        "observedAt": "2026-12-14T18:10:24.947Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-04"
+  },
+  {
+    "id": "arxiv:2612.02439",
+    "kind": "arxiv",
+    "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
+    "titleZh": "Agent2Figure：通过几何编译生成可编辑矢量的证据接地科学图",
+    "line": "Agent2Figure将科学方法图生成拆为语义规划与几何编译，输出可编辑矢量图并显著降低布局错误。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.02439",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-02T10:25:35.401673+00:00",
+    "url": "https://arxiv.org/abs/2612.02439",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.02439",
+    "authors": [
+      "Guian Fang",
+      "Mengsha Liu",
+      "Mike Zheng Shou"
+    ],
+    "arxivId": "2612.02439",
+    "conferenceUrl": null,
+    "domains": [
+      "science"
+    ],
+    "scenarios": [
+      {
+        "id": "app-discovery",
+        "zh": "科研发现",
+        "en": "Scientific Discovery"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.02439",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T11:11:06.544Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 23,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:11:57.229Z",
+        "repository": "Enderfga/Agent2Figure"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.02439",
+        "upvotes": 9,
+        "observedAt": "2026-12-03T10:10:40.225Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.02403",
+    "kind": "arxiv",
+    "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+    "titleZh": "DominoPlanner：让视频生成中的物理动力学可编程",
+    "line": "DominoPlanner将代码工具组合为可执行物理计划，经PhyHarness验证后控制视频生成，提升因果一致性。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.02403",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-02T10:25:35.445087+00:00",
+    "url": "https://arxiv.org/abs/2612.02403",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.02403",
+    "authors": [
+      "Jinfa Huang",
+      "Yusheng Xie",
+      "Yipeng Gao",
+      "Junzhe Sun",
+      "Tianyi Xiong",
+      "Chenxi Liu",
+      "Tan Wang",
+      "Quanzeng You",
+      "Mubarak Shah",
+      "Ali Thabet",
+      "Jiebo Luo"
+    ],
+    "arxivId": "2612.02403",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.02403",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T11:11:06.014Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 23,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:11:55.726Z",
+        "repository": "inFaaa/DominoPlanner"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.02403",
+        "upvotes": 26,
+        "observedAt": "2026-12-10T06:11:21.854Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2612.02428",
+    "kind": "arxiv",
+    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+    "titleZh": "视频模型作为生成式渲染器：基础、接口、系统与未来",
+    "line": "论文提出视频模型正从开放式内容生成转向忠实条件渲染，并按外部输入规格分级综述340余项工作。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.02428",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-02T10:25:35.521755+00:00",
+    "url": "https://arxiv.org/abs/2612.02428",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.02428",
+    "authors": [
+      "Xinye Li",
+      "Liuzhou Zhang",
+      "Te Sun",
+      "Shipeng Luo",
+      "Lingshuai Lin",
+      "Yijie Jin",
+      "Zirui Lang",
+      "Guian Fang",
+      "Haoqin Hong",
+      "Xuyang Liu",
+      "Yuxuan Tian",
+      "Chaoran Feng",
+      "Yue Su",
+      "Enjun Du",
+      "Shihong Huang",
+      "Yuzhe Chen",
+      "Jiarui Chen",
+      "Jiaxin Fang",
+      "Kexu Cheng",
+      "Hanqing Wang",
+      "Xiangnan Wu",
+      "Jingwen Wu",
+      "Haojing Chen",
+      "Ye Huang",
+      "Zhenhao Zhang",
+      "Siyuan Li",
+      "Dengpeng Wu",
+      "Haodong Chen",
+      "Disen Lan",
+      "Yuanlei Wang",
+      "Tinghe Zhang",
+      "Wulin Xie",
+      "Shu Wu",
+      "Yan Huang",
+      "Yanbiao Ma",
+      "Shaofeng Zhang",
+      "Yuchao Gu",
+      "Kevin Qinghong Lin",
+      "Zhijie Deng",
+      "Fangqiang Ding",
+      "Linfeng Zhang",
+      "Wai Lam"
+    ],
+    "arxivId": "2612.02428",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.02428",
+        "likes": 13,
+        "views": 286,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-03T12:11:16.662Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 8,
+          "upvotes": 127,
+          "observedAt": "2026-12-18T00:41:39.911Z"
+        }
+      },
+      "github": {
+        "stars": 187,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:11:56.222Z",
+        "repository": "GenRender-Hub/Awesome-Generative-Renderers"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.02428",
+        "upvotes": 127,
+        "observedAt": "2026-12-18T00:41:39.911Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-03"
+  },
+  {
+    "id": "title:c58aaa6d3a247eb0e50231c944a5196ba87cf422a094883d039b184e4a9570f7",
+    "kind": "arxiv",
+    "title": "DCoAR: Deep Concept Injection into Unified Autoregressive Models for Personalized Text-to-Image Generation",
+    "titleZh": "DCoAR：面向个性化文本到图像生成的统一自回归模型深度概念注入",
+    "line": "提出DCoAR深度概念注入框架，在冻结的统一自回归模型上通过逐层多模态上下文学习与双重正则实现个性化图像生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T10:25:59.6191+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_DCoAR_Deep_Concept_Injection_into_Unified_Autoregressive_Models_for_Personalized_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3Ac58aaa6d3a247eb0e50231c944a5196ba87cf422a094883d039b184e4a9570f7",
+    "authors": [
+      "Fangtai Wu",
+      "Mushui Liu",
+      "Weijie He",
+      "Zhao Wang",
+      "Yunlong Yu"
+    ],
+    "arxivId": "2508.07341",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_DCoAR_Deep_Concept_Injection_into_Unified_Autoregressive_Models_for_Personalized_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2508.07341",
+        "likes": 7,
+        "views": 144,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T10:11:07.560Z"
+      },
+      "paperLinks": {
+        "arxivId": "2508.07341",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_DCoAR_Deep_Concept_Injection_into_Unified_Autoregressive_Models_for_Personalized_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 5,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:54:08.884Z",
+        "repository": "KZF-kzf/CoAR"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2508.07341",
+        "upvotes": 0,
+        "observedAt": "2026-12-14T19:10:38.080Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-03"
+  },
+  {
+    "id": "arxiv:2611.41582",
+    "kind": "arxiv",
+    "title": "Mixture of Looped Modalities",
+    "titleZh": "循环模态混合",
+    "line": "MoLo按模态独立循环深度并联合注意力，单次训练即可在推理时调节循环次数，提升文本到图像生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2611.41582",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T10:25:52.214262+00:00",
+    "url": "https://arxiv.org/abs/2611.41582",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.41582",
+    "authors": [
+      "Pedro M. P. Curvo",
+      "Mohammad Mahdi Derakhshani",
+      "Gertjan J. Burghouts",
+      "Jan-Willem van de Meent",
+      "Cees G. M. Snoek"
+    ],
+    "arxivId": "2611.41582",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "interleaved",
+        "zh": "交错生成",
+        "en": "Interleaved"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.41582",
+        "likes": 25,
+        "views": 439,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T12:10:46.812Z"
+      },
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.41582",
+        "upvotes": 2,
+        "observedAt": "2026-12-02T05:10:44.831Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
+  },
+  {
+    "id": "arxiv:2611.38522",
+    "kind": "arxiv",
+    "title": "Semantic Detour Flow: Pixel Diffusion that Decides Semantics First",
+    "titleZh": "语义绕行流：先决定语义的像素扩散",
+    "line": "提出Detour像素扩散流，高噪声阶段跟随DINOv2语义特征、低噪声阶段转向像素，显著加速收敛并提升生成质量。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2611.38522",
+    "date": "2026-12-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-01T04:25:39.416291+00:00",
+    "url": "https://arxiv.org/abs/2611.38522",
+    "site": "https://mmaihot.com/papers/arxiv%3A2611.38522",
+    "authors": [
+      "Quan Dao",
+      "Tuan Pham",
+      "Anh Nguyen",
+      "Duc Vu",
+      "Quyen Tran",
+      "Stephan Mandt",
+      "Dimitris Metaxas"
+    ],
+    "arxivId": "2611.38522",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2611.38522",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T05:11:44.225Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 8,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:46:54.552Z",
+        "repository": "quandao10/detour-flow"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2611.38522",
+        "upvotes": 1,
+        "observedAt": "2026-12-02T03:10:36.575Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
+  },
+  {
+    "id": "title:e9db2f81b84f88e9315f1d998b88ee8084246fc822edd41e85e84b4e2250e1cb",
+    "kind": "conference",
+    "title": "CultureVidBench: Benchmarking Cultural Understanding in Text-to-Video Generation",
+    "titleZh": "CultureVidBench：文本到视频生成中的文化理解基准评测",
+    "line": "提出覆盖12国14类文化要素的1000条提示基准，评测7个T2V模型发现文化细节还原不足。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T22:25:47.833945+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.2191.pdf",
+    "site": "https://mmaihot.com/papers/title%3Ae9db2f81b84f88e9315f1d998b88ee8084246fc822edd41e85e84b4e2250e1cb",
+    "authors": [
+      "Xianjing Han",
+      "Yuhan SU",
+      "Yang Deng",
+      "Dong Ma",
+      "Wee Peng Tay",
+      "Bin Zhu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.2191.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.2191.pdf"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
+  },
+  {
+    "id": "title:f4848b6f14684e5cdca8a2442a21c64641a19c36ba41bbb7ecf77462b2da4f61",
+    "kind": "arxiv",
+    "title": "Curriculum Group Policy Optimization: Adaptive Sampling for Unleashing the Potential of Text-to-Image Generation",
+    "titleZh": "课程组策略优化：释放文本到图像生成潜力的自适应采样",
+    "line": "提出CGPO自适应课程训练框架，按组奖励方差优先采样可学习提示，提升文本到图像生成效率与性能。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T10:26:00.025424+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Curriculum_Group_Policy_Optimization_Adaptive_Sampling_for_Unleashing_the_Potential_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3Af4848b6f14684e5cdca8a2442a21c64641a19c36ba41bbb7ecf77462b2da4f61",
+    "authors": [
+      "Baoteng Li",
+      "Xianghao Zang",
+      "Xinran Wang",
+      "Xiangyu Na",
+      "Zhixiang He",
+      "Hao Sun",
+      "Chi Zhang",
+      "Zhongjiang He",
+      "Tianwei Cao",
+      "Kongming Liang",
+      "Zhanyu Ma"
+    ],
+    "arxivId": "2605.17807",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Curriculum_Group_Policy_Optimization_Adaptive_Sampling_for_Unleashing_the_Potential_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.17807",
+        "likes": 8,
+        "views": 76,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-01T02:10:59.744Z"
+      },
+      "paperLinks": {
+        "arxivId": "2605.17807",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Curriculum_Group_Policy_Optimization_Adaptive_Sampling_for_Unleashing_the_Potential_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:10:59.343Z",
+        "repository": "PRIS-CV/CGPO"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-02"
   }
 ]
