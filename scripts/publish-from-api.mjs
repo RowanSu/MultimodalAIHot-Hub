@@ -1,9 +1,9 @@
 import { createHash } from "node:crypto";
-import { access, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
+import { glob, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
-import { renderQuickStart, renderArchive, renderDigest, renderPapers, renderSpotlight } from "./readme-papers.mjs";
+import { renderQuickStart, renderArchive, renderDigest, renderPapers, renderSpotlight, renderTrending } from "./readme-papers.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const { values } = parseArgs({ options: {
@@ -20,8 +20,9 @@ const out = path.resolve(values.out);
 const basicAuth = process.env.HUB_SOURCE_BASIC_AUTH;
 if (basicAuth && base.protocol !== "https:" && !["localhost", "127.0.0.1", "[::1]"].includes(base.hostname)) throw new Error("Basic Auth requires HTTPS");
 const headers = basicAuth ? { Authorization: `Basic ${Buffer.from(basicAuth).toString("base64")}` } : undefined;
-const get = async (route) => {
+const get = async (route, { allowMissing = false } = {}) => {
   const response = await fetch(new URL(route, base.origin), { headers, signal: AbortSignal.timeout(30_000) });
+  if (allowMissing && response.status === 404) return null;
   if (!response.ok) throw new Error(`${route}: HTTP ${response.status}`);
   return response.json();
 };
@@ -31,7 +32,19 @@ const directions = JSON.parse(await readFile(path.join(out, "topics.json"), "utf
 if (!Array.isArray(directions)) throw new Error("topics.json must be an array");
 const directionNames = new Map(directions.map((item) => [item.id, item.zh]));
 
-const edition = await get(`/api/research/daily/${date}`);
+// A poll that only refreshes observation timestamps should not churn the topic indexes.
+const metricValues = metrics => JSON.stringify(metrics, (key, value) => key === "observedAt" ? undefined : value);
+function retainObservations(rows, prior) {
+  if (!prior?.length) return;
+  const previous = new Map(prior.map(row => [row.id, row.metrics]));
+  for (const row of rows) {
+    const old = previous.get(row.id);
+    if (old && metricValues(old) === metricValues(row.metrics)) row.metrics = old;
+  }
+}
+
+const edition = await get(`/api/research/daily/${date}`, { allowMissing: true })
+  ?? { date, papers: [], entries: [], count: 0 };
 if (edition.date !== date || !Array.isArray(edition.papers) || !Array.isArray(edition.entries) || edition.count !== edition.papers.length || edition.count !== edition.entries.length) throw new Error("Unexpected daily paper payload");
 if (!edition.count) console.warn(`No picks for ${date}. Keeping the latest published edition.`);
 const entry = (row) => {
@@ -68,6 +81,7 @@ for (const year of (await readdir(dailyRoot)).filter((name) => /^\d{4}$/.test(na
     all.set(filename.slice(0, 10), rows);
   }
 }
+retainObservations(daily, all.get(date));
 if (daily.length) all.set(date, daily);
 if (!all.size) throw new Error("No published picks available to build the paper index");
 const seen = new Set();
@@ -128,6 +142,7 @@ if (daily.length) {
 }
 // Include only complete days. An empty response must not erase a previous export.
 const arxivCounts = new Map();
+let existingOriginals;
 const paperRoot = path.join(out, "papers");
 const years = await readdir(paperRoot).catch(error => {
   if (error.code === "ENOENT") return [];
@@ -141,12 +156,14 @@ for (const year of years.filter(name => /^\d{4}$/.test(name))) {
     if (!entries.has(`${day}.md`) || !entries.has(`${day}.bib`)) continue;
     const rows = JSON.parse(await readFile(path.join(paperRoot, year, filename), "utf8"));
     if (Array.isArray(rows) && rows.length) arxivCounts.set(day, rows.length);
+    if (day === date) existingOriginals = rows;
   }
 }
 async function archiveArxiv(day) {
   const papers = [];
   for (let page = 1; ; page++) {
-    const result = await get(`/api/research/papers?type=arxiv&date=${day}&page=${page}`);
+    const result = await get(`/api/research/papers?type=arxiv&date=${day}&page=${page}`, { allowMissing: true });
+    if (!result) return 0;
     if (!Array.isArray(result.papers) || result.page !== page || result.pageSize < 1 || !Number.isInteger(result.total)) throw new Error("Unexpected paper page");
     papers.push(...result.papers);
     if (papers.length >= result.total) break;
@@ -154,6 +171,7 @@ async function archiveArxiv(day) {
   }
   if (!papers.length) return 0;
   const rows = papers.map(project);
+  if (day === date) retainObservations(rows, existingOriginals);
   const base = `papers/${day.slice(0, 4)}/${day}`;
   const body = markdown(rows, `${day} · arXiv 原发论文`);
   const citations = bibtex(papers);
@@ -187,10 +205,17 @@ files.set("papers/README.md", [
   }), "",
 ].join("\n"));
 
-const reportIndex = await get("/api/site/reports/daily");
-if (reportIndex.kind !== "daily" || !Array.isArray(reportIndex.items)) throw new Error("Unexpected daily report index");
-const reportItems = reportIndex.items.filter((item) => /^\d{4}-\d{2}-\d{2}$/.test(item.key) && item.key >= archiveStart).sort((a, b) => b.key.localeCompare(a.key));
-const latestReportKey = reportItems[0]?.key;
+// The directory and individual issues are cached separately on the website.
+const stored = new Set();
+for await (const file of glob("daily/????/????-??-??.*", { cwd: out })) stored.add(path.basename(file));
+const hasReport = day => stored.has(day + ".json") && stored.has(day + ".md");
+const lastStored = [...stored].filter(file => /^\d{4}-\d{2}-\d{2}\.json$/.test(file))
+  .map(file => file.slice(0, 10)).filter(day => day >= archiveStart && hasReport(day)).sort().at(-1);
+const reportIndex = await get("/api/site/reports/daily", { allowMissing: true });
+if (reportIndex && (reportIndex.kind !== "daily" || !Array.isArray(reportIndex.items))) throw new Error("Unexpected daily report index");
+const listed = (reportIndex?.items ?? []).filter(item => /^\d{4}-\d{2}-\d{2}$/.test(item.key) && item.key >= archiveStart)
+  .sort((a, b) => b.key.localeCompare(a.key));
+const reportItems = [];
 let latestReport = null;
 const citation = (item) => ({
   title: item.title, summary: item.summary ?? null, sourceName: item.sourceName,
@@ -203,15 +228,21 @@ const renderCitation = (item) => {
   const source = sourceUrl && item.sourceName ? `[${plain(item.sourceName)}](${sourceUrl})` : plain(item.sourceName);
   return [`- **${title}**${source ? ` · ${source}` : ""}`, ...(item.summary ? [`  ${plain(item.summary)}`] : [])];
 };
-for (const item of reportItems) {
+for (const item of listed) {
   const filename = `daily/${item.key.slice(0, 4)}/${item.key}`;
-  let exists = false;
-  try { await access(path.join(out, `${filename}.json`)); exists = true; } catch { /* First publication for this issue. */ }
-  if (exists && item.key !== date && item.key !== latestReportKey) {
+  const exists = hasReport(item.key);
+  if (exists && item.key !== date && reportItems.length) {
     const cached = JSON.parse(await readFile(path.join(out, `${filename}.json`), "utf8"));
-    if (cached.issueNumber === item.issueNumber) continue;
+    if (cached.issueNumber === item.issueNumber) {
+      reportItems.push(item);
+      continue;
+    }
   }
-  const report = await get(`/api/site/reports/daily/${item.key}`);
+  const report = await get(`/api/site/reports/daily/${item.key}`, { allowMissing: true });
+  if (!report) {
+    if (exists) reportItems.push(item);
+    continue;
+  }
   if (report.kind !== "daily" || report.key !== item.key || !Array.isArray(report.sections)) throw new Error(`Unexpected daily report: ${item.key}`);
   const published = {
     kind: "daily", key: report.key, issueNumber: report.issueNumber, title: report.title,
@@ -220,7 +251,8 @@ for (const item of reportItems) {
     sections: report.sections.map((section) => ({ label: section.label, summary: section.summary, items: section.items.map(citation) })),
     flashes: report.flashes.map(citation),
   };
-  if (item.key === latestReportKey) latestReport = published;
+  if (!reportItems.length) latestReport = published;
+  reportItems.push(item);
   const lines = [`# ${plain(report.title)}`, "", `[网站阅读](${site}/daily/${item.key}) · 第 ${report.issueNumber} 期 · ${item.key}`, ""];
   if (report.overview) lines.push(plain(report.overview), "");
   if (report.highlights.length) lines.push("## 重点", "", ...report.highlights.flatMap(renderCitation), "");
@@ -229,7 +261,8 @@ for (const item of reportItems) {
   files.set(`${filename}.json`, json(published));
   files.set(`${filename}.md`, lines.join("\n").trimEnd() + "\n");
 }
-files.set("daily/README.md", [
+const latestReportKey = [lastStored, reportItems[0]?.key].filter(Boolean).sort().at(-1);
+if (reportItems.length && reportItems[0].key === latestReportKey) files.set("daily/README.md", [
   "# 多模日报归档", "",
   `**${reportItems.length} 期**　[官网日报](${site}/zh/daily) · [订阅 RSS](${site}/feed/daily.xml)`, "",
   `按出刊日收录自 ${archiveStart} 起的日报。点击日期读正文，点 JSON 获取同一期的标题、摘要和来源链接。`, "",
@@ -247,13 +280,23 @@ const quickStartBlock = /<!-- quickstart:start -->[\s\S]*?<!-- quickstart:end --
 const spotlightBlock = /<!-- spotlight:start -->[\s\S]*?<!-- spotlight:end -->/;
 const paperBlock = /<!-- papers:start -->[\s\S]*?<!-- papers:end -->/;
 const digestBlock = /<!-- today:start -->[\s\S]*?<!-- today:end -->/;
+const trendingBlock = /<!-- trending:start -->[\s\S]*?<!-- trending:end -->/;
 for (const [filename, locale] of [["README.md", "zh"], ["README.en.md", "en"], ["README.ja.md", "ja"]]) {
   let readme = await readFile(path.join(out, filename), "utf8").catch(error => {
     if (locale !== "zh" && error.code === "ENOENT") return null;
     throw error;
   });
   if (readme === null) continue;
-  if (locale !== "ja") {
+  if (trendingBlock.test(readme)) {
+    try {
+      const board = await get(`/api/site/hot?view=overview&lang=${locale}`);
+      const trending = renderTrending(board, locale, site);
+      if (trending) readme = readme.replace(trendingBlock, () => `<!-- trending:start -->\n${trending}\n<!-- trending:end -->`);
+    } catch (error) {
+      console.warn(`Keeping the previous ${locale} leaderboard:`, error.message);
+    }
+  }
+  if (locale !== "ja" && latestReport?.key === latestReportKey) {
     if (!digestBlock.test(readme)) throw new Error(`${filename} is missing today:start/end markers`);
     let report = latestReport;
     if (locale === "en" && latestReport) {
@@ -266,12 +309,15 @@ for (const [filename, locale] of [["README.md", "zh"], ["README.en.md", "en"], [
         report = translated;
       } catch (error) {
         // A delayed translation must not block the daily paper archive.
-        console.warn("English digest unavailable, linking to the issue:", error.message);
-        report = { key: latestReport.key, sections: [], highlights: [] };
+        console.warn("English digest unavailable:", error.message);
+        report = readme.match(digestBlock)[0].includes(`/en/daily/${latestReport.key}`)
+          ? null : { key: latestReport.key, sections: [], highlights: [] };
       }
     }
-    const today = renderDigest(report, locale, site);
-    readme = readme.replace(digestBlock, () => `<!-- today:start -->\n${today}\n<!-- today:end -->`);
+    if (report || !latestReportKey) {
+      const today = renderDigest(report, locale, site);
+      readme = readme.replace(digestBlock, () => `<!-- today:start -->\n${today}\n<!-- today:end -->`);
+    }
   }
   if (!quickStartBlock.test(readme)) throw new Error(`${filename} is missing quickstart:start/end markers`);
   const quickStart = renderQuickStart(latestDay, latest.length, latestReportKey, locale, site);

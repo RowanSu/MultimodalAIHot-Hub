@@ -20,6 +20,7 @@
 <!-- quickstart:start -->
 | 使い方 | すぐに開く |
 | :--- | :--- |
+| **話題** | [直近 48 時間のランキング（英語）](https://mmaihot.com/en/hot) |
 | **日報** | [中国語版 · 2026-12-17](daily/2026/2026-12-17.md) · [英語版](https://mmaihot.com/en/daily/2026-12-17) · [過去の日報](daily/README.md) · [RSS](https://mmaihot.com/feed/daily.xml) |
 | **論文** | [2026-12-18 · 30 件](#papers) · [分野別](daily-papers/README.md#topics) · [日付別](daily-papers/README.md#dates) |
 | **引用** | [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [Markdown](daily-papers/2026/2026-12-18.md) · [絞り込み](#offline) |
@@ -251,7 +252,7 @@ node scripts/read-papers.mjs --topic video --q streaming --limit 3 --format bibt
 
 [日報](daily/README.md)は 2026 年 12 月 1 日からの発行日別、[論文](daily-papers/README.md)は推薦日別、[arXiv](papers/README.md)は告知日別です。[分野別 JSON](daily-papers/topics/index.json) も利用できます。
 
-[GitHub Actions](.github/workflows/publish-research-hub.yml) が毎日 2 回同期します。リンク切れや訂正は[こちら](https://mmaihot.com/zh/feedback)からお知らせください。
+[GitHub Actions](.github/workflows/publish-research-hub.yml) は毎時 7 分に更新を確認し、北京時間の 00:35 と 08:35 にも再確認します。リンク切れや訂正は[こちら](https://mmaihot.com/zh/feedback)からお知らせください。
 
 ## 謝辞とライセンス
 

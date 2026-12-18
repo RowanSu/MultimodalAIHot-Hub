@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { renderArchive, renderDigest, renderPapers, renderQuickStart, renderSpotlight } from "./readme-papers.mjs";
+import { renderArchive, renderDigest, renderPapers, renderQuickStart, renderSpotlight, renderTrending } from "./readme-papers.mjs";
 
 const day = "2026-12-18";
 const paper = (n, slug, stars) => ({
@@ -130,4 +130,26 @@ test("topic sections link to full JSON and preview the latest three distinct ori
   assert.deepEqual(page.match(/Paper \d/g), ["Paper 1", "Paper 2", "Paper 3"]);
   assert.ok(page.includes("https://github.com/owner/project1"));
   assert.doesNotMatch(page, /2026-12-17|undefined/);
+});
+
+test("leaderboard uses the Beijing snapshot date and links five distinct story timelines", () => {
+  const story = n => ({
+    story: { publicId: "id/" + n, title: "Story " + n },
+    sourceCount: 7, progress: { reportCount: 12 },
+  });
+  const board = {
+    windowHours: 48, computedAt: "2026-12-17T16:01:00Z",
+    entries: [1, 1, 2, 3, 4, 5, 6].map(story),
+  };
+  for (const locale of ["zh", "en"]) {
+    const body = renderTrending(board, locale, "https://site.example");
+    assert.match(body, /2026-12-18/);
+    assert.deepEqual(body.match(/Story \d/g), ["Story 1", "Story 2", "Story 3", "Story 4", "Story 5"]);
+    assert.ok(body.includes(`https://site.example/${locale}/story/id%2F1`));
+    assert.ok(body.includes(locale === "zh" ? "7 个来源 · 12 篇报道" : "7 sources · 12 reports"));
+    assert.equal(renderTrending({ ...board, computedAt: "2026-12-18T01:00:00Z" }, locale, "https://site.example"), body);
+    for (const invalid of [{ entries: [] }, { computedAt: "" }, { windowHours: 24 }]) {
+      assert.equal(renderTrending({ ...board, ...invalid }, locale, "https://site.example"), null);
+    }
+  }
 });

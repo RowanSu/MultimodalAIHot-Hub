@@ -20,6 +20,7 @@
 <!-- quickstart:start -->
 | Task | Quick start |
 | :--- | :--- |
+| **Trending** | [Past 48 hours](#trending) · [Full rankings](https://mmaihot.com/en/hot) |
 | **Read** | [Daily digest · 2026-12-17](https://mmaihot.com/en/daily/2026-12-17) · [Archive](https://mmaihot.com/en/daily/archive) · [Email](https://mmaihot.com/en/subscribe) · [RSS](https://mmaihot.com/feed/daily.xml) |
 | **Browse** | [2026-12-18 · 30 picks](#papers) · [By topic](daily-papers/README.md#topics) · [By date](daily-papers/README.md#dates) |
 | **Cite** | [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [Markdown](daily-papers/2026/2026-12-18.md) · [Export a subset](#offline) |
@@ -34,6 +35,20 @@
   <a href="https://mmaihot.com/en"><img src="assets/overview-en.png" width="100%" alt="The English website groups news into stories and maps connections between research fields over the past 48 hours."></a>
   <br><sub>The second story above brings 223 reports from 73 sources together. <a href="https://mmaihot.com/en/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182">Open the timeline</a> · <a href="https://mmaihot.com/en">Explore the map</a> · <a href="https://mmaihot.com/en/search?q=VLA">Search for VLA</a></sub>
 </p>
+
+<a id="trending"></a>
+
+<!-- trending:start -->
+## ⚡ Trending in the past 48 hours · 2026-12-18
+
+1. [Google Releases Gemini Titanium, a Cybersecurity-Specific Model, Discovering More Than 100 Zero-Day Vulnerabilities in 48 Hours](<https://mmaihot.com/en/story/b0f72aae-3f40-4d74-a8b5-232d41b4a481>)　<sub>67 sources · 82 reports</sub>
+2. [Google pays \$1 billion to settle FTC children’s privacy charges](<https://mmaihot.com/en/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>57 sources · 75 reports</sub>
+3. [Lutnick testifies at Senate hearing on Nvidia chip smuggling; Alice Huang to be indicted](<https://mmaihot.com/en/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>32 sources · 74 reports</sub>
+4. [Four U.S. states sue OpenAI and other AI companies, seeking a halt to high-risk model development](<https://mmaihot.com/en/story/c7bb26bc-ccd0-4a2a-8678-0fcdbcb7dce7>)　<sub>51 sources · 63 reports</sub>
+5. [Meta releases Muse Video 2 and Muse Image 2 media models](<https://mmaihot.com/en/story/dba74662-5987-4cf5-8129-fc16ea461085>)　<sub>33 sources · 41 reports</sub>
+
+[Full rankings](https://mmaihot.com/en/hot) · [Latest digest](#news)
+<!-- trending:end -->
 
 <!-- spotlight:start -->
 ## 🔥 Paper highlights · 2026-12-18
@@ -286,7 +301,7 @@ Each edition pairs recent arXiv papers with earlier work. Titles open the origin
 | [daily-papers/topics/](daily-papers/topics/index.json) | All past recommendations for one field, such as [video understanding](daily-papers/topics/video.json). |
 | [papers/](papers/README.md) | Papers grouped by their arXiv announcement dates. |
 
-[GitHub Actions](.github/workflows/publish-research-hub.yml) checks for new editions twice a day. The digest and paper list show their own dates. [Publication guide](docs/publishing.md) · [Edition checksums](status.json)
+[GitHub Actions](.github/workflows/publish-research-hub.yml) checks the rankings, papers and digest at 7 minutes past every hour, with extra checks at 00:35 and 08:35 Beijing time. The digest and paper list show their own dates. [Publication guide](docs/publishing.md) · [Edition checksums](status.json)
 
 **Star the Hub** to find the next edition. For missing papers, broken links or corrections, [send feedback with a source](https://mmaihot.com/en/feedback).
 

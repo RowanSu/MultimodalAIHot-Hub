@@ -174,6 +174,32 @@ export function renderPapers(day, rows, locale, site = "https://mmaihot.com") {
   return lines.join("\n");
 }
 
+// This is a snapshot of the site's rolling leaderboard, independent of its daily digest.
+export function renderTrending(board, locale, site) {
+  if (board?.windowHours !== 48 || !Array.isArray(board.entries) ||
+      typeof board.computedAt !== "string" || !Number.isFinite(Date.parse(board.computedAt))) return null;
+  const day = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai" }).format(new Date(board.computedAt));
+  const en = locale === "en";
+  const stories = new Map();
+  for (const item of board.entries) {
+    const { publicId, title } = item?.story ?? {};
+    if (!publicId || !title?.trim() || title === "Read the story" || stories.has(publicId)) continue;
+    const sources = item.sourceCount;
+    const reports = item.progress?.reportCount;
+    const counts = Number.isInteger(sources) && Number.isInteger(reports)
+      ? en ? `${sources} sources · ${reports} reports` : `${sources} 个来源 · ${reports} 篇报道`
+      : "";
+    const headline = link(en ? text(title) : reading(title), `${site}/${locale}/story/${encodeURIComponent(publicId)}`);
+    stories.set(publicId, `${stories.size + 1}. ${headline}${counts ? "　<sub>" + counts + "</sub>" : ""}`);
+    if (stories.size === 5) break;
+  }
+  if (!stories.size) return null;
+  const heading = en ? "Trending in the past 48 hours" : "近 48 小时热点";
+  const more = en ? "Full rankings" : "完整热榜";
+  return [`## ⚡ ${heading} · ${day}`, "", ...stories.values(), "",
+    `[${more}](${site}/${locale}/hot) · [${en ? "Latest digest" : "最近一期日报"}](#news)`].join("\n");
+}
+
 // Take one story per desk before filling any empty slots with the digest highlights.
 export function renderDigest(report, locale, site) {
   const en = locale === "en";
@@ -208,6 +234,7 @@ export function renderQuickStart(day, count, digest, locale, site = "https://mma
   const entries = {
     zh: [
       ["用途", "快速开始"],
+      ["热点", `[近 48 小时](#trending) · [官网热榜](${site}/zh/hot)`],
       ["日报", `[${digest ?? "日报归档"}](${issue}) · [往期](daily/README.md) · [邮件订阅](${site}/zh/subscribe)`],
       ["论文", `[${day} · ${count} 条](#papers) · [历期推荐](${archive}#dates)`],
       ["引用", `[BibTeX](${path}.bib) · [JSON](${path}.json) · [筛选导出](#offline)`],
@@ -215,6 +242,7 @@ export function renderQuickStart(day, count, digest, locale, site = "https://mma
     ],
     en: [
       ["Task", "Quick start"],
+      ["Trending", `[Past 48 hours](#trending) · [Full rankings](${site}/en/hot)`],
       ["Read", `[Daily digest${digest ? " · " + digest : ""}](${english}) · [Archive](${site}/en/daily/archive) · [Email](${site}/en/subscribe) · [RSS](${feed})`],
       ["Browse", `[${day} · ${count} picks](#papers) · [By topic](${archive}#topics) · [By date](${archive}#dates)`],
       ["Cite", `${files} · [Export a subset](#offline)`],
@@ -222,6 +250,7 @@ export function renderQuickStart(day, count, digest, locale, site = "https://mma
     ],
     ja: [
       ["使い方", "すぐに開く"],
+      ["話題", `[直近 48 時間のランキング（英語）](${site}/en/hot)`],
       ["日報", `[中国語版${digest ? " · " + digest : ""}](${issue}) · [英語版](${english}) · [過去の日報](daily/README.md) · [RSS](${feed})`],
       ["論文", `[${day} · ${count} 件](#papers) · [分野別](${archive}#topics) · [日付別](${archive}#dates)`],
       ["引用", `${files} · [絞り込み](#offline)`],

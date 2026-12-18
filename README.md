@@ -20,6 +20,7 @@
 <!-- quickstart:start -->
 | 用途 | 快速开始 |
 | :--- | :--- |
+| **热点** | [近 48 小时](#trending) · [官网热榜](https://mmaihot.com/zh/hot) |
 | **日报** | [2026-12-17](daily/2026/2026-12-17.md) · [往期](daily/README.md) · [邮件订阅](https://mmaihot.com/zh/subscribe) |
 | **论文** | [2026-12-18 · 30 条](#papers) · [历期推荐](daily-papers/README.md#dates) |
 | **引用** | [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [筛选导出](#offline) |
@@ -34,6 +35,20 @@
   <a href="https://mmaihot.com/zh"><img src="assets/overview-zh.png" width="100%" alt="Multimodal AI HOT 中文网站。左侧按事件合并报道，右侧轨道仪展示近 48 小时不同研究方向的交集。"></a>
   <br><sub>图中第 4 条热点汇集了 51 个来源的 226 篇报道。<a href="https://mmaihot.com/zh/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182">查看报道时间线</a> · <a href="https://mmaihot.com/zh">探索多模态轨道仪</a> · <a href="https://mmaihot.com/zh/search?q=VLA">全站搜索 VLA</a></sub>
 </p>
+
+<a id="trending"></a>
+
+<!-- trending:start -->
+## ⚡ 近 48 小时热点 · 2026-12-18
+
+1. [Google 发布网络安全专用模型 Gemini Titanium，48 小时发现逾百零日漏洞](<https://mmaihot.com/zh/story/b0f72aae-3f40-4d74-a8b5-232d41b4a481>)　<sub>67 个来源 · 82 篇报道</sub>
+2. [Google 支付 10 亿美元和解 FTC 儿童隐私指控](<https://mmaihot.com/zh/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>57 个来源 · 75 篇报道</sub>
+3. [Lutnick 就英伟达芯片走私出席参议院听证，称 Alice Huang 将被起诉](<https://mmaihot.com/zh/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>32 个来源 · 74 篇报道</sub>
+4. [美国四州起诉 OpenAI 等 AI 公司，要求暂停高风险模型开发](<https://mmaihot.com/zh/story/c7bb26bc-ccd0-4a2a-8678-0fcdbcb7dce7>)　<sub>51 个来源 · 63 篇报道</sub>
+5. [Meta 发布 Muse Video 2 与 Muse Image 2 媒体模型](<https://mmaihot.com/zh/story/dba74662-5987-4cf5-8129-fc16ea461085>)　<sub>33 个来源 · 41 篇报道</sub>
+
+[完整热榜](https://mmaihot.com/zh/hot) · [最近一期日报](#news)
+<!-- trending:end -->
 
 <!-- spotlight:start -->
 ## 🔥 本期论文看点 · 2026-12-18
@@ -318,7 +333,7 @@ AVOC 将多模态 token 压缩重构为 top-K 检索问题，按相关性、重�
 | [daily-papers/topics/](daily-papers/topics/index.json) | 各方向的累计推荐。程序可直接读[视频理解 JSON](daily-papers/topics/video.json)等文件。 |
 | [papers/](papers/README.md) | 按 arXiv 公告日收录的论文，适合核对原发时间。 |
 
-[GitHub Actions](.github/workflows/publish-research-hub.yml) 每天早晚同步已发布的内容。日报和论文各自显示实际期次。查看[同步说明](docs/publishing.md)和[推荐记录校验值](status.json)。
+[GitHub Actions](.github/workflows/publish-research-hub.yml) 计划每小时第 7 分钟同步热榜、论文和日报，北京时间 00:35、08:35 加查。日报和论文各自显示实际期次。查看[同步说明](docs/publishing.md)和[推荐记录校验值](status.json)。
 
 **⭐ Star 收藏本仓库**，随时回来查新论文。发现遗漏、失效链接或解读错误，欢迎[附上原文反馈](https://mmaihot.com/zh/feedback)。
 

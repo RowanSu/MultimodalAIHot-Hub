@@ -2,9 +2,9 @@ name: Publish research Hub
 
 on:
   schedule:
-    # Beijing time. Pick up the 08:00 digest, then refresh after the 18:25 research sync.
-    - cron: "25 1 * * *"
-    - cron: "40 14 * * *"
+    # UTC. Every hour at :07, plus 00:35 and 08:35 in Beijing.
+    - cron: "7 * * * *"
+    - cron: "35 0,16 * * *"
   workflow_dispatch:
     inputs:
       date:
@@ -28,18 +28,21 @@ jobs:
     steps:
       - name: Check out Hub
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # A queued run can start after the preceding run has pushed new archives.
+          ref: main
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
         with:
           node-version: "24"
           package-manager-cache: false
-      - name: Export published papers and daily reports
+      - name: Sync trending stories, papers and published digests
         shell: bash
         env:
           HUB_SOURCE_BASIC_AUTH: ${{ secrets.HUB_SOURCE_BASIC_AUTH }}
         run: |
-          args=(--base "https://mmaihot.com" --site "https://mmaihot.com")
-          if [ -n "$HUB_DATE" ]; then args+=(--date "$HUB_DATE"); fi
-          node scripts/publish-from-api.mjs "${args[@]}"
+          day="${HUB_DATE:-$(TZ=Asia/Shanghai date +%F)}"
+          node scripts/publish-from-api.mjs --base https://mmaihot.com --site https://mmaihot.com --date "$day"
+          echo "SYNC_DATE=$day" >> "$GITHUB_ENV"
       - name: Commit and push Hub archives
         shell: bash
         run: |
@@ -50,5 +53,5 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "Publish research papers for ${HUB_DATE:-$(TZ=Asia/Shanghai date +%F)}"
+          git commit -m "Sync Multimodal AI HOT Hub for $SYNC_DATE"
           git push origin HEAD:main
