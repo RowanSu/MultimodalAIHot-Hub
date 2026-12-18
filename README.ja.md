@@ -97,7 +97,7 @@ node scripts/read-papers.mjs \
 論文 **30 本** · 8 分野 · 19 リポジトリ
 
 **WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.29238>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.29238>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.29238>) 12/18 · #3 · [alphaXiv](<https://www.alphaxiv.org/abs/2612.29238>) Hot · #9 · [GitHub](<https://github.com/OpenEnvision/WorldAtlas>) ★ 166</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.29238>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.29238>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.29238>) 12/18 · #4 · [alphaXiv](<https://www.alphaxiv.org/abs/2612.29238>) Hot · #7 · [GitHub](<https://github.com/OpenEnvision/WorldAtlas>) ★ 166</sub>
 
 **Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents**<br>
 <sub>[原文](<https://arxiv.org/abs/2612.13193>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.13193>) · [GitHub](<https://github.com/robota-ai/robota>) ★ 77</sub>

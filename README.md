@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-19
 
-1. [Mistral 与 NVIDIA 发布 Mistral 5 Nano/Flash 开放权重模型](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>51 个来源 · 67 篇报道</sub>
-2. [Anthropic 发布 Claude Conjectures 猜想目录并提供最高 1 亿美元验证资助](<https://mmaihot.com/zh/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>49 个来源 · 71 篇报道</sub>
-3. [Google 支付 10 亿美元和解 FTC 儿童隐私指控](<https://mmaihot.com/zh/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>54 个来源 · 88 篇报道</sub>
+1. [Mistral 与 NVIDIA 发布 Mistral 5 Nano/Flash 开放权重模型](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>51 个来源 · 68 篇报道</sub>
+2. [Anthropic 发布 Claude Conjectures 猜想目录并提供最高 1 亿美元验证资助](<https://mmaihot.com/zh/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>50 个来源 · 72 篇报道</sub>
+3. [Google 发布 Gemini Helium 接替 Hydrogen](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>29 个来源 · 35 篇报道</sub>
 4. [Anthropic 为 Claude 推出 Quick Write 听写与实时翻译 Beta](<https://mmaihot.com/zh/story/ddcbd795-3364-4a5c-b67e-32b35fbd7347>)　<sub>37 个来源 · 51 篇报道</sub>
-5. [Lutnick 挺过参议院芯片走私听证，Alice Huang 起诉预期遭司法部长质疑](<https://mmaihot.com/zh/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>39 个来源 · 88 篇报道</sub>
+5. [Google 支付 10 亿美元和解 FTC 儿童隐私指控](<https://mmaihot.com/zh/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>52 个来源 · 88 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -120,7 +120,7 @@ node scripts/read-papers.mjs \
 
 **WorldAtlas：面向世界智能的统一大规模世界生成基准**<br>
 WorldAtlas 提出统一基准评测世界生成模型，在视觉质量、时空一致性、物理合理性与可控性上发现感知保真与世界一致性存在张力。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.29238>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.29238>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.29238>) 12/18 · #3 · [alphaXiv](<https://www.alphaxiv.org/abs/2612.29238>) Hot · #9 · [GitHub](<https://github.com/OpenEnvision/WorldAtlas>) ★ 166</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.29238>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.29238>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.29238>) 12/18 · #4 · [alphaXiv](<https://www.alphaxiv.org/abs/2612.29238>) Hot · #7 · [GitHub](<https://github.com/OpenEnvision/WorldAtlas>) ★ 166</sub>
 
 **Robota-RSI：面向机器人使用智能体的统一预训练、整合与后训练框架**<br>
 提出 Robota-RSI 框架，用执行反馈自动迭代机器人使用智能体的指令与工具，并在多任务与真机上验证迁移效果。<br>

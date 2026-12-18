@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-19
 
-1. [Mistral and NVIDIA release Mistral 5 Nano/Flash open-weight models](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>51 sources · 67 reports</sub>
-2. [Anthropic releases Claude Conjectures catalog and offers up to \$100 million in verification funding](<https://mmaihot.com/en/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>49 sources · 71 reports</sub>
-3. [Google pays \$1 billion to settle FTC children’s privacy charges](<https://mmaihot.com/en/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>54 sources · 88 reports</sub>
+1. [Mistral and NVIDIA release Mistral 5 Nano/Flash open-weight models](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>51 sources · 68 reports</sub>
+2. [Anthropic releases Claude Conjectures catalog and offers up to \$100 million in verification funding](<https://mmaihot.com/en/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>50 sources · 72 reports</sub>
+3. [Google Releases Gemini Helium to Replace Hydrogen](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>29 sources · 35 reports</sub>
 4. [Anthropic introduces Quick Write dictation and real-time translation beta for Claude](<https://mmaihot.com/en/story/ddcbd795-3364-4a5c-b67e-32b35fbd7347>)　<sub>37 sources · 51 reports</sub>
-5. [Lutnick survives Senate chip-smuggling hearing; expectation of Alice Huang indictment questioned by attorney general](<https://mmaihot.com/en/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>39 sources · 88 reports</sub>
+5. [Google pays \$1 billion to settle FTC children’s privacy charges](<https://mmaihot.com/en/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>52 sources · 88 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -119,7 +119,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 **30 papers** · 8 topics · 19 repositories
 
 **WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.29238>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.29238>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.29238>) 12/18 · #3 · [alphaXiv](<https://www.alphaxiv.org/abs/2612.29238>) Hot · #9 · [GitHub](<https://github.com/OpenEnvision/WorldAtlas>) ★ 166</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.29238>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.29238>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.29238>) 12/18 · #4 · [alphaXiv](<https://www.alphaxiv.org/abs/2612.29238>) Hot · #7 · [GitHub](<https://github.com/OpenEnvision/WorldAtlas>) ★ 166</sub>
 
 **Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents**<br>
 <sub>[Paper](<https://arxiv.org/abs/2612.13193>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.13193>) · [GitHub](<https://github.com/robota-ai/robota>) ★ 77</sub>
