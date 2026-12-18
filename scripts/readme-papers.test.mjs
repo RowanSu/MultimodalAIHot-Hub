@@ -16,9 +16,9 @@ test("group shared PDFs while retaining both archive numbers, site records and c
   for (const locale of ["zh", "en", "ja"]) {
     const body = renderPapers(rows, locale);
     assert.doesNotMatch(body, /undefined|null|Paper 1/);
-    assert.equal(body.match(/<details>/g).length, 2);
-    assert.equal(body.match(/<\/details>/g).length, 2);
-    assert.match(body, /<summary>.*1 (?:个代码仓库|repository|リポジトリ).*<\/summary>/);
+    assert.doesNotMatch(body, /<\/?(?:details|summary)\b/i);
+    assert.equal(body.match(/^#### /gm).length, 2);
+    assert.match(body, /^#### .*1 (?:个代码仓库|repository|リポジトリ)<\/sub>$/m);
     assert.deepEqual([...body.matchAll(/`(\d+)`/g)].map(m => m[1]), ["01", "03", "02"]);
     assert.equal(body.split("https://example.org/1").length - 1, 1);
     assert.match(body, /papers\/1>/);
@@ -48,7 +48,7 @@ test("preserve fragments and keep external markup inside the paper entry", () =>
   assert.ok(body.includes("https://example.org/p#section"));
   assert.ok(body.includes("&lt;details&gt;"));
   assert.doesNotMatch(body, /^# B|30 条推荐/m);
-  assert.equal(body.match(/<details>/g).length, 1);
+  assert.doesNotMatch(body, /<\/?details>/);
   assert.doesNotMatch(renderSpotlight(day, [row], "zh"), /<details>|^# B/m);
   assert.ok(renderSpotlight(day, [row], "zh").includes("B \\| C"));
 });
@@ -159,7 +159,8 @@ test("leaderboard uses the Beijing snapshot date and links five distinct story t
   for (const locale of ["zh", "en"]) {
     const body = renderTrending(board, locale, "https://site.example");
     assert.match(body, /2026-12-18/);
-    assert.ok(body.startsWith("<details>") && body.endsWith("</details>"));
+    assert.match(body, /^### .+ · 2026-12-18\n\n1\. /);
+    assert.doesNotMatch(body, /<\/?(?:details|summary)\b/i);
     assert.deepEqual(body.match(/Story \d/g), ["Story 1", "Story 2", "Story 3", "Story 4", "Story 5"]);
     assert.ok(body.includes(`https://site.example/${locale}/story/id%2F1`));
     assert.ok(body.includes(locale === "zh" ? "7 个来源 · 12 篇报道" : "7 sources · 12 reports"));

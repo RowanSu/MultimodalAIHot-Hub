@@ -33,12 +33,7 @@
 
 ## エージェントでニュースを追う
 
-Codex や Claude Code を公式サイトに接続すると、注目ニュース、出来事の経緯、論文を検索できます。例えば、次のように依頼できます。
-
-> multimodal で注目ニュースの上位 5 件を調べ、それぞれの情報源の数を示して。1 位の出来事について、主な進展を時系列にまとめて、報道へのリンクを添えて。
-
-<details>
-<summary><strong>Codex または Claude Code に接続する</strong></summary>
+読み取り専用の MCP サービスで、注目ニュースや出来事の経緯、論文を検索できます。お使いのクライアントに合わせて以下のコマンドを実行してください。API キーは不要です。
 
 **Codex**
 
@@ -52,9 +47,9 @@ codex mcp add multimodal --url https://mmaihot.com/api/mcp
 claude mcp add --transport http multimodal https://mmaihot.com/api/mcp
 ```
 
-使用するクライアントのコマンドを実行し、新しいセッションで上の質問を送ってください。MCP サービスは読み取り専用で、API キーは不要です。
+新しいセッションで、次のように依頼できます。
 
-</details>
+> multimodal で注目ニュースの上位 5 件を調べ、それぞれの情報源の数を示して。1 位の出来事について、主な進展を時系列にまとめて、報道へのリンクを添えて。
 
 ## アーカイブを使う
 
@@ -62,8 +57,7 @@ claude mcp add --transport http multimodal https://mmaihot.com/api/mcp
 
 <a id="skills"></a>
 
-<details>
-<summary><strong>日報、論文検索、関連研究の整理に 3 つのスキルを使う</strong></summary>
+### ローカルスキル
 
 [ZIP をダウンロード](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip)して展開するか、クローンしたリポジトリを開きます。ルートから該当のスキルとアーカイブを読むようエージェントに依頼します。日報と論文の要約は中国語です。
 
@@ -73,12 +67,9 @@ claude mcp add --transport http multimodal https://mmaihot.com/api/mcp
 | [論文検索](skills/multimodal-paper-scout/SKILL.md) | コードを公開している身体性 AI の論文を 5 本探し、原文と GitHub へのリンクを添えてください。 |
 | [関連研究](skills/multimodal-related-work/SKILL.md) | ストリーミング動画理解の低遅延化手法をアプローチ別に整理し、BibTeX を添えてください。 |
 
-</details>
-
 <a id="offline"></a>
 
-<details>
-<summary><strong>オフラインで検索して BibTeX を出力する</strong></summary>
+### オフラインで検索して BibTeX を出力する
 
 Git と Node.js 24 をインストールして次のコマンドを実行すると、検索結果から推薦日の新しい順に論文 3 本の引用情報を保存できます。
 
@@ -92,16 +83,11 @@ node scripts/read-papers.mjs \
 
 別の分野を検索するには `video` を[分野 ID](topics.json) に置き換えます。`--date YYYY-MM-DD` を付けると指定日のみを検索し、`--format bibtex > streaming.bib` を省くと JSON が表示されます。
 
-</details>
-
-<details>
-<summary><strong>アーカイブの日付と更新時刻</strong></summary>
+### アーカイブの日付と更新時刻
 
 日報と論文はそれぞれの公開に合わせて更新します。毎時のほか、北京時間の 00:35 と 08:35 にも新しい号を確認します。日報は [RSS](https://mmaihot.com/feed/daily.xml) でも購読できます。
 
 推薦日は論文の公開日と異なる場合があります。arXiv の論文は[告知日ごと](papers/README.md)に検索できます。会議論文の採択日は各項目を参照してください。
-
-</details>
 
 <a id="papers"></a>
 
@@ -127,8 +113,7 @@ node scripts/read-papers.mjs \
 
 <a id="picks-generation"></a>
 
-<details>
-<summary><strong>生成と 3D</strong> &nbsp; <sub>8 本 · 5 リポジトリ</sub></summary>
+#### 生成と 3D &nbsp; <sub>8 本 · 5 リポジトリ</sub>
 
 `01` **[Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](<https://arxiv.org/abs/2612.25958>)**<br>
 <sub>Lionel Deng et al. · arXiv 2612.25958 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.25958>) · [GitHub ★&nbsp;6](<https://github.com/DAGroup-PKU/PixVerse-Omni>)</sub>
@@ -156,12 +141,9 @@ node scripts/read-papers.mjs \
 
 [この分野の論文 ↗](https://mmaihot.com/en/papers?direction=generation)
 
-</details>
-
 <a id="picks-video"></a>
 
-<details>
-<summary><strong>動画理解</strong> &nbsp; <sub>5 本 · 2 リポジトリ</sub></summary>
+#### 動画理解 &nbsp; <sub>5 本 · 2 リポジトリ</sub>
 
 `03` **[Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](<https://arxiv.org/abs/2612.26075>)**<br>
 <sub>Junwei Chen et al. · arXiv 2612.26075 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.26075>) · [GitHub ★&nbsp;1](<https://github.com/PolyU-VCLab/StreamDuo>)</sub>
@@ -180,12 +162,9 @@ node scripts/read-papers.mjs \
 
 [この分野の論文 ↗](https://mmaihot.com/en/papers?direction=video)
 
-</details>
-
 <a id="picks-embodied"></a>
 
-<details>
-<summary><strong>空間理解と身体性</strong> &nbsp; <sub>4 本 · 2 リポジトリ</sub></summary>
+#### 空間理解と身体性 &nbsp; <sub>4 本 · 2 リポジトリ</sub>
 
 `08` **[What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models](<https://arxiv.org/abs/2612.23105>)**<br>
 <sub>Shuai Liu et al. · arXiv 2612.23105 · 2026-12-16 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.23105>) · [GitHub ★&nbsp;2](<https://github.com/choiszt/context-for-vla>)</sub>
@@ -201,12 +180,9 @@ node scripts/read-papers.mjs \
 
 [この分野の論文 ↗](https://mmaihot.com/en/papers?direction=embodied)
 
-</details>
-
 <a id="picks-audio"></a>
 
-<details>
-<summary><strong>音声・音響</strong> &nbsp; <sub>4 本 · 1 リポジトリ</sub></summary>
+#### 音声・音響 &nbsp; <sub>4 本 · 1 リポジトリ</sub>
 
 `17` **[AV-SSAN: Audio-Visual Selective DOA Estimation Through Explicit Multi-Band Semantic-Spatial Alignment](<https://ojs.aaai.org/index.php/AAAI/article/view/39175>)**<br>
 <sub>Yu Chen et al. · AAAI 2026 · 2025-11-08 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2507.07384>)</sub>
@@ -222,12 +198,9 @@ node scripts/read-papers.mjs \
 
 [この分野の論文 ↗](https://mmaihot.com/en/papers?direction=audio)
 
-</details>
-
 <a id="picks-agent"></a>
 
-<details>
-<summary><strong>エージェント</strong> &nbsp; <sub>3 本 · 3 リポジトリ</sub></summary>
+#### エージェント &nbsp; <sub>3 本 · 3 リポジトリ</sub>
 
 `04` **[JevAgent: Bringing Decision Models into Agent Systems](<https://arxiv.org/abs/2612.26255>)**<br>
 <sub>Tao Zhang et al. · arXiv 2612.26255 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.26255>) · [GitHub ★&nbsp;5](<https://github.com/taoszhang/JevAgent>)</sub>
@@ -240,12 +213,9 @@ node scripts/read-papers.mjs \
 
 [この分野の論文 ↗](https://mmaihot.com/en/papers?direction=agent)
 
-</details>
-
 <a id="picks-foundation"></a>
 
-<details>
-<summary><strong>基礎研究</strong> &nbsp; <sub>3 本 · 2 リポジトリ</sub></summary>
+#### 基礎研究 &nbsp; <sub>3 本 · 2 リポジトリ</sub>
 
 `05` **[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](<https://arxiv.org/abs/2612.27231>)**<br>
 <sub>Shilong Zhang et al. · arXiv 2612.27231 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.27231>)</sub>
@@ -258,19 +228,14 @@ node scripts/read-papers.mjs \
 
 [この分野の論文 ↗](https://mmaihot.com/en/papers?direction=foundation)
 
-</details>
-
 <a id="picks-world-model"></a>
 
-<details>
-<summary><strong>世界モデル</strong> &nbsp; <sub>1 本 · 1 リポジトリ</sub></summary>
+#### 世界モデル &nbsp; <sub>1 本 · 1 リポジトリ</sub>
 
 `06` **[Grounding Dexterous World Action Models in Physical Representations](<https://arxiv.org/abs/2612.24998>)**<br>
 <sub>Chaojian Shi et al. · arXiv 2612.24998 · 2026-12-16 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.24998>) · [GitHub ★&nbsp;4](<https://github.com/Sage-PhysicalAI/Sage-DexMan>)</sub>
 
 [この分野の論文 ↗](https://mmaihot.com/en/papers?direction=world-model)
-
-</details>
 
 <sub>同じ原文は一覧の番号を残してまとめています。日付は arXiv の告知日または採択日です。順位とスター数は収録時点の値です。</sub>
 <!-- papers:end -->

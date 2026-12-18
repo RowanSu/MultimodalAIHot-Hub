@@ -163,8 +163,8 @@ export function renderPapers(rows, locale, site = "https://mmaihot.com") {
     const more = group.slug === "other" ? "" : `[${t.more} ↗](${site}/${locale === "zh" ? "zh" : "en"}/papers?direction=${group.slug})`;
     const count = repoCount(group.items);
     const summary = count ? `${total} · ${reposLabel(count, locale)}` : total;
-    lines.push(`<a id="picks-${group.slug}"></a>`, "", "<details>",
-      `<summary><strong>${group.name}</strong> &nbsp; <sub>${summary}</sub></summary>`, "");
+    lines.push(`<a id="picks-${group.slug}"></a>`, "",
+      `#### ${group.name} &nbsp; <sub>${summary}</sub>`, "");
     for (const { paper, entries, repos } of group.items) {
       const numbers = entries.map(entry => `\`${entry.number}\``).join(" ");
       const authors = paper.authors ?? [];
@@ -180,7 +180,6 @@ export function renderPapers(rows, locale, site = "https://mmaihot.com") {
       lines.push(`<sub>${meta.filter(Boolean).join(" · ")}</sub>`, "");
     }
     if (more) lines.push(more, "");
-    lines.push("</details>", "");
   }
   lines.push(`<sub>${t.note}</sub>`);
   return lines.join("\n");
@@ -207,8 +206,7 @@ export function renderTrending(board, locale, site) {
   }
   if (!stories.size) return null;
   const heading = en ? "Top stories in the past 48 hours" : "近 48 小时热榜";
-  return ["<details>", `<summary><strong>${heading}</strong> &nbsp; <sub>${day}</sub></summary>`, "",
-    ...stories.values(), "", "</details>"].join("\n");
+  return [`### ${heading} · ${day}`, "", ...stories.values()].join("\n");
 }
 
 // Take one story per desk before filling any empty slots with the digest highlights.

@@ -42,28 +42,20 @@
 <a id="trending"></a>
 
 <!-- trending:start -->
-<details>
-<summary><strong>近 48 小时热榜</strong> &nbsp; <sub>2026-12-18</sub></summary>
+### 近 48 小时热榜 · 2026-12-18
 
 1. [Google 发布网络安全专用模型 Gemini Titanium，48 小时发现逾百零日漏洞](<https://mmaihot.com/zh/story/b0f72aae-3f40-4d74-a8b5-232d41b4a481>)　<sub>67 个来源 · 82 篇报道</sub>
 2. [Google 支付 10 亿美元和解 FTC 儿童隐私指控](<https://mmaihot.com/zh/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>58 个来源 · 77 篇报道</sub>
 3. [Lutnick 就英伟达芯片走私出席参议院听证，称 Alice Huang 将被起诉](<https://mmaihot.com/zh/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>32 个来源 · 74 篇报道</sub>
 4. [美国四州起诉 OpenAI 等 AI 公司，要求暂停高风险模型开发](<https://mmaihot.com/zh/story/c7bb26bc-ccd0-4a2a-8678-0fcdbcb7dce7>)　<sub>51 个来源 · 63 篇报道</sub>
 5. [Mistral 5 Flash 与 Nano 开放权重预览发布，评测 40 分居中国以外开源模型首位](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>25 个来源 · 32 篇报道</sub>
-
-</details>
 <!-- trending:end -->
 
 <a id="agent"></a>
 
 ## 让 Agent 追踪事件
 
-接入官网后，可以直接在 Codex 或 Claude Code 里查热榜、追踪事件或搜索论文。
-
-> 用 multimodal 列出热榜前 5 个事件和各自的来源数。按时间梳理第一名的关键进展，附上报道链接。
-
-<details>
-<summary><strong>连接 Codex 或 Claude Code</strong></summary>
+通过官网的只读 MCP 服务，Agent 可以查热榜、追踪事件和搜索论文。按你使用的客户端运行一条命令，无需 API Key。
 
 **Codex**
 
@@ -77,9 +69,9 @@ codex mcp add multimodal --url https://mmaihot.com/api/mcp
 claude mcp add --transport http multimodal https://mmaihot.com/api/mcp
 ```
 
-官网提供只读 MCP 服务，无需 API Key。选择对应客户端的命令执行，然后重新打开会话，发送上面的问题。
+重新打开会话后，试着让 Agent 追踪一条新闻。
 
-</details>
+> 用 multimodal 列出热榜前 5 个事件和各自的来源数。按时间梳理第一名的关键进展，附上报道链接。
 
 ## 使用本地归档
 
@@ -87,8 +79,7 @@ claude mcp add --transport http multimodal https://mmaihot.com/api/mcp
 
 <a id="skills"></a>
 
-<details>
-<summary><strong>用本地技能读日报、找论文、整理相关工作</strong></summary>
+### 本地 Agent 技能
 
 [下载 ZIP](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip) 并解压，或使用克隆好的仓库。让 Agent 打开根目录，读取对应的技能文件和本地归档。
 
@@ -98,12 +89,9 @@ claude mcp add --transport http multimodal https://mmaihot.com/api/mcp
 | [找论文](skills/multimodal-paper-scout/SKILL.md) | 找 5 篇有公开代码的具身智能论文，附原文和 GitHub 仓库。 |
 | [整理相关工作](skills/multimodal-related-work/SKILL.md) | 按技术路线整理流式视频理解的延迟优化方法，附 BibTeX。 |
 
-</details>
-
 <a id="offline"></a>
 
-<details>
-<summary><strong>离线检索论文并导出 BibTeX</strong></summary>
+### 离线检索论文并导出 BibTeX
 
 安装 Git 和 Node.js 24 后，运行以下命令，把最近推荐的 3 篇流式视频理解论文的引用保存到 `streaming.bib`。
 
@@ -117,16 +105,11 @@ node scripts/read-papers.mjs \
 
 换方向时，把 `video` 替换为 [方向 ID](topics.json)。用 `--date YYYY-MM-DD` 限定推荐日。省略 `--format bibtex > streaming.bib` 可直接查看 JSON。
 
-</details>
-
-<details>
-<summary><strong>归档日期与更新频率</strong></summary>
+### 归档日期与更新频率
 
 日报与论文分别按实际发布进度更新。仓库每小时检查一次，北京时间 00:35 和 08:35 额外检查。日报也支持 [RSS 订阅](https://mmaihot.com/feed/daily.xml)。
 
 论文推荐日可能晚于原文发布日期。arXiv 论文可[按公告日浏览](papers/README.md)，会议论文的录用日期见各期条目。
-
-</details>
 
 <a id="papers"></a>
 
@@ -155,8 +138,7 @@ WeMM-Embedding-Omni 以 0.9B–35B-A3B 模型族统一文本、图像、音频�
 
 <a id="picks-generation"></a>
 
-<details>
-<summary><strong>生成与 3D 建模</strong> &nbsp; <sub>8 篇 · 5 个代码仓库</sub></summary>
+#### 生成与 3D 建模 &nbsp; <sub>8 篇 · 5 个代码仓库</sub>
 
 `01` **[超越试错：迈向可靠全模态视频生成的范式转变](<https://arxiv.org/abs/2612.25958>)**<br>
 提出 PixVerse-Omni 统一多模态架构，以稀疏注意力与 MoE 实现 90 秒 2K 视频生成编辑，推理成本降低约 60% 并登顶多项评测。<br>
@@ -192,12 +174,9 @@ AVTok 用共享编解码器与模态专属查询将音视频对编码为统一�
 
 [更多论文 ↗](https://mmaihot.com/zh/papers?direction=generation)
 
-</details>
-
 <a id="picks-video"></a>
 
-<details>
-<summary><strong>视频理解</strong> &nbsp; <sub>5 篇 · 2 个代码仓库</sub></summary>
+#### 视频理解 &nbsp; <sub>5 篇 · 2 个代码仓库</sub>
 
 `03` **[Harmonizing Past and Present: 基于互补 On-Policy 自蒸馏的流式视频理解](<https://arxiv.org/abs/2612.26075>)**<br>
 提出 StreamDuo 框架，通过历史语义描述与实时帧的互补特权信息自蒸馏，解决流式视频理解中历史记忆与实时感知的冲突。<br>
@@ -221,12 +200,9 @@ AVSCap 构建三模态语料与混合奖励强化学习框架，提升视频描�
 
 [更多论文 ↗](https://mmaihot.com/zh/papers?direction=video)
 
-</details>
-
 <a id="picks-embodied"></a>
 
-<details>
-<summary><strong>空间具身</strong> &nbsp; <sub>4 篇 · 2 个代码仓库</sub></summary>
+#### 空间具身 &nbsp; <sub>4 篇 · 2 个代码仓库</sub>
 
 `08` **[规划器应告诉动作模型什么？VLA 模型中上下文条件化的实证研究](<https://arxiv.org/abs/2612.23105>)**<br>
 系统研究 VLA 模型中文本上下文条件化的四个层级，发现仅未观测信息有效且冗余上下文可致成功率下降最多 91 点。<br>
@@ -246,12 +222,9 @@ PLAMI 以规划-监控-干预框架协调冻结 VLA 策略，在长时程机器�
 
 [更多论文 ↗](https://mmaihot.com/zh/papers?direction=embodied)
 
-</details>
-
 <a id="picks-audio"></a>
 
-<details>
-<summary><strong>音频语音</strong> &nbsp; <sub>4 篇 · 1 个代码仓库</sub></summary>
+#### 音频语音 &nbsp; <sub>4 篇 · 1 个代码仓库</sub>
 
 `17` **[AV-SSAN：通过显式多频带语义-空间对齐的音视频选择性声源方向估计](<https://ojs.aaai.org/index.php/AAAI/article/view/39175>)**<br>
 提出跨实例音视频定位任务与多频带语义-空间对齐网络，无需空间配对数据即可选择性估计声源方向。<br>
@@ -271,12 +244,9 @@ AVOC 将多模态 token 压缩重构为 top-K 检索问题，按相关性、重�
 
 [更多论文 ↗](https://mmaihot.com/zh/papers?direction=audio)
 
-</details>
-
 <a id="picks-agent"></a>
 
-<details>
-<summary><strong>Agent</strong> &nbsp; <sub>3 篇 · 3 个代码仓库</sub></summary>
+#### Agent &nbsp; <sub>3 篇 · 3 个代码仓库</sub>
 
 `04` **[JevAgent：将决策模型引入智能体系统](<https://arxiv.org/abs/2612.26255>)**<br>
 JevAgent 用单步前向决策替代 LLM 思维链，在 BALROG、AndroidControl 和 AndroidWorld 上取得领先表现。<br>
@@ -292,12 +262,9 @@ X-Live 提出双分支全双工语音智能体，并行生成对话与工具控�
 
 [更多论文 ↗](https://mmaihot.com/zh/papers?direction=agent)
 
-</details>
-
 <a id="picks-foundation"></a>
 
-<details>
-<summary><strong>通用研究</strong> &nbsp; <sub>3 篇 · 2 个代码仓库</sub></summary>
+#### 通用研究 &nbsp; <sub>3 篇 · 2 个代码仓库</sub>
 
 `05` **[噪声潜变量语义很重要：推动 VAE 用于多模态合成的重建-可扩散性前沿](<https://arxiv.org/abs/2612.27231>)**<br>
 提出噪声语义学习对齐噪声潜变量与预训练表征，突破 VAE 重建与可扩散性权衡，提升图像、视频和语音生成质量。<br>
@@ -313,20 +280,15 @@ AVIS 提出轻量策略，按查询自适应调节视觉上下文剪枝与推理
 
 [更多论文 ↗](https://mmaihot.com/zh/papers?direction=foundation)
 
-</details>
-
 <a id="picks-world-model"></a>
 
-<details>
-<summary><strong>世界模型</strong> &nbsp; <sub>1 篇 · 1 个代码仓库</sub></summary>
+#### 世界模型 &nbsp; <sub>1 篇 · 1 个代码仓库</sub>
 
 `06` **[基于物理表征的灵巧世界动作模型](<https://arxiv.org/abs/2612.24998>)**<br>
 提出 Sage-DexMan，通过视频、3D 点流、手部拓扑与动作联合预测及物理约束，解决灵巧手操作中视频与动作对应关系欠定的问题。<br>
 <sub>Chaojian Shi et al. · arXiv 2612.24998 · 2026-12-16 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.24998>) · [GitHub ★&nbsp;4](<https://github.com/Sage-PhysicalAI/Sage-DexMan>)</sub>
 
 [更多论文 ↗](https://mmaihot.com/zh/papers?direction=world-model)
-
-</details>
 
 <sub>编号对应本期清单。每篇标注 arXiv 公告日或会议录用日，排名和 Star 数取自收录时。</sub>
 <!-- papers:end -->

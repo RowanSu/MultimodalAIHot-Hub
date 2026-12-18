@@ -42,28 +42,20 @@ The website is available in English and Chinese. This repository archives digest
 <a id="trending"></a>
 
 <!-- trending:start -->
-<details>
-<summary><strong>Top stories in the past 48 hours</strong> &nbsp; <sub>2026-12-18</sub></summary>
+### Top stories in the past 48 hours · 2026-12-18
 
 1. [Google Releases Gemini Titanium, a Cybersecurity-Specific Model, Discovering More Than 100 Zero-Day Vulnerabilities in 48 Hours](<https://mmaihot.com/en/story/b0f72aae-3f40-4d74-a8b5-232d41b4a481>)　<sub>67 sources · 82 reports</sub>
 2. [Google pays \$1 billion to settle FTC children’s privacy charges](<https://mmaihot.com/en/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>58 sources · 77 reports</sub>
 3. [Lutnick testifies at Senate hearing on Nvidia chip smuggling; Alice Huang to be indicted](<https://mmaihot.com/en/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>32 sources · 74 reports</sub>
 4. [Four U.S. states sue OpenAI and other AI companies, seeking a halt to high-risk model development](<https://mmaihot.com/en/story/c7bb26bc-ccd0-4a2a-8678-0fcdbcb7dce7>)　<sub>51 sources · 63 reports</sub>
 5. [Mistral 5 Flash and Nano open-weight previews released, scoring 40 in evaluations to top open-source models outside China](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>25 sources · 32 reports</sub>
-
-</details>
 <!-- trending:end -->
 
 <a id="agent"></a>
 
 ## Follow a story with your agent
 
-Connect Codex or Claude Code to search the live leaderboard, event timelines and papers. Try this request to see how a story unfolded.
-
-> Use multimodal to list the five top stories and the number of sources covering each. Open the first story and build a timeline of key developments. Link each entry to its coverage.
-
-<details>
-<summary><strong>Connect Codex or Claude Code</strong></summary>
+Use the read-only MCP service to search papers, check the leaderboard and follow event timelines. Run the command for your client. No API key is required.
 
 **Codex**
 
@@ -77,9 +69,9 @@ codex mcp add multimodal --url https://mmaihot.com/api/mcp
 claude mcp add --transport http multimodal https://mmaihot.com/api/mcp
 ```
 
-Run the command for your client, then start a new session and send the request above. The MCP service is read-only and requires no API key.
+Start a new session and try this request.
 
-</details>
+> Use multimodal to list the five top stories and the number of sources covering each. Open the first story and build a timeline of key developments. Link each entry to its coverage.
 
 ## Use the archive
 
@@ -87,8 +79,7 @@ Since December 1, 2026, the Hub has archived [Chinese digests](daily/README.md) 
 
 <a id="skills"></a>
 
-<details>
-<summary><strong>Use three agent skills for digests, paper search and related work</strong></summary>
+### Local agent skills
 
 [Download and unzip the Hub](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip) or open your clone. Ask your agent to read the relevant skill and archive from the repository root. Archived digests and paper summaries are in Chinese.
 
@@ -98,12 +89,9 @@ Since December 1, 2026, the Hub has archived [Chinese digests](daily/README.md) 
 | [Paper search](skills/multimodal-paper-scout/SKILL.md) | Find five embodied AI papers with public code. Link to each paper and its GitHub repository. |
 | [Related work](skills/multimodal-related-work/SKILL.md) | Group methods for reducing latency in streaming video understanding by approach. Include BibTeX. |
 
-</details>
-
 <a id="offline"></a>
 
-<details>
-<summary><strong>Search offline and export BibTeX</strong></summary>
+### Search offline and export BibTeX
 
 With Git and Node.js 24 installed, run these commands to save citations for the three most recently recommended papers matching the query.
 
@@ -117,16 +105,11 @@ node scripts/read-papers.mjs \
 
 Replace `video` with another [topic ID](topics.json). Use `--date YYYY-MM-DD` for one edition or omit `--format bibtex > streaming.bib` for JSON.
 
-</details>
-
-<details>
-<summary><strong>Archive dates and update schedule</strong></summary>
+### Archive dates and update schedule
 
 Digests and papers update independently. The Hub checks hourly, with extra checks at 00:35 and 08:35 Beijing time (UTC+8). You can also [subscribe to the digest via RSS](https://mmaihot.com/feed/daily.xml).
 
 A paper may be recommended after publication. Browse [arXiv by announcement date](papers/README.md) or check individual entries for conference acceptance dates.
-
-</details>
 
 <a id="papers"></a>
 
@@ -152,8 +135,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 <a id="picks-generation"></a>
 
-<details>
-<summary><strong>Generation &amp; 3D</strong> &nbsp; <sub>8 papers · 5 repositories</sub></summary>
+#### Generation &amp; 3D &nbsp; <sub>8 papers · 5 repositories</sub>
 
 `01` **[Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](<https://arxiv.org/abs/2612.25958>)**<br>
 <sub>Lionel Deng et al. · arXiv 2612.25958 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.25958>) · [GitHub ★&nbsp;6](<https://github.com/DAGroup-PKU/PixVerse-Omni>)</sub>
@@ -181,12 +163,9 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 [More papers ↗](https://mmaihot.com/en/papers?direction=generation)
 
-</details>
-
 <a id="picks-video"></a>
 
-<details>
-<summary><strong>Video Understanding</strong> &nbsp; <sub>5 papers · 2 repositories</sub></summary>
+#### Video Understanding &nbsp; <sub>5 papers · 2 repositories</sub>
 
 `03` **[Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](<https://arxiv.org/abs/2612.26075>)**<br>
 <sub>Junwei Chen et al. · arXiv 2612.26075 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.26075>) · [GitHub ★&nbsp;1](<https://github.com/PolyU-VCLab/StreamDuo>)</sub>
@@ -205,12 +184,9 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 [More papers ↗](https://mmaihot.com/en/papers?direction=video)
 
-</details>
-
 <a id="picks-embodied"></a>
 
-<details>
-<summary><strong>Spatial &amp; Embodied AI</strong> &nbsp; <sub>4 papers · 2 repositories</sub></summary>
+#### Spatial &amp; Embodied AI &nbsp; <sub>4 papers · 2 repositories</sub>
 
 `08` **[What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models](<https://arxiv.org/abs/2612.23105>)**<br>
 <sub>Shuai Liu et al. · arXiv 2612.23105 · 2026-12-16 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.23105>) · [GitHub ★&nbsp;2](<https://github.com/choiszt/context-for-vla>)</sub>
@@ -226,12 +202,9 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 [More papers ↗](https://mmaihot.com/en/papers?direction=embodied)
 
-</details>
-
 <a id="picks-audio"></a>
 
-<details>
-<summary><strong>Audio &amp; Speech</strong> &nbsp; <sub>4 papers · 1 repository</sub></summary>
+#### Audio &amp; Speech &nbsp; <sub>4 papers · 1 repository</sub>
 
 `17` **[AV-SSAN: Audio-Visual Selective DOA Estimation Through Explicit Multi-Band Semantic-Spatial Alignment](<https://ojs.aaai.org/index.php/AAAI/article/view/39175>)**<br>
 <sub>Yu Chen et al. · AAAI 2026 · 2025-11-08 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2507.07384>)</sub>
@@ -247,12 +220,9 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 [More papers ↗](https://mmaihot.com/en/papers?direction=audio)
 
-</details>
-
 <a id="picks-agent"></a>
 
-<details>
-<summary><strong>Agents</strong> &nbsp; <sub>3 papers · 3 repositories</sub></summary>
+#### Agents &nbsp; <sub>3 papers · 3 repositories</sub>
 
 `04` **[JevAgent: Bringing Decision Models into Agent Systems](<https://arxiv.org/abs/2612.26255>)**<br>
 <sub>Tao Zhang et al. · arXiv 2612.26255 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.26255>) · [GitHub ★&nbsp;5](<https://github.com/taoszhang/JevAgent>)</sub>
@@ -265,12 +235,9 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 [More papers ↗](https://mmaihot.com/en/papers?direction=agent)
 
-</details>
-
 <a id="picks-foundation"></a>
 
-<details>
-<summary><strong>General Research</strong> &nbsp; <sub>3 papers · 2 repositories</sub></summary>
+#### General Research &nbsp; <sub>3 papers · 2 repositories</sub>
 
 `05` **[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](<https://arxiv.org/abs/2612.27231>)**<br>
 <sub>Shilong Zhang et al. · arXiv 2612.27231 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27231>)</sub>
@@ -283,19 +250,14 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 [More papers ↗](https://mmaihot.com/en/papers?direction=foundation)
 
-</details>
-
 <a id="picks-world-model"></a>
 
-<details>
-<summary><strong>World Models</strong> &nbsp; <sub>1 paper · 1 repository</sub></summary>
+#### World Models &nbsp; <sub>1 paper · 1 repository</sub>
 
 `06` **[Grounding Dexterous World Action Models in Physical Representations](<https://arxiv.org/abs/2612.24998>)**<br>
 <sub>Chaojian Shi et al. · arXiv 2612.24998 · 2026-12-16 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.24998>) · [GitHub ★&nbsp;4](<https://github.com/Sage-PhysicalAI/Sage-DexMan>)</sub>
 
 [More papers ↗](https://mmaihot.com/en/papers?direction=world-model)
-
-</details>
 
 <sub>Numbers match the full list. Dates refer to arXiv announcements or conference acceptance. Ranks and stars reflect the time of indexing.</sub>
 <!-- papers:end -->

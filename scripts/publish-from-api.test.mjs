@@ -61,6 +61,7 @@ test("a late paper edition cannot block the digest or replace existing files wit
   for (const [file, template] of templates) {
     const published = await read(file);
     assert.equal(layout(published), layout(template), file);
+    assert.doesNotMatch(published, /<\/?(?:details|summary)\b/i, file);
     assert.ok(published.includes("daily-papers/2026/2026-12-01.bib"));
     const order = ['<a id="news">', '<a id="agent">', '<a id="offline">', "<!-- spotlight:start -->", "<!-- papers:start -->"];
     const positions = order.map(marker => published.indexOf(marker));
