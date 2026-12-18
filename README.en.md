@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-18
 
-1. [Google pays \$1 billion to settle FTC children’s privacy charges](<https://mmaihot.com/en/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>60 sources · 80 reports</sub>
-2. [Google Releases Gemini Titanium, a Cybersecurity-Specific Model, Discovering More Than 100 Zero-Day Vulnerabilities in 48 Hours](<https://mmaihot.com/en/story/b0f72aae-3f40-4d74-a8b5-232d41b4a481>)　<sub>67 sources · 83 reports</sub>
-3. [Lutnick testifies at Senate hearing on Nvidia chip smuggling; Alice Huang to be indicted](<https://mmaihot.com/en/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>35 sources · 78 reports</sub>
-4. [Mistral 5 Flash and Nano open-weight previews released, ranking first among open-source models outside China](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>30 sources · 39 reports</sub>
-5. [Four U.S. states sue OpenAI and other AI companies, seeking a halt to high-risk model development](<https://mmaihot.com/en/story/c7bb26bc-ccd0-4a2a-8678-0fcdbcb7dce7>)　<sub>52 sources · 64 reports</sub>
+1. [Mistral and NVIDIA Release Mistral 5 Nano/Flash Open-Weight Preview Models](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>45 sources · 59 reports</sub>
+2. [Anthropic releases Claude Conjectures catalog and offers up to \$100 million in verification funding](<https://mmaihot.com/en/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>44 sources · 62 reports</sub>
+3. [Google pays \$1 billion to settle FTC children’s privacy charges](<https://mmaihot.com/en/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>65 sources · 86 reports</sub>
+4. [Google releases cybersecurity-focused model Gemini Titanium and announces nine Beacon partners](<https://mmaihot.com/en/story/b0f72aae-3f40-4d74-a8b5-232d41b4a481>)　<sub>69 sources · 85 reports</sub>
+5. [Lutnick testifies at Senate hearing on Nvidia chip smuggling; Alice Huang to be indicted](<https://mmaihot.com/en/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>39 sources · 86 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -119,7 +119,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 **28 papers** · 7 topics · 16 repositories
 
 **Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.27231>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27231>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.27231>) Hot · #5</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.27231>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27231>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.27231>) Hot · #3</sub>
 
 **WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales**<br>
 <sub>[Paper](<https://arxiv.org/abs/2612.15097>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.15097>) · [GitHub](<https://github.com/Tencent/WeMM-Embedding>) ★ 1,976</sub>
@@ -228,7 +228,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 <sub>Tao Zhang et al. · arXiv 2612.26255 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.26255>) · [GitHub ★&nbsp;5](<https://github.com/taoszhang/JevAgent>)</sub>
 
 `13` **[X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents](<https://arxiv.org/abs/2612.14829>)**<br>
-<sub>Hengtao Wu et al. · arXiv 2612.14829 · 2026-12-10 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.14829>) · [GitHub ★&nbsp;47](<https://github.com/HengtaoWu/xlive>)</sub>
+<sub>Hengtao Wu et al. · arXiv 2612.14829 · 2026-12-10 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.14829>) · [GitHub ★&nbsp;49](<https://github.com/HengtaoWu/xlive>)</sub>
 
 `19` `20` **[AVA: Attentive VLM Agent for Mastering StarCraft II](<https://aclanthology.org/2026.findings-acl.208.pdf>)**<br>
 <sub>Weiyu Ma et al. · ACL 2026 · 2026-04-04 · [Overview 19](<https://mmaihot.com/en/papers/title%3Af8b2483be83bd01ac301fe17eca15ae4ccf7af4289a411adfa76b2c36d4048ce>) · [Overview 20](<https://mmaihot.com/en/papers/doi%3A10.18653%2Fv1%2F2026.findings-acl.208>) · [GitHub ★&nbsp;42](<https://github.com/camel-ai/VLM-Play-StarCraft2>)</sub>

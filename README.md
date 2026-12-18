@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-18
 
-1. [Google 支付 10 亿美元和解 FTC 儿童隐私指控](<https://mmaihot.com/zh/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>60 个来源 · 80 篇报道</sub>
-2. [Google 发布网络安全专用模型 Gemini Titanium，48 小时发现逾百零日漏洞](<https://mmaihot.com/zh/story/b0f72aae-3f40-4d74-a8b5-232d41b4a481>)　<sub>67 个来源 · 83 篇报道</sub>
-3. [Lutnick 就英伟达芯片走私出席参议院听证，称 Alice Huang 将被起诉](<https://mmaihot.com/zh/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>35 个来源 · 78 篇报道</sub>
-4. [Mistral 5 Flash 与 Nano 开放权重预览发布，评测居中国以外开源模型首位](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>30 个来源 · 39 篇报道</sub>
-5. [美国四州起诉 OpenAI 等 AI 公司，要求暂停高风险模型开发](<https://mmaihot.com/zh/story/c7bb26bc-ccd0-4a2a-8678-0fcdbcb7dce7>)　<sub>52 个来源 · 64 篇报道</sub>
+1. [Mistral 与 NVIDIA 发布 Mistral 5 Nano/Flash 开放权重预览模型](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>45 个来源 · 59 篇报道</sub>
+2. [Anthropic 发布 Claude Conjectures 猜想目录并提供最高 1 亿美元验证资助](<https://mmaihot.com/zh/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>44 个来源 · 62 篇报道</sub>
+3. [Google 支付 10 亿美元和解 FTC 儿童隐私指控](<https://mmaihot.com/zh/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>65 个来源 · 86 篇报道</sub>
+4. [Google 发布网络安全专用模型 Gemini Titanium，公布九家 Beacon 合作伙伴](<https://mmaihot.com/zh/story/b0f72aae-3f40-4d74-a8b5-232d41b4a481>)　<sub>69 个来源 · 85 篇报道</sub>
+5. [Lutnick 就英伟达芯片走私出席参议院听证，称 Alice Huang 将被起诉](<https://mmaihot.com/zh/story/1b4fc608-e19b-453c-a6da-b7dfc5d4c587>)　<sub>39 个来源 · 86 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -120,7 +120,7 @@ node scripts/read-papers.mjs \
 
 **噪声潜变量语义很重要：推动 VAE 用于多模态合成的重建-可扩散性前沿**<br>
 提出噪声语义学习对齐噪声潜变量与预训练表征，突破 VAE 重建与可扩散性权衡，提升图像、视频和语音生成质量。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.27231>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.27231>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.27231>) Hot · #5</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.27231>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.27231>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.27231>) Hot · #3</sub>
 
 **WeMM-Embedding-Omni：跨模态、任务与规模的嵌入前沿**<br>
 WeMM-Embedding-Omni 以 0.9B–35B-A3B 模型族统一文本、图像、音频与音视频嵌入，35B-A3B 在 MMEB-v3 达 65.4。<br>
@@ -254,7 +254,7 @@ JevAgent 用单步前向决策替代 LLM 思维链，在 BALROG、AndroidControl
 
 `13` **[X-Live：实时语音智能体中的并发说话与执行](<https://arxiv.org/abs/2612.14829>)**<br>
 X-Live 提出双分支全双工语音智能体，并行生成对话与工具控制，实现边说边异步执行任务。<br>
-<sub>Hengtao Wu et al. · arXiv 2612.14829 · 2026-12-10 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.14829>) · [GitHub ★&nbsp;47](<https://github.com/HengtaoWu/xlive>)</sub>
+<sub>Hengtao Wu et al. · arXiv 2612.14829 · 2026-12-10 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.14829>) · [GitHub ★&nbsp;49](<https://github.com/HengtaoWu/xlive>)</sub>
 
 `19` `20` **[AVA：用于精通《星际争霸 II》的注意力 VLM 智能体](<https://aclanthology.org/2026.findings-acl.208.pdf>)**<br>
 提出 AVACraft 多模态基准，统一支持 MARL 与 VLM 决策，发现 VLM 零样本胜率达 75–81% 且决策更贴近人类。<br>

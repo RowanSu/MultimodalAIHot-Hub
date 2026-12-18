@@ -31,7 +31,7 @@
 ### Agent　<sub>[42 条 · JSON](topics/agent.json)</sub>
 
 - 2026-12-18 · [JevAgent：将决策模型引入智能体系统](<https://arxiv.org/abs/2612.26255>) · [GitHub ★&nbsp;5](<https://github.com/taoszhang/JevAgent>)
-- 2026-12-18 · [X-Live：实时语音智能体中的并发说话与执行](<https://arxiv.org/abs/2612.14829>) · [GitHub ★&nbsp;47](<https://github.com/HengtaoWu/xlive>)
+- 2026-12-18 · [X-Live：实时语音智能体中的并发说话与执行](<https://arxiv.org/abs/2612.14829>) · [GitHub ★&nbsp;49](<https://github.com/HengtaoWu/xlive>)
 - 2026-12-18 · [AVA：用于精通《星际争霸 II》的注意力 VLM 智能体](<https://aclanthology.org/2026.findings-acl.208.pdf>) · [GitHub ★&nbsp;42](<https://github.com/camel-ai/VLM-Play-StarCraft2>)
 
 <a id="topic-foundation"></a>
