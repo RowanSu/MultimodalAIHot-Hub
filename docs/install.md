@@ -40,6 +40,4 @@ node scripts/read-papers.mjs --topic world-model --limit 5
 
 脚本只搜索本地推荐。Git 用户可以运行 `git pull` 更新归档，使用压缩包的读者可重新下载。
 
-## 开发者连接本机 API
-
-仓库中的 [`.mcp.json`](../.mcp.json) 指向 `http://127.0.0.1:3001/api/mcp`，供在本机运行网站 API 的开发者使用。连接官网或离线读归档都无需修改这个文件。详见[本地开发说明](local-development.md)。
+如需连接本机 API，参见[开发者配置示例](local-development.md)。

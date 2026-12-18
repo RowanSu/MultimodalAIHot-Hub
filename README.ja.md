@@ -1,26 +1,36 @@
-<h1 align="center"><img src="assets/logo.png" width="36" align="absmiddle" alt=""> Multimodal AI&nbsp;HOT</h1>
+<p align="center"><img src="assets/logo.png" width="44" alt=""></p>
+
+<h1 align="center">Multimodal AI&nbsp;HOT&nbsp;Hub</h1>
 
 <p align="center">
-  <strong>マルチモーダル AI の最新動向を示すマップと毎日の論文リスト</strong><br>
-  動画、音声、エージェントにまたがる動きを捉え、ニュースと論文をまとめて検索できます。
+  <strong>毎日更新するマルチモーダル AI の日報と論文アーカイブ</strong><br>
+  分野別に論文とコードを探し、複数の日付をまたいで BibTeX を書き出せます。
 </p>
 
 <p align="center">
   <a href="https://mmaihot.com/zh"><img src="https://img.shields.io/badge/Website-mmaihot.com-2563eb?labelColor=111c34" alt="Multimodal AI HOT"></a>
-  <a href="#agent"><img src="https://img.shields.io/badge/MCP-10_tools-7c3aed?labelColor=111c34" alt="MCP · 10 tools"></a>
+  <a href="#skills"><img src="https://img.shields.io/badge/Skills-3-239466?labelColor=111c34" alt="3 Agent skills"></a>
   <a href="https://github.com/RowanSu/MultimodalAIHot-Hub/stargazers"><img src="https://img.shields.io/github/stars/RowanSu/MultimodalAIHot-Hub?logo=github&amp;label=Star&amp;labelColor=111c34&amp;color=f7b731" alt="GitHub Stars"></a>
 </p>
 
-<p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <strong>日本語</strong><br>
-  <a href="https://mmaihot.com/zh">マップ</a> · <a href="https://mmaihot.com/zh/hot">速報</a> · <a href="#papers">論文</a> · <a href="#news">日報</a> · <a href="#agent">MCP</a></p>
+<p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <strong>日本語</strong></p>
 
-## 分野を横断して動向を追う
+<div align="center">
 
-[OpenAI Skydive](https://mmaihot.com/zh/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182) は音声の指示を聞き、画面を読み取って Mac を操作します。複数のメディアの報道を一つの時系列で追い、公式発表と [MacStories のレビュー](https://mmaihot.com/zh/items/r78zptyxt391v2iicti00f7e6)を読み比べられます。
+<!-- quickstart:start -->
+| 使い方 | すぐに開く |
+| :--- | :--- |
+| **日報** | [中国語版 · 2026-12-17](daily/2026/2026-12-17.md) · [英語版](https://mmaihot.com/en/daily/2026-12-17) · [過去の日報](daily/README.md) · [RSS](https://mmaihot.com/feed/daily.xml) |
+| **論文** | [2026-12-18 · 30 件](#papers) · [分野別](daily-papers/README.md#topics) · [日付別](daily-papers/README.md#dates) |
+| **引用** | [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [Markdown](daily-papers/2026/2026-12-18.md) · [絞り込み](#offline) |
+| **AI** | [MCP 検索](#agent) · [スキル](#skills) · [ZIP](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip) |
+<!-- quickstart:end -->
 
-**分野のつながり**　[マップ](https://mmaihot.com/zh)の「跨模态共现」で 2 つの分野を選ぶと、過去 48 時間に両方の分野に関わった出来事の数と記事を確認できます。
+</div>
 
-**ニュースと論文の横断検索**　[VLA で検索](https://mmaihot.com/zh/search?q=VLA)すると、[CogACT2 の発表](https://mmaihot.com/zh/items/yrouo1qyqmr95fguckzscuryk)、プレプリント、NeurIPS の論文をまとめて探せます。
+<p align="center"><a href="daily-papers/README.md#topic-video">動画理解</a> · <a href="daily-papers/README.md#topic-world-model">世界モデル</a> · <a href="daily-papers/README.md#topic-embodied">身体性 AI</a> · <a href="daily-papers/README.md#topics">全分野</a></p>
+
+日報のアーカイブと論文の要約は中国語です。[英語版のサイト](https://mmaihot.com/en)も利用できます。
 
 <!-- spotlight:start -->
 ## 🔥 注目論文 · 2026-12-18
@@ -36,20 +46,83 @@
 **[全 30 件を見る ↓](#papers)** · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [過去の推薦](daily-papers/README.md)
 <!-- spotlight:end -->
 
-[Hugging Face の日別ランキング](https://mmaihot.com/zh/papers?community=huggingface&hfPeriod=daily) · [alphaXiv の人気論文](https://mmaihot.com/zh/papers?sort=alphaxiv-hot) · [GitHub の週間スター増加数](https://mmaihot.com/zh/papers?sort=github-growth)
-
 <a id="news"></a>
 
-## 🗞️ マルチモーダル AI 日報
+## 日報
 
-[中国語版](https://mmaihot.com/zh/daily) · [英語版](https://mmaihot.com/en/daily) · [過去の日報](daily/README.md) · [日報 RSS](https://mmaihot.com/feed/daily.xml)
+[中国語版](https://mmaihot.com/zh/daily) · [英語版](https://mmaihot.com/en/daily) · [日報のアーカイブ](daily/README.md) · [RSS](https://mmaihot.com/feed/daily.xml)
+
+<a id="agent"></a>
+
+## 🤖 エージェントでニュースや論文を検索
+
+公開 MCP サービスは読み取り専用で、API キーは不要です。利用するクライアントに合わせて、どちらかのコマンドを実行してください。
+
+**Codex**
+
+```sh
+codex mcp add multimodal --url https://mmaihot.com/api/mcp
+```
+
+**Claude Code**
+
+```sh
+claude mcp add --transport http multimodal https://mmaihot.com/api/mcp
+```
+
+ほかのクライアントでは **Streamable HTTP** を選び、`https://mmaihot.com/api/mcp` を登録します。[接続ガイド](https://mmaihot.com/en/agent)
+
+新しいセッションを開いて、次のように依頼できます。
+
+```text
+multimodal で動画理解の streaming に関する論文を検索し、
+先頭の 3 件のタイトル、著者、日付、原文リンクを教えてください。
+```
+
+接続確認には `multimodal_get_research_topics` を使います。結果に `video` と `world-model` が含まれるか確認してください。
+
+<a id="skills"></a>
+
+## 📦 3 つのスキルでアーカイブを読む
+
+[Hub をダウンロード](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip)して解凍し、フォルダー全体をローカルファイルが読めるエージェントで開きます。
+
+| スキル | 依頼例 |
+| :--- | :--- |
+| [日報](skills/multimodal-daily-brief/SKILL.md) | `multimodal-daily-brief` で最新の日報を分野ごとに日本語で要約し、日付と出典を添えてください。 |
+| [論文検索](skills/multimodal-paper-scout/SKILL.md) | `multimodal-paper-scout` でコードを公開している身体性 AI の論文を 5 件探してください。 |
+| [関連研究](skills/multimodal-related-work/SKILL.md) | `multimodal-related-work` で動画理解の低遅延化手法を分類し、BibTeX を添えてください。 |
+
+認識されない場合は、対応する `skills/<名前>/SKILL.md` を先に読むよう依頼してください。
+
+<a id="offline"></a>
+
+## 🔍 オフライン検索と引用の書き出し
+
+1 日分の引用は[日付別の一覧](daily-papers/README.md#dates)で **BibTeX** を選び、GitHub の **Download raw file** からダウンロードできます。
+
+複数の日付を横断して探すには、Git と Node.js 24 を使います。ZIP を展開した場合は、そのフォルダーで最後の行だけを実行します。
+
+```sh
+git clone https://github.com/RowanSu/MultimodalAIHot-Hub.git
+cd MultimodalAIHot-Hub
+node scripts/read-papers.mjs --topic video --q streaming --limit 3
+```
+
+通常は JSON を返します。以下は同じ条件で 3 件の引用を `streaming.bib` に保存する例です。
+
+```sh
+node scripts/read-papers.mjs --topic video --q streaming --limit 3 --format bibtex > streaming.bib
+```
+
+`--topic` には[分野 ID](topics.json)、`--q` には検索語、`--date` には北京時間の推薦日を指定できます。更新には `git pull` を実行するか、ZIP を再度ダウンロードしてください。
 
 <a id="papers"></a>
 
 <!-- papers:start -->
 ## 📚 毎日のおすすめ論文 · 2026-12-18
 
-**30 件の推薦 · 28 本の論文 · 7 分野 · 17 件のリポジトリ**
+**30 件の推薦 · 28 本の論文 · 7 分野 · 16 件のリポジトリ**
 
 最近の arXiv 論文に加え、過去の研究も紹介します。タイトルから原文へ移動できます。英語版では AI 解説の根拠が全文か要旨かを確認できます。
 
@@ -57,7 +130,7 @@
 
 [著者一覧](daily-papers/2026/2026-12-18.md) · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [過去の推薦](daily-papers/README.md)
 
-<sub>分野別に掲載しています。番号は元の推薦リストに対応し、同じ原文はまとめています。★ は収録時のスター数です。</sub>
+<sub>見出しは推薦日、各論文の日付は arXiv の告知日または採択日です。同じ原文は番号を残してまとめています。★ は収録時のスター数です。</sub>
 
 <a id="picks-generation"></a>
 
@@ -67,7 +140,7 @@
 <sub>Lionel Deng et al. · arXiv 2612.25958 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.25958>) · [GitHub ★&nbsp;6](<https://github.com/DAGroup-PKU/PixVerse-Omni>)</sub>
 
 `02` **[Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](<https://arxiv.org/abs/2612.27215>)**<br>
-<sub>Chao Liu et al. · arXiv 2612.27215 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.27215>) · [GitHub ★&nbsp;1,155](<https://github.com/NVlabs/FastGen>)</sub>
+<sub>Chao Liu et al. · arXiv 2612.27215 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.27215>)</sub>
 
 `07` **[IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing](<https://arxiv.org/abs/2612.25016>)**<br>
 <sub>Yidong Huang et al. · arXiv 2612.25016 · 2026-12-16 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.25016>)</sub>
@@ -111,7 +184,7 @@
 ### 🤖 エージェント　<sub>[この分野の論文](https://mmaihot.com/en/papers?direction=agent) · [↑](#papers)</sub>
 
 `04` **[JevAgent: Bringing Decision Models into Agent Systems](<https://arxiv.org/abs/2612.26255>)**<br>
-<sub>Tao Zhang et al. · arXiv 2612.26255 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.26255>) · [GitHub ★&nbsp;3](<https://github.com/taoszhang/JevAgent>)</sub>
+<sub>Tao Zhang et al. · arXiv 2612.26255 · 2026-12-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.26255>) · [GitHub ★&nbsp;5](<https://github.com/taoszhang/JevAgent>)</sub>
 
 `13` **[X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents](<https://arxiv.org/abs/2612.14829>)**<br>
 <sub>Hengtao Wu et al. · arXiv 2612.14829 · 2026-12-10 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.14829>) · [GitHub ★&nbsp;47](<https://github.com/HengtaoWu/xlive>)</sub>
@@ -174,21 +247,11 @@
 [↑ 分野一覧](#papers)
 <!-- papers:end -->
 
-<a id="agent"></a>
-
-## エージェント連携
-
-[公開 MCP サービス](https://mmaihot.com/en/agent)から話題のニュースや論文を検索できます。読み取り専用で API キーは不要です。
-
-```text
-https://mmaihot.com/api/mcp
-```
-
-[設定方法](docs/install.md) · [日報の要約](skills/multimodal-daily-brief/SKILL.md) · [論文検索](skills/multimodal-paper-scout/SKILL.md) · [関連研究の整理](skills/multimodal-related-work/SKILL.md)
-
 ## アーカイブ
 
-[GitHub Actions](.github/workflows/publish-research-hub.yml) が公開済みの日報と論文を毎日同期します。推薦日は北京時間です。[分野別索引](daily-papers/topics/)の `pushedOn` は推薦日、[arXiv アーカイブ](papers/)の日付は告知日です。リンク切れや訂正は[こちら](https://mmaihot.com/zh/feedback)からお知らせください。
+[日報](daily/README.md)は 2026 年 12 月 1 日からの発行日別、[論文](daily-papers/README.md)は推薦日別、[arXiv](papers/README.md)は告知日別です。[分野別 JSON](daily-papers/topics/index.json) も利用できます。
+
+[GitHub Actions](.github/workflows/publish-research-hub.yml) が毎日 2 回同期します。リンク切れや訂正は[こちら](https://mmaihot.com/zh/feedback)からお知らせください。
 
 ## 謝辞とライセンス
 

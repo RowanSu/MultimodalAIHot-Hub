@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { renderArchive, renderDigest, renderPapers, renderSpotlight } from "./readme-papers.mjs";
+import { renderArchive, renderDigest, renderPapers, renderQuickStart, renderSpotlight } from "./readme-papers.mjs";
 
 const day = "2026-12-18";
 const paper = (n, slug, stars) => ({
@@ -102,4 +102,32 @@ test("overlapping charts show one paper, and missing or malformed ranks add no s
   item.metrics.huggingfaceLists.daily.key = "<script>";
   item.metrics.alphaxivHot.position = 0;
   assert.doesNotMatch(renderSpotlight(day, [item], "zh"), /script|Hugging|alphaXiv|undefined/);
+});
+
+test("quick links use the latest published date of each archive independently", () => {
+  for (const locale of ["zh", "en", "ja"]) {
+    const links = renderQuickStart(day, 7, "2026-12-17", locale, "https://site.example");
+    assert.ok(links.includes("2026-12-17"));
+    assert.ok(links.includes("daily-papers/2026/2026-12-18.bib"));
+    assert.ok(links.includes("daily-papers/2026/2026-12-18.json"));
+    assert.ok(links.includes("daily-papers/README.md#dates"));
+    assert.match(links, /2026-12-18 · 7 /);
+    assert.doesNotMatch(links, /daily\/(2026\/)?2026-12-18/);
+    if (locale !== "zh") assert.ok(links.includes("https://site.example/en/daily/2026-12-17"));
+    if (locale !== "en") assert.ok(links.includes("daily/2026/2026-12-17.md"));
+    const pending = renderQuickStart(day, 7, null, locale);
+    assert.doesNotMatch(pending, /undefined|null|daily\/(2026\/)?2026-/);
+  }
+});
+
+test("topic sections link to full JSON and preview the latest three distinct originals", () => {
+  const rows = [1, 2, 3, 4].map(n => ({ ...paper(n, "video", 1), pushedOn: day }));
+  rows.splice(1, 0, { ...rows[0], id: "doi:other", pushedOn: "2026-12-17" });
+  const page = renderArchive(new Map([[day, rows]]), new Map([["video", rows]]));
+  assert.ok(page.includes('id="topic-video"'));
+  assert.ok(page.includes('id="dates"'));
+  assert.ok(page.includes("5 条 · JSON](topics/video.json)"));
+  assert.deepEqual(page.match(/Paper \d/g), ["Paper 1", "Paper 2", "Paper 3"]);
+  assert.ok(page.includes("https://github.com/owner/project1"));
+  assert.doesNotMatch(page, /2026-12-17|undefined/);
 });

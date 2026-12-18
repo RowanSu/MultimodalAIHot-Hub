@@ -1,13 +1,35 @@
-# 两个本地仓库
+# 本地开发
 
-`../MultimodalAIHot` 负责网站、采集和公开 API，本仓库负责归档与 Agent 技能。前端仍通过 HTTP 读取 API。当前没有将现有后端数据库替换为 JSON 文件；文件同步不需要 GitHub 连接。
+[发布脚本](../scripts/publish-from-api.mjs)只依赖 Node.js 24 和网站公开 API。查询已有归档无需启动网站，见[使用指南](install.md)。
 
-在本仓库执行 `node scripts/sync-local.mjs --date YYYY-MM-DD`：脚本调用相邻网站的 `scripts/export-research-hub.ts`，通过 API 读取已发布结果，直接写入本仓库的论文归档、方向索引、已推荐清单、README 推荐区块和 status.json。相同日期重复执行覆盖该期并重建索引；回填旧期不会把首页从新期切回旧期。导出器拒绝跨日重复 ID 和混入其他站点的历史推荐。
+## 验证发布
 
-配置保存在 `hub.config.json`。apiBase 是取数的 API 地址；site 是生成阅读链接的网站地址，避免把 3001 API 端口写成读者入口。websitePath 相对此 Hub 根目录解析，无需固定 E 盘路径。输出无密钥，脚本不调用模型，不运行 Git 命令。
+在 Hub 根目录运行以下命令，把生成结果写到临时目录。省略日期时按北京时间同步当天内容。
 
-`topics.json` 保存当前九个初版方向。导出器每次同步都会从 `MultimodalAIHot/industry/research.ts` 更新此文件；方向 ID 应保留可追溯关系。
+```sh
+out=$(mktemp -d)
+cp -R README.md README.en.md README.ja.md topics.json daily-papers papers daily "$out/"
+node scripts/publish-from-api.mjs --base https://mmaihot.com --site https://mmaihot.com --out "$out"
+git diff --no-index README.md "$out/README.md"
+```
 
-开发环境采集与模型安全阀仍关闭。当前 API 依赖后台环境；未启动 API 或未发布推荐时，脚本会失败，不生成假论文。参考目录保存导入时的资料，并被 .gitignore 排除；本次没有提交或推送，之后首次整理 Git 提交时需包含根目录旧资料的删除和本站新文件。
+有差异时，最后一条命令会显示变更并返回状态码 1。测试命令为 `node --test scripts/*.test.mjs`。查看[自动发布说明](publishing.md)了解时间和回填方法。
 
-部署时需先统一归档中的本地站内链接和配置域名，再同步服务器新数据；导出器不会自动将不同来源站点的归档合并。
+## 联调网站
+
+[sync-local.mjs](../scripts/sync-local.mjs) 用于调试相邻网站仓库的 `scripts/export-research-hub.ts`。在 [hub.config.json](../hub.config.json) 中，`websitePath` 指向网站目录，`apiBase` 是本机 API 地址，`site` 是生成阅读链接时使用的前端地址。
+
+`node scripts/sync-local.mjs --date YYYY-MM-DD` 会直接写入当前 Hub。仅在独立的本地测试副本使用，导出器会拒绝混合本机和官网域名的归档。
+
+如需让支持项目配置的客户端连接本机服务，可在根目录新建 `.mcp.json`。Git 会忽略该文件。
+
+```json
+{
+  "mcpServers": {
+    "multimodal": {
+      "type": "http",
+      "url": "http://127.0.0.1:3001/api/mcp"
+    }
+  }
+}
+```

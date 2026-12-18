@@ -1,32 +1,39 @@
-<h1 align="center"><img src="assets/logo.png" width="36" align="absmiddle" alt=""> Multimodal AI&nbsp;HOT</h1>
+<p align="center"><img src="assets/logo.png" width="44" alt=""></p>
+
+<h1 align="center">Multimodal AI&nbsp;HOT&nbsp;Hub</h1>
 
 <p align="center">
-  <strong>A 48-hour map of multimodal AI and a daily paper archive</strong><br>
-  Follow one timeline per story. See where video, speech and agents overlap.
+  <strong>A daily archive of multimodal AI news and research.</strong><br>
+  Find papers and code by topic. Export BibTeX across editions or search the archive with an agent.
 </p>
 
 <p align="center">
   <a href="https://mmaihot.com/en"><img src="https://img.shields.io/badge/Website-mmaihot.com-2563eb?labelColor=111c34" alt="Multimodal AI HOT"></a>
-  <a href="#agent"><img src="https://img.shields.io/badge/MCP-10_tools-7c3aed?labelColor=111c34" alt="MCP · 10 tools"></a>
+  <a href="#skills"><img src="https://img.shields.io/badge/Skills-3-239466?labelColor=111c34" alt="3 Agent skills"></a>
   <a href="https://github.com/RowanSu/MultimodalAIHot-Hub/stargazers"><img src="https://img.shields.io/github/stars/RowanSu/MultimodalAIHot-Hub?logo=github&amp;label=Star&amp;labelColor=111c34&amp;color=f7b731" alt="GitHub Stars"></a>
 </p>
 
-<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong> · <a href="README.ja.md">日本語</a><br>
-  <a href="https://mmaihot.com/en">Map</a> · <a href="https://mmaihot.com/en/hot">News</a> · <a href="#papers">Papers</a> · <a href="#news">Digest</a> · <a href="#agent">Agents</a></p>
+<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong> · <a href="README.ja.md">日本語</a></p>
+
+<div align="center">
+
+<!-- quickstart:start -->
+| Task | Quick start |
+| :--- | :--- |
+| **Read** | [Daily digest · 2026-12-17](https://mmaihot.com/en/daily/2026-12-17) · [Archive](https://mmaihot.com/en/daily/archive) · [Email](https://mmaihot.com/en/subscribe) · [RSS](https://mmaihot.com/feed/daily.xml) |
+| **Browse** | [2026-12-18 · 30 picks](#papers) · [By topic](daily-papers/README.md#topics) · [By date](daily-papers/README.md#dates) |
+| **Cite** | [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [Markdown](daily-papers/2026/2026-12-18.md) · [Export a subset](#offline) |
+| **Agents** | [Live MCP](#agent) · [Local skills](#skills) · [Download ZIP](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip) |
+<!-- quickstart:end -->
+
+</div>
+
+<p align="center"><a href="daily-papers/README.md#topic-video">Video understanding</a> · <a href="daily-papers/README.md#topic-world-model">World models</a> · <a href="daily-papers/README.md#topic-embodied">Embodied AI</a> · <a href="daily-papers/README.md#topics">All topics</a></p>
 
 <p align="center">
-  <a href="https://mmaihot.com/en"><img src="assets/overview-en.png" width="100%" alt="The top five stories of the past 48 hours alongside the Multimodal Astrolabe and live news feed."></a>
+  <a href="https://mmaihot.com/en"><img src="assets/overview-en.png" width="100%" alt="The English website groups news into stories and maps connections between research fields over the past 48 hours."></a>
+  <br><sub>The second story above brings 223 reports from 73 sources together. <a href="https://mmaihot.com/en/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182">Open the timeline</a> · <a href="https://mmaihot.com/en">Explore the map</a> · <a href="https://mmaihot.com/en/search?q=VLA">Search for VLA</a></sub>
 </p>
-
-<p align="center"><sub>In this 48-hour snapshot, <b>310</b> of <b>889</b> events spanned more than one field.</sub></p>
-
-## 223 reports, one timeline
-
-The second story above, [OpenAI Skydive](https://mmaihot.com/en/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182), brings together **73 sources**. Each source counts once toward the ranking, even if it covers the release repeatedly. Filter the timeline for official announcements or go straight to the [MacStories review](https://mmaihot.com/en/items/r78zptyxt391v2iicti00f7e6).
-
-**See where fields overlap.** Skydive listens to speech, reads the screen and operates a Mac. Select a pair of fields under **Cross-modal** on the [overview](https://mmaihot.com/en) to see how many events they shared over the past 48 hours and open a report.
-
-**Search news and papers together.** [Search VLA](https://mmaihot.com/en/search?q=VLA) to find [Microsoft Research’s CogACT2 announcement](https://mmaihot.com/en/items/yrouo1qyqmr95fguckzscuryk), [arXiv preprints](https://mmaihot.com/en/papers?q=VLA) and [NeurIPS papers](https://mmaihot.com/en/conferences?venue=NeurIPS&year=2026&q=VLA) on the same page.
 
 <!-- spotlight:start -->
 ## 🔥 Paper highlights · 2026-12-18
@@ -42,8 +49,6 @@ The second story above, [OpenAI Skydive](https://mmaihot.com/en/story/64b0a233-b
 **[All 30 picks ↓](#papers)** · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [Archive](daily-papers/README.md)
 <!-- spotlight:end -->
 
-Explore the [Hugging Face daily chart](https://mmaihot.com/en/papers?community=huggingface&hfPeriod=daily) · [alphaXiv Hot](https://mmaihot.com/en/papers?sort=alphaxiv-hot) · [GitHub stars gained in 7 days](https://mmaihot.com/en/papers?sort=github-growth)
-
 <a id="news"></a>
 
 <!-- today:start -->
@@ -55,15 +60,99 @@ Explore the [Hugging Face daily chart](https://mmaihot.com/en/papers?community=h
 - [Google Releases Gemini Live 1 and Full-Duplex Gemini Live Duplex 1](<https://mmaihot.com/en/items/tw16qxl2g02d3l031cdeqnhmv>)　<sub>9to5Google</sub>
 - [Epoch AI tests the limits of mathematical reasoning scaling: experiments with GPT-6 Astra and GPT-6.2 Astra on FrontierMath Erdős](<https://mmaihot.com/en/items/wrzkyjla5g7hbou03f8t1qn6r>)　<sub>Epoch AI</sub>
 
-[Read this issue](https://mmaihot.com/en/daily/2026-12-17) · [All digests](https://mmaihot.com/en/daily) · [Daily RSS](https://mmaihot.com/feed/daily.xml)
+[Read this issue](https://mmaihot.com/en/daily/2026-12-17) · [All digests](https://mmaihot.com/en/daily/archive) · [Daily RSS](https://mmaihot.com/feed/daily.xml)
 <!-- today:end -->
+
+<a id="agent"></a>
+
+## 🤖 Search live news and papers with an agent
+
+The public MCP server provides read-only access without an API key or a local clone. Run the command for your installed client.
+
+**Codex**
+
+```sh
+codex mcp add multimodal --url https://mmaihot.com/api/mcp
+```
+
+**Claude Code**
+
+```sh
+claude mcp add --transport http multimodal https://mmaihot.com/api/mcp
+```
+
+In other clients, choose **Streamable HTTP** and enter `https://mmaihot.com/api/mcp`. [Connection guide](https://mmaihot.com/en/agent)
+
+Open a new session and try this query.
+
+```text
+Use multimodal to find papers on streaming video understanding.
+List the first three titles, authors, dates and links to the originals.
+```
+
+<details>
+<summary>Check the connection and see a real result</summary>
+
+On December 18, 2026, `multimodal_get_papers` with `direction=video` and `q=streaming` returned [Harmonizing Past and Present](https://arxiv.org/abs/2612.26075) first. Live results change over time.
+
+To check the connection, ask the agent to call `multimodal_get_research_topics`. Look for `video` and `world-model` in the result.
+
+</details>
+
+<a id="skills"></a>
+
+## 📦 Use the three local skills
+
+Archived digests and paper notes are in Chinese. Ask your agent for a summary in English.
+
+[Download the Hub](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip), extract the ZIP and open the whole folder in an agent that can read local files. Each skill uses the archive alongside it.
+
+| Skill | Try asking |
+| :--- | :--- |
+| [Daily brief](skills/multimodal-daily-brief/SKILL.md) | Use `multimodal-daily-brief` to summarize the latest digest by field in English. Include its date and the original sources. |
+| [Paper search](skills/multimodal-paper-scout/SKILL.md) | Use `multimodal-paper-scout` to find five embodied AI papers with code. Link each paper and its repository. |
+| [Related work](skills/multimodal-related-work/SKILL.md) | Use `multimodal-related-work` to group approaches to reducing latency in streaming video models. Include BibTeX. |
+
+If the client does not discover a skill, ask it to read the corresponding `skills/<name>/SKILL.md` first. The search script requires Node.js 24.
+
+<a id="offline"></a>
+
+## 🔍 Search offline and export BibTeX
+
+For a whole edition, choose **BibTeX** next to the date in the [paper archive](daily-papers/README.md#dates). Select **Download raw file** on GitHub and import the `.bib` file into Zotero or add it to a LaTeX project.
+
+To search across editions, use Git and Node.js 24. If you downloaded the ZIP, run just the last line in the extracted directory.
+
+```sh
+git clone https://github.com/RowanSu/MultimodalAIHot-Hub.git
+cd MultimodalAIHot-Hub
+node scripts/read-papers.mjs --topic video --q streaming --limit 3
+```
+
+The default output is JSON. Export the matching citations to `streaming.bib` with this command.
+
+```sh
+node scripts/read-papers.mjs --topic video --q streaming --limit 3 --format bibtex > streaming.bib
+```
+
+<details>
+<summary>Example output, filters and updates</summary>
+
+The December 18, 2026 archive returned [Harmonizing Past and Present](https://arxiv.org/abs/2612.26075), [TileStream](https://arxiv.org/abs/2612.24502) and [EfficientStream](https://arxiv.org/abs/2612.17232) from three separate editions.
+
+- Use `--topic` with a [topic ID](topics.json) such as `world-model`, `embodied` or `audio`.
+- `--q` matches titles, summaries, authors, venues and paper IDs. `--date 2026-12-18` filters by recommendation date in Beijing.
+- BibTeX export groups identical paper URLs before applying `--limit` and copies the archived citations.
+- Run `git pull` or download a fresh ZIP to update. For a broader search, open the [paper library](https://mmaihot.com/en/papers) or [conference proceedings](https://mmaihot.com/en/conferences).
+
+</details>
 
 <a id="papers"></a>
 
 <!-- papers:start -->
 ## 📚 Daily paper picks · 2026-12-18
 
-**30 picks · 28 distinct papers · 7 topics · 17 GitHub repos**
+**30 picks · 28 distinct papers · 7 topics · 16 GitHub repos**
 
 Each edition pairs recent arXiv papers with earlier work. Titles open the originals. The overview labels AI guides based on the full paper or just the abstract.
 
@@ -71,7 +160,7 @@ Each edition pairs recent arXiv papers with earlier work. Titles open the origin
 
 [Full author list](daily-papers/2026/2026-12-18.md) · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [Archive](daily-papers/README.md)
 
-<sub>Numbers follow the original list. Shared links are grouped together. Stars reflect the count at indexing.</sub>
+<sub>The heading shows the pick date. Each paper shows its arXiv announcement or acceptance date when known. Shared links keep all list numbers. Stars reflect the count at indexing.</sub>
 
 <a id="picks-generation"></a>
 
@@ -81,7 +170,7 @@ Each edition pairs recent arXiv papers with earlier work. Titles open the origin
 <sub>Lionel Deng et al. · arXiv 2612.25958 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.25958>) · [GitHub ★&nbsp;6](<https://github.com/DAGroup-PKU/PixVerse-Omni>)</sub>
 
 `02` **[Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](<https://arxiv.org/abs/2612.27215>)**<br>
-<sub>Chao Liu et al. · arXiv 2612.27215 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27215>) · [GitHub ★&nbsp;1,155](<https://github.com/NVlabs/FastGen>)</sub>
+<sub>Chao Liu et al. · arXiv 2612.27215 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27215>)</sub>
 
 `07` **[IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing](<https://arxiv.org/abs/2612.25016>)**<br>
 <sub>Yidong Huang et al. · arXiv 2612.25016 · 2026-12-16 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.25016>)</sub>
@@ -125,7 +214,7 @@ Each edition pairs recent arXiv papers with earlier work. Titles open the origin
 ### 🤖 Agents　<sub>[More papers](https://mmaihot.com/en/papers?direction=agent) · [↑](#papers)</sub>
 
 `04` **[JevAgent: Bringing Decision Models into Agent Systems](<https://arxiv.org/abs/2612.26255>)**<br>
-<sub>Tao Zhang et al. · arXiv 2612.26255 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.26255>) · [GitHub ★&nbsp;3](<https://github.com/taoszhang/JevAgent>)</sub>
+<sub>Tao Zhang et al. · arXiv 2612.26255 · 2026-12-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.26255>) · [GitHub ★&nbsp;5](<https://github.com/taoszhang/JevAgent>)</sub>
 
 `13` **[X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents](<https://arxiv.org/abs/2612.14829>)**<br>
 <sub>Hengtao Wu et al. · arXiv 2612.14829 · 2026-12-10 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.14829>) · [GitHub ★&nbsp;47](<https://github.com/HengtaoWu/xlive>)</sub>
@@ -188,28 +277,18 @@ Each edition pairs recent arXiv papers with earlier work. Titles open the origin
 [↑ All topics](#papers)
 <!-- papers:end -->
 
-<a id="agent"></a>
+## Archive guide
 
-## Subscriptions and agent access
+| Directory | Contents |
+| :--- | :--- |
+| [daily/](daily/README.md) | Daily digests from December 1, 2026, in Markdown and JSON with source links. |
+| [daily-papers/](daily-papers/README.md) | Markdown, JSON and BibTeX by recommendation date. Each edition targets 30 entries. |
+| [daily-papers/topics/](daily-papers/topics/index.json) | All past recommendations for one field, such as [video understanding](daily-papers/topics/video.json). |
+| [papers/](papers/README.md) | Papers grouped by their arXiv announcement dates. |
 
-[Email](https://mmaihot.com/en/subscribe) · [Daily RSS](https://mmaihot.com/feed/daily.xml) · [Selected stories](https://mmaihot.com/feed.xml) · [Download the archive](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip)
+[GitHub Actions](.github/workflows/publish-research-hub.yml) checks for new editions twice a day. The digest and paper list show their own dates. [Publication guide](docs/publishing.md) · [Edition checksums](status.json)
 
-Connect an agent to the public [MCP service](https://mmaihot.com/en/agent) to track stories, inspect timelines and search papers. The tools are read-only and require no API key.
-
-```text
-https://mmaihot.com/api/mcp
-```
-
-[Setup](docs/install.md) · [API examples](docs/agent.md) · [Daily brief](skills/multimodal-daily-brief/SKILL.md) · [Paper search](skills/multimodal-paper-scout/SKILL.md) · [Related work](skills/multimodal-related-work/SKILL.md)
-
-Star the repository to find the next edition. For missing papers, broken links or corrections, [send feedback with a source](https://mmaihot.com/en/feedback).
-
-<details>
-<summary>Archive dates and downloads</summary>
-
-[GitHub Actions](.github/workflows/publish-research-hub.yml) syncs published [digests](daily/README.md) and [daily picks](daily-papers/README.md) twice a day. Each paper edition targets 30 recommendations. Its date is the recommendation date in Beijing, also recorded as `pushedOn` in each [topic file](daily-papers/topics/). The [arXiv archive](papers/) uses announcement dates. [Edition checksums](status.json) cover paper IDs.
-
-</details>
+**Star the Hub** to find the next edition. For missing papers, broken links or corrections, [send feedback with a source](https://mmaihot.com/en/feedback).
 
 ## Credits and licensing
 

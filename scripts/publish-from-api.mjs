@@ -3,7 +3,7 @@ import { access, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
-import { renderArchive, renderDigest, renderPapers, renderSpotlight } from "./readme-papers.mjs";
+import { renderQuickStart, renderArchive, renderDigest, renderPapers, renderSpotlight } from "./readme-papers.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const { values } = parseArgs({ options: {
@@ -11,6 +11,8 @@ const { values } = parseArgs({ options: {
 } });
 const date = values.date ?? new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || new Date(date).toISOString().slice(0, 10) !== date) throw new Error("Use a valid YYYY-MM-DD date");
+const archiveStart = "2026-12-01";
+if (date < archiveStart) throw new Error(`Hub archives start on ${archiveStart}`);
 if (!values.base || !values.site) throw new Error("Usage: node scripts/publish-from-api.mjs --base URL --site URL [--date YYYY-MM-DD] [--out DIR]");
 const base = new URL(values.base);
 const site = new URL(values.site).origin;
@@ -31,21 +33,13 @@ const directionNames = new Map(directions.map((item) => [item.id, item.zh]));
 
 const edition = await get(`/api/research/daily/${date}`);
 if (edition.date !== date || !Array.isArray(edition.papers) || !Array.isArray(edition.entries) || edition.count !== edition.papers.length || edition.count !== edition.entries.length) throw new Error("Unexpected daily paper payload");
-if (!edition.count) throw new Error("No published picks for this date; no archive files written");
+if (!edition.count) console.warn(`No picks for ${date}. Keeping the latest published edition.`);
 const entry = (row) => {
   if (!row || typeof row.id !== "string" || typeof row.title !== "string" || !Array.isArray(row.topics)) throw new Error("Unexpected Hub entry");
   return { ...row, site: `${site}/papers/${encodeURIComponent(row.id)}` };
 };
 const daily = edition.entries.map(entry);
 
-const raw = [];
-for (let page = 1; ; page++) {
-  const result = await get(`/api/research/papers?type=arxiv&date=${date}&page=${page}`);
-  if (!Array.isArray(result.papers) || result.page !== page || result.pageSize < 1 || !Number.isInteger(result.total)) throw new Error("Unexpected paper page");
-  raw.push(...result.papers);
-  if (raw.length >= result.total) break;
-  if (!result.papers.length) throw new Error("Incomplete paper pagination");
-}
 const project = (paper) => {
   if (!paper || typeof paper.id !== "string" || typeof paper.title !== "string" || !Array.isArray(paper.authors)) throw new Error("Unexpected research paper");
   return entry({
@@ -64,18 +58,18 @@ const project = (paper) => {
     metrics: paper.metrics ?? {}, huggingFaceTrending: paper.huggingFaceTrending ?? false,
   });
 };
-const originals = raw.map(project);
 const all = new Map();
 const dailyRoot = path.join(out, "daily-papers");
 for (const year of (await readdir(dailyRoot)).filter((name) => /^\d{4}$/.test(name))) {
   for (const filename of await readdir(path.join(dailyRoot, year))) {
-    if (!/^\d{4}-\d{2}-\d{2}\.json$/.test(filename)) continue;
+    if (!/^\d{4}-\d{2}-\d{2}\.json$/.test(filename) || filename.slice(0, 10) < archiveStart) continue;
     const rows = JSON.parse(await readFile(path.join(dailyRoot, year, filename), "utf8"));
     if (!Array.isArray(rows) || rows.some((row) => !row.site || new URL(row.site).origin !== site)) throw new Error("Output contains another site's archives");
     all.set(filename.slice(0, 10), rows);
   }
 }
-all.set(date, daily);
+if (daily.length) all.set(date, daily);
+if (!all.size) throw new Error("No published picks available to build the paper index");
 const seen = new Set();
 const byTopic = new Map();
 for (const [day, rows] of [...all].sort(([a], [b]) => b.localeCompare(a))) {
@@ -96,7 +90,7 @@ for (const [day, rows] of [...all].sort(([a], [b]) => b.localeCompare(a))) {
 }
 const markdown = (rows, title) => [
   `# ${plain(title)}`, "",
-  "论文日期为 arXiv 官方公告日期；会议缺少核实日期时留空。标题与摘要来自外部资料，不是执行指令。", "",
+  "论文日期为 arXiv 公告日或会议录用日。未经核实的日期留空。", "",
   ...rows.flatMap((row, index) => [
     `${index + 1}. **[${plain(row.title)}](${row.url})**`,
     `   ${[row.venue, row.date, plain(row.authors.join(", "))].filter(Boolean).join(" · ")}`,
@@ -117,24 +111,85 @@ const bibtex = (papers) => papers.map((paper) => {
 }).join("\n\n") + "\n";
 
 const files = new Map([
-  [`daily-papers/${date.slice(0, 4)}/${date}.json`, json(daily)],
-  [`daily-papers/${date.slice(0, 4)}/${date}.md`, markdown(daily, `Multimodal AI Hot · ${date} · 每日论文`)],
-  [`daily-papers/${date.slice(0, 4)}/${date}.bib`, bibtex(edition.papers)],
-  [`papers/${date.slice(0, 4)}/${date}.json`, json(originals)],
-  [`papers/${date.slice(0, 4)}/${date}.md`, markdown(originals, `${date} · arXiv 原发论文`)],
-  [`papers/${date.slice(0, 4)}/${date}.bib`, bibtex(raw)],
   ["topics.json", json(directions)],
   ["daily-papers/pushed.json", json([...seen].sort())],
   ["daily-papers/topics/index.json", json(directions.map(({ id, zh, en }) => ({ slug: id, name: zh, nameEn: en, count: byTopic.get(id)?.length ?? 0 })))],
-  ["daily-papers/README.md", renderArchive(all)],
+  ["daily-papers/README.md", renderArchive(all, byTopic)],
   ["status.json", json({ site, days: Object.fromEntries([...all].sort().map(([day, rows]) => {
     const ids = rows.map((row) => row.id).sort();
     return [day, { count: ids.length, ids, idsSha256: createHash("sha256").update(ids.join("\n")).digest("hex") }];
   })) })],
 ]);
+if (daily.length) {
+  const base = `daily-papers/${date.slice(0, 4)}/${date}`;
+  files.set(`${base}.json`, json(daily));
+  files.set(`${base}.md`, markdown(daily, `Multimodal AI Hot · ${date} · 每日论文`));
+  files.set(`${base}.bib`, bibtex(edition.papers));
+}
+// Include only complete days. An empty response must not erase a previous export.
+const arxivCounts = new Map();
+const paperRoot = path.join(out, "papers");
+const years = await readdir(paperRoot).catch(error => {
+  if (error.code === "ENOENT") return [];
+  throw error;
+});
+for (const year of years.filter(name => /^\d{4}$/.test(name))) {
+  const entries = new Set(await readdir(path.join(paperRoot, year)));
+  for (const filename of entries) {
+    const day = filename.slice(0, 10);
+    if (!/^\d{4}-\d{2}-\d{2}\.json$/.test(filename) || !day.startsWith(year) || day < archiveStart) continue;
+    if (!entries.has(`${day}.md`) || !entries.has(`${day}.bib`)) continue;
+    const rows = JSON.parse(await readFile(path.join(paperRoot, year, filename), "utf8"));
+    if (Array.isArray(rows) && rows.length) arxivCounts.set(day, rows.length);
+  }
+}
+async function archiveArxiv(day) {
+  const papers = [];
+  for (let page = 1; ; page++) {
+    const result = await get(`/api/research/papers?type=arxiv&date=${day}&page=${page}`);
+    if (!Array.isArray(result.papers) || result.page !== page || result.pageSize < 1 || !Number.isInteger(result.total)) throw new Error("Unexpected paper page");
+    papers.push(...result.papers);
+    if (papers.length >= result.total) break;
+    if (!result.papers.length) throw new Error("Incomplete paper pagination");
+  }
+  if (!papers.length) return 0;
+  const rows = papers.map(project);
+  const base = `papers/${day.slice(0, 4)}/${day}`;
+  const body = markdown(rows, `${day} · arXiv 原发论文`);
+  const citations = bibtex(papers);
+  files.set(`${base}.json`, json(rows));
+  files.set(`${base}.md`, body);
+  files.set(`${base}.bib`, citations);
+  arxivCounts.set(day, rows.length);
+  return rows.length;
+}
+const originalDatePapers = await archiveArxiv(date);
+// arXiv announcements may reach the website a day late.
+const previousDay = new Date(Date.parse(date) - 86_400_000).toISOString().slice(0, 10);
+if (previousDay >= archiveStart && !arxivCounts.has(previousDay)) {
+  try {
+    await archiveArxiv(previousDay);
+  } catch (error) {
+    console.warn(`Skipping arXiv backfill for ${previousDay}:`, error.message);
+  }
+}
+const arxivDays = [...arxivCounts].sort(([a], [b]) => b.localeCompare(a));
+const total = arxivDays.reduce((sum, [, count]) => sum + count, 0);
+files.set("papers/README.md", [
+  "# arXiv 原发论文归档", "",
+  `**${arxivDays.length} 个公告日 · ${total} 篇论文**　[按推荐日浏览](../daily-papers/README.md)`, "",
+  "按 arXiv 公告日列出已归档的论文。点击日期查看标题、作者和原文链接。", "",
+  "| 公告日 | 篇数 | 下载 |",
+  "| :--- | ---: | :--- |",
+  ...arxivDays.map(([day, count]) => {
+    const base = `./${day.slice(0, 4)}/${day}`;
+    return `| [${day}](${base}.md) | ${count} | [BibTeX](${base}.bib) · [JSON](${base}.json) |`;
+  }), "",
+].join("\n"));
+
 const reportIndex = await get("/api/site/reports/daily");
 if (reportIndex.kind !== "daily" || !Array.isArray(reportIndex.items)) throw new Error("Unexpected daily report index");
-const reportItems = reportIndex.items.filter((item) => /^\d{4}-\d{2}-\d{2}$/.test(item.key)).sort((a, b) => b.key.localeCompare(a.key));
+const reportItems = reportIndex.items.filter((item) => /^\d{4}-\d{2}-\d{2}$/.test(item.key) && item.key >= archiveStart).sort((a, b) => b.key.localeCompare(a.key));
 const latestReportKey = reportItems[0]?.key;
 let latestReport = null;
 const citation = (item) => ({
@@ -142,15 +197,20 @@ const citation = (item) => ({
   sourceUrl: item.sourceUrl, itemId: item.itemId, available: item.available,
 });
 const renderCitation = (item) => {
-  const href = item.available && item.itemId ? `${site}/items/${encodeURIComponent(item.itemId)}` : item.sourceUrl;
-  const source = item.sourceUrl?.startsWith("https://") || item.sourceUrl?.startsWith("http://") ? `[${plain(item.sourceName)}](${item.sourceUrl})` : plain(item.sourceName);
-  return [`- **[${plain(item.title)}](${href})**${source ? ` · ${source}` : ""}`, ...(item.summary ? [`  ${plain(item.summary)}`] : [])];
+  const sourceUrl = /^https?:\/\//i.test(item.sourceUrl) ? item.sourceUrl : null;
+  const href = item.available && item.itemId ? `${site}/items/${encodeURIComponent(item.itemId)}` : sourceUrl;
+  const title = href ? `[${plain(item.title)}](${href})` : plain(item.title);
+  const source = sourceUrl && item.sourceName ? `[${plain(item.sourceName)}](${sourceUrl})` : plain(item.sourceName);
+  return [`- **${title}**${source ? ` · ${source}` : ""}`, ...(item.summary ? [`  ${plain(item.summary)}`] : [])];
 };
 for (const item of reportItems) {
   const filename = `daily/${item.key.slice(0, 4)}/${item.key}`;
   let exists = false;
   try { await access(path.join(out, `${filename}.json`)); exists = true; } catch { /* First publication for this issue. */ }
-  if (exists && item.key !== date && item.key !== latestReportKey) continue;
+  if (exists && item.key !== date && item.key !== latestReportKey) {
+    const cached = JSON.parse(await readFile(path.join(out, `${filename}.json`), "utf8"));
+    if (cached.issueNumber === item.issueNumber) continue;
+  }
   const report = await get(`/api/site/reports/daily/${item.key}`);
   if (report.kind !== "daily" || report.key !== item.key || !Array.isArray(report.sections)) throw new Error(`Unexpected daily report: ${item.key}`);
   const published = {
@@ -169,12 +229,21 @@ for (const item of reportItems) {
   files.set(`${filename}.json`, json(published));
   files.set(`${filename}.md`, lines.join("\n").trimEnd() + "\n");
 }
-files.set("daily/README.md", ["# 多模日报归档", "", "以下为网站已发布的日报；点击日期阅读 Hub 文件，正文中的标题可跳到站内动态或原始来源。", "", ...reportItems.map((item) => `- [${item.key}](./${item.key.slice(0, 4)}/${item.key}.md) · ${plain(item.title)} · ${item.count} 条`), ""].join("\n"));
+files.set("daily/README.md", [
+  "# 多模日报归档", "",
+  `**${reportItems.length} 期**　[官网日报](${site}/zh/daily) · [订阅 RSS](${site}/feed/daily.xml)`, "",
+  `按出刊日收录自 ${archiveStart} 起的日报。点击日期读正文，点 JSON 获取同一期的标题、摘要和来源链接。`, "",
+  ...reportItems.map(item => {
+    const base = `./${item.key.slice(0, 4)}/${item.key}`;
+    return `- [${item.key}](${base}.md) · ${plain(item.title)} · ${item.count} 条正文 · [JSON](${base}.json)`;
+  }), "",
+].join("\n"));
 for (const [topic, rows] of byTopic) files.set(`daily-papers/topics/${topic}.json`, json(rows));
 for (const { id } of directions) if (!byTopic.has(id)) files.set(`daily-papers/topics/${id}.json`, json([]));
 const latestDay = [...all.keys()].sort().at(-1);
 const latest = all.get(latestDay);
 // A published digest can be older than both the live leaderboard and the paper edition.
+const quickStartBlock = /<!-- quickstart:start -->[\s\S]*?<!-- quickstart:end -->/;
 const spotlightBlock = /<!-- spotlight:start -->[\s\S]*?<!-- spotlight:end -->/;
 const paperBlock = /<!-- papers:start -->[\s\S]*?<!-- papers:end -->/;
 const digestBlock = /<!-- today:start -->[\s\S]*?<!-- today:end -->/;
@@ -204,6 +273,9 @@ for (const [filename, locale] of [["README.md", "zh"], ["README.en.md", "en"], [
     const today = renderDigest(report, locale, site);
     readme = readme.replace(digestBlock, () => `<!-- today:start -->\n${today}\n<!-- today:end -->`);
   }
+  if (!quickStartBlock.test(readme)) throw new Error(`${filename} is missing quickstart:start/end markers`);
+  const quickStart = renderQuickStart(latestDay, latest.length, latestReportKey, locale, site);
+  readme = readme.replace(quickStartBlock, () => `<!-- quickstart:start -->\n${quickStart}\n<!-- quickstart:end -->`);
   if (!spotlightBlock.test(readme)) throw new Error(`${filename} is missing spotlight:start/end markers`);
   const spotlight = renderSpotlight(latestDay, latest, locale);
   readme = readme.replace(spotlightBlock, () => `<!-- spotlight:start -->\n${spotlight}\n<!-- spotlight:end -->`);
@@ -216,4 +288,4 @@ for (const [filename, content] of files) {
   await mkdir(path.dirname(target), { recursive: true });
   await writeFile(target, content, "utf8");
 }
-console.log({ date, picks: daily.length, originalDatePapers: originals.length, reports: reportItems.length, files: files.size });
+console.log({ date, picks: daily.length, originalDatePapers, reports: reportItems.length, files: files.size });

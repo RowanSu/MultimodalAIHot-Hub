@@ -1,32 +1,39 @@
-<h1 align="center"><img src="assets/logo.png" width="36" align="absmiddle" alt=""> Multimodal AI&nbsp;HOT</h1>
+<p align="center"><img src="assets/logo.png" width="44" alt=""></p>
+
+<h1 align="center">Multimodal AI&nbsp;HOT&nbsp;Hub</h1>
 
 <p align="center">
-  <strong>多模态 AI 的热点地图与每日论文库</strong><br>
-  同一事件的报道汇成一条时间线。一次搜索，查到新闻、预印本和会议论文。
+  <strong>多模态 AI 日报与论文库，每天更新。</strong><br>
+  读中文速览，按方向找代码，跨期导出 BibTeX。
 </p>
 
 <p align="center">
   <a href="https://mmaihot.com/zh"><img src="https://img.shields.io/badge/Website-mmaihot.com-2563eb?labelColor=111c34" alt="Multimodal AI HOT"></a>
-  <a href="#agent"><img src="https://img.shields.io/badge/MCP-10_tools-7c3aed?labelColor=111c34" alt="MCP · 10 tools"></a>
+  <a href="#skills"><img src="https://img.shields.io/badge/Skills-3-239466?labelColor=111c34" alt="3 Agent skills"></a>
   <a href="https://github.com/RowanSu/MultimodalAIHot-Hub/stargazers"><img src="https://img.shields.io/github/stars/RowanSu/MultimodalAIHot-Hub?logo=github&amp;label=Star&amp;labelColor=111c34&amp;color=f7b731" alt="GitHub Stars"></a>
 </p>
 
-<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a><br>
-  <a href="https://mmaihot.com/zh">轨道仪</a> · <a href="https://mmaihot.com/zh/hot">热榜</a> · <a href="#papers">每日论文</a> · <a href="#news">日报</a> · <a href="#agent">Agent</a></p>
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a></p>
+
+<div align="center">
+
+<!-- quickstart:start -->
+| 用途 | 快速开始 |
+| :--- | :--- |
+| **日报** | [2026-12-17](daily/2026/2026-12-17.md) · [往期](daily/README.md) · [邮件订阅](https://mmaihot.com/zh/subscribe) |
+| **论文** | [2026-12-18 · 30 条](#papers) · [历期推荐](daily-papers/README.md#dates) |
+| **引用** | [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [筛选导出](#offline) |
+| **Agent** | [在线 MCP](#agent) · [本地技能](#skills) · [ZIP](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip) |
+<!-- quickstart:end -->
+
+</div>
+
+<p align="center"><a href="daily-papers/README.md#topic-video">视频理解</a> · <a href="daily-papers/README.md#topic-world-model">世界模型</a> · <a href="daily-papers/README.md#topic-embodied">空间具身</a> · <a href="daily-papers/README.md#topics">全部方向</a></p>
 
 <p align="center">
-  <a href="https://mmaihot.com/zh"><img src="assets/overview-zh.png" width="100%" alt="中文总览。左边是近 48 小时的五件大事，右边的多模态轨道仪按研究方向展示事件和实时报道。"></a>
+  <a href="https://mmaihot.com/zh"><img src="assets/overview-zh.png" width="100%" alt="Multimodal AI HOT 中文网站。左侧按事件合并报道，右侧轨道仪展示近 48 小时不同研究方向的交集。"></a>
+  <br><sub>图中第 4 条热点汇集了 51 个来源的 226 篇报道。<a href="https://mmaihot.com/zh/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182">查看报道时间线</a> · <a href="https://mmaihot.com/zh">探索多模态轨道仪</a> · <a href="https://mmaihot.com/zh/search?q=VLA">全站搜索 VLA</a></sub>
 </p>
-
-<p align="center"><sub>图中 48 小时内的 <b>941</b> 起事件里，有 <b>332</b> 起涉及多个方向。</sub></p>
-
-## 226 篇报道，一条时间线
-
-图中第 4 条 [OpenAI Skydive](https://mmaihot.com/zh/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182) 汇集了 **51 个来源**。同一来源反复报道，热榜只计算一次。点开时间线，可以只看「官方一手」，也可以对照 [MacStories 的实际测试](https://mmaihot.com/zh/items/r78zptyxt391v2iicti00f7e6)。
-
-**语音、视觉和 Agent 在哪里交汇？** Skydive 要听懂语音指令、看懂屏幕，还要操作 Mac。在[多模态轨道仪](https://mmaihot.com/zh)的「跨模态共现」中选两个方向，就能查看过去 48 小时两者共同涉及的事件数和报道。
-
-**同一方向有哪些新论文？** [搜 VLA](https://mmaihot.com/zh/search?q=VLA)，同一页就能找到[微软亚研发布的 CogACT2](https://mmaihot.com/zh/items/yrouo1qyqmr95fguckzscuryk)、[arXiv 预印本](https://mmaihot.com/zh/papers?q=VLA)和 [NeurIPS 会议论文](https://mmaihot.com/zh/conferences?venue=NeurIPS&year=2026&q=VLA)。
 
 <!-- spotlight:start -->
 ## 🔥 本期论文看点 · 2026-12-18
@@ -42,8 +49,6 @@
 **[全部 30 条 ↓](#papers)** · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [往期推荐](daily-papers/README.md)
 <!-- spotlight:end -->
 
-更多榜单　[Hugging Face 日榜](https://mmaihot.com/zh/papers?community=huggingface&hfPeriod=daily) · [alphaXiv 热门](https://mmaihot.com/zh/papers?sort=alphaxiv-hot) · [GitHub 近 7 天新增 Star](https://mmaihot.com/zh/papers?sort=github-growth)
-
 <a id="news"></a>
 
 <!-- today:start -->
@@ -58,12 +63,100 @@
 [阅读完整日报](https://mmaihot.com/zh/daily/2026-12-17) · [本期 Markdown](daily/2026/2026-12-17.md) · [往期日报](daily/README.md) · [订阅 RSS](https://mmaihot.com/feed/daily.xml)
 <!-- today:end -->
 
+<a id="agent"></a>
+
+## 🤖 让 Agent 查新闻、找论文
+
+要查官网最新数据，选下面一条命令连接只读 MCP 服务。无需下载仓库或申请 API Key。要让 Agent 读已下载的文件，直接跳到[本地技能](#skills)。
+
+**Codex**
+
+```sh
+codex mcp add multimodal --url https://mmaihot.com/api/mcp
+```
+
+**Claude Code**
+
+```sh
+claude mcp add --transport http multimodal https://mmaihot.com/api/mcp
+```
+
+其他客户端选择 **Streamable HTTP**，地址填 `https://mmaihot.com/api/mcp`。[查看配置和连接检查](docs/install.md)
+
+重新打开会话，把这段话发给 Agent。
+
+```text
+用 multimodal 查询视频理解方向的 streaming 论文。
+列出前 3 篇的标题、作者、日期和原文链接。
+```
+
+<details>
+<summary>查看真实查询结果和核对方法</summary>
+
+2026 年 12 月 18 日调用 `multimodal_get_papers`，设置 `direction=video`、`q=streaming`。返回的第一篇是 [Harmonizing Past and Present](https://arxiv.org/abs/2612.26075)，arXiv 公告日为 12 月 17 日。官网结果会随收录更新。
+
+如果没有返回论文，先让 Agent 调用 `multimodal_get_research_topics`。能查到 `video` 和 `world-model`，说明已连通。更多用法见 [Agent 查询指南](docs/agent.md)。
+
+</details>
+
+<a id="skills"></a>
+
+## 📦 用 3 个技能读本地归档
+
+[下载 Hub ZIP](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip) 并解压，用能读取本地文件的 Agent 打开整个目录。把下面任意一句发给它。技能会用到同一目录里的日报、论文和引用文件。
+
+| 技能 | 可以直接复制的提问 |
+| :--- | :--- |
+| [读日报](skills/multimodal-daily-brief/SKILL.md) | 用 `multimodal-daily-brief` 读最新一期日报，按方向列出重要进展，保留日期和来源。 |
+| [找论文](skills/multimodal-paper-scout/SKILL.md) | 用 `multimodal-paper-scout` 从历期推荐里找 5 篇有 GitHub 代码的具身智能论文，附原文和仓库。 |
+| [整理相关工作](skills/multimodal-related-work/SKILL.md) | 用 `multimodal-related-work` 梳理流式视频理解的延迟优化方法，按技术路线分组，附 BibTeX。 |
+
+客户端没有自动识别技能时，请它先读对应的 `skills/<技能名>/SKILL.md`。使用本地检索脚本需要 Node.js 24。
+
+<a id="offline"></a>
+
+## 🔍 按方向检索，导出引用
+
+只需整期引用时，打开[论文归档](daily-papers/README.md#dates)，选日期旁的 **BibTeX**，点击 GitHub 的 **Download raw file**。把下载的 `.bib` 文件导入 Zotero，或放进 LaTeX 项目。
+
+要从历期推荐中找出**流式视频理解**相关论文，可以在本地搜索。安装 Git 和 Node.js 24 后运行以下命令。已下载 ZIP 的读者在解压目录运行最后一行即可。
+
+```sh
+git clone https://github.com/RowanSu/MultimodalAIHot-Hub.git
+cd MultimodalAIHot-Hub
+node scripts/read-papers.mjs --topic video --q streaming --limit 3
+```
+
+默认输出 JSON。要把相同条件下的 3 篇论文导出为 `streaming.bib`，运行下面这条命令。
+
+```sh
+node scripts/read-papers.mjs --topic video --q streaming --limit 3 --format bibtex > streaming.bib
+```
+
+<details>
+<summary>查看导出样例、筛选参数和更新方法</summary>
+
+以 2026 年 12 月 18 日的归档为例，一次查询就能从三期推荐中取出引用。
+
+| 推荐日 | 原文 | 当期引用文件 |
+| :--- | :--- | :--- |
+| 12 月 18 日 | [Harmonizing Past and Present](https://arxiv.org/abs/2612.26075) | [12-18.bib](daily-papers/2026/2026-12-18.bib) |
+| 12 月 17 日 | [TileStream](https://arxiv.org/abs/2612.24502) | [12-17.bib](daily-papers/2026/2026-12-17.bib) |
+| 12 月 12 日 | [EfficientStream](https://arxiv.org/abs/2612.17232) | [12-12.bib](daily-papers/2026/2026-12-12.bib) |
+
+- `--topic` 使用[方向 ID](topics.json)，如 `world-model`、`embodied`、`audio`。
+- `--q` 可查中英文标题、速读、作者、会议和论文 ID。`--date 2026-12-18` 限定北京时间的推荐日。
+- `--limit` 控制返回数量。BibTeX 模式按原文网址合并重复条目，直接提取归档中的引用。
+- 脚本离线检索已下载的每日推荐。克隆用户用 `git pull` 更新，ZIP 用户重新下载。要查更大范围，请使用[官网论文库](https://mmaihot.com/zh/papers)或[会议论文](https://mmaihot.com/zh/conferences)。
+
+</details>
+
 <a id="papers"></a>
 
 <!-- papers:start -->
 ## 📚 每日论文推荐 · 2026-12-18
 
-**30 条推荐 · 28 篇原文 · 7 个方向 · 17 个代码仓库**
+**30 条推荐 · 28 篇原文 · 7 个方向 · 16 个代码仓库**
 
 每天从近期 arXiv 新作和往期研究中选论文。点标题读原文，点「速读」可查看 AI 解读依据的是全文还是摘要。
 
@@ -71,7 +164,7 @@
 
 [英文原题与完整作者](daily-papers/2026/2026-12-18.md) · [BibTeX](daily-papers/2026/2026-12-18.bib) · [JSON](daily-papers/2026/2026-12-18.json) · [往期推荐](daily-papers/README.md)
 
-<sub>序号对应原清单，同一篇原文合并展示。★ 为收录时的 GitHub Star 数。</sub>
+<sub>标题日期为推荐日。每篇下方标注 arXiv 公告日或会议录用日。相同原文合并展示，保留清单序号。★ 为收录时的 Star 数。</sub>
 
 <a id="picks-generation"></a>
 
@@ -83,7 +176,7 @@
 
 `02` **[面向少步自回归视频生成的因果并行解码蒸馏](<https://arxiv.org/abs/2612.27215>)**<br>
 提出 Causal PDD 单阶段蒸馏框架，匹配因果教师轨迹与双向教师分布，提升少步自回归视频生成的长时一致性与多样性。<br>
-<sub>Chao Liu et al. · arXiv 2612.27215 · 2026-12-17 · [速读](<https://mmaihot.com/papers/arxiv%3A2612.27215>) · [GitHub ★&nbsp;1,155](<https://github.com/NVlabs/FastGen>)</sub>
+<sub>Chao Liu et al. · arXiv 2612.27215 · 2026-12-17 · [速读](<https://mmaihot.com/papers/arxiv%3A2612.27215>)</sub>
 
 `07` **[IDEdit：面向忠实视频编辑的 IDentity 保持后训练方法](<https://arxiv.org/abs/2612.25016>)**<br>
 提出 4D 保持评分 IDEdit，用于可靠评估视频编辑中的外观与时空结构保持，并通过数据筛选和强化微调提升编辑保真度。<br>
@@ -139,7 +232,7 @@ AVSCap 构建三模态语料与混合奖励强化学习框架，提升视频描�
 
 `04` **[JevAgent：将决策模型引入智能体系统](<https://arxiv.org/abs/2612.26255>)**<br>
 JevAgent 用单步前向决策替代 LLM 思维链，在 BALROG、AndroidControl 和 AndroidWorld 上取得领先表现。<br>
-<sub>Tao Zhang et al. · arXiv 2612.26255 · 2026-12-17 · [速读](<https://mmaihot.com/papers/arxiv%3A2612.26255>) · [GitHub ★&nbsp;3](<https://github.com/taoszhang/JevAgent>)</sub>
+<sub>Tao Zhang et al. · arXiv 2612.26255 · 2026-12-17 · [速读](<https://mmaihot.com/papers/arxiv%3A2612.26255>) · [GitHub ★&nbsp;5](<https://github.com/taoszhang/JevAgent>)</sub>
 
 `13` **[X-Live：实时语音智能体中的并发说话与执行](<https://arxiv.org/abs/2612.14829>)**<br>
 X-Live 提出双分支全双工语音智能体，并行生成对话与工具控制，实现边说边异步执行任务。<br>
@@ -216,36 +309,18 @@ AVOC 将多模态 token 压缩重构为 top-K 检索问题，按相关性、重�
 [↑ 论文目录](#papers)
 <!-- papers:end -->
 
-<a id="agent"></a>
+## 归档说明
 
-## 订阅与 Agent 接入
+| 目录 | 可以取到什么 |
+| :--- | :--- |
+| [daily/](daily/README.md) | 从 2026 年 12 月 1 日起的多模日报，含 Markdown、JSON 和报道来源。 |
+| [daily-papers/](daily-papers/README.md) | 每期目标 30 条，按推荐日保存 Markdown、JSON 和 BibTeX。 |
+| [daily-papers/topics/](daily-papers/topics/index.json) | 各方向的累计推荐。程序可直接读[视频理解 JSON](daily-papers/topics/video.json)等文件。 |
+| [papers/](papers/README.md) | 按 arXiv 公告日收录的论文，适合核对原发时间。 |
 
-[邮件订阅](https://mmaihot.com/zh/subscribe) · [日报 RSS](https://mmaihot.com/feed/daily.xml) · [精选动态 RSS](https://mmaihot.com/feed.xml) · [下载完整归档](https://github.com/RowanSu/MultimodalAIHot-Hub/archive/refs/heads/main.zip)
+[GitHub Actions](.github/workflows/publish-research-hub.yml) 每天早晚同步已发布的内容。日报和论文各自显示实际期次。查看[同步说明](docs/publishing.md)和[推荐记录校验值](status.json)。
 
-通过公开只读的 [MCP 服务](https://mmaihot.com/zh/agent)，Agent 可以查询热榜、追溯事件、检索论文。无需 API Key。
-
-```text
-https://mmaihot.com/api/mcp
-```
-
-[接入 Codex 或 Claude Code](docs/install.md) · [API 查询示例](docs/agent.md) · [日报技能](skills/multimodal-daily-brief/SKILL.md) · [论文检索](skills/multimodal-paper-scout/SKILL.md) · [相关工作](skills/multimodal-related-work/SKILL.md)
-
-点 **Star** 收藏这份每日清单。发现漏收的论文、失效的代码链接或解读错误，欢迎[附上原文反馈](https://mmaihot.com/zh/feedback)。
-
-<details>
-<summary>归档日期、数据格式与更新方式</summary>
-
-[GitHub Actions](.github/workflows/publish-research-hub.yml) 每天早晚从网站同步已发布的内容。日报按出刊日归档，论文按北京时间的推荐日归档，每期目标 30 条，跨日按论文 ID 去重。两份清单分别显示最新一期的实际日期。
-
-| 归档 | 内容 |
-| --- | --- |
-| [多模日报](daily/README.md) | 逐期查看 Markdown、JSON 和报道来源。 |
-| [每日论文](daily-papers/README.md) | 按推荐日下载 BibTeX 和 JSON。 |
-| [方向索引](daily-papers/topics/) | 按[方向 ID](topics.json)读取历次推荐，[视频理解](daily-papers/topics/video.json)等文件里的 `pushedOn` 是推荐日。 |
-| [arXiv 原发归档](papers/) | 按公告日查论文。会议论文另记录用日期，未核实的日期留空。 |
-| [归档状态](status.json) | 各期推荐数、论文 ID 与 SHA-256 校验值。 |
-
-</details>
+**⭐ Star 收藏本仓库**，随时回来查新论文。发现遗漏、失效链接或解读错误，欢迎[附上原文反馈](https://mmaihot.com/zh/feedback)。
 
 ## 致谢与许可
 
