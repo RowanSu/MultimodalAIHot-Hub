@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-20
 
-1. [Google releases Gemini Helium to succeed Hydrogen as the default model](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>58 sources · 76 reports</sub>
-2. [OpenAI releases GPT-Live-1.2: Voice model adds real-time video and screen sharing](<https://mmaihot.com/en/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>43 sources · 57 reports</sub>
-3. [Anthropic's next-generation Opus blocks LLM pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>26 sources · 31 reports</sub>
-4. [Anthropic releases Claude Conjectures catalog and offers up to \$100 million in verification funding](<https://mmaihot.com/en/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>44 sources · 83 reports</sub>
-5. [Local-run evaluation of Mistral 5 Flash: QIA-Bench compares Chinese and American open models](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>37 sources · 74 reports</sub>
+1. [Google releases Gemini Helium to succeed Hydrogen as the default model](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>58 sources · 78 reports</sub>
+2. [OpenAI releases GPT-Live-1.2: Voice model adds real-time video and screen sharing](<https://mmaihot.com/en/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>43 sources · 58 reports</sub>
+3. [Anthropic's next-generation Opus blocks LLM pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>28 sources · 35 reports</sub>
+4. [Anthropic releases Claude Conjectures catalog and offers up to \$100 million in verification funding](<https://mmaihot.com/en/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>42 sources · 83 reports</sub>
+5. [Open-Weight Preview Release of Mistral 5 Flash and Nano](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>35 sources · 75 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>

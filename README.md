@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-20
 
-1. [Google 发布 Gemini Helium 接替 Hydrogen 成为默认模型](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>58 个来源 · 76 篇报道</sub>
-2. [OpenAI 发布 GPT-Live-1.2：语音模型新增实时视频与屏幕共享](<https://mmaihot.com/zh/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>43 个来源 · 57 篇报道</sub>
-3. [Anthropic 下代 Opus 拦截 LLM 预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>26 个来源 · 31 篇报道</sub>
-4. [Anthropic 发布 Claude Conjectures 猜想目录并提供最高 1 亿美元验证资助](<https://mmaihot.com/zh/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>44 个来源 · 83 篇报道</sub>
-5. [Mistral 5 Flash 本地运行评测：QIA-Bench 对比中美开放模型](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>37 个来源 · 74 篇报道</sub>
+1. [Google 发布 Gemini Helium 接替 Hydrogen 成为默认模型](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>58 个来源 · 78 篇报道</sub>
+2. [OpenAI 发布 GPT-Live-1.2：语音模型新增实时视频与屏幕共享](<https://mmaihot.com/zh/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>43 个来源 · 58 篇报道</sub>
+3. [Anthropic 下代 Opus 拦截 LLM 预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>28 个来源 · 35 篇报道</sub>
+4. [Anthropic 发布 Claude Conjectures 猜想目录并提供最高 1 亿美元验证资助](<https://mmaihot.com/zh/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>42 个来源 · 83 篇报道</sub>
+5. [Mistral 5 Flash 与 Nano 开放权重预览发布](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>35 个来源 · 75 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
