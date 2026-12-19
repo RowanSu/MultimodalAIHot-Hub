@@ -30,13 +30,13 @@
 <a id="news"></a>
 
 <!-- today:start -->
-## 多模日报 · 2026-12-18
+## 多模日报 · 2026-12-19
 
-- Mistral 发布 Mistral 5 Flash 与 Mistral 5 Nano 开放权重模型　<sub>AlphaSignal</sub>
-- Anthropic 用数千个 Claude 智能体探索生命科学，公布 270 项潜在发现并资助独立验证　<sub>X</sub>
-- 自变量发布 XRZero-G1 全身移动操作方案，用无本体采集数据训练跨机器人通用技能　<sub>凤凰网</sub>
+- Meta 发布 Muse Glimmer 1.5：可在 Mac 或单张消费级 GPU 上本地运行的多模态编码模型　<sub>The New Stack AI</sub>
+- 360°-JEPA：把球面投影形变转化为全景视觉自监督信号　<sub>极市平台</sub>
+- Mistral 5 架构与权重深度解析：混合线性注意力、并行残差流与 shortcut MoE　<sub>elie</sub>
 
-[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-18)
+[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-19)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,10 +44,10 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-19
 
-1. [Mistral 与 NVIDIA 发布 Mistral 5 Nano/Flash 开放权重模型](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>51 个来源 · 68 篇报道</sub>
-2. [Anthropic 发布 Claude Conjectures 猜想目录并提供最高 1 亿美元验证资助](<https://mmaihot.com/zh/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>50 个来源 · 72 篇报道</sub>
-3. [Google 发布 Gemini Helium 接替 Hydrogen 成为默认模型](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>32 个来源 · 39 篇报道</sub>
-4. [Google 支付 10 亿美元和解 FTC 儿童隐私指控](<https://mmaihot.com/zh/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>51 个来源 · 89 篇报道</sub>
+1. [Google 发布 Gemini Helium 接替 Hydrogen 成为默认模型](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>42 个来源 · 52 篇报道</sub>
+2. [Anthropic 发布 Claude Conjectures 猜想目录并提供最高 1 亿美元验证资助](<https://mmaihot.com/zh/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>52 个来源 · 75 篇报道</sub>
+3. [Mistral 与 NVIDIA 发布 Mistral 5 Nano/Flash 开放权重模型](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>51 个来源 · 70 篇报道</sub>
+4. [OpenAI 停用旧语音模式迁移 GPT-Live，随后发布支持实时视频的 GPT-Live-1.2](<https://mmaihot.com/zh/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>30 个来源 · 39 篇报道</sub>
 5. [Anthropic 为 Claude 推出 Quick Write 听写与实时翻译 Beta](<https://mmaihot.com/zh/story/ddcbd795-3364-4a5c-b67e-32b35fbd7347>)　<sub>37 个来源 · 51 篇报道</sub>
 <!-- trending:end -->
 

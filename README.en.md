@@ -30,13 +30,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="news"></a>
 
 <!-- today:start -->
-## Daily digest · 2026-12-18
+## Daily digest · 2026-12-19
 
-- Mistral releases open-weight models Mistral 5 Flash and Mistral 5 Nano　<sub>AlphaSignal</sub>
-- Anthropic uses thousands of Claude agents to explore the life sciences, announces 270 potential discoveries, and funds independent verification　<sub>X</sub>
-- X Square Robotics releases XRZero-G1, a whole-body mobile manipulation solution that trains cross-robot generalizable skills using embodiment-free collected data　<sub>Phoenix Net</sub>
+- Meta releases Muse Glimmer 1.5: a multimodal coding model that can run locally on a Mac or a single consumer GPU　<sub>The New Stack AI</sub>
+- 360°-JEPA: Transforming spherical projection distortion into self-supervised signals for panoramic vision.　<sub>Extreme Vision Platform</sub>
+- In-Depth Analysis of the Mistral 5 Architecture and Weights: Hybrid Linear Attention, Parallel Residual Streams, and Shortcut MoE　<sub>elie</sub>
 
-[Read the full digest](https://mmaihot.com/en/daily/2026-12-18)
+[Read the full digest](https://mmaihot.com/en/daily/2026-12-19)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,10 +44,10 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-19
 
-1. [Mistral and NVIDIA release Mistral 5 Nano/Flash open-weight models](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>51 sources · 68 reports</sub>
-2. [Anthropic releases Claude Conjectures catalog and offers up to \$100 million in verification funding](<https://mmaihot.com/en/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>50 sources · 72 reports</sub>
-3. [Google released Gemini Helium, replacing Hydrogen as the default model.](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>32 sources · 39 reports</sub>
-4. [Google pays \$1 billion to settle FTC children’s privacy charges](<https://mmaihot.com/en/story/3563efdf-e910-43cb-800e-6b6bee733c00>)　<sub>51 sources · 89 reports</sub>
+1. [Google released Gemini Helium, replacing Hydrogen as the default model.](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>42 sources · 52 reports</sub>
+2. [Anthropic releases Claude Conjectures catalog and offers up to \$100 million in verification funding](<https://mmaihot.com/en/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>52 sources · 75 reports</sub>
+3. [Mistral and NVIDIA release Mistral 5 Nano/Flash open-weight models](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>51 sources · 70 reports</sub>
+4. [OpenAI discontinues the legacy voice mode migration to GPT-Live, then releases GPT-Live-1.2 with real-time video support](<https://mmaihot.com/en/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>30 sources · 39 reports</sub>
 5. [Anthropic introduces Quick Write dictation and real-time translation beta for Claude](<https://mmaihot.com/en/story/ddcbd795-3364-4a5c-b67e-32b35fbd7347>)　<sub>37 sources · 51 reports</sub>
 <!-- trending:end -->
 

@@ -1,9 +1,10 @@
 # 多模日报归档
 
-**18 期**　[官网日报](https://mmaihot.com/zh/daily) · [订阅 RSS](https://mmaihot.com/feed/daily.xml)
+**19 期**　[官网日报](https://mmaihot.com/zh/daily) · [订阅 RSS](https://mmaihot.com/feed/daily.xml)
 
 按出刊日收录自 2026-12-01 起的日报。点击日期读正文，点 JSON 获取同一期的标题、摘要和来源链接。
 
+- [2026-12-19](./2026/2026-12-19.md) · Google DeepMind 发布 Gemini Helium：API 定价不变，默认思考档位少输出超 40% token 追平 Hydrogen 最高智能得分 · 12 条正文 · [JSON](./2026/2026-12-19.json)
 - [2026-12-18](./2026/2026-12-18.md) · TikTok因“老虎机式”成瘾算法遭欧盟创纪录的19亿欧元罚款 · 12 条正文 · [JSON](./2026/2026-12-18.json)
 - [2026-12-17](./2026/2026-12-17.md) · 美国四州起诉 OpenAI、Anthropic 等公司，要求暂停开发“极度危险”的前沿 AI 模型 · 12 条正文 · [JSON](./2026/2026-12-17.json)
 - [2026-12-16](./2026/2026-12-16.md) · NVIDIA 暂停向中国交付符合美国规则的 AI 芯片 · 12 条正文 · [JSON](./2026/2026-12-16.json)
