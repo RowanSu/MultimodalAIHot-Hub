@@ -44,10 +44,10 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-19
 
-1. [Google 发布 Gemini Helium 接替 Hydrogen 成为默认模型](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>42 个来源 · 52 篇报道</sub>
-2. [Anthropic 发布 Claude Conjectures 猜想目录并提供最高 1 亿美元验证资助](<https://mmaihot.com/zh/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>52 个来源 · 75 篇报道</sub>
+1. [Google 发布 Gemini Helium 接替 Hydrogen 成为默认模型](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>47 个来源 · 58 篇报道</sub>
+2. [Anthropic 发布 Claude Conjectures 猜想目录并提供最高 1 亿美元验证资助](<https://mmaihot.com/zh/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>52 个来源 · 77 篇报道</sub>
 3. [Mistral 与 NVIDIA 发布 Mistral 5 Nano/Flash 开放权重模型](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>51 个来源 · 70 篇报道</sub>
-4. [OpenAI 停用旧语音模式迁移 GPT-Live，随后发布支持实时视频的 GPT-Live-1.2](<https://mmaihot.com/zh/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>30 个来源 · 39 篇报道</sub>
+4. [OpenAI 发布 GPT-Live-1.2：语音模型新增实时视频与屏幕共享](<https://mmaihot.com/zh/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>33 个来源 · 44 篇报道</sub>
 5. [Anthropic 为 Claude 推出 Quick Write 听写与实时翻译 Beta](<https://mmaihot.com/zh/story/ddcbd795-3364-4a5c-b67e-32b35fbd7347>)　<sub>37 个来源 · 51 篇报道</sub>
 <!-- trending:end -->
 
@@ -120,7 +120,7 @@ node scripts/read-papers.mjs \
 
 **WorldAtlas：面向世界智能的统一大规模世界生成基准**<br>
 WorldAtlas 提出统一基准评测世界生成模型，在视觉质量、时空一致性、物理合理性与可控性上发现感知保真与世界一致性存在张力。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.29238>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.29238>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.29238>) 12/18 · #4 · [alphaXiv](<https://www.alphaxiv.org/abs/2612.29238>) Hot · #7 · [GitHub](<https://github.com/OpenEnvision/WorldAtlas>) ★ 166</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.29238>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.29238>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.29238>) 12/18 · #4 · [alphaXiv](<https://www.alphaxiv.org/abs/2612.29238>) Hot · #6 · [GitHub](<https://github.com/OpenEnvision/WorldAtlas>) ★ 166</sub>
 
 **Robota-RSI：面向机器人使用智能体的统一预训练、整合与后训练框架**<br>
 提出 Robota-RSI 框架，用执行反馈自动迭代机器人使用智能体的指令与工具，并在多任务与真机上验证迁移效果。<br>

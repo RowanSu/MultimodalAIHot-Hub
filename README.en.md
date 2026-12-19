@@ -44,10 +44,10 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-19
 
-1. [Google released Gemini Helium, replacing Hydrogen as the default model.](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>42 sources · 52 reports</sub>
-2. [Anthropic releases Claude Conjectures catalog and offers up to \$100 million in verification funding](<https://mmaihot.com/en/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>52 sources · 75 reports</sub>
+1. [Google releases Gemini Helium to succeed Hydrogen as the default model](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>47 sources · 58 reports</sub>
+2. [Anthropic releases Claude Conjectures catalog and offers up to \$100 million in verification funding](<https://mmaihot.com/en/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>52 sources · 77 reports</sub>
 3. [Mistral and NVIDIA release Mistral 5 Nano/Flash open-weight models](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>51 sources · 70 reports</sub>
-4. [OpenAI discontinues the legacy voice mode migration to GPT-Live, then releases GPT-Live-1.2 with real-time video support](<https://mmaihot.com/en/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>30 sources · 39 reports</sub>
+4. [OpenAI releases GPT-Live-1.2: Voice model adds real-time video and screen sharing](<https://mmaihot.com/en/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>33 sources · 44 reports</sub>
 5. [Anthropic introduces Quick Write dictation and real-time translation beta for Claude](<https://mmaihot.com/en/story/ddcbd795-3364-4a5c-b67e-32b35fbd7347>)　<sub>37 sources · 51 reports</sub>
 <!-- trending:end -->
 
@@ -119,7 +119,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 **30 papers** · 8 topics · 19 repositories
 
 **WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.29238>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.29238>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.29238>) 12/18 · #4 · [alphaXiv](<https://www.alphaxiv.org/abs/2612.29238>) Hot · #7 · [GitHub](<https://github.com/OpenEnvision/WorldAtlas>) ★ 166</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.29238>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.29238>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.29238>) 12/18 · #4 · [alphaXiv](<https://www.alphaxiv.org/abs/2612.29238>) Hot · #6 · [GitHub](<https://github.com/OpenEnvision/WorldAtlas>) ★ 166</sub>
 
 **Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents**<br>
 <sub>[Paper](<https://arxiv.org/abs/2612.13193>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.13193>) · [GitHub](<https://github.com/robota-ai/robota>) ★ 77</sub>
