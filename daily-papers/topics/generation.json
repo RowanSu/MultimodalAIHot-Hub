@@ -1,5 +1,432 @@
 [
   {
+    "id": "arxiv:2612.22924",
+    "kind": "arxiv",
+    "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+    "titleZh": "Surround：基于持久3D条件从稀疏视图生成相机可控360°视频",
+    "line": "Surround以点云渲染和输入图像为条件微调视频扩散模型，从稀疏视图生成相机可控的360°视频。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.22924",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T10:25:35.428094+00:00",
+    "url": "https://arxiv.org/abs/2612.22924",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.22924",
+    "authors": [
+      "Khiem Vuong",
+      "Nikhil Keetha",
+      "Johannes Schönberger",
+      "Lorenzo Bertoni",
+      "Christian Richardt",
+      "Samuel Rota Bulò",
+      "Deva Ramanan",
+      "Srinivasa Narasimhan",
+      "Peter Kontschieder",
+      "Peter Hedman"
+    ],
+    "arxivId": "2612.22924",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.22924",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T12:10:54.124Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 43,
+          "upvotes": 3,
+          "observedAt": "2026-12-19T18:10:26.984Z"
+        }
+      },
+      "github": {
+        "stars": 83,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T21:10:36.489Z",
+        "repository": "facebookresearch/surround"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.22924",
+        "upvotes": 3,
+        "observedAt": "2026-12-19T18:10:26.984Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "arxiv:2612.13700",
+    "kind": "arxiv",
+    "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+    "titleZh": "WearAct：流式、高质量且可交互的视频虚拟试穿",
+    "line": "WearAct提出流式交互式视频虚拟试穿框架，用事件引导强化学习建模用户与服装交互，并构建新基准。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.13700",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T17:15:31.207741+00:00",
+    "url": "https://arxiv.org/abs/2612.13700",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.13700",
+    "authors": [
+      "Mengting Chen",
+      "Zuan Gao",
+      "Taihang Hu",
+      "Yefeng Shen",
+      "Xingjian Wang",
+      "Zhao Wang",
+      "Zhengtao Wu",
+      "Hao Yan",
+      "Ge Wu",
+      "Hao Sun",
+      "Tao Liu",
+      "Yaqi Cai",
+      "Wei Li",
+      "Bo Zheng"
+    ],
+    "arxivId": "2612.13700",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-retail",
+        "zh": "电商零售",
+        "en": "Commerce & Retail"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.13700",
+        "likes": 3,
+        "views": 90,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T18:10:38.532Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 541,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T06:11:26.940Z",
+        "repository": "TaobaoTmall-AlgorithmProducts/wearact"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.13700",
+        "upvotes": 33,
+        "observedAt": "2026-12-15T13:10:42.232Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "arxiv:2612.09152",
+    "kind": "arxiv",
+    "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
+    "titleZh": "LoopHR：通过细节感知循环分配的高效高分辨率图像生成",
+    "line": "提出免训练采样器LoopHR，用循环DiT按窗口分配循环次数，在4K生成中兼顾布局一致与细节效率。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.09152",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T04:25:23.327453+00:00",
+    "url": "https://arxiv.org/abs/2612.09152",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.09152",
+    "authors": [
+      "Chao Liu",
+      "Yinhan Zhang",
+      "Yi He",
+      "Yue Ma",
+      "Anyi Rao",
+      "Yeying Jin"
+    ],
+    "arxivId": "2612.09152",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.09152",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T05:16:39.746Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 42,
+          "upvotes": 4,
+          "observedAt": "2026-12-19T18:10:26.984Z"
+        }
+      },
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T04:10:21.211Z",
+        "repository": "YeyingLab/LoopHR"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.09152",
+        "upvotes": 4,
+        "observedAt": "2026-12-19T18:10:26.984Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "arxiv:2612.10413",
+    "kind": "arxiv",
+    "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+    "titleZh": "SuperArt：基于一致超二次曲面的铰接物体分解",
+    "line": "提出SuperArt，从多状态点云联合恢复共享超二次曲面分解与铰接运动，重建与关节估计优于基线。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.10413",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T17:15:25.94511+00:00",
+    "url": "https://arxiv.org/abs/2612.10413",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.10413",
+    "authors": [
+      "Daeun Lee",
+      "Minkyun Seo",
+      "Tiago Novello",
+      "Elisabetta Fedele",
+      "Jaesik Park",
+      "Francis Engelmann"
+    ],
+    "arxivId": "2612.10413",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.10413",
+        "likes": 0,
+        "views": 27,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T18:10:39.078Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 37,
+          "upvotes": 30,
+          "observedAt": "2026-12-19T18:10:26.984Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.10413",
+        "upvotes": 30,
+        "observedAt": "2026-12-19T18:10:26.984Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "arxiv:2512.19546",
+    "kind": "arxiv",
+    "title": "ActAvatar: Temporally-Aware Precise Action Control for Talking Avatars",
+    "titleZh": "ActAvatar：面向说话头像的时序感知精确动作控制",
+    "line": "提出ActAvatar框架，通过文本引导实现说话头像视频中相位级精确动作控制，兼顾动作语义与时序对齐。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:29.550148+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Peng_ActAvatar_Temporally-Aware_Precise_Action_Control_for_Talking_Avatars_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2512.19546",
+    "authors": [
+      "Ziqiao Peng",
+      "Yi Chen",
+      "Yifeng Ma",
+      "Guozhen Zhang",
+      "Zhiyao Sun",
+      "Zixiang Zhou",
+      "Youliang Zhang",
+      "Zhengguang Zhou",
+      "Zhaoxin Fan",
+      "Hongyan Liu",
+      "Yuan Zhou",
+      "Qinglin Lu",
+      "Jun He"
+    ],
+    "arxivId": "2512.19546",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Peng_ActAvatar_Temporally-Aware_Precise_Action_Control_for_Talking_Avatars_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2512.19546",
+        "likes": 9,
+        "views": 167,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T19:23:36.281Z"
+      },
+      "paperLinks": {
+        "arxivId": "2512.19546",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Peng_ActAvatar_Temporally-Aware_Precise_Action_Control_for_Talking_Avatars_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2512.19546",
+        "upvotes": 0,
+        "observedAt": "2026-12-13T16:27:51.046Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-20"
+  },
+  {
     "id": "arxiv:2612.27478",
     "kind": "arxiv",
     "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",

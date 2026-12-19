@@ -1,5 +1,369 @@
 [
   {
+    "id": "arxiv:2612.13532",
+    "kind": "arxiv",
+    "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+    "titleZh": "触觉在环：面向接触丰富操作的层次化视触觉世界动作模型",
+    "line": "提出视触觉-语言-动作数据集TouchAtlas与层次化视触觉世界动作模型TouchCompass，在真实操作任务中显著优于基线。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.13532",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T04:25:36.408413+00:00",
+    "url": "https://arxiv.org/abs/2612.13532",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.13532",
+    "authors": [
+      "Moyang Liu",
+      "Chen Gao",
+      "Yuhang Zheng",
+      "Yujie Zang",
+      "Qingda Hu",
+      "Yupeng Zheng",
+      "Yizhou Hong",
+      "Zhiwei Yang",
+      "Shuicheng Yan",
+      "Si Liu",
+      "Wenchao Ding"
+    ],
+    "arxivId": "2612.13532",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.13532",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T06:18:37.477Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 54,
+          "upvotes": 20,
+          "observedAt": "2026-12-19T18:10:26.984Z"
+        }
+      },
+      "github": {
+        "stars": 53,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T07:10:30.596Z",
+        "repository": "bl9cksheep/touch-in-the-loop-code"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.13532",
+        "upvotes": 20,
+        "observedAt": "2026-12-19T18:10:26.984Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "arxiv:2612.11702",
+    "kind": "arxiv",
+    "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+    "titleZh": "WorldRender：面向代理条件世界建模的多模态多保真度数据集",
+    "line": "提出WorldRender数据集与几何引导记忆机制，提升代理条件世界模型的长时重访一致性。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.11702",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T19:34:21.868725+00:00",
+    "url": "https://arxiv.org/abs/2612.11702",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11702",
+    "authors": [
+      "Chaofan Luo",
+      "Zihao Yang",
+      "Wangbo Yu",
+      "Wenbo Hu",
+      "Xiao-Lei Li",
+      "Yiran Wang",
+      "Zhihang Zhong",
+      "Shaofeng Zhang",
+      "Ying Shan",
+      "Yanyong Zhang"
+    ],
+    "arxivId": "2612.11702",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11702",
+        "likes": 7,
+        "views": 214,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T20:10:48.962Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 26,
+          "upvotes": 92,
+          "observedAt": "2026-12-19T18:10:26.984Z"
+        }
+      },
+      "github": {
+        "stars": 152,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T06:11:32.967Z",
+        "repository": "TencentARC/WorldRender"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11702",
+        "upvotes": 92,
+        "observedAt": "2026-12-19T18:10:26.984Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "arxiv:2612.06836",
+    "kind": "arxiv",
+    "title": "$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+    "titleZh": "$Φ$-WAM：面向视觉-语言操作、以控制相关转移为条件的潜在世界动作模型",
+    "line": "提出Φ-WAM潜在世界动作模型，用VLM预测控制相关潜在转移引导未来表征预测，并以证据校准残差门控生成动作，提升操作泛化。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.06836",
+    "date": "2026-12-07",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-07T10:25:59.6429+00:00",
+    "url": "https://arxiv.org/abs/2612.06836",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.06836",
+    "authors": [
+      "Shuaiyang Xie",
+      "Jingyi Zhang",
+      "Yuxi Wang",
+      "He Guan",
+      "Xiuze Xia",
+      "Mingren Jia",
+      "Junyu Dong"
+    ],
+    "arxivId": "2612.06836",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.06836",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T11:12:24.027Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-18",
+          "rank": 50,
+          "upvotes": 3,
+          "observedAt": "2026-12-19T18:10:26.984Z"
+        }
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T03:10:29.152Z",
+        "repository": "xieshuaiyang02/Phi-WAM"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.06836",
+        "upvotes": 3,
+        "observedAt": "2026-12-19T18:10:26.984Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "title:a090b2d132d0c225f9ceb0d04a94a8028b84c81e1f397c527b4c92e5a9906a03",
+    "kind": "conference",
+    "title": "ActO: Extracting Action Representations from MLLM Embeddings for Video World Models",
+    "titleZh": "ActO：从MLLM嵌入中提取动作表征用于视频世界模型",
+    "line": "提出对比适配框架，从预训练MLLM嵌入中解耦动作与场景，为视频世界模型提供可泛化的无标注动作表征。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://neurips.cc/virtual/2026/poster/149590",
+    "site": "https://mmaihot.com/papers/title%3Aa090b2d132d0c225f9ceb0d04a94a8028b84c81e1f397c527b4c92e5a9906a03",
+    "authors": [
+      "Runjia Li",
+      "Minghao Chen",
+      "Junyu Xie",
+      "Philip Torr",
+      "Andrea Vedaldi",
+      "Tomas Jakab"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://neurips.cc/virtual/2026/poster/149590",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://neurips.cc/virtual/2026/poster/149590"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "title:e392f9c67638286315bc22a7ed2d59dc8f4e2eb2f2d74a28d3a7ffbea5f816cf",
+    "kind": "arxiv",
+    "title": "Action Images: End-to-End Policy Learning via Multiview Video Generation",
+    "titleZh": "Action Images：通过多视角视频生成实现端到端策略学习",
+    "line": "将7-DoF机器人动作转为像素级多视角动作视频，使视频骨干直接充当零样本策略。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:44:01.269061+00:00",
+    "url": "https://openreview.net/pdf?id=dvcWzyuusE",
+    "site": "https://mmaihot.com/papers/title%3Ae392f9c67638286315bc22a7ed2d59dc8f4e2eb2f2d74a28d3a7ffbea5f816cf",
+    "authors": [
+      "Haoyu Zhen",
+      "Zixian Gao",
+      "Qiao Sun",
+      "yilin zhao",
+      "Yuncong Yang",
+      "Yilun Du",
+      "Pengsheng Guo",
+      "Tsun-Hsuan Johnson Wang",
+      "Yi-Ling Qiao",
+      "Chuang Gan"
+    ],
+    "arxivId": "2604.06168",
+    "conferenceUrl": "https://openreview.net/pdf?id=dvcWzyuusE",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2604.06168",
+        "likes": 59,
+        "views": 1075,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T21:11:39.141Z"
+      },
+      "paperLinks": {
+        "arxivId": "2604.06168",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2604.06168",
+        "upvotes": 8,
+        "observedAt": "2026-12-13T04:09:39.068Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-20"
+  },
+  {
     "id": "arxiv:2612.29449",
     "kind": "arxiv",
     "title": "AMoMo: The Future as a Query for World Motion Models",

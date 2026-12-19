@@ -1,5 +1,250 @@
 [
   {
+    "id": "arxiv:2612.11463",
+    "kind": "arxiv",
+    "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+    "titleZh": "CausalViT：百万token规模的原生因果视觉编码器",
+    "line": "提出混合时空骨干CausalViT，以固定历史记忆扩展到百万视觉token，并配合稀疏token选择降低LLM预填充成本。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.11463",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T19:34:21.868725+00:00",
+    "url": "https://arxiv.org/abs/2612.11463",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11463",
+    "authors": [
+      "Muxi Diao",
+      "Lele Yang",
+      "Jiankang Chen",
+      "Bin Wen",
+      "Jiapeng Chen",
+      "Yulong Chen",
+      "Haonan Fan",
+      "Kaiyu Jiang",
+      "Yingxin Li",
+      "Changyi Liu",
+      "Xinwei Long",
+      "Na Nie",
+      "Yijie Nie",
+      "Jianxiong Wang",
+      "Qingliu Wu",
+      "Yu Xia",
+      "Qi Zhang",
+      "Tianke Zhang",
+      "Xuanyu Zheng",
+      "Lingzhi Zhou",
+      "Tingting Gao",
+      "Chengru Song"
+    ],
+    "arxivId": "2612.11463",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11463",
+        "likes": 4,
+        "views": 132,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T20:10:48.732Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 40,
+          "upvotes": 66,
+          "observedAt": "2026-12-19T18:10:26.984Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11463",
+        "upvotes": 66,
+        "observedAt": "2026-12-19T18:10:26.984Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "arxiv:2612.06439",
+    "kind": "arxiv",
+    "title": "Flux Learns to Write",
+    "titleZh": "UniFlux：让多模态扩散Transformer学会书写与推理",
+    "line": "UniFlux通过分块离散流匹配与跨模态强化学习X-GRPO，将预训练MM-DiT适配为兼具长程多模态推理与生成能力的统一模型。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.06439",
+    "date": "2026-12-07",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-07T10:26:00.271879+00:00",
+    "url": "https://arxiv.org/abs/2612.06439",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.06439",
+    "authors": [
+      "Onkar Susladkar",
+      "Tushar Prakash",
+      "Kiet A. Nguyen",
+      "Adheesh Sunil Juvekar",
+      "Tianjiao Yu",
+      "Yifan Shen",
+      "Sparsh Mittal",
+      "Inderjit S Dhillon",
+      "Xiaochen Zhao",
+      "Ismini Lourentzou"
+    ],
+    "arxivId": "2612.06439",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.06439",
+        "likes": 0,
+        "views": 4,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T11:12:05.703Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 93,
+          "upvotes": 11,
+          "observedAt": "2026-12-19T18:10:26.984Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.06439",
+        "upvotes": 11,
+        "observedAt": "2026-12-19T18:10:26.984Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "title:e05fd54db7b1e953de07c90f59991bbfd90e34cdddf5d1439836886753bc9d83",
+    "kind": "conference",
+    "title": "Activation Manipulation Attack: Penetrating and Harmful Jailbreak Attack Against Large Vision-Language Models",
+    "titleZh": "激活操纵攻击：针对大型视觉语言模型的穿透性与有害性越狱攻击",
+    "line": "提出ActMan框架，通过细粒度操纵LVLM内部激活提升越狱攻击的穿透性与有害性，平均相对ASR提升12.06%。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:38.124312+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40858",
+    "site": "https://mmaihot.com/papers/title%3Ae05fd54db7b1e953de07c90f59991bbfd90e34cdddf5d1439836886753bc9d83",
+    "authors": [
+      "Haojie Hao",
+      "Jiakai Wang",
+      "Aishan Liu",
+      "Yuqing Ma",
+      "Haotong Qin",
+      "Yuanfang Guo",
+      "Xianglong Liu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/40858",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/40858",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-20"
+  },
+  {
     "id": "arxiv:2612.29360",
     "kind": "arxiv",
     "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",

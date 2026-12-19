@@ -1,5 +1,179 @@
 [
   {
+    "id": "arxiv:2612.11004",
+    "kind": "arxiv",
+    "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+    "titleZh": "AV-DuplexBench：全双工音视频对话交互动态基准评测",
+    "line": "提出AV-DuplexBench基准，从助手状态、线索模态与期望行为三维度评测全双工音视频交互，揭示现有系统难以平衡行为改变与保持。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "arXiv 2612.11004",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T16:25:25.377116+00:00",
+    "url": "https://arxiv.org/abs/2612.11004",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11004",
+    "authors": [
+      "Yijing Chen",
+      "Shaojie Zhang",
+      "Kaipeng Huang",
+      "Wenhui Tan",
+      "Ruoceng Zhang",
+      "Xin Cheng",
+      "Kaisi Guan",
+      "Pei Fu",
+      "Jian Luan",
+      "Ruihua Song"
+    ],
+    "arxivId": "2612.11004",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11004",
+        "likes": 0,
+        "views": 2,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T18:17:31.224Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W51",
+          "rank": 29,
+          "upvotes": 41,
+          "observedAt": "2026-12-19T18:10:26.984Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 91,
+          "upvotes": 41,
+          "observedAt": "2026-12-19T18:10:26.984Z"
+        }
+      },
+      "github": {
+        "stars": 16,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T11:10:40.601Z",
+        "repository": "SeerRay-Lab/AV-DuplexBench"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11004",
+        "upvotes": 41,
+        "observedAt": "2026-12-19T18:10:26.984Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "arxiv:2608.29121",
+    "kind": "arxiv",
+    "title": "Acoustically Grounded Cost Learning for Open-Vocabulary Audio-Visual Semantic Segmentation",
+    "titleZh": "面向开放词汇音视频语义分割的声学锚定代价学习",
+    "line": "提出声学锚定代价学习框架，将视觉-文本先验转为音频锚定代价，提升开放词汇音视频分割。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:00.363514+00:00",
+    "url": "https://arxiv.org/pdf/2608.29121",
+    "site": "https://mmaihot.com/papers/arxiv%3A2608.29121",
+    "authors": [
+      "Tianrui Hui (Hefei University of Technology)",
+      "Shaofei Huang (Hefei University of Technology)",
+      "Qisong Han (Cardiff University)",
+      "Yaxiong Wang (Hefei University of Technology)",
+      "Lechao Cheng (Hefei University of Technology)",
+      "Zhedong Zheng (University of Macau)",
+      "Zhun Zhong (Hefei University of Technology)",
+      "Richang Hong (Hefei University of Technology)",
+      "Meng Wang (Hefei University of Technology)"
+    ],
+    "arxivId": "2608.29121",
+    "conferenceUrl": "https://arxiv.org/pdf/2608.29121",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2608.29121",
+        "likes": 2,
+        "views": 22,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T01:17:12.132Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ACMMM2026"
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:57:24.490Z",
+        "repository": "spyflying/AGCL"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-20"
+  },
+  {
     "id": "arxiv:2605.18168",
     "kind": "arxiv",
     "title": "Acoustic Interference: A New Paradigm Weaponizing Acoustic Latent Semantic for Universal Jailbreak against Large Audio Language Models",

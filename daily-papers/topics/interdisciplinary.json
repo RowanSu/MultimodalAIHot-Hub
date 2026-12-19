@@ -1,5 +1,95 @@
 [
   {
+    "id": "arxiv:2603.00667",
+    "kind": "arxiv",
+    "title": "Act Like a Pathologist: Tissue-Aware Whole Slide Image Reasoning",
+    "titleZh": "像病理学家一样思考：组织感知的全切片图像推理",
+    "line": "提出问题引导的组织感知由粗到细检索框架HistoSelect，为全切片图像问答筛选信息性patch，减少70%视觉token并提升病理QA准确率。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:14.675029+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Huang_Act_Like_a_Pathologist_Tissue-Aware_Whole_Slide_Image_Reasoning_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.00667",
+    "authors": [
+      "Wentao Huang",
+      "Weimin Lyu",
+      "Peiliang Lou",
+      "Qingqiao Hu",
+      "Xiaoling Hu",
+      "Shahira Abousamra",
+      "Wenchao Han",
+      "Ruifeng Guo",
+      "Jiawei Zhou",
+      "Chao Chen",
+      "Chen Wang"
+    ],
+    "arxivId": "2603.00667",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Huang_Act_Like_a_Pathologist_Tissue-Aware_Whole_Slide_Image_Reasoning_CVPR_2026_paper.pdf",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.00667",
+        "likes": 12,
+        "views": 299,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T19:11:32.480Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 31,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:47:44.174Z",
+        "repository": "winston52/HistoSelect"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.00667",
+        "upvotes": 0,
+        "observedAt": "2026-12-13T16:11:21.701Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-20"
+  },
+  {
     "id": "title:b70727e4fde8951243587e109dec80cf51056aadb0e0337a3d8952712aaf8cc7",
     "kind": "conference",
     "title": "Abstract the Layout, Focus the Detail: A Dual-Granularity Representation Framework for Zero-Shot 3D Visual Grounding",

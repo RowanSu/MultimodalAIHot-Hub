@@ -1,5 +1,76 @@
 [
   {
+    "id": "arxiv:2612.11116",
+    "kind": "arxiv",
+    "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+    "titleZh": "ClickWise：从目标存在到可操作性——GUI grounding中的点击决策",
+    "line": "提出ClickWise基准，评估GUI grounding的可点击性与拒绝能力，并用Ground-then-Judge提升点击与拒绝表现。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.11116",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T19:34:21.868725+00:00",
+    "url": "https://arxiv.org/abs/2612.11116",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.11116",
+    "authors": [
+      "Yoonsik Park",
+      "Doohyuk Jang",
+      "Hyun Ryu",
+      "Eunho Yang",
+      "Joonhyung Park"
+    ],
+    "arxivId": "2612.11116",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.11116",
+        "likes": 1,
+        "views": 54,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T20:10:48.243Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T06:11:31.136Z",
+        "repository": "yoonsik-park/clickwise"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.11116",
+        "upvotes": 35,
+        "observedAt": "2026-12-17T05:21:28.123Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-20"
+  },
+  {
     "id": "arxiv:2612.15943",
     "kind": "arxiv",
     "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",

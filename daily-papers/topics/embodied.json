@@ -1,5 +1,907 @@
 [
   {
+    "id": "arxiv:2612.12715",
+    "kind": "arxiv",
+    "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
+    "titleZh": "面向目标导向多模态规划的状态感知自适应任务合成",
+    "line": "提出STAMP两阶段提议器-规划器协同进化框架，自适应合成训练任务以持续提升多模态规划能力。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.12715",
+    "date": "2026-12-09",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-09T04:25:42.648192+00:00",
+    "url": "https://arxiv.org/abs/2612.12715",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.12715",
+    "authors": [
+      "Barry Menglong Yao",
+      "Zaishuo Xia",
+      "Dechen Gao",
+      "Gang Cheng",
+      "Lifu Huang"
+    ],
+    "arxivId": "2612.12715",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.12715",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T05:12:23.000Z"
+      },
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.12715",
+        "upvotes": 1,
+        "observedAt": "2026-12-17T22:25:46.682Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "arxiv:2612.09104",
+    "kind": "arxiv",
+    "title": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
+    "titleZh": "JEV-WAM：从人类自我演示中进行上下文学习",
+    "line": "JEV-WAM将人手与机器人演示统一编码为EGO动作序列，分离语义选择与物理执行，实现零样本跨具身模仿。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.09104",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T04:21:30.337126+00:00",
+    "url": "https://arxiv.org/abs/2612.09104",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.09104",
+    "authors": [
+      "Wenzhen Li",
+      "Weitao Ma",
+      "Chenxu Zhang",
+      "Xiaofang Wu",
+      "Haojian Huang",
+      "Qiang Huang",
+      "Qichao Zhao",
+      "Yixing Song",
+      "Lei Zhang",
+      "Heng Cao",
+      "Qunyou Liu",
+      "Dongfu Yin",
+      "Haoye Dong",
+      "Shengran Guo",
+      "Wei Zhai",
+      "Chenpeng Wang",
+      "Yuhu Shan"
+    ],
+    "arxivId": "2612.09104",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.09104",
+        "likes": 0,
+        "views": 25,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T06:11:06.970Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 18,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-18T08:10:35.646Z",
+        "repository": "primorLee/JEV-WAM"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.09104",
+        "upvotes": 1,
+        "observedAt": "2026-12-16T05:10:23.506Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "arxiv:2612.10935",
+    "kind": "arxiv",
+    "title": "ManyUp: Multi-View Any Feature Upsampling",
+    "titleZh": "ManyUp：多视角任意特征上采样",
+    "line": "ManyUp利用3D点图作为几何桥梁，单次前向联合上采样并聚合多视角特征，零样本泛化到未见VFM。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.10935",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-14T19:34:21.868725+00:00",
+    "url": "https://arxiv.org/abs/2612.10935",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.10935",
+    "authors": [
+      "Hyeonseo Yu",
+      "Hyunah Ko",
+      "Mungyeom Kim",
+      "Jaewoo Jung",
+      "Honggyu An",
+      "Minseop Kwak",
+      "Jisang Han",
+      "Yeji Choi",
+      "Minkyeong Jeon",
+      "Seungryong Kim"
+    ],
+    "arxivId": "2612.10935",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.10935",
+        "likes": 2,
+        "views": 79,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T20:10:43.437Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 62,
+          "upvotes": 50,
+          "observedAt": "2026-12-19T18:10:26.984Z"
+        }
+      },
+      "github": {
+        "stars": 29,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-17T06:11:29.444Z",
+        "repository": "cvlab-kaist/ManyUp"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.10935",
+        "upvotes": 50,
+        "observedAt": "2026-12-19T18:10:26.984Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "arxiv:2612.00919",
+    "kind": "arxiv",
+    "title": "Residual Ordered Action Tokenization",
+    "titleZh": "残差有序动作Token化",
+    "line": "提出ROAT，用仿射残差量化和交错对建模改进有序动作token化，在不扩大词表下提升重建保真度与任务成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.00919",
+    "date": "2026-12-02",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-02T16:25:42.652161+00:00",
+    "url": "https://arxiv.org/abs/2612.00919",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.00919",
+    "authors": [
+      "Kai Zhao",
+      "Zhixing Yang",
+      "Qihua Wu",
+      "Yaying Lei",
+      "Pudu He",
+      "Haoran Jiang",
+      "Enquan Yang",
+      "Wubang Yuan",
+      "DengPing Fan",
+      "Dan Zeng"
+    ],
+    "arxivId": "2612.00919",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.00919",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-02T18:11:18.984Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:51:30.393Z",
+        "repository": "intcomp/roat"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.00919",
+        "upvotes": 2,
+        "observedAt": "2026-12-18T02:31:18.582Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "arxiv:2511.18082",
+    "kind": "arxiv",
+    "title": "ActDistill: General Action-Guided Self-Derived Distillation for Efficient Vision-Language-Action Models",
+    "titleZh": "ActDistill：面向高效视觉-语言-动作模型的通用动作引导自蒸馏",
+    "line": "提出动作引导的自蒸馏框架，将VLA模型压缩为轻量学生模型，计算量降低超50%且最高加速1.67倍。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:03.48344+00:00",
+    "url": "https://arxiv.org/pdf/2511.18082",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.18082",
+    "authors": [
+      "Wencheng Ye",
+      "Tianshi Wang",
+      "Lei Zhu",
+      "Fengling Li",
+      "Guoli Yang",
+      "Hengtao Shen"
+    ],
+    "arxivId": "2511.18082",
+    "conferenceUrl": "https://arxiv.org/pdf/2511.18082",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.18082",
+        "likes": 20,
+        "views": 372,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T23:12:19.007Z"
+      },
+      "paperLinks": {
+        "arxivId": "2511.18082",
+        "matched": true,
+        "pdfUrl": "https://arxiv.org/pdf/2511.18082",
+        "portalUrl": "https://hongsong-wang.github.io/ACMMM2026"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ACMMM2026"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "title:5cb9d5e200d2bbb8be87c80368c27b2dea9fba068bcabfa5a57aec8f1afd4b71",
+    "kind": "arxiv",
+    "title": "ActQuant: Sub-4-bit Action-Guided Backbone Weight-Only Quantization for Vision-Language-Action Models",
+    "titleZh": null,
+    "line": null,
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:43:06.457757+00:00",
+    "url": "https://openreview.net/pdf?id=7qAjVpGyah",
+    "site": "https://mmaihot.com/papers/title%3A5cb9d5e200d2bbb8be87c80368c27b2dea9fba068bcabfa5a57aec8f1afd4b71",
+    "authors": [],
+    "arxivId": "2605.24011",
+    "conferenceUrl": "https://openreview.net/pdf?id=7qAjVpGyah",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.24011",
+        "likes": 19,
+        "views": 237,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-13T17:11:31.837Z"
+      },
+      "paperLinks": {
+        "arxivId": "2605.24011",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=7qAjVpGyah",
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "github": {
+        "stars": 23,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:19:23.912Z",
+        "repository": "arashakb/ActQuant"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2605.24011",
+        "upvotes": 2,
+        "observedAt": "2026-12-14T13:11:38.863Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "title:8252201a22c1c41fbe425d28ebab2ef6760c174f9f288ac537a574bb5bffc264",
+    "kind": "arxiv",
+    "title": "ActQuant: Sub-4-bit Action-Guided Quantization for Vision-Language-Action Models",
+    "titleZh": "ActQuant：面向视觉-语言-动作模型的亚4-bit动作引导量化",
+    "line": "提出动作引导的混合精度PTQ框架ActQuant，将VLA骨干量化至2-3 bit并在仿真与真机上保持操作成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=7qAjVpGyah",
+    "site": "https://mmaihot.com/papers/title%3A8252201a22c1c41fbe425d28ebab2ef6760c174f9f288ac537a574bb5bffc264",
+    "authors": [
+      "Arash Akbari",
+      "Arman Akbari",
+      "Masih Eskandar",
+      "Qitao Tan",
+      "Yixiao Chen",
+      "Jingwu Luo",
+      "Bertha Pangaribuan",
+      "Liyun Zhang",
+      "Jennifer Dy",
+      "Geng Yuan",
+      "Xue Lin",
+      "Gaowen Liu",
+      "Stratis Ioannidis",
+      "Yanzhi Wang"
+    ],
+    "arxivId": "2605.24011",
+    "conferenceUrl": "https://openreview.net/pdf?id=7qAjVpGyah",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.24011",
+        "likes": 19,
+        "views": 237,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-13T17:11:31.837Z"
+      },
+      "paperLinks": {
+        "matched": false,
+        "projectUrl": "https://actquant.github.io/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "github": {
+        "stars": 23,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:19:23.912Z",
+        "repository": "arashakb/ActQuant"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2605.24011",
+        "upvotes": 2,
+        "observedAt": "2026-12-14T13:11:38.863Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "title:f08a085732121d705667fc6c3f7f48e9f1e56f3adb2d3dd4f40f6e861f0cdd60",
+    "kind": "conference",
+    "title": "Action-Sketcher: From Reasoning to Action via Visual Sketches for Robotic Manipulation",
+    "titleZh": "Action-Sketcher：通过视觉草图从推理到动作的机器人操作",
+    "line": "提出视觉草图中间表示与Action-Sketcher框架，以See→Think→Sketch→Act循环提升长时程机器人操作的成功率与可解释性。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:21.124304+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Tan_Action-Sketcher_From_Reasoning_to_Action_via_Visual_Sketches_for_Robotic_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3Af08a085732121d705667fc6c3f7f48e9f1e56f3adb2d3dd4f40f6e861f0cdd60",
+    "authors": [
+      "Tan, Huajie",
+      "Co, Peterson",
+      "Xu, Yijie",
+      "Rong, Shanyu",
+      "Ji, Yuheng",
+      "Chi, Cheng",
+      "Chen, Xiansheng",
+      "Zhao, Zhongxia",
+      "Wang, Pengwei",
+      "Wang, Zhongyuan",
+      "Zhang, Shanghang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Tan_Action-Sketcher_From_Reasoning_to_Action_via_Visual_Sketches_for_Robotic_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Tan_Action-Sketcher_From_Reasoning_to_Action_via_Visual_Sketches_for_Robotic_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "arxiv:2509.22093",
+    "kind": "arxiv",
+    "title": "Action-aware Dynamic Pruning for Efficient Vision-Language-Action Manipulation",
+    "titleZh": "面向高效视觉-语言-动作操作的动作感知动态剪枝",
+    "line": "提出动作感知动态剪枝ADP，按操作阶段与动作动态调整视觉token保留比例，在LIBERO与真实场景中降低FLOPs和推理延迟并保持成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:46.065129+00:00",
+    "url": "https://openreview.net/pdf?id=ea6j8k8Rnw",
+    "site": "https://mmaihot.com/papers/arxiv%3A2509.22093",
+    "authors": [
+      "Xiaohuan Pei",
+      "Yuxing Chen",
+      "Siyu Xu",
+      "Yunke Wang",
+      "Yuheng Shi",
+      "Chang Xu"
+    ],
+    "arxivId": "2509.22093",
+    "conferenceUrl": "https://openreview.net/pdf?id=ea6j8k8Rnw",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2509.22093",
+        "likes": 20,
+        "views": 537,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T04:12:45.994Z"
+      },
+      "paperLinks": {
+        "arxivId": "2509.22093",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=ea6j8k8Rnw",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "title:2b159c7602d4e951789fa368ff08cae1163c2131949bf0c28ff7b34d0b141a05",
+    "kind": "arxiv",
+    "title": "ActionUNet: Improving Robustness of VLA Models with Efficient Multi-scale Fine-tuning",
+    "titleZh": "ActionUNet：用高效多尺度微调提升VLA模型的鲁棒性",
+    "line": "提出ActionUNet多尺度微调框架，用时序U-Net与连续动作解码器提升VLA模型操作鲁棒性。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=t3p8yqEZl7",
+    "site": "https://mmaihot.com/papers/title%3A2b159c7602d4e951789fa368ff08cae1163c2131949bf0c28ff7b34d0b141a05",
+    "authors": [
+      "Di Zhu",
+      "Ziheng Yan",
+      "Fang Wan"
+    ],
+    "arxivId": "2609.34982",
+    "conferenceUrl": "https://openreview.net/pdf?id=t3p8yqEZl7",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2609.34982",
+        "likes": 5,
+        "views": 59,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T21:11:21.051Z"
+      },
+      "paperLinks": {
+        "matched": false
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "github": {
+        "stars": 8,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:13:55.839Z",
+        "repository": "Di-Zhu123/ActionUNet"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-20"
+  },
+  {
+    "id": "arxiv:2509.22195",
+    "kind": "arxiv",
+    "title": "Actions as Language: Fine-Tuning VLMs into VLAs Without Catastrophic Forgetting",
+    "titleZh": "动作即语言：无灾难性遗忘地将VLM微调为VLA",
+    "line": "提出VLM2VLA，用自然语言表示低层动作以对齐分布，仅用LoRA微调即可避免灾难性遗忘并保留VLM能力。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:16.035448+00:00",
+    "url": "https://openreview.net/pdf?id=sFO9d6XSlf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2509.22195",
+    "authors": [
+      "Asher James Hancock",
+      "Xindi Wu",
+      "Lihan Zha",
+      "Olga Russakovsky",
+      "Anirudha Majumdar"
+    ],
+    "arxivId": "2509.22195",
+    "conferenceUrl": "https://openreview.net/pdf?id=sFO9d6XSlf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2509.22195",
+        "likes": 37,
+        "views": 1278,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T21:20:04.897Z"
+      },
+      "paperLinks": {
+        "arxivId": "2509.22195",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=sFO9d6XSlf",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2509.22195",
+        "upvotes": 0,
+        "observedAt": "2026-12-13T07:59:29.766Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-20"
+  },
+  {
     "id": "arxiv:2612.27404",
     "kind": "arxiv",
     "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
