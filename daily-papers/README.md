@@ -24,14 +24,14 @@
 
 - 2026-12-20 · [面向目标导向多模态规划的状态感知自适应任务合成](<https://arxiv.org/abs/2612.12715>)
 - 2026-12-20 · [JEV-WAM：从人类自我演示中进行上下文学习](<https://arxiv.org/abs/2612.09104>) · [GitHub ★&nbsp;18](<https://github.com/primorLee/JEV-WAM>)
-- 2026-12-20 · [ManyUp：多视角任意特征上采样](<https://arxiv.org/abs/2612.10935>) · [GitHub ★&nbsp;29](<https://github.com/cvlab-kaist/ManyUp>)
+- 2026-12-20 · [ManyUp：多视角任意特征上采样](<https://arxiv.org/abs/2612.10935>) · [GitHub ★&nbsp;32](<https://github.com/cvlab-kaist/ManyUp>)
 
 <a id="topic-world-model"></a>
 
 ### 世界模型　<sub>[18 条 · JSON](topics/world-model.json)</sub>
 
 - 2026-12-20 · [触觉在环：面向接触丰富操作的层次化视触觉世界动作模型](<https://arxiv.org/abs/2612.13532>) · [GitHub ★&nbsp;53](<https://github.com/bl9cksheep/touch-in-the-loop-code>)
-- 2026-12-20 · [WorldRender：面向代理条件世界建模的多模态多保真度数据集](<https://arxiv.org/abs/2612.11702>) · [GitHub ★&nbsp;152](<https://github.com/TencentARC/WorldRender>)
+- 2026-12-20 · [WorldRender：面向代理条件世界建模的多模态多保真度数据集](<https://arxiv.org/abs/2612.11702>) · [GitHub ★&nbsp;155](<https://github.com/TencentARC/WorldRender>)
 - 2026-12-20 · [\$Φ\$-WAM：面向视觉-语言操作、以控制相关转移为条件的潜在世界动作模型](<https://arxiv.org/abs/2612.06836>) · [GitHub ★&nbsp;1](<https://github.com/xieshuaiyang02/Phi-WAM>)
 
 <a id="topic-audio"></a>

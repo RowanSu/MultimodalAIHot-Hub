@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-20
 
-1. [Google releases Gemini Helium to succeed Hydrogen as the default model](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>57 sources · 79 reports</sub>
-2. [Anthropic's next-generation Opus blocks LLM pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>35 sources · 48 reports</sub>
+1. [Anthropic's next-generation Opus blocks LLM pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>37 sources · 51 reports</sub>
+2. [Google releases Gemini Helium to succeed Hydrogen as the default model](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>57 sources · 79 reports</sub>
 3. [OpenAI releases GPT-Live-1.2: Voice model adds real-time video and screen sharing](<https://mmaihot.com/en/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>42 sources · 58 reports</sub>
-4. [Anthropic releases Claude Conjectures catalog and offers up to \$100 million in verification funding](<https://mmaihot.com/en/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>33 sources · 85 reports</sub>
-5. [Open-Weight Preview Release of Mistral 5 Flash and Nano](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>28 sources · 75 reports</sub>
+4. [Neel Nanda, DeepMind's head of interpretability, has resigned to join METR.](<https://mmaihot.com/en/story/1b176a81-cdcb-4e65-b5c6-172ab8982148>)　<sub>17 sources · 18 reports</sub>
+5. [OpenAI internal research: Codex decisions increase 16-fold, researcher accuracy only 51%](<https://mmaihot.com/en/story/14ad9628-4937-400d-a57e-dd2d0a74c562>)　<sub>19 sources · 25 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -125,7 +125,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 <sub>[Paper](<https://arxiv.org/abs/2612.13700>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.13700>) · [GitHub](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>) ★ 590</sub>
 
 **WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.11702>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.11702>) · [GitHub](<https://github.com/TencentARC/WorldRender>) ★ 152</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.11702>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.11702>) · [GitHub](<https://github.com/TencentARC/WorldRender>) ★ 155</sub>
 
 [All 30 picks](daily-papers/2026/2026-12-20.md) · [BibTeX](daily-papers/2026/2026-12-20.bib) · [JSON](daily-papers/2026/2026-12-20.json)
 <!-- spotlight:end -->
@@ -144,7 +144,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 <sub>Wenzhen Li et al. · arXiv 2612.09104 · 2026-12-08 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.09104>) · [GitHub ★&nbsp;18](<https://github.com/primorLee/JEV-WAM>)</sub>
 
 `10` **[ManyUp: Multi-View Any Feature Upsampling](<https://arxiv.org/abs/2612.10935>)**<br>
-<sub>Hyeonseo Yu et al. · arXiv 2612.10935 · 2026-12-08 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.10935>) · [GitHub ★&nbsp;29](<https://github.com/cvlab-kaist/ManyUp>)</sub>
+<sub>Hyeonseo Yu et al. · arXiv 2612.10935 · 2026-12-08 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.10935>) · [GitHub ★&nbsp;32](<https://github.com/cvlab-kaist/ManyUp>)</sub>
 
 `15` **[Residual Ordered Action Tokenization](<https://arxiv.org/abs/2612.00919>)**<br>
 <sub>Kai Zhao et al. · arXiv 2612.00919 · 2026-12-02 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.00919>) · [GitHub](<https://github.com/intcomp/roat>)</sub>
@@ -198,7 +198,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 <sub>Moyang Liu et al. · arXiv 2612.13532 · 2026-12-09 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.13532>) · [GitHub ★&nbsp;53](<https://github.com/bl9cksheep/touch-in-the-loop-code>)</sub>
 
 `12` **[WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](<https://arxiv.org/abs/2612.11702>)**<br>
-<sub>Chaofan Luo et al. · arXiv 2612.11702 · 2026-12-08 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.11702>) · [GitHub ★&nbsp;152](<https://github.com/TencentARC/WorldRender>)</sub>
+<sub>Chaofan Luo et al. · arXiv 2612.11702 · 2026-12-08 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.11702>) · [GitHub ★&nbsp;155](<https://github.com/TencentARC/WorldRender>)</sub>
 
 `13` **[\$Φ\$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](<https://arxiv.org/abs/2612.06836>)**<br>
 <sub>Shuaiyang Xie et al. · arXiv 2612.06836 · 2026-12-07 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.06836>) · [GitHub ★&nbsp;1](<https://github.com/xieshuaiyang02/Phi-WAM>)</sub>

@@ -103,7 +103,7 @@ node scripts/read-papers.mjs \
 <sub>[原文](<https://arxiv.org/abs/2612.13700>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.13700>) · [GitHub](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>) ★ 590</sub>
 
 **WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.11702>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.11702>) · [GitHub](<https://github.com/TencentARC/WorldRender>) ★ 152</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.11702>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.11702>) · [GitHub](<https://github.com/TencentARC/WorldRender>) ★ 155</sub>
 
 [全 30 件](daily-papers/2026/2026-12-20.md) · [BibTeX](daily-papers/2026/2026-12-20.bib) · [JSON](daily-papers/2026/2026-12-20.json)
 <!-- spotlight:end -->
@@ -122,7 +122,7 @@ node scripts/read-papers.mjs \
 <sub>Wenzhen Li et al. · arXiv 2612.09104 · 2026-12-08 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.09104>) · [GitHub ★&nbsp;18](<https://github.com/primorLee/JEV-WAM>)</sub>
 
 `10` **[ManyUp: Multi-View Any Feature Upsampling](<https://arxiv.org/abs/2612.10935>)**<br>
-<sub>Hyeonseo Yu et al. · arXiv 2612.10935 · 2026-12-08 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.10935>) · [GitHub ★&nbsp;29](<https://github.com/cvlab-kaist/ManyUp>)</sub>
+<sub>Hyeonseo Yu et al. · arXiv 2612.10935 · 2026-12-08 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.10935>) · [GitHub ★&nbsp;32](<https://github.com/cvlab-kaist/ManyUp>)</sub>
 
 `15` **[Residual Ordered Action Tokenization](<https://arxiv.org/abs/2612.00919>)**<br>
 <sub>Kai Zhao et al. · arXiv 2612.00919 · 2026-12-02 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.00919>) · [GitHub](<https://github.com/intcomp/roat>)</sub>
@@ -176,7 +176,7 @@ node scripts/read-papers.mjs \
 <sub>Moyang Liu et al. · arXiv 2612.13532 · 2026-12-09 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.13532>) · [GitHub ★&nbsp;53](<https://github.com/bl9cksheep/touch-in-the-loop-code>)</sub>
 
 `12` **[WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](<https://arxiv.org/abs/2612.11702>)**<br>
-<sub>Chaofan Luo et al. · arXiv 2612.11702 · 2026-12-08 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.11702>) · [GitHub ★&nbsp;152](<https://github.com/TencentARC/WorldRender>)</sub>
+<sub>Chaofan Luo et al. · arXiv 2612.11702 · 2026-12-08 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.11702>) · [GitHub ★&nbsp;155](<https://github.com/TencentARC/WorldRender>)</sub>
 
 `13` **[\$Φ\$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](<https://arxiv.org/abs/2612.06836>)**<br>
 <sub>Shuaiyang Xie et al. · arXiv 2612.06836 · 2026-12-07 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.06836>) · [GitHub ★&nbsp;1](<https://github.com/xieshuaiyang02/Phi-WAM>)</sub>

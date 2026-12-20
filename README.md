@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-20
 
-1. [Google 发布 Gemini Helium 接替 Hydrogen 成为默认模型](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>57 个来源 · 79 篇报道</sub>
-2. [Anthropic 下代 Opus 拦截 LLM 预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>35 个来源 · 48 篇报道</sub>
+1. [Anthropic 下代 Opus 拦截 LLM 预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>37 个来源 · 51 篇报道</sub>
+2. [Google 发布 Gemini Helium 接替 Hydrogen 成为默认模型](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>57 个来源 · 79 篇报道</sub>
 3. [OpenAI 发布 GPT-Live-1.2：语音模型新增实时视频与屏幕共享](<https://mmaihot.com/zh/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>42 个来源 · 58 篇报道</sub>
-4. [Anthropic 发布 Claude Conjectures 猜想目录并提供最高 1 亿美元验证资助](<https://mmaihot.com/zh/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>33 个来源 · 85 篇报道</sub>
-5. [Mistral 5 Flash 与 Nano 开放权重预览发布](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>28 个来源 · 75 篇报道</sub>
+4. [DeepMind 可解释性负责人 Neel Nanda 辞职加入 METR](<https://mmaihot.com/zh/story/1b176a81-cdcb-4e65-b5c6-172ab8982148>)　<sub>17 个来源 · 18 篇报道</sub>
+5. [OpenAI 内部研究：Codex 决策增长 16 倍，研究者正确率仅 51%](<https://mmaihot.com/zh/story/14ad9628-4937-400d-a57e-dd2d0a74c562>)　<sub>19 个来源 · 25 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -128,7 +128,7 @@ WearAct 提出流式交互式视频虚拟试穿框架，用事件引导强化学
 
 **WorldRender：面向代理条件世界建模的多模态多保真度数据集**<br>
 提出 WorldRender 数据集与几何引导记忆机制，提升代理条件世界模型的长时重访一致性。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.11702>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.11702>) · [GitHub](<https://github.com/TencentARC/WorldRender>) ★ 152</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.11702>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.11702>) · [GitHub](<https://github.com/TencentARC/WorldRender>) ★ 155</sub>
 
 [完整清单与作者](daily-papers/2026/2026-12-20.md) · [BibTeX](daily-papers/2026/2026-12-20.bib) · [JSON](daily-papers/2026/2026-12-20.json)
 <!-- spotlight:end -->
@@ -150,7 +150,7 @@ JEV-WAM 将人手与机器人演示统一编码为 EGO 动作序列，分离语�
 
 `10` **[ManyUp：多视角任意特征上采样](<https://arxiv.org/abs/2612.10935>)**<br>
 ManyUp 利用 3D 点图作为几何桥梁，单次前向联合上采样并聚合多视角特征，零样本泛化到未见 VFM。<br>
-<sub>Hyeonseo Yu et al. · arXiv 2612.10935 · 2026-12-08 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.10935>) · [GitHub ★&nbsp;29](<https://github.com/cvlab-kaist/ManyUp>)</sub>
+<sub>Hyeonseo Yu et al. · arXiv 2612.10935 · 2026-12-08 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.10935>) · [GitHub ★&nbsp;32](<https://github.com/cvlab-kaist/ManyUp>)</sub>
 
 `15` **[残差有序动作 Token 化](<https://arxiv.org/abs/2612.00919>)**<br>
 提出 ROAT，用仿射残差量化和交错对建模改进有序动作 token 化，在不扩大词表下提升重建保真度与任务成功率。<br>
@@ -218,7 +218,7 @@ WearAct 提出流式交互式视频虚拟试穿框架，用事件引导强化学
 
 `12` **[WorldRender：面向代理条件世界建模的多模态多保真度数据集](<https://arxiv.org/abs/2612.11702>)**<br>
 提出 WorldRender 数据集与几何引导记忆机制，提升代理条件世界模型的长时重访一致性。<br>
-<sub>Chaofan Luo et al. · arXiv 2612.11702 · 2026-12-08 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.11702>) · [GitHub ★&nbsp;152](<https://github.com/TencentARC/WorldRender>)</sub>
+<sub>Chaofan Luo et al. · arXiv 2612.11702 · 2026-12-08 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.11702>) · [GitHub ★&nbsp;155](<https://github.com/TencentARC/WorldRender>)</sub>
 
 `13` **[\$Φ\$-WAM：面向视觉-语言操作、以控制相关转移为条件的潜在世界动作模型](<https://arxiv.org/abs/2612.06836>)**<br>
 提出Φ-WAM 潜在世界动作模型，用 VLM 预测控制相关潜在转移引导未来表征预测，并以证据校准残差门控生成动作，提升操作泛化。<br>
