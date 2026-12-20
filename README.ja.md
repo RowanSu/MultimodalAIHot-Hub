@@ -97,10 +97,10 @@ node scripts/read-papers.mjs \
 論文 **29 本** · 8 分野 · 16 リポジトリ
 
 **LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.09152>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.09152>) · [コード](<https://github.com/YeyingLab/LoopHR>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.09152>) 12/18 · #42</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.09152>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.09152>) · [コード](<https://github.com/YeyingLab/LoopHR>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.09152>) 12/18 · #43</sub>
 
 **WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.13700>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.13700>) · [GitHub](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>) ★ 541</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.13700>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.13700>) · [GitHub](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>) ★ 590</sub>
 
 **WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling**<br>
 <sub>[原文](<https://arxiv.org/abs/2612.11702>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.11702>) · [GitHub](<https://github.com/TencentARC/WorldRender>) ★ 152</sub>
@@ -155,7 +155,7 @@ node scripts/read-papers.mjs \
 <sub>Khiem Vuong et al. · arXiv 2612.22924 · 2026-12-15 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.22924>) · [GitHub ★&nbsp;83](<https://github.com/facebookresearch/surround>)</sub>
 
 `04` **[WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On](<https://arxiv.org/abs/2612.13700>)**<br>
-<sub>Mengting Chen et al. · arXiv 2612.13700 · 2026-12-09 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.13700>) · [GitHub ★&nbsp;541](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>)</sub>
+<sub>Mengting Chen et al. · arXiv 2612.13700 · 2026-12-09 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.13700>) · [GitHub ★&nbsp;590](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>)</sub>
 
 `09` **[LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation](<https://arxiv.org/abs/2612.09152>)**<br>
 <sub>Chao Liu et al. · arXiv 2612.09152 · 2026-12-08 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.09152>) · [GitHub ★&nbsp;2](<https://github.com/YeyingLab/LoopHR>)</sub>

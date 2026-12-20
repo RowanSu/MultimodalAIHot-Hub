@@ -45,10 +45,10 @@ The website is available in English and Chinese. This repository archives digest
 ### Top stories in the past 48 hours · 2026-12-20
 
 1. [Google releases Gemini Helium to succeed Hydrogen as the default model](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>57 sources · 79 reports</sub>
-2. [OpenAI releases GPT-Live-1.2: Voice model adds real-time video and screen sharing](<https://mmaihot.com/en/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>42 sources · 58 reports</sub>
-3. [Anthropic's next-generation Opus blocks LLM pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>29 sources · 38 reports</sub>
-4. [Anthropic releases Claude Conjectures catalog and offers up to \$100 million in verification funding](<https://mmaihot.com/en/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>40 sources · 85 reports</sub>
-5. [Open-Weight Preview Release of Mistral 5 Flash and Nano](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>33 sources · 75 reports</sub>
+2. [Anthropic's next-generation Opus blocks LLM pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>34 sources · 47 reports</sub>
+3. [OpenAI releases GPT-Live-1.2: Voice model adds real-time video and screen sharing](<https://mmaihot.com/en/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>42 sources · 58 reports</sub>
+4. [Anthropic releases Claude Conjectures catalog and offers up to \$100 million in verification funding](<https://mmaihot.com/en/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>34 sources · 85 reports</sub>
+5. [Open-Weight Preview Release of Mistral 5 Flash and Nano](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>28 sources · 75 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -119,10 +119,10 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 **29 papers** · 8 topics · 16 repositories
 
 **LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.09152>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.09152>) · [Code](<https://github.com/YeyingLab/LoopHR>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.09152>) 12/18 · #42</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.09152>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.09152>) · [Code](<https://github.com/YeyingLab/LoopHR>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.09152>) 12/18 · #43</sub>
 
 **WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.13700>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.13700>) · [GitHub](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>) ★ 541</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.13700>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.13700>) · [GitHub](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>) ★ 590</sub>
 
 **WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling**<br>
 <sub>[Paper](<https://arxiv.org/abs/2612.11702>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.11702>) · [GitHub](<https://github.com/TencentARC/WorldRender>) ★ 152</sub>
@@ -177,7 +177,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 <sub>Khiem Vuong et al. · arXiv 2612.22924 · 2026-12-15 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.22924>) · [GitHub ★&nbsp;83](<https://github.com/facebookresearch/surround>)</sub>
 
 `04` **[WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On](<https://arxiv.org/abs/2612.13700>)**<br>
-<sub>Mengting Chen et al. · arXiv 2612.13700 · 2026-12-09 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.13700>) · [GitHub ★&nbsp;541](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>)</sub>
+<sub>Mengting Chen et al. · arXiv 2612.13700 · 2026-12-09 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.13700>) · [GitHub ★&nbsp;590](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>)</sub>
 
 `09` **[LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation](<https://arxiv.org/abs/2612.09152>)**<br>
 <sub>Chao Liu et al. · arXiv 2612.09152 · 2026-12-08 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.09152>) · [GitHub ★&nbsp;2](<https://github.com/YeyingLab/LoopHR>)</sub>

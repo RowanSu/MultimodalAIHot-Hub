@@ -15,7 +15,7 @@
 ### 生成与 3D 建模　<sub>[130 条 · JSON](topics/generation.json)</sub>
 
 - 2026-12-20 · [Surround：基于持久 3D 条件从稀疏视图生成相机可控 360°视频](<https://arxiv.org/abs/2612.22924>) · [GitHub ★&nbsp;83](<https://github.com/facebookresearch/surround>)
-- 2026-12-20 · [WearAct：流式、高质量且可交互的视频虚拟试穿](<https://arxiv.org/abs/2612.13700>) · [GitHub ★&nbsp;541](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>)
+- 2026-12-20 · [WearAct：流式、高质量且可交互的视频虚拟试穿](<https://arxiv.org/abs/2612.13700>) · [GitHub ★&nbsp;590](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>)
 - 2026-12-20 · [LoopHR：通过细节感知循环分配的高效高分辨率图像生成](<https://arxiv.org/abs/2612.09152>) · [GitHub ★&nbsp;2](<https://github.com/YeyingLab/LoopHR>)
 
 <a id="topic-embodied"></a>

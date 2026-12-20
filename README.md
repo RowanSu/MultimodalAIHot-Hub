@@ -45,10 +45,10 @@
 ### 近 48 小时热榜 · 2026-12-20
 
 1. [Google 发布 Gemini Helium 接替 Hydrogen 成为默认模型](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>57 个来源 · 79 篇报道</sub>
-2. [OpenAI 发布 GPT-Live-1.2：语音模型新增实时视频与屏幕共享](<https://mmaihot.com/zh/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>42 个来源 · 58 篇报道</sub>
-3. [Anthropic 下代 Opus 拦截 LLM 预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>29 个来源 · 38 篇报道</sub>
-4. [Anthropic 发布 Claude Conjectures 猜想目录并提供最高 1 亿美元验证资助](<https://mmaihot.com/zh/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>40 个来源 · 85 篇报道</sub>
-5. [Mistral 5 Flash 与 Nano 开放权重预览发布](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>33 个来源 · 75 篇报道</sub>
+2. [Anthropic 下代 Opus 拦截 LLM 预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>34 个来源 · 47 篇报道</sub>
+3. [OpenAI 发布 GPT-Live-1.2：语音模型新增实时视频与屏幕共享](<https://mmaihot.com/zh/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>42 个来源 · 58 篇报道</sub>
+4. [Anthropic 发布 Claude Conjectures 猜想目录并提供最高 1 亿美元验证资助](<https://mmaihot.com/zh/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>34 个来源 · 85 篇报道</sub>
+5. [Mistral 5 Flash 与 Nano 开放权重预览发布](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>28 个来源 · 75 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -120,11 +120,11 @@ node scripts/read-papers.mjs \
 
 **LoopHR：通过细节感知循环分配的高效高分辨率图像生成**<br>
 提出免训练采样器 LoopHR，用循环 DiT 按窗口分配循环次数，在 4K 生成中兼顾布局一致与细节效率。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.09152>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.09152>) · [代码](<https://github.com/YeyingLab/LoopHR>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.09152>) 12/18 · #42</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.09152>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.09152>) · [代码](<https://github.com/YeyingLab/LoopHR>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.09152>) 12/18 · #43</sub>
 
 **WearAct：流式、高质量且可交互的视频虚拟试穿**<br>
 WearAct 提出流式交互式视频虚拟试穿框架，用事件引导强化学习建模用户与服装交互，并构建新基准。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.13700>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.13700>) · [GitHub](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>) ★ 541</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.13700>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.13700>) · [GitHub](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>) ★ 590</sub>
 
 **WorldRender：面向代理条件世界建模的多模态多保真度数据集**<br>
 提出 WorldRender 数据集与几何引导记忆机制，提升代理条件世界模型的长时重访一致性。<br>
@@ -192,7 +192,7 @@ Surround 以点云渲染和输入图像为条件微调视频扩散模型，从�
 
 `04` **[WearAct：流式、高质量且可交互的视频虚拟试穿](<https://arxiv.org/abs/2612.13700>)**<br>
 WearAct 提出流式交互式视频虚拟试穿框架，用事件引导强化学习建模用户与服装交互，并构建新基准。<br>
-<sub>Mengting Chen et al. · arXiv 2612.13700 · 2026-12-09 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.13700>) · [GitHub ★&nbsp;541](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>)</sub>
+<sub>Mengting Chen et al. · arXiv 2612.13700 · 2026-12-09 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.13700>) · [GitHub ★&nbsp;590](<https://github.com/TaobaoTmall-AlgorithmProducts/wearact>)</sub>
 
 `09` **[LoopHR：通过细节感知循环分配的高效高分辨率图像生成](<https://arxiv.org/abs/2612.09152>)**<br>
 提出免训练采样器 LoopHR，用循环 DiT 按窗口分配循环次数，在 4K 生成中兼顾布局一致与细节效率。<br>
