@@ -45,10 +45,10 @@ The website is available in English and Chinese. This repository archives digest
 ### Top stories in the past 48 hours · 2026-12-21
 
 1. [Anthropic's next-generation Opus blocks LLM pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>45 sources · 64 reports</sub>
-2. [Google releases Gemini Helium to succeed Hydrogen, reducing output tokens by more than 40%](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>30 sources · 83 reports</sub>
-3. [Neel Nanda, DeepMind's head of interpretability, has resigned to join METR.](<https://mmaihot.com/en/story/1b176a81-cdcb-4e65-b5c6-172ab8982148>)　<sub>19 sources · 21 reports</sub>
-4. [Meta Open-Sources Muse Glimmer 1.5: 30B Multimodal Model Runs Locally on a Single GPU](<https://mmaihot.com/en/story/a9c2b4d8-26c1-4b15-ba4d-cf14cea7c10b>)　<sub>20 sources · 28 reports</sub>
-5. [OpenAI internal research: Codex decisions increase 16-fold, researcher accuracy only 51%](<https://mmaihot.com/en/story/14ad9628-4937-400d-a57e-dd2d0a74c562>)　<sub>20 sources · 28 reports</sub>
+2. [OpenAI releases a proof of the BSD rank conjecture, verified by Lean.](<https://mmaihot.com/en/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>17 sources · 20 reports</sub>
+3. [Google releases Gemini Helium to succeed Hydrogen, reducing output tokens by more than 40%](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>29 sources · 84 reports</sub>
+4. [Meta Open-Sources Muse Glimmer 1.5: 30B Multimodal Model Runs Locally on a Single GPU](<https://mmaihot.com/en/story/a9c2b4d8-26c1-4b15-ba4d-cf14cea7c10b>)　<sub>19 sources · 29 reports</sub>
+5. [Neel Nanda, DeepMind's head of interpretability, has resigned to join METR.](<https://mmaihot.com/en/story/1b176a81-cdcb-4e65-b5c6-172ab8982148>)　<sub>19 sources · 21 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>

@@ -45,10 +45,10 @@
 ### 近 48 小时热榜 · 2026-12-21
 
 1. [Anthropic 下代 Opus 拦截 LLM 预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>45 个来源 · 64 篇报道</sub>
-2. [OpenAI 发布 BSD 秩猜想证明并获 Lean 检查通过](<https://mmaihot.com/zh/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>16 个来源 · 20 篇报道</sub>
-3. [Google 发布 Gemini Helium 接替 Hydrogen，输出 token 减少超 40%](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>30 个来源 · 83 篇报道</sub>
-4. [DeepMind 可解释性负责人 Neel Nanda 辞职加入 METR](<https://mmaihot.com/zh/story/1b176a81-cdcb-4e65-b5c6-172ab8982148>)　<sub>19 个来源 · 21 篇报道</sub>
-5. [Meta 开源 Muse Glimmer 1.5：30B 多模态模型可在单卡本地运行](<https://mmaihot.com/zh/story/a9c2b4d8-26c1-4b15-ba4d-cf14cea7c10b>)　<sub>20 个来源 · 28 篇报道</sub>
+2. [OpenAI 发布 BSD 秩猜想证明并获 Lean 检查通过](<https://mmaihot.com/zh/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>17 个来源 · 20 篇报道</sub>
+3. [Google 发布 Gemini Helium 接替 Hydrogen，输出 token 减少超 40%](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>29 个来源 · 84 篇报道</sub>
+4. [Meta 开源 Muse Glimmer 1.5：30B 多模态模型可在单卡本地运行](<https://mmaihot.com/zh/story/a9c2b4d8-26c1-4b15-ba4d-cf14cea7c10b>)　<sub>19 个来源 · 29 篇报道</sub>
+5. [DeepMind 可解释性负责人 Neel Nanda 辞职加入 METR](<https://mmaihot.com/zh/story/1b176a81-cdcb-4e65-b5c6-172ab8982148>)　<sub>19 个来源 · 21 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
