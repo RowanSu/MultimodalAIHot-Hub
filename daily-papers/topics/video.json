@@ -1,5 +1,149 @@
 [
   {
+    "id": "arxiv:2612.28781",
+    "kind": "arxiv",
+    "title": "Beyond Binary Selection: Fuzzy Granular Routing for Audio-Visual Test-Time Adaptation",
+    "titleZh": "超越二元选择：面向音视频测试时适应的模糊粒度路由",
+    "line": "提出FGR方法，利用弱增强与强增强视图的一致性进行模糊粒度路由，在音视频测试时适应中提升分类鲁棒性。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.28781",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:28.96413+00:00",
+    "url": "https://arxiv.org/abs/2612.28781",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.28781",
+    "authors": [
+      "Yuanpeng He",
+      "Lijian Li",
+      "Chung-ju Huang",
+      "Wenpin Jiao"
+    ],
+    "arxivId": "2612.28781",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "streaming",
+        "zh": "实时理解",
+        "en": "Streaming"
+      },
+      {
+        "id": "anomaly",
+        "zh": "异常理解",
+        "en": "Anomaly Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.28781",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T06:10:45.931Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "title:07810275f923b8e83f2dadc0697347f9218a7b96052e2f9a679e0c320d297445",
+    "kind": "arxiv",
+    "title": "AdShot: Benchmarking Multimodal Large Language Models for Video Advertisement Clipping",
+    "titleZh": "AdShot：面向视频广告剪辑的多模态大语言模型基准评测",
+    "line": "提出AdShot基准，评测13个纯视频与2个音视频MLLM在广告镜头选择上的表现，发现架构比规模更重要且存在内容偏好偏差。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=LdyT9DvTWB",
+    "site": "https://mmaihot.com/papers/title%3A07810275f923b8e83f2dadc0697347f9218a7b96052e2f9a679e0c320d297445",
+    "authors": [
+      "Wen Xie",
+      "Om Rastogi",
+      "Sai S Rangoju",
+      "Gijs Overgoor",
+      "Yakov Bart",
+      "Sarah Ostadabbas"
+    ],
+    "arxivId": "2610.33377",
+    "conferenceUrl": "https://openreview.net/pdf?id=LdyT9DvTWB",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "video-caption",
+        "zh": "描述摘要",
+        "en": "Caption & Summary"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2610.33377",
+        "likes": 2,
+        "views": 22,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T14:11:23.901Z"
+      },
+      "paperLinks": {
+        "matched": true,
+        "projectUrl": "https://github.com/ostadabbas/Adshot"
+      },
+      "conferenceAuthority": "official",
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:10:07.396Z",
+        "repository": "ostadabbas/AdShot"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
     "id": "arxiv:2605.01657",
     "kind": "arxiv",
     "title": "Act2See: Emergent Active Visual Perception for Video Reasoning",

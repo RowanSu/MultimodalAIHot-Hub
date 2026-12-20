@@ -1,5 +1,445 @@
 [
   {
+    "id": "arxiv:2612.28126",
+    "kind": "arxiv",
+    "title": "Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics",
+    "titleZh": "用于机器人操作的遮挡接触动力学声学视频感知",
+    "line": "提出声学视频感知方法，利用麦克风阵列波束成形定位遮挡接触声学信号，训练机器人操作策略提升任务成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.28126",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:29.23212+00:00",
+    "url": "https://arxiv.org/abs/2612.28126",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.28126",
+    "authors": [
+      "Daehwa Kim",
+      "Yolanda X. Zhu",
+      "Shuangyu Xie",
+      "Uksang Yoo",
+      "Justin Kerr",
+      "Kaiyuan Chen",
+      "Ken Goldberg"
+    ],
+    "arxivId": "2612.28126",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.28126",
+        "likes": 0,
+        "views": 30,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-19T06:10:35.644Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.28172",
+    "kind": "arxiv",
+    "title": "CrossViewReasoner: Spatial Reasoning for Active Perception",
+    "titleZh": "CrossViewReasoner：面向主动感知的空间推理",
+    "line": "提出CrossViewReasoner，利用跨视角空间推理引导主动选择观测视角，提升定位与三维重建。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.28172",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:29.197601+00:00",
+    "url": "https://arxiv.org/abs/2612.28172",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.28172",
+    "authors": [
+      "Zhongyao Tuo",
+      "Ruiqi Yao",
+      "Xuming He",
+      "Yujiao Shi"
+    ],
+    "arxivId": "2612.28172",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.28172",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T05:10:52.460Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.28082",
+    "kind": "arxiv",
+    "title": "Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference",
+    "titleZh": "依赖引导的划分与调度加速视觉-语言-动作推理",
+    "line": "提出VLA-DPS框架，通过依赖引导的图划分与调度加速扩散VLA模型推理，在LIBERO和DROID上实现1.45至1.82倍加速。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.28082",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:29.256721+00:00",
+    "url": "https://arxiv.org/abs/2612.28082",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.28082",
+    "authors": [
+      "Whoi Ree Ha",
+      "Tackgeun You",
+      "Hwasup Lim"
+    ],
+    "arxivId": "2612.28082",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.28082",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T05:10:47.033Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "title:9302976bd8f49509ed8effa14b9ce2862626995121a2358ad1b815531790da7f",
+    "kind": "arxiv",
+    "title": "Active Exploring like a Pigeon: Reinforcing Spatial Reasoning via Agentic Vision-Language Models",
+    "titleZh": "像鸽子一样主动探索：通过智能体视觉语言模型强化空间推理",
+    "line": "提出动态认知地图与空间断言代码，用监督和强化微调让VLM主动探索，在MindCube上达80.5%总体准确率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:50.406469+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/deng26x/deng26x.pdf",
+    "site": "https://mmaihot.com/papers/title%3A9302976bd8f49509ed8effa14b9ce2862626995121a2358ad1b815531790da7f",
+    "authors": [
+      "Wei Deng",
+      "Xianlin Zhang",
+      "Mengshi Qi"
+    ],
+    "arxivId": "2606.02459",
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/deng26x/deng26x.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.02459",
+        "likes": 18,
+        "views": 310,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T04:10:23.330Z"
+      },
+      "paperLinks": {
+        "arxivId": "2606.02459",
+        "matched": true,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/deng26x/deng26x.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 8,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:04:42.439Z",
+        "repository": "dw-dengwei/active-spatial-reasoning"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "title:1b4a30158b8acdea6abe24195fcb9c73248f8d4ac923a8c8e221d94983a594f1",
+    "kind": "arxiv",
+    "title": "AdaDexTrack: Dynamic Modulation for Adaptive and Generalizable Dexterous Manipulation Tracking",
+    "titleZh": "AdaDexTrack：面向自适应与可泛化灵巧操作跟踪的动态调制",
+    "line": "AdaDexTrack将语言条件灵巧操作重构为调制式跟踪，用强化学习调制器在线修正参考、物体潜变量与位置目标，提升泛化与抗漂移能力。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:20.89527+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Adalibieke_AdaDexTrack_Dynamic_Modulation_for_Adaptive_and_Generalizable_Dexterous_Manipulation_Tracking_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3A1b4a30158b8acdea6abe24195fcb9c73248f8d4ac923a8c8e221d94983a594f1",
+    "authors": [
+      "Adalibieke, Jianibieke",
+      "Han, Qianwei",
+      "Liu, Xueyi",
+      "Qin, Yuzhe",
+      "Yi, Li"
+    ],
+    "arxivId": "2610.33852",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Adalibieke_AdaDexTrack_Dynamic_Modulation_for_Adaptive_and_Generalizable_Dexterous_Manipulation_Tracking_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2610.33852",
+        "likes": 14,
+        "views": 129,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T23:10:52.905Z"
+      },
+      "paperLinks": {
+        "arxivId": "2610.33852",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Adalibieke_AdaDexTrack_Dynamic_Modulation_for_Adaptive_and_Generalizable_Dexterous_Manipulation_Tracking_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2509.24387",
+    "kind": "arxiv",
+    "title": "AdaNav: Adaptive Reasoning with Uncertainty for Vision-Language Navigation",
+    "titleZh": "AdaNav：面向视觉语言导航的不确定性自适应推理",
+    "line": "提出AdaNav，用动作熵触发自适应推理，仅6K样本即在VLN基准与真实场景显著提升成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:12:09.566657+00:00",
+    "url": "https://proceedings.mlr.press/v306/ding26r.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2509.24387",
+    "authors": [
+      "Xin Ding",
+      "Jianyu Wei",
+      "Yifan Yang",
+      "Shiqi Jiang",
+      "Qianxi Zhang",
+      "Hao Wu",
+      "Fucheng Jia",
+      "Liang Mi",
+      "Yuxuan Yan",
+      "Weijun Wang",
+      "Yunxin Liu",
+      "Zhibo Chen",
+      "Ting Cao"
+    ],
+    "arxivId": "2509.24387",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/ding26r.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2509.24387",
+        "likes": 6,
+        "views": 254,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T18:15:37.819Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
     "id": "arxiv:2612.12715",
     "kind": "arxiv",
     "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",

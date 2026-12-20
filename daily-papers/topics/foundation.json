@@ -1,5 +1,638 @@
 [
   {
+    "id": "arxiv:2612.29152",
+    "kind": "arxiv",
+    "title": "AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction",
+    "titleZh": "AutoFlow：自回归Normalizing Flows用于Next Vector Prediction",
+    "line": "AutoFlow用条件normalizing flow头将next-token预测扩展到连续向量，统一图像生成、视觉理解与机器人动作预测。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.29152",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T10:25:29.075032+00:00",
+    "url": "https://arxiv.org/abs/2612.29152",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.29152",
+    "authors": [
+      "Zirui Zhang",
+      "Litao Liu",
+      "Zilin Yuan",
+      "Jingjin Yu",
+      "Lijun Yu",
+      "Chengzhi Mao"
+    ],
+    "arxivId": "2612.29152",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.29152",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T11:10:38.734Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.28714",
+    "kind": "arxiv",
+    "title": "Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models",
+    "titleZh": "不要丢弃弱对齐样本：面向视觉语言模型的对齐感知蒸馏",
+    "line": "提出AWD软门控机制，利用教师图像文本相似度按样本调节对比学习与知识蒸馏目标，证明弱对齐样本应重加权而非丢弃。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.28714",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:28.970905+00:00",
+    "url": "https://arxiv.org/abs/2612.28714",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.28714",
+    "authors": [
+      "Marc Lafon",
+      "Elias Ramzi",
+      "Monika Wysoczańska",
+      "Spyros Gidaris",
+      "Renaud Marlet"
+    ],
+    "arxivId": "2612.28714",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.28714",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T06:10:43.596Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2510.04547",
+    "kind": "arxiv",
+    "title": "Activation Quantization of Vision Encoders Needs Prefixing Registers",
+    "titleZh": "视觉编码器的激活量化需要前缀寄存器",
+    "line": "提出免训练RegCache，用前缀token与token删除抑制视觉编码器离群值，提升低比特量化性能。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:08.794945+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9119.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2510.04547",
+    "authors": [
+      "Seunghyeon Kim",
+      "Taesun Yeom",
+      "Jinho Kim",
+      "Wonpyo Park",
+      "Kyuyeun Kim",
+      "Jaeho Lee"
+    ],
+    "arxivId": "2510.04547",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9119.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2510.04547",
+        "likes": 11,
+        "views": 223,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T10:14:57.083Z"
+      },
+      "paperLinks": {
+        "arxivId": "2510.04547",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9119.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:58:36.835Z",
+        "repository": "spbob0418/RegCache"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2606.07630",
+    "kind": "arxiv",
+    "title": "Active Learning with Foundation Model Priors: Efficient Learning under Class Imbalance",
+    "titleZh": "基于基础模型先验的主动学习：类别不平衡下的高效学习",
+    "line": "提出利用基础模型先验的主动学习框架，在类别不平衡与标签噪声下协同选样，标注量减少超50%。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:20:44.302053+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26cz/zhang26cz.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.07630",
+    "authors": [
+      "Jiancheng Zhang",
+      "Meiqing Li",
+      "Qi Zhang",
+      "Yinglun Zhu"
+    ],
+    "arxivId": "2606.07630",
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26cz/zhang26cz.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.07630",
+        "likes": 1,
+        "views": 37,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T06:11:33.824Z"
+      },
+      "paperLinks": {
+        "arxivId": "2606.07630",
+        "matched": true,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26cz/zhang26cz.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "title:52d7a9cee9e10baa11c6b29e5d7e1c89e982c55195abb624286d26de74234edf",
+    "kind": "conference",
+    "title": "Active Token Pruning for Efficient Multimodal Reasoning",
+    "titleZh": "面向高效多模态推理的主动Token剪枝",
+    "line": "提出主动Token剪枝框架ATP，用强化学习策略按推理进度选择关键Token，在保持精度的同时大幅降低计算与显存开销。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:34:00.774818+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Active%20Token%20Pruning%20for%20Efficient%20Multimodal%20Reasoning",
+    "site": "https://mmaihot.com/papers/title%3A52d7a9cee9e10baa11c6b29e5d7e1c89e982c55195abb624286d26de74234edf",
+    "authors": [
+      "Chuangen Gao",
+      "Shixiao Wang",
+      "Wenlun Zhang",
+      "Shuyang Gu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Active%20Token%20Pruning%20for%20Efficient%20Multimodal%20Reasoning",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Active%20Token%20Pruning%20for%20Efficient%20Multimodal%20Reasoning"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2504.01735",
+    "kind": "arxiv",
+    "title": "AdPO: Enhancing the Adversarial Robustness of Large Vision-Language Models with Preference Optimization",
+    "titleZh": "AdPO：基于偏好优化增强大型视觉语言模型的对抗鲁棒性",
+    "line": "AdPO将对抗训练重构为偏好优化，仅微调图像编码器，在保持干净输入性能的同时提升LVLM对抗鲁棒性。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:33.461539+00:00",
+    "url": "https://openreview.net/pdf?id=FEMv4lHJ2C",
+    "site": "https://mmaihot.com/papers/arxiv%3A2504.01735",
+    "authors": [
+      "Chaohu Liu",
+      "Gui Tianyi",
+      "Yu Liu",
+      "Linli Xu"
+    ],
+    "arxivId": "2504.01735",
+    "conferenceUrl": "https://openreview.net/pdf?id=FEMv4lHJ2C",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2504.01735",
+        "likes": 71,
+        "views": 367,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T19:16:25.026Z"
+      },
+      "paperLinks": {
+        "arxivId": "2504.01735",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=FEMv4lHJ2C",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "doi:10.18653/2026.emnlp-main.417",
+    "kind": "conference",
+    "title": "Ada-DeVL: Adaptive Decoupling of Visual and Logical Reasoning Pathways for Efficient MLLMs",
+    "titleZh": "Ada-DeVL：面向高效MLLM的视觉与逻辑推理路径自适应解耦",
+    "line": "提出Ada-DeVL，按问题复杂度自适应选择四条视觉-推理路径，在MMMU上以更少token取得更高准确率。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:30:57.695937+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.417.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2F2026.emnlp-main.417",
+    "authors": [
+      "Haoyuan Fan",
+      "Jie Zhao",
+      "Yufeng Shi",
+      "Wengang Zhou",
+      "Houqiang Li"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.417.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.417.pdf"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2607.00684",
+    "kind": "arxiv",
+    "title": "AdaBoosting Text Prompts for Vision-Language Models",
+    "titleZh": "面向视觉语言模型的文本提示AdaBoost方法",
+    "line": "提出AdaBoost式文本提示增强框架TPB，将提示分类器作为弱学习器集成，聚焦误分类样本以提升VLM少样本分类与跨模型迁移。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:50.546945+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5256.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2607.00684",
+    "authors": [
+      "Seokhee Jin",
+      "Changhwan Sung",
+      "Sunung Mun",
+      "Hoyoung Kim",
+      "Jungseul Ok"
+    ],
+    "arxivId": "2607.00684",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5256.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2607.00684",
+        "likes": 3,
+        "views": 89,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T17:20:15.740Z"
+      },
+      "paperLinks": {
+        "arxivId": "2607.00684",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5256.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "title:ae81dc4ae513e5861458605e669669f1998b9df0156a5147507579ed0c4965eb",
+    "kind": "arxiv",
+    "title": "AdaM-Rec: Adaptive Modality Routing for Multimodal Recommendation",
+    "titleZh": "AdaM-Rec：面向多模态推荐的自适应模态路由",
+    "line": "提出基于LLM的自适应模态路由框架，用代理召回任务动态校准文本与多模态证据的依赖，提升多模态推荐效果。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=zXa9cVWJdT",
+    "site": "https://mmaihot.com/papers/title%3Aae81dc4ae513e5861458605e669669f1998b9df0156a5147507579ed0c4965eb",
+    "authors": [
+      "Honghao Fu",
+      "Jiacheng Chen",
+      "Manxi Lin",
+      "Junjun Zheng",
+      "Xiangheng Kong",
+      "Yiwei Wang",
+      "Xin Yu",
+      "Miao Xu",
+      "Yuning Jiang",
+      "Yujun Cai"
+    ],
+    "arxivId": "2609.38455",
+    "conferenceUrl": "https://openreview.net/pdf?id=zXa9cVWJdT",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-retail",
+        "zh": "电商零售",
+        "en": "Commerce & Retail"
+      },
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2609.38455",
+        "likes": 9,
+        "views": 84,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T14:11:23.647Z"
+      },
+      "paperLinks": {
+        "arxivId": "2609.38455",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
     "id": "arxiv:2612.11463",
     "kind": "arxiv",
     "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",

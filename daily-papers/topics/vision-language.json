@@ -1,5 +1,398 @@
 [
   {
+    "id": "arxiv:2612.27992",
+    "kind": "arxiv",
+    "title": "Advantage-Guided Query Policy Optimization for Incremental Vision-Language Object Detection",
+    "titleZh": "面向增量视觉语言目标检测的Advantage-Guided Query Policy Optimization",
+    "line": "提出AQPO方法，将GroundingDINO的离散查询选择建模为on-policy强化学习优化问题，通过组相对优势更新查询策略，在多个IVLOD基线上提升性能并缓解灾难性遗忘。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.27992",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:29.293865+00:00",
+    "url": "https://arxiv.org/abs/2612.27992",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.27992",
+    "authors": [
+      "Huaijie Wang",
+      "De Cheng",
+      "Lingfeng He",
+      "Zhipeng Xu",
+      "Jie Li",
+      "Nannan Wang",
+      "Xinbo Gao"
+    ],
+    "arxivId": "2612.27992",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.27992",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T05:10:40.090Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.27517",
+    "kind": "arxiv",
+    "title": "Beyond Object-Centric Explanations: A Mechanistic View of Spatial Reasoning in Vision-Language Models",
+    "titleZh": "超越以目标为中心的解释：视觉语言模型空间推理的机制视角",
+    "line": "论文揭示VLM空间推理中背景token与稀疏注意力头的作用，并提出按头定制视觉KV压缩，在保持准确率的同时将视觉KV压缩至不足30%。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.27517",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:29.35582+00:00",
+    "url": "https://arxiv.org/abs/2612.27517",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.27517",
+    "authors": [
+      "Jie Cai",
+      "Jingcheng Niu",
+      "Cong Wang",
+      "Zhejian Zhou",
+      "Xi Ye",
+      "Fan Yang",
+      "Jesse Thomason"
+    ],
+    "arxivId": "2612.27517",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.27517",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T05:10:31.928Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.28410",
+    "kind": "arxiv",
+    "title": "CloudCLIP: Leveraging Point Clouds for Geolocalization of Images",
+    "titleZh": "CloudCLIP：利用点云进行图像地理定位",
+    "line": "提出CloudCLIP对比图像-点云检索框架及TriCLIP三模态训练，在卢森堡构建基准并验证点云定位优势。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.28410",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:29.03616+00:00",
+    "url": "https://arxiv.org/abs/2612.28410",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.28410",
+    "authors": [
+      "Noah Oberweis",
+      "Beltran Fiz",
+      "Radu State"
+    ],
+    "arxivId": "2612.28410",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.28410",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T06:10:35.732Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.28186",
+    "kind": "arxiv",
+    "title": "Coherent but Misleading: Benchmarking Harmful Intent Reasoning in Reframed Multimodal News",
+    "titleZh": "Coherent but Misleading：重构多模态新闻中有害意图推理的基准评测",
+    "line": "提出IMDisBench基准评测多模态新闻重构中的有害意图检测，发现模型常误判为非误导且图文输入反而不如纯文本。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.28186",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:29.182497+00:00",
+    "url": "https://arxiv.org/abs/2612.28186",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.28186",
+    "authors": [
+      "Junfei Zhang",
+      "Jinzhi Liao",
+      "Hao Guo",
+      "Jiuyang Tang",
+      "Xiang Zhao"
+    ],
+    "arxivId": "2612.28186",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.28186",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T05:10:58.381Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2606.24292",
+    "kind": "arxiv",
+    "title": "ActiveScope: Actively Seeking and Correcting Perception for MLLMs",
+    "titleZh": "ActiveScope：为MLLM主动寻求并纠正感知",
+    "line": "提出免训练框架ActiveScope，用语义锚点定位与干扰抑制精化，缓解MLLM高分辨率细粒度感知中的语义偏置与上下文主导问题。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:20:43.573833+00:00",
+    "url": "https://proceedings.mlr.press/v306/wang26h.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.24292",
+    "authors": [
+      "Yajing Wang",
+      "Chao Bi",
+      "Junshu Sun",
+      "Shufan Shen",
+      "Zhaobo Qi",
+      "Shuhui Wang",
+      "Qingming Huang"
+    ],
+    "arxivId": "2606.24292",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/wang26h.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.24292",
+        "likes": 12,
+        "views": 127,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T10:22:14.802Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 5,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:03:15.232Z",
+        "repository": "jasmine-ww/ActiveScope"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2603.04908",
+    "kind": "arxiv",
+    "title": "AdaIAT: Adaptively Increasing Attention to Generated Text to Alleviate Hallucinations in LVLM",
+    "titleZh": "AdaIAT：自适应增加对生成文本的注意力以缓解LVLM幻觉",
+    "line": "提出自适应增加对生成文本注意力的推理干预方法，在降低LVLM幻觉率的同时避免重复描述。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:19.635398+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhong_AdaIAT_Adaptively_Increasing_Attention_to_Generated_Text_to_Alleviate_Hallucinations_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.04908",
+    "authors": [
+      "Li'an Zhong",
+      "Ziqiang He",
+      "Jibin Zheng",
+      "Jin Li",
+      "Z. Jane Wang",
+      "Xiangui Kang"
+    ],
+    "arxivId": "2603.04908",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhong_AdaIAT_Adaptively_Increasing_Attention_to_Generated_Text_to_Alleviate_Hallucinations_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.04908",
+        "likes": 3,
+        "views": 94,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T04:11:23.674Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.04908",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhong_AdaIAT_Adaptively_Increasing_Attention_to_Generated_Text_to_Alleviate_Hallucinations_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 14,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:58:10.466Z",
+        "repository": "XianguiKang/AdaIAT"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
     "id": "arxiv:2612.20218",
     "kind": "arxiv",
     "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",

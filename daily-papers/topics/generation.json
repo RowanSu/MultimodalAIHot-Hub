@@ -1,5 +1,287 @@
 [
   {
+    "id": "arxiv:2612.28284",
+    "kind": "arxiv",
+    "title": "Anchor-Conditioned On-Policy Distillation for Concept Erasure in Text-to-Image Generative Models",
+    "titleZh": null,
+    "line": null,
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.28284",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:29.138637+00:00",
+    "url": "https://arxiv.org/abs/2612.28284",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.28284",
+    "authors": [
+      "Uichan Lee",
+      "Sangheum Hwang"
+    ],
+    "arxivId": "2612.28284",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.28284",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T05:11:09.270Z"
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-20T16:11:04.935Z",
+        "repository": "Coffeeloveman/AC-OPD"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "arxiv:2612.28943",
+    "kind": "arxiv",
+    "title": "CodeWeave: Code-Driven Data Synthesis for Interleaved Reasoning in Unified Multimodal Models",
+    "titleZh": "CodeWeave：基于代码驱动的数据合成实现统一多模态模型的交错推理",
+    "line": "提出CodeWeave框架，从可执行游戏环境合成交错视觉语言推理数据，训练统一多模态模型并构建评测基准。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.28943",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:28.933663+00:00",
+    "url": "https://arxiv.org/abs/2612.28943",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.28943",
+    "authors": [
+      "Jing Jin",
+      "Chenyang Ding",
+      "Yan Bai",
+      "Jun Zhuang",
+      "Zihan Su",
+      "Weichu Xie",
+      "Ziron Chen",
+      "Xuanyu Zhu",
+      "Yuying Li",
+      "Hangjie Yuan",
+      "Tao Feng",
+      "Jin Jiang"
+    ],
+    "arxivId": "2612.28943",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "interleaved",
+        "zh": "交错生成",
+        "en": "Interleaved"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.28943",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T06:10:47.471Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "title:f6392b632663aa5c98873ff81e2a4507651ee088949abf9f767dfa0268baf0e3",
+    "kind": "arxiv",
+    "title": "Activation Steering of Video Generation Models via Reduced-Order Linear Optimal Control",
+    "titleZh": "基于降阶线性最优控制的视频生成模型激活引导",
+    "line": "提出LA-LQR降阶最优控制框架，对T2V模型推理做闭环激活引导，在保持画质的同时减少不安全生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:44:01.034239+00:00",
+    "url": "https://openreview.net/pdf?id=jzkIT7ApwP",
+    "site": "https://mmaihot.com/papers/title%3Af6392b632663aa5c98873ff81e2a4507651ee088949abf9f767dfa0268baf0e3",
+    "authors": [
+      "Jihoon Hong",
+      "Alice Chan",
+      "Qiyue Dai",
+      "Julian Skifstad",
+      "Glen Chou"
+    ],
+    "arxivId": "2606.04775",
+    "conferenceUrl": "https://openreview.net/pdf?id=jzkIT7ApwP",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.04775",
+        "likes": 5,
+        "views": 98,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T17:11:02.990Z"
+      },
+      "paperLinks": {
+        "matched": true,
+        "projectUrl": "https://trustworthyrobotics.github.io/la-lqr-site/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:45:24.996Z",
+        "repository": "trustworthyrobotics/la-lqr"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
+    "id": "title:c99d94e89d808261ff185788e88b21602c4665fa94a5eef461e6f90af7f79cf1",
+    "kind": "conference",
+    "title": "AdDirector: Anchored Guidance for Generating Camera-Controllable Advertisement Videos",
+    "titleZh": "AdDirector：面向相机可控广告视频生成的锚定引导",
+    "line": "提出相机感知的参考图到视频框架AdDirector，用STS调制与TAR正则提升广告视频的相机可控性与外观一致性。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=guwdwpOuYH",
+    "site": "https://mmaihot.com/papers/title%3Ac99d94e89d808261ff185788e88b21602c4665fa94a5eef461e6f90af7f79cf1",
+    "authors": [
+      "Shiyue Zhang",
+      "Zheng Chong",
+      "Xiangkun Shi",
+      "Xiaojian Lin",
+      "Junwen Pan",
+      "Nan Chen",
+      "Cheng CHEN",
+      "Chang Liu",
+      "Hanhui Li",
+      "Xiaodan Liang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=guwdwpOuYH",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-21"
+  },
+  {
     "id": "arxiv:2612.22924",
     "kind": "arxiv",
     "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
