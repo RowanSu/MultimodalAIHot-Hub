@@ -30,13 +30,13 @@
 <a id="news"></a>
 
 <!-- today:start -->
-## 多模日报 · 2026-12-19
+## 多模日报 · 2026-12-20
 
-- Meta 发布 Muse Glimmer 1.5：可在 Mac 或单张消费级 GPU 上本地运行的多模态编码模型　<sub>The New Stack AI</sub>
-- 360°-JEPA：把球面投影形变转化为全景视觉自监督信号　<sub>极市平台</sub>
-- Mistral 5 架构与权重深度解析：混合线性注意力、并行残差流与 shortcut MoE　<sub>elie</sub>
+- Google DeepMind 开放细胞反应预测模型 CellGemma　<sub>谷歌开发者</sub>
+- 字节跳动 Anew Labs 跑通湿实验强化学习闭环，AnewMind 从头设计环肽获实测验证　<sub>青稞 AI</sub>
+- Google DeepMind 发布面向医学的开放模型 EmbeddingGemma for Biomedicine　<sub>Forschung und Wissen</sub>
 
-[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-19)
+[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-20)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-20
 
-1. [Google 发布 Gemini Helium 接替 Hydrogen 成为默认模型](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>58 个来源 · 78 篇报道</sub>
-2. [OpenAI 发布 GPT-Live-1.2：语音模型新增实时视频与屏幕共享](<https://mmaihot.com/zh/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>43 个来源 · 58 篇报道</sub>
-3. [Anthropic 下代 Opus 拦截 LLM 预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>28 个来源 · 35 篇报道</sub>
-4. [Anthropic 发布 Claude Conjectures 猜想目录并提供最高 1 亿美元验证资助](<https://mmaihot.com/zh/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>42 个来源 · 83 篇报道</sub>
-5. [Mistral 5 Flash 与 Nano 开放权重预览发布](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>35 个来源 · 75 篇报道</sub>
+1. [Google 发布 Gemini Helium 接替 Hydrogen 成为默认模型](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>57 个来源 · 79 篇报道</sub>
+2. [OpenAI 发布 GPT-Live-1.2：语音模型新增实时视频与屏幕共享](<https://mmaihot.com/zh/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>42 个来源 · 58 篇报道</sub>
+3. [Anthropic 下代 Opus 拦截 LLM 预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>29 个来源 · 38 篇报道</sub>
+4. [Anthropic 发布 Claude Conjectures 猜想目录并提供最高 1 亿美元验证资助](<https://mmaihot.com/zh/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>40 个来源 · 85 篇报道</sub>
+5. [Mistral 5 Flash 与 Nano 开放权重预览发布](<https://mmaihot.com/zh/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>33 个来源 · 75 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>

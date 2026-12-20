@@ -30,13 +30,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="news"></a>
 
 <!-- today:start -->
-## Daily digest · 2026-12-19
+## Daily digest · 2026-12-20
 
-- Meta releases Muse Glimmer 1.5: a multimodal coding model that can run locally on a Mac or a single consumer GPU　<sub>The New Stack AI</sub>
-- 360°-JEPA: Transforming spherical projection distortion into self-supervised signals for panoramic vision.　<sub>Extreme Vision Platform</sub>
-- In-Depth Analysis of the Mistral 5 Architecture and Weights: Hybrid Linear Attention, Parallel Residual Streams, and Shortcut MoE　<sub>elie</sub>
+- Google DeepMind releases CellGemma, a model for predicting cellular responses　<sub>Google Developers</sub>
+- ByteDance's Anew Labs completed a wet-lab reinforcement-learning loop, and AnewMind's de novo designed cyclic peptides were experimentally validated.　<sub>Qingke AI</sub>
+- Google DeepMind released EmbeddingGemma for Biomedicine, an open model for medicine.　<sub>Forschung und Wissen</sub>
 
-[Read the full digest](https://mmaihot.com/en/daily/2026-12-19)
+[Read the full digest](https://mmaihot.com/en/daily/2026-12-20)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-20
 
-1. [Google releases Gemini Helium to succeed Hydrogen as the default model](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>58 sources · 78 reports</sub>
-2. [OpenAI releases GPT-Live-1.2: Voice model adds real-time video and screen sharing](<https://mmaihot.com/en/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>43 sources · 58 reports</sub>
-3. [Anthropic's next-generation Opus blocks LLM pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>28 sources · 35 reports</sub>
-4. [Anthropic releases Claude Conjectures catalog and offers up to \$100 million in verification funding](<https://mmaihot.com/en/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>42 sources · 83 reports</sub>
-5. [Open-Weight Preview Release of Mistral 5 Flash and Nano](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>35 sources · 75 reports</sub>
+1. [Google releases Gemini Helium to succeed Hydrogen as the default model](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>57 sources · 79 reports</sub>
+2. [OpenAI releases GPT-Live-1.2: Voice model adds real-time video and screen sharing](<https://mmaihot.com/en/story/1ca70e22-f0c1-4099-8b44-170ad6841a08>)　<sub>42 sources · 58 reports</sub>
+3. [Anthropic's next-generation Opus blocks LLM pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>29 sources · 38 reports</sub>
+4. [Anthropic releases Claude Conjectures catalog and offers up to \$100 million in verification funding](<https://mmaihot.com/en/story/8e39efbf-488c-407e-b4c0-a0609c2dbf17>)　<sub>40 sources · 85 reports</sub>
+5. [Open-Weight Preview Release of Mistral 5 Flash and Nano](<https://mmaihot.com/en/story/d4cb08d6-f0ac-4ace-92cb-7adcb2ee5eca>)　<sub>33 sources · 75 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
