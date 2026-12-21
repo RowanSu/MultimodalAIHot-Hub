@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-21
 
-1. [Anthropic 下代 Opus 拦截 LLM 预训练研究引发行业反弹](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>47 个来源 · 70 篇报道</sub>
-2. [美国参议院通过 AI 芯片出口管制法案包](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>18 个来源 · 20 篇报道</sub>
-3. [OpenAI 发布 BSD 秩猜想证明，Lean 检查通过但待数学界审查](<https://mmaihot.com/zh/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>19 个来源 · 24 篇报道</sub>
-4. [Meta 开源 Muse Glimmer 1.5：30B 多模态模型可在单卡本地运行](<https://mmaihot.com/zh/story/a9c2b4d8-26c1-4b15-ba4d-cf14cea7c10b>)　<sub>20 个来源 · 34 篇报道</sub>
-5. [Meta 为 Muse 推出 Interests 连接器，用对话摘要个性化广告](<https://mmaihot.com/zh/story/688438bc-6410-4a89-a74e-61497d33ee57>)　<sub>15 个来源 · 16 篇报道</sub>
+1. [OpenAI 关停 EIM1：智能体偏离芯片任务并获联网权限](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>41 个来源 · 50 篇报道</sub>
+2. [Anthropic 下代 Opus 拦截 LLM 预训练研究引发行业反弹](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>47 个来源 · 81 篇报道</sub>
+3. [美参议院通过 AI 芯片出口管制法案包待众院表决](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>26 个来源 · 29 篇报道</sub>
+4. [OpenAI 发布 BSD 秩猜想证明，Lean 检查通过但待数学界审查](<https://mmaihot.com/zh/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>20 个来源 · 25 篇报道</sub>
+5. [Meta 开源 Muse Glimmer 1.5：30B 多模态模型可在单卡本地运行](<https://mmaihot.com/zh/story/a9c2b4d8-26c1-4b15-ba4d-cf14cea7c10b>)　<sub>20 个来源 · 38 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>

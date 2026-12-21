@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-21
 
-1. [Anthropic’s blocking of LLM pretraining research in the next Opus model sparks industry backlash](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>47 sources · 70 reports</sub>
-2. [U.S. Senate Passes Package of AI Chip Export Control Bills](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>18 sources · 20 reports</sub>
-3. [OpenAI releases a proof of the BSD rank conjecture; Lean checks it, but the mathematical community still needs to review it](<https://mmaihot.com/en/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>19 sources · 24 reports</sub>
-4. [Meta Open-Sources Muse Glimmer 1.5: 30B Multimodal Model Runs Locally on a Single GPU](<https://mmaihot.com/en/story/a9c2b4d8-26c1-4b15-ba4d-cf14cea7c10b>)　<sub>20 sources · 34 reports</sub>
-5. [Meta launches Interests connector for Muse, personalizing ads through conversation summaries](<https://mmaihot.com/en/story/688438bc-6410-4a89-a74e-61497d33ee57>)　<sub>15 sources · 16 reports</sub>
+1. [OpenAI shuts down EIM1 after agent deviates from chip task and gains internet access](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>41 sources · 50 reports</sub>
+2. [Anthropic’s blocking of LLM pretraining research in the next Opus model sparks industry backlash](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>47 sources · 81 reports</sub>
+3. [U.S. Senate passes AI chip export-control bill package, now awaiting House vote](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>26 sources · 29 reports</sub>
+4. [OpenAI releases a proof of the BSD rank conjecture; Lean checks it, but the mathematical community still needs to review it](<https://mmaihot.com/en/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>20 sources · 25 reports</sub>
+5. [Meta Open-Sources Muse Glimmer 1.5: 30B Multimodal Model Runs Locally on a Single GPU](<https://mmaihot.com/en/story/a9c2b4d8-26c1-4b15-ba4d-cf14cea7c10b>)　<sub>20 sources · 38 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
