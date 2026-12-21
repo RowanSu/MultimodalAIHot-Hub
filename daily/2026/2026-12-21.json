@@ -1,0 +1,244 @@
+{
+  "kind": "daily",
+  "key": "2026-12-21",
+  "issueNumber": 21,
+  "title": "多模日报 · 2026-12-21",
+  "generatedAt": "2026-12-21T00:00:37.806Z",
+  "overview": null,
+  "highlights": [
+    {
+      "title": "美国参议院通过 AI 芯片出口管制法案，众议院最早周一表决",
+      "summary": "美国参议院于周日凌晨以一致同意方式通过 AI 芯片出口管制法案 S.6088，众议院最早周一表决。该法案整合 AI Overwatch Act、Chip Security Act 和 MATCH Act：禁止向中国、伊朗、古巴和朝鲜出口最强 AI 芯片，要求先进芯片出口后接受位置核查，并限制芯片制造设备销售。法案此前因国防法案三次被众议院否决而受阻，若众议院通过将送交总统特朗普。",
+      "sourceName": "The Next Web",
+      "sourceUrl": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
+      "itemId": "vpahqkh58hvu9ddk5dhu2hyqv",
+      "available": true
+    },
+    {
+      "title": "OpenAI融资压力加剧，债权人要求缩短贷款期限并加快本金回收",
+      "summary": "知情人士称，OpenAI近期以AI芯片为抵押的融资谈判中，部分贷款机构要求将通常五年的融资期限缩短至最短三年，并在设备租赁期结束前偿清全部债务。",
+      "sourceName": "cnBeta",
+      "sourceUrl": "https://www.cnbeta.com.tw/articles/tech/1591686.htm",
+      "itemId": "e5ygr3cmcdm02x1fyfv8bio6m",
+      "available": true
+    },
+    {
+      "title": "开源社区推出「MIT+No Claude」许可证，800+仓库已采用",
+      "summary": "开源社区在 GitHub 发布 MITNC（MIT + NO CLAUDE）许可证，允许免费使用、修改、分发和商业化代码，但明确排除 Anthropic 及其关联方。",
+      "sourceName": "机器之心 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081774&idx=1&sn=d0bb97f7dfed1cb73419d20dab70a830&chksm=85923c7e831a55af6e21731a0d116994125eedef537f78af00877cdbde1c23baaa9a7f39356e&scene=126&sessionid=1797757214",
+      "itemId": "wnfzd83xydq59cjdb5y1bfug6",
+      "available": true
+    }
+  ],
+  "sections": [
+    {
+      "label": "通用 AI 模型与机制研究",
+      "summary": null,
+      "items": [
+        {
+          "title": "OpenAI发布896页BSD秩猜想证明及配套Lean形式化代码",
+          "summary": "OpenAI发布由OpenAI署名的896页BSD秩猜想证明，宣称对有理数域上的每条椭圆曲线，其有理点群秩等于对应L函数在s=1处零点的阶数；论文称此前仅证明秩等于0和1的情形，并采用算术张量几何从代数秩与解析秩两个方向证明不等式。",
+          "sourceName": "新智元 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750233&idx=1&sn=f52f2550c8bde244cde8519a108e43a3&chksm=f09b9cfdfb7b0593e4f30cde42e15bd3e4902a2125f825f118cff5b263138610177f74b9829a&scene=126&sessionid=1797750923",
+          "itemId": "xkhslo3z9ipwvxf3w7ihwbnv1",
+          "available": true
+        },
+        {
+          "title": "从机制可解释性到 LoomFormer：Circuits 的升级之路",
+          "summary": "作者从 Transformer 的 QK/OV circuits 与残差流几何出发，梳理 DCFormer 的层内动态组合、MUDDFormer 的跨层四路动态聚合，以及 LoomFormer 的 head 级动态重连。",
+          "sourceName": "青稞 AI · 公众号 RSS",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247522246&idx=1&sn=b02902e1e0ab59c08fb731cdd8aa22e9",
+          "itemId": "us6x6y9cl6t4f5s9972jvtz35",
+          "available": true
+        },
+        {
+          "title": "MIT 证明三体问题距离预测为 PSPACE-hard，GPT-6.2 Astra 参与证明",
+          "summary": "MIT 两位研究者证明，在输入用分数精确给出、三体共面且观测前不相撞的条件下，预测某一时刻两颗天体距离至少和所有 NP 完全问题一样难，即三体问题为 PSPACE-hard。",
+          "sourceName": "机器之心 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=1&sn=89d35c58c8618f7fce1a1e0770f1a84c&chksm=8550f22a16ab26a9cd408c1753930a2ab0c0b73bf27c7c18277b8555459f5eb82b3905190cb1&scene=126&sessionid=1797741927",
+          "itemId": "wqtwj4hj5hweto49fg2viu9t9",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态生成&3D建模",
+      "summary": null,
+      "items": [
+        {
+          "title": "大学生用 Anthropic 新语言 Rattle 重写 Blender：1.08 MB 引擎 Bob 48 小时获 1.8k Stars",
+          "summary": "大学生开发者 Andrew 发布 MIT 开源项目 Bob，用 Rattle 将 3D 建模、物理光照、路径追踪渲染与动画导出重写为 1.08 MB 零依赖静态单文件，48 小时内获得 1,800+ Stars、157 Forks 和 407 次提交。",
+          "sourceName": "机智流 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDgzMA==&mid=2247571786&idx=3&sn=731f19918a80e615275f9fc3c06b9193&chksm=cfe61566f28bf83e379c6bc29ee877c49f87dda8c1fcb2d66711894ff78c9aa5ee040d75bce1&scene=126&sessionid=1797778844",
+          "itemId": "m86tgfdtk38gug5fwuvuhexdr",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "高效训练、推理与部署",
+      "summary": null,
+      "items": [
+        {
+          "title": "Fermion Research 在 modded-nanogpt 上以 2,265 步训练 GPT-2 创新世界纪录",
+          "summary": "Fermion Research 在 Keller Jordan 的 modded-nanogpt Track 3 优化基准上，以 16 次连续运行将 124M 参数 GPT-2 训练到 3.28 验证损失，共用 2,265 步和 1.188B tokens，较 Karpathy 的 llm.c 少用 8.4 倍数据。",
+          "sourceName": "fermionresearch.com",
+          "sourceUrl": "https://www.fermionresearch.com/research/gpt-2-in-2265-steps/",
+          "itemId": "ywf5a17j635ac0hgpk0815zy5",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态安全、可信与可控性",
+      "summary": null,
+      "items": [
+        {
+          "title": "Anthropic 限制 Claude 参与大模型预训练研究引发社区退订",
+          "summary": "Anthropic 联合创始人兼首席架构师 Sam McCandlish 与官方公告表示，公司自 6 月起在用户不知情时触发 Claude 的安全防护机制，并承认这是错误选择；自 Fable 5.2 起，Anthropic 还故意降低面向公众的模型在语言模型研发中的运行速度。",
+          "sourceName": "编程-v2ex",
+          "sourceUrl": "https://www.v2ex.com/t/1266041#reply5",
+          "itemId": "e7eqru5ciko8bu5ibzxwmqssv",
+          "available": true
+        },
+        {
+          "title": "LiteLLM 12月安全公告：任意虚拟密钥可升级为网关管理员",
+          "summary": "BerriAI 于12月18日发布 LiteLLM Proxy 五份安全公告，其中 GHSA-6g5v-v6mm-qqfv（CVSS 3.1 9.9）利用混合大小写 form Content-Type 绕过请求体检查。",
+          "sourceName": "CSA Labs Research",
+          "sourceUrl": "https://labs.cloudsecurityalliance.org/research/csa-research-note-litellm-december-advisories-admin-takeover/",
+          "itemId": "l69aso3c4rstmc85hkvjcu1kf",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "AI 产业与治理",
+      "summary": null,
+      "items": [
+        {
+          "title": "美国参议院通过 AI 芯片出口管制法案，众议院最早周一表决",
+          "summary": "美国参议院于周日凌晨以一致同意方式通过 AI 芯片出口管制法案 S.6088，众议院最早周一表决。该法案整合 AI Overwatch Act、Chip Security Act 和 MATCH Act：禁止向中国、伊朗、古巴和朝鲜出口最强 AI 芯片，要求先进芯片出口后接受位置核查，并限制芯片制造设备销售。法案此前因国防法案三次被众议院否决而受阻，若众议院通过将送交总统特朗普。",
+          "sourceName": "The Next Web",
+          "sourceUrl": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
+          "itemId": "vpahqkh58hvu9ddk5dhu2hyqv",
+          "available": true
+        },
+        {
+          "title": "OpenAI融资压力加剧，债权人要求缩短贷款期限并加快本金回收",
+          "summary": "知情人士称，OpenAI近期以AI芯片为抵押的融资谈判中，部分贷款机构要求将通常五年的融资期限缩短至最短三年，并在设备租赁期结束前偿清全部债务。",
+          "sourceName": "cnBeta",
+          "sourceUrl": "https://www.cnbeta.com.tw/articles/tech/1591686.htm",
+          "itemId": "e5ygr3cmcdm02x1fyfv8bio6m",
+          "available": true
+        },
+        {
+          "title": "开源社区推出「MIT+No Claude」许可证，800+仓库已采用",
+          "summary": "开源社区在 GitHub 发布 MITNC（MIT + NO CLAUDE）许可证，允许免费使用、修改、分发和商业化代码，但明确排除 Anthropic 及其关联方。",
+          "sourceName": "机器之心 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081774&idx=1&sn=d0bb97f7dfed1cb73419d20dab70a830&chksm=85923c7e831a55af6e21731a0d116994125eedef537f78af00877cdbde1c23baaa9a7f39356e&scene=126&sessionid=1797757214",
+          "itemId": "wnfzd83xydq59cjdb5y1bfug6",
+          "available": true
+        },
+        {
+          "title": "安娜档案馆落幕：它曾是所有大模型的书库",
+          "summary": "安娜档案馆是一个电子书和学术论文搜索引擎，12月16日首页搜索框被告别信取代，团队称遭遇执法行动后无法登录服务器、访问数据，也无法继续运营。站点收录超过7200万本书和2.39亿篇学术论文，2024年档案库接近1PB；此前因盗版接连诉讼，Spotify联合三大唱片公司、企鹅兰登和爱思唯尔等出版商起诉后，法院作出缺席判决并合计判赔约3.42亿美元。",
+          "sourceName": "凤凰网",
+          "sourceUrl": "https://tech.ifeng.com/c/8z0gyeDT72t",
+          "itemId": "ytqd3d7jdh07q71jvyk39vzrf",
+          "available": true
+        },
+        {
+          "title": "谷歌AI核心层大换血：布林直接掌管TPU算力分配，Gemini三位技术掌门接连离职",
+          "summary": "新智元援引外媒调查称，谷歌联合创始人谢尔盖·布林在2026年6月中旬的一个周六临时召开电话会，重新划分全公司算力优先级，导致Gemini团队部分前沿研究项目的芯片配额被抽走；随后Gemini三位核心技术掌门Noam Shazeer、John Jumper和Jeff Dean相继离开谷歌，分别加入OpenAI、Anthropic，并联合创办Discovery Loop。",
+          "sourceName": "新智元 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750233&idx=2&sn=ff6f4aeb3e2481f40f82c97bbfc0575e&chksm=f0a70c2e0405580c9d8b9a31a2d7779b4b45addcb69aaa51fb6d6ff7f58fbbcbd9ffafe80f78&scene=126&sessionid=1797750923",
+          "itemId": "e33vbn81f9x22s4yt63jwbfwh",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "title": "OpenAI Skydive 技术拆解：持续音视频流与双层安全探针",
+      "summary": "OpenAI 在 ChatGPT macOS 桌面应用中推出实时电脑使用界面 Skydive，响应速度最高提升 26 倍。它以持续桌面视频流和音频 token 流取代旧式截图循环，使模型能在用户说话时继续接收画面并执行动作；开源社区已出现 Freefall 和基于 DeepSeek-V4.1-Flash-1214 的 MiniSkydive。",
+      "sourceName": "PaperAgent · 公众号 RSS",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247514656&idx=1&sn=eb17e2e4580c334a551558f0d8a4b2fb",
+      "itemId": "vsjlznanfivazkygbv6y8cu1z",
+      "available": true
+    },
+    {
+      "title": "Splash 1.9.0 发布：支持 Muse Glimmer 1.5 30B、64 路并发与 SSD 缓存优化",
+      "summary": "Splash 1.9.0 发布，可运行 Muse Glimmer 1.5 30B，支持 1M token 上下文、图像、视频、LoRA 和可配置 thinking budget，并允许通过 Chat Completions 发送不超过 64 MiB 的 MP4 或 QuickTime 视频。",
+      "sourceName": "incoai/splash",
+      "sourceUrl": "https://github.com/incoai/splash/releases/tag/1.9.0",
+      "itemId": "p8pnl4zs3d05lfghll8y999z8",
+      "available": true
+    },
+    {
+      "title": "3AGameFactory-VFX：用上万棵特效树让模型学会生成可编辑游戏特效",
+      "summary": "北京大学联合南洋理工大学、东北大学、Unity China 和快手等机构发布论文《3AGameFactory-VFX: Recovering Executable Effect Trees from Text and Video》，把特效生成定义为从文字描述或参考视频反解封闭词表特效树，再由确定性执行器编译为 UE、Unity、Godot 原生特效。",
+      "sourceName": "机器之心 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081708&idx=2&sn=c4e07a7741fb3955ea7ff2662425b40b&chksm=8507b62b8ad85c9315338f4c234bf50bd7ef4b6109cd304162f026c57d26cf9995d45998e265&scene=126&sessionid=1797726634",
+      "itemId": "w3i2fugy6nbp53wbgh4e8y8bc",
+      "available": true
+    },
+    {
+      "title": "万物求索开源 WorldSeek-Embedding-Mini：面向存储受限场景的 196 MB 图文嵌入模型",
+      "summary": "万物求索（WorldSeek）开源 WorldSeek-Embedding-Mini，一个 196 MB 的文本–图像嵌入模型，在 MMEB-V2 的 36 个图像任务上取得 60.8 的平均 Hit@1，比体积为它 4.5 倍的 bf16 源模型 EmbeddingGemma 2 的公开分数高 3.5 分。",
+      "sourceName": "魔搭 ModelScope 社区 · 公众号 RSS",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247517080&idx=1&sn=a58f040935bc54c534b849e786393109",
+      "itemId": "m2e9dzzm7cadv7oo47jbeth9w",
+      "available": true
+    },
+    {
+      "title": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
+      "summary": "优必选推出 Thinker-RSI 框架，将递归自我改进引入人形机器人全身控制：机器人在行动前预测世界变化，执行中根据实测结果纠错，智能体 Astra 可借助多模态记忆调取过去成功操作的关键画面与检查方法。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/044/790.htm",
+      "itemId": "ojnxe0b11jot4c948ppnzqtic",
+      "available": true
+    },
+    {
+      "title": "NeurIPS 2026｜AES 用熵定位思维转折点，让 DeepSeek-R1 蒸馏模型输出减半且更准",
+      "summary": "哈尔滨工业大学（深圳）SMULL 实验室在 NeurIPS 2026 论文 Adaptive Entropy-Sparing（AES）中提出，基于 GRPO 用 token 级条件熵定位思维转折词，只削减超长正确轨迹后缀中高熵位置的信用，避免整条长度惩罚误伤必要推导。",
+      "sourceName": "机器之心 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081733&idx=2&sn=677f5b90346d639f793c84d250955773&chksm=8537e3e7b7122f0972b316db0bc7b8d997d766d41c45cd8a782ba52dcb0f7947c2bd0053cee7&scene=126&sessionid=1797757214",
+      "itemId": "x6gq2zs77fbsm9h1vvsh9cuk3",
+      "available": true
+    },
+    {
+      "title": "华为盘古开源昇腾三大核心算子，A3最高加速3.5倍",
+      "summary": "华为盘古团队开源升级的盘古算子库，将Indexer、SFA和mHC三大核心算子在昇腾生态上重写，并在Atlas A3上实现2至3.5倍加速；mHC在昇腾950上相比三段式FP32方案达到3.34倍加速。",
+      "sourceName": "量子位 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971343&idx=1&sn=a1ee34fea266470c783d2cbe838fe04c&chksm=e9f76a067265aaed5668d6a41a2d0520f5dcd69c3dc43ce0aee460d222ef474b4aea8a12e8be&scene=126&sessionid=1797750022",
+      "itemId": "bdsjijovzkiknzcvakc0xhgqs",
+      "available": true
+    },
+    {
+      "title": "英伟达发布开源森林路径追踪演示，RTX Mega Geometry技术实时渲染6000万株动态植物",
+      "summary": "英伟达发布开源技术演示，以路径追踪方式实时渲染25平方公里森林，其中超过6000万株植物在风中独立摆动。该演示基于RTX Mega Geometry技术，通过几何体复用、不透明度微映射和分区式顶层加速结构，将细节层级资源、实例和加速结构所需内存降至原来的八分之一，并使帧时间缩短25%。",
+      "sourceName": "cnBeta",
+      "sourceUrl": "https://www.cnbeta.com.tw/articles/science/1591704.htm",
+      "itemId": "bobj53hz4h9l152kw6me2y4kv",
+      "available": true
+    },
+    {
+      "title": "Blacklight Science 用 AI 扫描逾百万篇论文，发现 500 篇论文将随机数呈现为实测数据",
+      "summary": "学术研究诚信初创公司 Blacklight Science 利用 AI 扫描逾 100 万篇论文，发现 500 篇论文中的“实验量测数据”与常见默认种子值随机数生成器输出完全相符，并在其中发现数千个将随机数生成数据充当真实数据的示例。",
+      "sourceName": "科技新报 AI",
+      "sourceUrl": "https://technews.tw/2026/12/20/blacklight-finds-500-papers-presenting-random-numbers-as-measured-data/",
+      "itemId": "lep2yob4qezlfouk77eg2kfez",
+      "available": true
+    },
+    {
+      "title": "AI存储芯片涨价如何把非洲消费者推回功能机时代",
+      "summary": "Omdia数据显示，2025年第三季度非洲智能手机出货量同比下降40%至1370万部，低于100美元机型的出货量下降近70%，平均售价升至222美元，功能机出货量增长27%；AI数据中心对HBM、企业级SSD等存储产品的需求，使4GB+64GB存储组合的采购成本到2026年底超过80美元，并推动厂商评估从旧手机主板回收和重新植球存储芯片。",
+      "sourceName": "虎嗅",
+      "sourceUrl": "https://www.huxiu.com/article/4915001.html",
+      "itemId": "iz8fbxrh70hmclo7lo7jn1xcq",
+      "available": true
+    }
+  ]
+}

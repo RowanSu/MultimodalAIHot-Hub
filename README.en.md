@@ -30,13 +30,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="news"></a>
 
 <!-- today:start -->
-## Daily digest · 2026-12-20
+## Daily digest · 2026-12-21
 
-- Google DeepMind releases CellGemma, a model for predicting cellular responses　<sub>Google Developers</sub>
-- ByteDance's Anew Labs completed a wet-lab reinforcement-learning loop, and AnewMind's de novo designed cyclic peptides were experimentally validated.　<sub>Qingke AI</sub>
-- Google DeepMind released EmbeddingGemma for Biomedicine, an open model for medicine.　<sub>Forschung und Wissen</sub>
+- OpenAI releases a 896-page proof of the BSD rank conjecture, along with accompanying Lean formalization code　<sub>AI Era</sub>
+- Student rewrites Blender with Anthropic’s new language Rattle: 1.08 MB engine Bob gains 1.8k stars in 48 hours　<sub>Jizhiliu</sub>
+- Fermion Research sets a new world record for training GPT-2 in 2,265 steps on modded-nanogpt　<sub>fermionresearch.com</sub>
 
-[Read the full digest](https://mmaihot.com/en/daily/2026-12-20)
+[Read the full digest](https://mmaihot.com/en/daily/2026-12-21)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-21
 
-1. [Anthropic's next-generation Opus blocks LLM pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>45 sources · 64 reports</sub>
-2. [OpenAI releases a proof of the BSD rank conjecture, verified by Lean.](<https://mmaihot.com/en/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>17 sources · 20 reports</sub>
-3. [Google releases Gemini Helium to succeed Hydrogen, reducing output tokens by more than 40%](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>29 sources · 84 reports</sub>
-4. [Meta Open-Sources Muse Glimmer 1.5: 30B Multimodal Model Runs Locally on a Single GPU](<https://mmaihot.com/en/story/a9c2b4d8-26c1-4b15-ba4d-cf14cea7c10b>)　<sub>19 sources · 29 reports</sub>
-5. [Neel Nanda, DeepMind's head of interpretability, has resigned to join METR.](<https://mmaihot.com/en/story/1b176a81-cdcb-4e65-b5c6-172ab8982148>)　<sub>19 sources · 21 reports</sub>
+1. [Anthropic’s blocking of LLM pretraining research in the next Opus model sparks industry backlash](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>47 sources · 70 reports</sub>
+2. [U.S. Senate Passes Package of AI Chip Export Control Bills](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>18 sources · 20 reports</sub>
+3. [OpenAI releases a proof of the BSD rank conjecture; Lean checks it, but the mathematical community still needs to review it](<https://mmaihot.com/en/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>19 sources · 24 reports</sub>
+4. [Meta Open-Sources Muse Glimmer 1.5: 30B Multimodal Model Runs Locally on a Single GPU](<https://mmaihot.com/en/story/a9c2b4d8-26c1-4b15-ba4d-cf14cea7c10b>)　<sub>20 sources · 34 reports</sub>
+5. [Meta launches Interests connector for Muse, personalizing ads through conversation summaries](<https://mmaihot.com/en/story/688438bc-6410-4a89-a74e-61497d33ee57>)　<sub>15 sources · 16 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
