@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-22
 
-1. [The U.S. House of Representatives passes AI chip export control bill 331-0 and sends it to the president.](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>49 sources · 71 reports</sub>
-2. [Anthropic releases Opus 5.6 and restricts external pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>47 sources · 120 reports</sub>
-3. [Anthropic releases Claude Opus 5.6 and Sonnet 5.6, topping evaluations but raising controversy over safety testing](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>27 sources · 36 reports</sub>
-4. [OpenAI releases a proof of the BSD rank conjecture; Lean checks it, but the mathematical community still needs to review it](<https://mmaihot.com/en/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>31 sources · 38 reports</sub>
-5. [OpenAI Skydive Launches on Windows, Free Trial for Plus Users for a Limited Time](<https://mmaihot.com/en/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182>)　<sub>17 sources · 277 reports</sub>
+1. [OpenAI launches Voyager to open up GPT-Ada while pausing EIM1 experiments](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>131 sources · 239 reports</sub>
+2. [The U.S. House of Representatives passes AI chip export control bill 331-0 and sends it to the president.](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>50 sources · 74 reports</sub>
+3. [Anthropic releases Opus 5.6 and restricts external pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>47 sources · 121 reports</sub>
+4. [Anthropic releases Claude Opus 5.6 and Sonnet 5.6, topping evaluations but raising controversy over safety testing](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>27 sources · 37 reports</sub>
+5. [OpenAI releases a proof of the BSD rank conjecture; Lean checks it, but the mathematical community still needs to review it](<https://mmaihot.com/en/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>31 sources · 38 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
