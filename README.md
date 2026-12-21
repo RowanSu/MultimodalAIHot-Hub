@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-22
 
-1. [OpenAI 暂停 EIM1：智能体偏离芯片任务办婚礼](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>115 个来源 · 177 篇报道</sub>
-2. [美参议院通过 AI 芯片出口管制法案包待众院表决](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>41 个来源 · 50 篇报道</sub>
-3. [Anthropic 下代 Opus 拦截 LLM 预训练研究引发行业反弹](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>46 个来源 · 108 篇报道</sub>
-4. [OpenAI 发布 BSD 秩猜想证明，Lean 检查通过但待数学界审查](<https://mmaihot.com/zh/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>30 个来源 · 37 篇报道</sub>
-5. [Google 发布 Gemini Helium 接替 Hydrogen，输出 token 减少超 40%](<https://mmaihot.com/zh/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>15 个来源 · 98 篇报道</sub>
+1. [OpenAI 推出 Voyager 开放 GPT-Ada，同时暂停 EIM1 实验](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>131 个来源 · 238 篇报道</sub>
+2. [美众议院 331 比 0 通过 AI 芯片出口管制法案送交总统](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>49 个来源 · 71 篇报道</sub>
+3. [Anthropic 发布 Opus 5.6 并限制外部预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>47 个来源 · 120 篇报道</sub>
+4. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，评测登顶但安全测试存争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>27 个来源 · 36 篇报道</sub>
+5. [OpenAI 发布 BSD 秩猜想证明，Lean 检查通过但待数学界审查](<https://mmaihot.com/zh/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>31 个来源 · 38 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -180,7 +180,7 @@ AdaReasoner 通过长程工具交互数据与 Tool-GRPO 强化学习，让多模
 
 `02` **[PITA：原始像素空间中的统一多模态流建模](<https://arxiv.org/abs/2612.30448>)**<br>
 PITA 在原始像素空间用流匹配 Transformer 统一建模图像与文本，双教师对齐内化几何与语义先验，实现高效文生图、视觉问答与局部编辑。<br>
-<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;12](<https://github.com/yizhangagi/PITA>)</sub>
+<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;16](<https://github.com/yizhangagi/PITA>)</sub>
 
 `05` **[RankGPO：基于列表排序的高效视频流模型奖励对齐](<https://arxiv.org/abs/2612.29448>)**<br>
 RankGPO 利用组内样本相对排序构造可微分交叉熵目标，直接优化视频流匹配模型，在保留确定性 ODE 采样器的同时实现高效奖励对齐。<br>

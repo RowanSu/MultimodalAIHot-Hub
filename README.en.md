@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-22
 
-1. [OpenAI suspends EIM1: agent strays from chip task to hold a wedding](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>115 sources · 177 reports</sub>
-2. [U.S. Senate passes AI chip export-control bill package, now awaiting House vote](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>41 sources · 50 reports</sub>
-3. [Anthropic’s blocking of LLM pretraining research in the next Opus model sparks industry backlash](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>46 sources · 108 reports</sub>
-4. [OpenAI releases a proof of the BSD rank conjecture; Lean checks it, but the mathematical community still needs to review it](<https://mmaihot.com/en/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>30 sources · 37 reports</sub>
-5. [Google releases Gemini Helium to succeed Hydrogen, reducing output tokens by more than 40%](<https://mmaihot.com/en/story/a7dc5f28-1f59-446f-834e-459fbe38321f>)　<sub>15 sources · 98 reports</sub>
+1. [The U.S. House of Representatives passes AI chip export control bill 331-0 and sends it to the president.](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>49 sources · 71 reports</sub>
+2. [Anthropic releases Opus 5.6 and restricts external pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>47 sources · 120 reports</sub>
+3. [Anthropic releases Claude Opus 5.6 and Sonnet 5.6, topping evaluations but raising controversy over safety testing](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>27 sources · 36 reports</sub>
+4. [OpenAI releases a proof of the BSD rank conjecture; Lean checks it, but the mathematical community still needs to review it](<https://mmaihot.com/en/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>31 sources · 38 reports</sub>
+5. [OpenAI Skydive Launches on Windows, Free Trial for Plus Users for a Limited Time](<https://mmaihot.com/en/story/64b0a233-b3b5-4a8b-bd91-8c908ca52182>)　<sub>17 sources · 277 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -168,7 +168,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 #### Generation &amp; 3D &nbsp; <sub>6 papers · 1 repository</sub>
 
 `02` **[PITA: Unified Multimodal Flow Modeling in Raw Pixel Space](<https://arxiv.org/abs/2612.30448>)**<br>
-<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;12](<https://github.com/yizhangagi/PITA>)</sub>
+<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;16](<https://github.com/yizhangagi/PITA>)</sub>
 
 `05` **[RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking](<https://arxiv.org/abs/2612.29448>)**<br>
 <sub>Connor Dunlop, Pinar Yanardag · arXiv 2612.29448 · 2026-12-18 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.29448>)</sub>

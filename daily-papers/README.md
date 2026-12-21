@@ -22,7 +22,7 @@
 
 ### 生成与 3D 建模　<sub>[140 条 · JSON](topics/generation.json)</sub>
 
-- 2026-12-22 · [PITA：原始像素空间中的统一多模态流建模](<https://arxiv.org/abs/2612.30448>) · [GitHub ★&nbsp;12](<https://github.com/yizhangagi/PITA>)
+- 2026-12-22 · [PITA：原始像素空间中的统一多模态流建模](<https://arxiv.org/abs/2612.30448>) · [GitHub ★&nbsp;16](<https://github.com/yizhangagi/PITA>)
 - 2026-12-22 · [RankGPO：基于列表排序的高效视频流模型奖励对齐](<https://arxiv.org/abs/2612.29448>)
 - 2026-12-22 · [3D Point Splatting 用于毫米波雷达新视角合成](<https://openreview.net/pdf?id=d7DxwkjIJi>)
 
