@@ -1,5 +1,381 @@
 [
   {
+    "id": "arxiv:2612.29796",
+    "kind": "arxiv",
+    "title": "Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning",
+    "titleZh": "Ansight：答案敏感、空间多样的视觉token剪枝",
+    "line": "利用答案敏感度指导视觉token选择，结合空间覆盖与特征多样性，在大幅减少token的同时保持性能。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.29796",
+    "date": "2026-12-21",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-21T10:25:22.920116+00:00",
+    "url": "https://arxiv.org/abs/2612.29796",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.29796",
+    "authors": [
+      "Peyman Gholami",
+      "Robert Xiao",
+      "Leonid Sigal"
+    ],
+    "arxivId": "2612.29796",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.29796",
+        "likes": 1,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-21T11:10:28.301Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2511.15311",
+    "kind": "arxiv",
+    "title": "Adapt-As-You-Walk Through the Clouds: Training-Free Online Test-Time Adaptation of 3D Vision-Language Foundation Models",
+    "titleZh": "边走边适应云端：3D视觉语言基础模型的免训练在线测试时自适应",
+    "line": "提出免训练在线测试时自适应方法Uni-Adapter，用动态原型缓存缓解3D视觉语言模型的分布偏移。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:06:59.216471+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37888",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.15311",
+    "authors": [
+      "Mehran Tamjidi",
+      "Hamidreza Dastmalchi",
+      "Mohammadreza Alimoradijazi",
+      "Ali Cheraghian",
+      "Aijun An",
+      "Morteza Saberi"
+    ],
+    "arxivId": "2511.15311",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37888",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.15311",
+        "likes": 8,
+        "views": 125,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T10:12:05.507Z"
+      },
+      "paperLinks": {
+        "arxivId": "2511.15311",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37888",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-22"
+  },
+  {
+    "id": "title:b5e7b57d83df0f3764040ae213f2462887cc4a5ee4d071dab134893c173fe0ee",
+    "kind": "conference",
+    "title": "Adapting In-context Generation for Enhanced Composed Image Retrieval",
+    "titleZh": "适配上下文生成以增强组合图像检索",
+    "line": "提出DAIG，利用预训练T2I模型的上下文生成能力合成三元组，并以两阶段框架提升少样本组合图像检索性能。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:20.010227+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Adapting_In-context_Generation_for_Enhanced_Composed_Image_Retrieval_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3Ab5e7b57d83df0f3764040ae213f2462887cc4a5ee4d071dab134893c173fe0ee",
+    "authors": [
+      "Li, Haiwen",
+      "Chen, Zining",
+      "Liu, Delong",
+      "Hou, Zhaohui",
+      "Zhao, Zhicheng",
+      "Su, Fei"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Adapting_In-context_Generation_for_Enhanced_Composed_Image_Retrieval_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Adapting_In-context_Generation_for_Enhanced_Composed_Image_Retrieval_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:50:28.545Z",
+        "repository": "JThuge/DAIG"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2512.13511",
+    "kind": "arxiv",
+    "title": "Adapting MLLMs for Nuanced Video Retrieval",
+    "titleZh": "适配MLLM以实现细微视频检索",
+    "line": "将生成式MLLM改造为嵌入模型，仅用文本对比学习训练，在细微视频检索基准上达到最优。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:52.175378+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4382.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2512.13511",
+    "authors": [
+      "Piyush Nitin Bagad",
+      "Andrew Zisserman"
+    ],
+    "arxivId": "2512.13511",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4382.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2512.13511",
+        "likes": 12,
+        "views": 286,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T16:19:11.080Z"
+      },
+      "paperLinks": {
+        "arxivId": "2512.13511",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4382.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2512.13511",
+        "upvotes": 0,
+        "observedAt": "2026-12-20T21:28:31.968Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2603.22070",
+    "kind": "arxiv",
+    "title": "Adapting Point Cloud Analysis via Multimodal Bayesian Distribution Learning",
+    "titleZh": "通过多模态贝叶斯分布学习实现点云分析自适应",
+    "line": "提出BayesMM，用高斯分布建模文本先验与流式视觉特征并经贝叶斯模型平均融合，实现免训练的点云测试时自适应。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:18.471519+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhu_Adapting_Point_Cloud_Analysis_via_Multimodal_Bayesian_Distribution_Learning_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.22070",
+    "authors": [
+      "Xingyu Zhu",
+      "Liang Yi",
+      "Shuo Wang",
+      "Wenbo Zhu",
+      "Yonglinag Wu",
+      "Beier Zhu",
+      "Hanwang Zhang"
+    ],
+    "arxivId": "2603.22070",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhu_Adapting_Point_Cloud_Analysis_via_Multimodal_Bayesian_Distribution_Learning_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.22070",
+        "likes": 4,
+        "views": 48,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T16:11:56.732Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.22070",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhu_Adapting_Point_Cloud_Analysis_via_Multimodal_Bayesian_Distribution_Learning_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-22"
+  },
+  {
     "id": "arxiv:2612.29152",
     "kind": "arxiv",
     "title": "AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction",

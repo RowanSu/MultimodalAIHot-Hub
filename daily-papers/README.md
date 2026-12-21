@@ -1,6 +1,6 @@
 # Multimodal AI HOT · 每日论文
 
-**21 期 · 594 条推荐**　[本期速读](../README.md#papers) · [按推荐日下载](#dates) · [arXiv 公告日归档](../papers/README.md)
+**22 期 · 624 条推荐**　[本期速读](../README.md#papers) · [按推荐日下载](#dates) · [arXiv 公告日归档](../papers/README.md)
 
 <a id="topics"></a>
 
@@ -8,31 +8,55 @@
 
 各方向列出最近推荐的 3 篇不同原文。点击标题读论文，点击 JSON 获取该方向的全部记录。
 
-[空间具身](#topic-embodied) · [图文理解](#topic-vision-language) · [生成与 3D 建模](#topic-generation) · [音频语音](#topic-audio) · [通用研究](#topic-foundation) · [视频理解](#topic-video) · [世界模型](#topic-world-model) · [Agent](#topic-agent) · [交叉学科](#topic-interdisciplinary)
+[世界模型](#topic-world-model) · [生成与 3D 建模](#topic-generation) · [空间具身](#topic-embodied) · [Agent](#topic-agent) · [图文理解](#topic-vision-language) · [通用研究](#topic-foundation) · [音频语音](#topic-audio) · [视频理解](#topic-video) · [交叉学科](#topic-interdisciplinary)
 
-<a id="topic-embodied"></a>
+<a id="topic-world-model"></a>
 
-### 空间具身　<sub>[142 条 · JSON](topics/embodied.json)</sub>
+### 世界模型　<sub>[21 条 · JSON](topics/world-model.json)</sub>
 
-- 2026-12-21 · [用于机器人操作的遮挡接触动力学声学视频感知](<https://arxiv.org/abs/2612.28126>)
-- 2026-12-21 · [CrossViewReasoner：面向主动感知的空间推理](<https://arxiv.org/abs/2612.28172>)
-- 2026-12-21 · [依赖引导的划分与调度加速视觉-语言-动作推理](<https://arxiv.org/abs/2612.28082>)
-
-<a id="topic-vision-language"></a>
-
-### 图文理解　<sub>[54 条 · JSON](topics/vision-language.json)</sub>
-
-- 2026-12-21 · [面向增量视觉语言目标检测的 Advantage-Guided Query Policy Optimization](<https://arxiv.org/abs/2612.27992>)
-- 2026-12-21 · [超越以目标为中心的解释：视觉语言模型空间推理的机制视角](<https://arxiv.org/abs/2612.27517>)
-- 2026-12-21 · [CloudCLIP：利用点云进行图像地理定位](<https://arxiv.org/abs/2612.28410>)
+- 2026-12-22 · [Drift-WAM：为单步世界-动作模型定制视频与动作目标](<https://arxiv.org/abs/2612.29867>)
+- 2026-12-22 · [ActWorld：从可探索到可交互世界模型的动作感知记忆](<https://openreview.net/pdf?id=DisAMFjByQ>) · [GitHub ★&nbsp;5](<https://github.com/Steven-Xiong/ActWorld>)
+- 2026-12-22 · [AdaViewPlanner：适配视频扩散模型用于 4D 场景中的视角规划](<https://openreview.net/pdf?id=c2EfS9E5CJ>)
 
 <a id="topic-generation"></a>
 
-### 生成与 3D 建模　<sub>[134 条 · JSON](topics/generation.json)</sub>
+### 生成与 3D 建模　<sub>[140 条 · JSON](topics/generation.json)</sub>
 
-- 2026-12-21 · [Anchor-Conditioned On-Policy Distillation for Concept Erasure in Text-to-Image Generative Models](<https://arxiv.org/abs/2612.28284>) · [GitHub](<https://github.com/Coffeeloveman/AC-OPD>)
-- 2026-12-21 · [CodeWeave：基于代码驱动的数据合成实现统一多模态模型的交错推理](<https://arxiv.org/abs/2612.28943>)
-- 2026-12-21 · [基于降阶线性最优控制的视频生成模型激活引导](<https://openreview.net/pdf?id=jzkIT7ApwP>) · [GitHub](<https://github.com/trustworthyrobotics/la-lqr>)
+- 2026-12-22 · [PITA：原始像素空间中的统一多模态流建模](<https://arxiv.org/abs/2612.30448>) · [GitHub ★&nbsp;12](<https://github.com/yizhangagi/PITA>)
+- 2026-12-22 · [RankGPO：基于列表排序的高效视频流模型奖励对齐](<https://arxiv.org/abs/2612.29448>)
+- 2026-12-22 · [3D Point Splatting 用于毫米波雷达新视角合成](<https://openreview.net/pdf?id=d7DxwkjIJi>)
+
+<a id="topic-embodied"></a>
+
+### 空间具身　<sub>[150 条 · JSON](topics/embodied.json)</sub>
+
+- 2026-12-22 · [WorldMirror 3：基于几何感知稀疏注意力的可扩展前馈三维重建](<https://arxiv.org/abs/2612.30758>)
+- 2026-12-22 · [Uni-MapX：以度量点云作为机器人智能体的共享状态](<https://arxiv.org/abs/2612.22483>) · [GitHub ★&nbsp;4](<https://github.com/zhaolin-Sun-AI/Uni-MapX>)
+- 2026-12-22 · [AeroDive：以 Skydive 作为空中视觉语言导航的零样本飞行员](<https://arxiv.org/abs/2612.30655>) · [GitHub ★&nbsp;14](<https://github.com/Admire-ljb/AeroDive>)
+
+<a id="topic-agent"></a>
+
+### Agent　<sub>[51 条 · JSON](topics/agent.json)</sub>
+
+- 2026-12-22 · [WorldWalker：将具身导航作为通用智能体的子任务](<https://arxiv.org/abs/2612.30215>) · [GitHub ★&nbsp;2](<https://github.com/ZYT-AIM/WorldWalker>)
+- 2026-12-22 · [ARDrive：面向自动驾驶的自适应检索增强生成框架](<https://arxiv.org/abs/2612.29987>)
+- 2026-12-22 · [面向活细胞显微追踪的智能体校对](<https://arxiv.org/abs/2612.30657>)
+
+<a id="topic-vision-language"></a>
+
+### 图文理解　<sub>[57 条 · JSON](topics/vision-language.json)</sub>
+
+- 2026-12-22 · [面向 VistaQA 零样本定位挑战的 VLM 与 SAM 3 流水线](<https://arxiv.org/abs/2612.31126>)
+- 2026-12-22 · [CaRP：解析中的置信度与可靠性](<https://arxiv.org/abs/2612.31361>)
+- 2026-12-22 · [面向上下文情绪识别的自适应动作单元注入](<https://2026.acmmm.org/site/technical-programme.html#:~:text=Adaptive%20Action%20Unit%20Injection%20for%20Context-Based%20Emotion%20Recognition%20with%20Large%20Vision-Language%20Models>)
+
+<a id="topic-foundation"></a>
+
+### 通用研究　<sub>[97 条 · JSON](topics/foundation.json)</sub>
+
+- 2026-12-22 · [Ansight：答案敏感、空间多样的视觉 token 剪枝](<https://arxiv.org/abs/2612.29796>)
+- 2026-12-22 · [边走边适应云端：3D 视觉语言基础模型的免训练在线测试时自适应](<https://ojs.aaai.org/index.php/AAAI/article/view/37888>)
+- 2026-12-22 · [适配上下文生成以增强组合图像检索](<https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Adapting_In-context_Generation_for_Enhanced_Composed_Image_Retrieval_CVPR_2026_paper.pdf>) · [GitHub ★&nbsp;2](<https://github.com/JThuge/DAIG>)
 
 <a id="topic-audio"></a>
 
@@ -42,14 +66,6 @@
 - 2026-12-21 · [Audio-NSP：面向大型音频语言模型的数据中心半自回归生成框架](<https://arxiv.org/abs/2612.28142>)
 - 2026-12-21 · [Chao Phraya ASR：基于公开数据的开源泰语与伊善语语音识别](<https://arxiv.org/abs/2612.28904>)
 
-<a id="topic-foundation"></a>
-
-### 通用研究　<sub>[92 条 · JSON](topics/foundation.json)</sub>
-
-- 2026-12-21 · [AutoFlow：自回归 Normalizing Flows 用于 Next Vector Prediction](<https://arxiv.org/abs/2612.29152>)
-- 2026-12-21 · [不要丢弃弱对齐样本：面向视觉语言模型的对齐感知蒸馏](<https://arxiv.org/abs/2612.28714>)
-- 2026-12-21 · [视觉编码器的激活量化需要前缀寄存器](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9119.pdf>) · [GitHub ★&nbsp;2](<https://github.com/spbob0418/RegCache>)
-
 <a id="topic-video"></a>
 
 ### 视频理解　<sub>[41 条 · JSON](topics/video.json)</sub>
@@ -57,22 +73,6 @@
 - 2026-12-21 · [超越二元选择：面向音视频测试时适应的模糊粒度路由](<https://arxiv.org/abs/2612.28781>)
 - 2026-12-21 · [AdShot：面向视频广告剪辑的多模态大语言模型基准评测](<https://openreview.net/pdf?id=LdyT9DvTWB>) · [GitHub ★&nbsp;1](<https://github.com/ostadabbas/AdShot>)
 - 2026-12-20 · [Act2See：面向视频推理的涌现式主动视觉感知](<https://openaccess.thecvf.com/content/CVPR2026/papers/Q._Act2See_Emergent_Active_Visual_Perception_for_Video_Reasoning_CVPR_2026_paper.pdf>) · [GitHub ★&nbsp;4](<https://github.com/martinmamql/act2see>)
-
-<a id="topic-world-model"></a>
-
-### 世界模型　<sub>[18 条 · JSON](topics/world-model.json)</sub>
-
-- 2026-12-20 · [触觉在环：面向接触丰富操作的层次化视触觉世界动作模型](<https://arxiv.org/abs/2612.13532>) · [GitHub ★&nbsp;53](<https://github.com/bl9cksheep/touch-in-the-loop-code>)
-- 2026-12-20 · [WorldRender：面向代理条件世界建模的多模态多保真度数据集](<https://arxiv.org/abs/2612.11702>) · [GitHub ★&nbsp;155](<https://github.com/TencentARC/WorldRender>)
-- 2026-12-20 · [\$Φ\$-WAM：面向视觉-语言操作、以控制相关转移为条件的潜在世界动作模型](<https://arxiv.org/abs/2612.06836>) · [GitHub ★&nbsp;1](<https://github.com/xieshuaiyang02/Phi-WAM>)
-
-<a id="topic-agent"></a>
-
-### Agent　<sub>[46 条 · JSON](topics/agent.json)</sub>
-
-- 2026-12-20 · [ClickWise：从目标存在到可操作性——GUI grounding 中的点击决策](<https://arxiv.org/abs/2612.11116>) · [GitHub ★&nbsp;3](<https://github.com/yoonsik-park/clickwise>)
-- 2026-12-19 · [向前看，一次说清：从特权求解器计划蒸馏潜在推理用于长程视觉谜题](<https://arxiv.org/abs/2612.15943>) · [GitHub ★&nbsp;2](<https://github.com/AmirAbaskohi/PLAR>)
-- 2026-12-19 · [Robota-RSI：面向机器人使用智能体的统一预训练、整合与后训练框架](<https://arxiv.org/abs/2612.13193>) · [GitHub ★&nbsp;77](<https://github.com/robota-ai/robota>)
 
 <a id="topic-interdisciplinary"></a>
 
@@ -90,6 +90,7 @@
 
 | 推荐日 | 推荐数 | 本期文件 |
 | :--- | ---: | :--- |
+| [2026-12-22](./2026/2026-12-22.md) | 30 | [BibTeX](./2026/2026-12-22.bib) · [JSON](./2026/2026-12-22.json) |
 | [2026-12-21](./2026/2026-12-21.md) | 30 | [BibTeX](./2026/2026-12-21.bib) · [JSON](./2026/2026-12-21.json) |
 | [2026-12-20](./2026/2026-12-20.md) | 30 | [BibTeX](./2026/2026-12-20.bib) · [JSON](./2026/2026-12-20.json) |
 | [2026-12-19](./2026/2026-12-19.md) | 30 | [BibTeX](./2026/2026-12-19.bib) · [JSON](./2026/2026-12-19.json) |

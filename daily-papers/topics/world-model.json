@@ -1,5 +1,236 @@
 [
   {
+    "id": "arxiv:2612.29867",
+    "kind": "arxiv",
+    "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+    "titleZh": "Drift-WAM：为单步世界-动作模型定制视频与动作目标",
+    "line": "Drift-WAM通过定制视频与动作分支目标，实现单步世界动作模型训练，在RoboTwin 2.0等基准上达到92.6%成功率且推理提速3.9倍。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.29867",
+    "date": "2026-12-21",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-21T05:51:19.96298+00:00",
+    "url": "https://arxiv.org/abs/2612.29867",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.29867",
+    "authors": [
+      "Juil Koo",
+      "Jia-Wei Liu",
+      "Fu-Jen Chu",
+      "Shengyi Qian",
+      "Minhyuk Sung",
+      "Zhaoen Su"
+    ],
+    "arxivId": "2612.29867",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.29867",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-21T06:10:30.470Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-21",
+          "rank": 30,
+          "upvotes": 1,
+          "observedAt": "2026-12-21T16:41:15.042Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 30,
+          "upvotes": 1,
+          "observedAt": "2026-12-21T16:41:15.042Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.29867",
+        "upvotes": 1,
+        "observedAt": "2026-12-21T16:41:15.042Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-22"
+  },
+  {
+    "id": "title:aea6a444a2c63946be122d90735fc757ecc248fa77a9e2f7f6572ef0f52e4675",
+    "kind": "arxiv",
+    "title": "ActWorld: From Explorable to Interactive World Model via Action-Aware Memory",
+    "titleZh": "ActWorld：从可探索到可交互世界模型的动作感知记忆",
+    "line": "提出ActWorld交互式世界模型，通过构建10万条交互视频数据集与分层动作感知记忆，在chunk自回归框架内实现导航与物体交互的统一生成。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-20T19:46:03.246074+00:00",
+    "url": "https://openreview.net/pdf?id=DisAMFjByQ",
+    "site": "https://mmaihot.com/papers/title%3Aaea6a444a2c63946be122d90735fc757ecc248fa77a9e2f7f6572ef0f52e4675",
+    "authors": [
+      "Zhexiao Xiong",
+      "Yizhi Song",
+      "Hao Kang",
+      "Qing Yan",
+      "Liming Jiang",
+      "Jenson Yang",
+      "ZHOUJIE FU",
+      "Stathi Fotiadis",
+      "Zichuan Liu",
+      "Bo Liu",
+      "Yiding Yang",
+      "Xin Lu",
+      "Nathan Jacobs"
+    ],
+    "arxivId": "2606.17730",
+    "conferenceUrl": "https://openreview.net/pdf?id=DisAMFjByQ",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.17730",
+        "likes": 49,
+        "views": 679,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-20T23:11:00.178Z"
+      },
+      "paperLinks": {
+        "arxivId": "2606.17730",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "projectUrl": "https://interactwm.github.io/ActWorld"
+      },
+      "conferenceAuthority": "official",
+      "github": {
+        "stars": 5,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-20T21:11:29.259Z",
+        "repository": "Steven-Xiong/ActWorld"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2606.17730",
+        "upvotes": 8,
+        "observedAt": "2026-12-20T20:36:48.641Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2510.10670",
+    "kind": "arxiv",
+    "title": "AdaViewPlanner: Adapting Video Diffusion Models for Viewpoint Planning in 4D Scenes",
+    "titleZh": "AdaViewPlanner：适配视频扩散模型用于4D场景中的视角规划",
+    "line": "提出两阶段范式，将预训练T2V模型适配为4D场景视角规划器，通过相机外参扩散分支提取视角。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:31.366976+00:00",
+    "url": "https://openreview.net/pdf?id=c2EfS9E5CJ",
+    "site": "https://mmaihot.com/papers/arxiv%3A2510.10670",
+    "authors": [
+      "Yu Li",
+      "Menghan Xia",
+      "Gongye Liu",
+      "Jianhong Bai",
+      "Xintao Wang",
+      "Conglang Zhang",
+      "Yuxuan Lin",
+      "Ruihang Chu",
+      "Pengfei Wan",
+      "Yujiu Yang"
+    ],
+    "arxivId": "2510.10670",
+    "conferenceUrl": "https://openreview.net/pdf?id=c2EfS9E5CJ",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2510.10670",
+        "likes": 17,
+        "views": 246,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T19:16:56.035Z"
+      },
+      "paperLinks": {
+        "arxivId": "2510.10670",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=c2EfS9E5CJ",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2510.10670",
+        "upvotes": 20,
+        "observedAt": "2026-12-20T09:33:32.915Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-22"
+  },
+  {
     "id": "arxiv:2612.13532",
     "kind": "arxiv",
     "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",

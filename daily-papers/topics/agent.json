@@ -1,5 +1,391 @@
 [
   {
+    "id": "arxiv:2612.30215",
+    "kind": "arxiv",
+    "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+    "titleZh": "WorldWalker：将具身导航作为通用智能体的子任务",
+    "line": "WorldWalker通过扩展通用编码智能体并结合SFT与闭环强化学习赋予其具身导航能力，在四个导航基准上平均成功率达83.4%。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.30215",
+    "date": "2026-12-21",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-21T02:41:13.953516+00:00",
+    "url": "https://arxiv.org/abs/2612.30215",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.30215",
+    "authors": [
+      "Yang Zhou",
+      "Zixuan Huang",
+      "Sunzhu Li",
+      "Guiyong Zheng",
+      "Zhimin Yang",
+      "Zhengyang Cai",
+      "Yongqiang He",
+      "Shunyu Liu",
+      "Peiliang Li",
+      "Kaixuan Wang",
+      "Xiaozhi Chen",
+      "Yuxiang Cai"
+    ],
+    "arxivId": "2612.30215",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.30215",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-21T03:10:26.168Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-21",
+          "rank": 21,
+          "upvotes": 2,
+          "observedAt": "2026-12-21T16:41:15.042Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 21,
+          "upvotes": 2,
+          "observedAt": "2026-12-21T16:41:15.042Z"
+        }
+      },
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-21T16:10:30.297Z",
+        "repository": "ZYT-AIM/WorldWalker"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.30215",
+        "upvotes": 2,
+        "observedAt": "2026-12-21T16:41:15.042Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.29987",
+    "kind": "arxiv",
+    "title": "ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving",
+    "titleZh": "ARDrive：面向自动驾驶的自适应检索增强生成框架",
+    "line": "ARDrive提出可学习[RAG]token作为动态检索门控，通过两阶段训练优化推理准确性与检索成本的权衡，减少推理延迟与RAG激活。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.29987",
+    "date": "2026-12-21",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-21T10:25:22.847234+00:00",
+    "url": "https://arxiv.org/abs/2612.29987",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.29987",
+    "authors": [
+      "Xiaohan Zhang",
+      "Qihao Peng",
+      "Lun Luo",
+      "Wangping Xu",
+      "Mingxia Chen",
+      "Maochun Luo",
+      "Lizhe Liu",
+      "Si-Yuan Cao",
+      "Hui-liang Shen",
+      "Sheng Yang"
+    ],
+    "arxivId": "2612.29987",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.29987",
+        "likes": 0,
+        "views": 6,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-21T11:10:32.187Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.30657",
+    "kind": "arxiv",
+    "title": "Agentic Proofreading for Live-Cell Microscopy Tracking",
+    "titleZh": "面向活细胞显微追踪的智能体校对",
+    "line": "提出VLM智能体框架，通过工具主动检查细胞形态与轨迹，联合修复分割、连接和分裂错误，并构建追踪修复基准与本地部署模型。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.30657",
+    "date": "2026-12-21",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-21T10:25:22.609667+00:00",
+    "url": "https://arxiv.org/abs/2612.30657",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.30657",
+    "authors": [
+      "Yu Zhou",
+      "Justin Sonneck",
+      "Hang Yin",
+      "Lukas Johanns",
+      "Matthias Gunzer",
+      "Jianxu Chen"
+    ],
+    "arxivId": "2612.30657",
+    "conferenceUrl": null,
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.30657",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-21T12:10:38.928Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2601.18631",
+    "kind": "arxiv",
+    "title": "AdaReasoner: Dynamic Tool Orchestration for Iterative Visual Reasoning",
+    "titleZh": "AdaReasoner：面向迭代视觉推理的动态工具编排",
+    "line": "AdaReasoner通过长程工具交互数据与Tool-GRPO强化学习，让多模态模型学会自主选择与组合工具进行视觉推理。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:14:45.883835+00:00",
+    "url": "https://openreview.net/pdf?id=nUGPEmQ2ut",
+    "site": "https://mmaihot.com/papers/arxiv%3A2601.18631",
+    "authors": [
+      "Mingyang Song",
+      "Haoyu Sun",
+      "Jiawei Gu",
+      "Linjie Li",
+      "Luxin Xu",
+      "Ranjay Krishna",
+      "Yu Cheng"
+    ],
+    "arxivId": "2601.18631",
+    "conferenceUrl": "https://openreview.net/pdf?id=nUGPEmQ2ut",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2601.18631",
+        "likes": 50,
+        "views": 663,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-06T13:11:42.422Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "github": {
+        "stars": 84,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:59:05.274Z",
+        "repository": "ssmisya/AdaReasoner"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2601.18631",
+        "upvotes": 48,
+        "observedAt": "2026-12-20T23:10:59.177Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-22"
+  },
+  {
+    "id": "doi:10.18653/v1/2026.findings-acl.898",
+    "kind": "conference",
+    "title": "AdaTooler-V: Adaptive Tool-Use for Images and Videos",
+    "titleZh": "AdaTooler-V：面向图像与视频的自适应工具使用",
+    "line": "提出AdaTooler-V，用AT-GRPO按工具收益自适应决定是否调用视觉工具，减少盲目调用并提升多模态推理。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:30:39.206253+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.898.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2Fv1%2F2026.findings-acl.898",
+    "authors": [
+      "Chaoyang Wang",
+      "Kaituo Feng",
+      "Dongyang Chen",
+      "Zhongyu Wang",
+      "Zhixun Li",
+      "Sicheng Gao",
+      "Meng Meng",
+      "Xu Zhou",
+      "Manyuan Zhang",
+      "Yuzhang Shang",
+      "Xiangyu Yue"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.898.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.898.pdf"
+      },
+      "github": {
+        "stars": 73,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:08:47.545Z",
+        "repository": "CYWang735/AdaTooler-V"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-22"
+  },
+  {
     "id": "arxiv:2612.11116",
     "kind": "arxiv",
     "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",

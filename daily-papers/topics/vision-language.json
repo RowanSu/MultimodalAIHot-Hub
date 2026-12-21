@@ -1,5 +1,174 @@
 [
   {
+    "id": "arxiv:2612.31126",
+    "kind": "arxiv",
+    "title": "A VLM and SAM 3 Pipeline for the VistaQA Zero-Shot Grounding Challenge",
+    "titleZh": "面向VistaQA零样本定位挑战的VLM与SAM 3流水线",
+    "line": "用Gemini 4 Argon推理加SAM 3分割，在VistaQA上以GROVE 80.61大幅超越最强基线45.53。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.31126",
+    "date": "2026-12-21",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-21T10:25:22.522644+00:00",
+    "url": "https://arxiv.org/abs/2612.31126",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.31126",
+    "authors": [
+      "Beomjin Ahn"
+    ],
+    "arxivId": "2612.31126",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.31126",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-21T12:10:44.780Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-22"
+  },
+  {
+    "id": "arxiv:2612.31361",
+    "kind": "arxiv",
+    "title": "CaRP: Confidence and Reliability in Parsing",
+    "titleZh": "CaRP：解析中的置信度与可靠性",
+    "line": "提出CaRP基准，评估文档解析器在词与块级别的置信度校准、错误区分和高置信错误。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.31361",
+    "date": "2026-12-21",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-21T10:25:22.476227+00:00",
+    "url": "https://arxiv.org/abs/2612.31361",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.31361",
+    "authors": [
+      "Morgan Fung",
+      "Mohammed Wazir Adain",
+      "Ritvik Pandey"
+    ],
+    "arxivId": "2612.31361",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "document",
+        "zh": "文档OCR",
+        "en": "Documents & OCR"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.31361",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-21T12:10:46.465Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-22"
+  },
+  {
+    "id": "title:fbad582f162fadf5e7e7fcad60898861745a2a2e9a4c40140a41b06958ef5093",
+    "kind": "conference",
+    "title": "Adaptive Action Unit Injection for Context-Based Emotion Recognition with Large Vision-Language Models",
+    "titleZh": "面向上下文情绪识别的自适应动作单元注入",
+    "line": "提出免训练AAUI框架，用情绪相关AU阈值过滤面部先验，缓解场景上下文偏置，在EMOTIC零样本达40.32% mAP。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:33:58.890172+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Adaptive%20Action%20Unit%20Injection%20for%20Context-Based%20Emotion%20Recognition%20with%20Large%20Vision-Language%20Models",
+    "site": "https://mmaihot.com/papers/title%3Afbad582f162fadf5e7e7fcad60898861745a2a2e9a4c40140a41b06958ef5093",
+    "authors": [
+      "Jialin Guo",
+      "Mingyan Fan",
+      "Shaoyi Du",
+      "Qidan Zhu",
+      "Ziqi Ma"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Adaptive%20Action%20Unit%20Injection%20for%20Context-Based%20Emotion%20Recognition%20with%20Large%20Vision-Language%20Models",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Adaptive%20Action%20Unit%20Injection%20for%20Context-Based%20Emotion%20Recognition%20with%20Large%20Vision-Language%20Models"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-22"
+  },
+  {
     "id": "arxiv:2612.27992",
     "kind": "arxiv",
     "title": "Advantage-Guided Query Policy Optimization for Incremental Vision-Language Object Detection",
