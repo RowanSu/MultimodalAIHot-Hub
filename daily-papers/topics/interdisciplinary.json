@@ -1,5 +1,83 @@
 [
   {
+    "id": "title:2ca8556636cfef3764f20c84ebb23e8b1f592708476303913dbe718cc3c23647",
+    "kind": "arxiv",
+    "title": "MindShape: Superquadric-Constrained High-Fidelity 3D Reconstruction from fMRI",
+    "titleZh": "MindShape：基于超二次曲面约束的fMRI高保真3D重建",
+    "line": "提出MindShape，将超二次曲面几何作为显式结构约束，联合语义描述条件化fMRI三维重建，提升几何一致性与语义保真度。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-12-22",
+    "dateType": "arxiv-announced",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:52.75571+00:00",
+    "url": "https://openreview.net/pdf?id=t5aqllPnlD",
+    "site": "https://mmaihot.com/papers/title%3A2ca8556636cfef3764f20c84ebb23e8b1f592708476303913dbe718cc3c23647",
+    "authors": [
+      "Xiaoquan Shen",
+      "Ming Li",
+      "Jianxiong Gao",
+      "Jiaxuan Chen",
+      "Xiangru Huang",
+      "Yanwei Fu",
+      "Gang Pan"
+    ],
+    "arxivId": "2612.35022",
+    "conferenceUrl": "https://openreview.net/pdf?id=t5aqllPnlD",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.35022",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T13:10:50.666Z"
+      },
+      "paperLinks": {
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-23"
+  },
+  {
     "id": "arxiv:2603.00667",
     "kind": "arxiv",
     "title": "Act Like a Pathologist: Tissue-Aware Whole Slide Image Reasoning",

@@ -1,5 +1,190 @@
 [
   {
+    "id": "arxiv:2612.33569",
+    "kind": "arxiv",
+    "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+    "titleZh": "Embodied Studio：基于智能体驱动任务生成的机器人使用智能体评测",
+    "line": "提出智能体驱动的Embodied Studio平台，将任务描述转化为可执行仿真任务，并构建RoboCha-40基准评测机器人操作与多机器人协作。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.33569",
+    "date": "2026-12-22",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-22T06:41:20.313263+00:00",
+    "url": "https://arxiv.org/abs/2612.33569",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.33569",
+    "authors": [
+      "Shuai Yang",
+      "Tianyu Wang",
+      "Jiuxiang Gu",
+      "Shaoteng Liu",
+      "Hanwen Jiang",
+      "Haodong Li",
+      "Xiangyan Liu",
+      "Tong Wu",
+      "Chongjian Ge"
+    ],
+    "arxivId": "2612.33569",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.33569",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T07:10:26.568Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-22",
+          "rank": 21,
+          "upvotes": 7,
+          "observedAt": "2026-12-22T20:41:30.620Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 37,
+          "upvotes": 7,
+          "observedAt": "2026-12-22T20:41:30.620Z"
+        }
+      },
+      "github": {
+        "stars": 5,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-22T18:10:45.259Z",
+        "repository": "YS-IMTech/EmbodiedStudio"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.33569",
+        "upvotes": 7,
+        "observedAt": "2026-12-22T20:41:30.620Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.32063",
+    "kind": "arxiv",
+    "title": "Reframing GUI Grounding as Intent-Level Object Detection",
+    "titleZh": "将GUI定位重构为意图级目标检测",
+    "line": "提出IntentLoc模型，将GUI定位重构为意图级目标检测，在四个基准上平均提升10.6点，并引入Atypical-GUI-Bench评测鲁棒性。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.32063",
+    "date": "2026-12-22",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-22T04:25:33.104281+00:00",
+    "url": "https://arxiv.org/abs/2612.32063",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.32063",
+    "authors": [
+      "Sunqi Fan",
+      "Lingshan Chen",
+      "Shilong Liu",
+      "Xin Lai",
+      "Chengquan Zhang",
+      "Zhiguang Liu",
+      "Meng-Hao Guo",
+      "Shi-Min Hu"
+    ],
+    "arxivId": "2612.32063",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.32063",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T05:10:55.926Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-22",
+          "rank": 29,
+          "upvotes": 4,
+          "observedAt": "2026-12-22T20:41:30.620Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 48,
+          "upvotes": 4,
+          "observedAt": "2026-12-22T20:41:30.620Z"
+        }
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-22T20:10:39.719Z",
+        "repository": "fansunqi/IntentLoc"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.32063",
+        "upvotes": 4,
+        "observedAt": "2026-12-22T20:41:30.620Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-23"
+  },
+  {
     "id": "arxiv:2612.30215",
     "kind": "arxiv",
     "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",

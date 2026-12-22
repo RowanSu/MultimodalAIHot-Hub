@@ -1,5 +1,82 @@
 [
   {
+    "id": "arxiv:2512.00953",
+    "kind": "arxiv",
+    "title": "Adaptive Evidential Learning for Temporal-Semantic Robustness in Moment Retrieval",
+    "titleZh": "面向时刻检索时序-语义鲁棒性的自适应证据学习",
+    "line": "提出DEMR框架，用反射翻转融合与查询重建降低不确定性偏差，提升视频时刻检索的鲁棒性与可解释性。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:06:56.35866+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37414",
+    "site": "https://mmaihot.com/papers/arxiv%3A2512.00953",
+    "authors": [
+      "Haojian Huang",
+      "Kaijing Ma",
+      "Jin Chen",
+      "Haodong Chen",
+      "Zhou Wu",
+      "Xianghao Zang",
+      "Han Fang",
+      "Chao Ban",
+      "Hao Sun",
+      "Mulin Chen",
+      "Zhongjiang He"
+    ],
+    "arxivId": "2512.00953",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37414",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2512.00953",
+        "likes": 2,
+        "views": 42,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T11:13:03.504Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "github": {
+        "stars": 12,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:54:35.376Z",
+        "repository": "KaijingOfficial/DEMR"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-23"
+  },
+  {
     "id": "arxiv:2612.28781",
     "kind": "arxiv",
     "title": "Beyond Binary Selection: Fuzzy Granular Routing for Audio-Visual Test-Time Adaptation",

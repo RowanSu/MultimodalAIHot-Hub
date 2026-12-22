@@ -1,5 +1,189 @@
 [
   {
+    "id": "arxiv:2511.10292",
+    "kind": "arxiv",
+    "title": "Adaptive Residual-Update Steering for Low-Overhead Hallucination Mitigation in Large Vision-Language Models",
+    "titleZh": "自适应残差更新引导：面向大型视觉语言模型低开销幻觉缓解",
+    "line": "提出RUDDER框架，从预填充残差更新提取视觉证据方向并在解码时自适应注入，以低开销缓解LVLM幻觉。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:25.374942+00:00",
+    "url": "https://proceedings.mlr.press/v306/zou26e.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.10292",
+    "authors": [
+      "Zhengtao Zou",
+      "Ya Gao",
+      "Jiarui Guan",
+      "Bin Li",
+      "Pekka Marttinen"
+    ],
+    "arxivId": "2511.10292",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/zou26e.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.10292",
+        "likes": 9,
+        "views": 157,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T14:12:01.830Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:54:07.760Z",
+        "repository": "Akko000/RUDDER-Residual-Update-Directed-DEcoding-Regulation-"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "title:f3f329a3639a7a6428b6318259ff7836fa691b3ea14f9879e1a97f65b4bb0cda",
+    "kind": "conference",
+    "title": "Adaptive Semantic Topological Alignment for Class-Incremental Facial Expression Recognition",
+    "titleZh": "面向类增量表情识别的自适应语义拓扑对齐",
+    "line": "提出ASTA方法，借助CLIP对齐表情语义拓扑，缓解类增量表情识别中的灾难性遗忘。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:33:58.890172+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Adaptive%20Semantic%20Topological%20Alignment%20for%20Class-Incremental%20Facial%20Expression%20Recognition",
+    "site": "https://mmaihot.com/papers/title%3Af3f329a3639a7a6428b6318259ff7836fa691b3ea14f9879e1a97f65b4bb0cda",
+    "authors": [
+      "Leying Jiang",
+      "Xiaokun Li",
+      "Yan Yan",
+      "Jing-Hao Xue",
+      "Kangyi Dai",
+      "Hanzi Wang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Adaptive%20Semantic%20Topological%20Alignment%20for%20Class-Incremental%20Facial%20Expression%20Recognition",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Adaptive%20Semantic%20Topological%20Alignment%20for%20Class-Incremental%20Facial%20Expression%20Recognition"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "doi:10.18653/v1/2026.acl-industry.85",
+    "kind": "conference",
+    "title": "Adaptive Weighted Proxy Tuning: Efficient Gray-Box Steering for Image Captioning.",
+    "titleZh": "自适应加权代理调优：面向图像描述的高效灰盒引导",
+    "line": "提出AWPT灰盒引导框架，用权重预测器动态混合大模型、专家与反专家的logit，实现高效图像描述适配。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:30:38.422082+00:00",
+    "url": "https://aclanthology.org/2026.acl-industry.85.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2Fv1%2F2026.acl-industry.85",
+    "authors": [
+      "Nafew Azim",
+      "Fuad Rahman",
+      "Nabeel Mohammed"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.acl-industry.85.pdf",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.acl-industry.85.pdf"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-23"
+  },
+  {
     "id": "arxiv:2612.31126",
     "kind": "arxiv",
     "title": "A VLM and SAM 3 Pipeline for the VistaQA Zero-Shot Grounding Challenge",

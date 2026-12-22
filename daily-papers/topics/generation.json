@@ -1,5 +1,240 @@
 [
   {
+    "id": "arxiv:2612.33102",
+    "kind": "arxiv",
+    "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
+    "titleZh": "DNPMorph：基于直接噪声路径优化的平滑一致扩散变形",
+    "line": "提出DNPMorph，直接优化扩散变形的噪声潜变量路径，在四个基准上取得更优平滑度与FID。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.33102",
+    "date": "2026-12-22",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-22T04:25:32.380265+00:00",
+    "url": "https://arxiv.org/abs/2612.33102",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.33102",
+    "authors": [
+      "Harel Mendelman",
+      "Or Ronai",
+      "Ronen Talmon",
+      "Tomer Michaeli"
+    ],
+    "arxivId": "2612.33102",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.33102",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T06:10:33.914Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-22",
+          "rank": 34,
+          "upvotes": 3,
+          "observedAt": "2026-12-22T20:41:30.620Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 56,
+          "upvotes": 3,
+          "observedAt": "2026-12-22T20:41:30.620Z"
+        }
+      },
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-22T19:10:34.027Z",
+        "repository": "harel147/DNPMorph"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.33102",
+        "upvotes": 3,
+        "observedAt": "2026-12-22T20:41:30.620Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.32684",
+    "kind": "arxiv",
+    "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
+    "titleZh": "Pixel Perceiver：将潜空间视频扩散Transformer转化为像素空间生成器",
+    "line": "Pixel Perceiver将预训练潜在视频扩散Transformer改造为像素空间生成器，替换自编码器与patch嵌入，在保持语义与时间知识的同时提升清晰度与提示对齐。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.32684",
+    "date": "2026-12-22",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-22T04:25:32.886273+00:00",
+    "url": "https://arxiv.org/abs/2612.32684",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.32684",
+    "authors": [
+      "Quan Dao",
+      "Mamshad Nayeem Rizve",
+      "Prem Seetharaman",
+      "Naji Khosravan"
+    ],
+    "arxivId": "2612.32684",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.32684",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T06:10:26.150Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-22",
+          "rank": 24,
+          "upvotes": 6,
+          "observedAt": "2026-12-22T20:41:30.620Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 40,
+          "upvotes": 6,
+          "observedAt": "2026-12-22T20:41:30.620Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.32684",
+        "upvotes": 6,
+        "observedAt": "2026-12-22T20:41:30.620Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.22925",
+    "kind": "arxiv",
+    "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+    "titleZh": "GenMap：以视频生成先验扩展前馈三维重建",
+    "line": "GenMap用视频扩散Transformer先验做前馈三维重建，14B模型点图精度超越VGGT-$Ω$等，误差较MapAnything降超30%。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.22925",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-15T10:25:35.38188+00:00",
+    "url": "https://arxiv.org/abs/2612.22925",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.22925",
+    "authors": [
+      "Qi Wu",
+      "Tarasha Khurana",
+      "Deva Ramanan",
+      "Khiem Vuong"
+    ],
+    "arxivId": "2612.22925",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.22925",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T12:10:54.398Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 76,
+          "upvotes": 1,
+          "observedAt": "2026-12-22T20:41:30.620Z"
+        }
+      },
+      "github": {
+        "stars": 43,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-22T11:10:45.870Z",
+        "repository": "szqwu/GenMap"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.22925",
+        "upvotes": 1,
+        "observedAt": "2026-12-22T20:41:30.620Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-23"
+  },
+  {
     "id": "arxiv:2612.30448",
     "kind": "arxiv",
     "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",

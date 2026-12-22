@@ -1,5 +1,915 @@
 [
   {
+    "id": "arxiv:2612.19105",
+    "kind": "arxiv",
+    "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+    "titleZh": "Mind the Gap: 揭示全模态模型中的跨模态干扰与证据归因",
+    "line": "提出OEABench基准，通过受控音视频组合与证据删除实验，系统评估全模态模型联合使用跨模态证据及区分干扰的能力。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.19105",
+    "date": "2026-12-15",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-22T03:01:27.313119+00:00",
+    "url": "https://arxiv.org/abs/2612.19105",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.19105",
+    "authors": [
+      "Wenxu Jia",
+      "Zihan Zhang",
+      "Yongbo He",
+      "Yihang Zhang",
+      "Linjun Li",
+      "Wenshi Chen",
+      "Tao Jin"
+    ],
+    "arxivId": "2612.19105",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.19105",
+        "likes": 0,
+        "views": 10,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T03:10:41.304Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-22",
+          "rank": 16,
+          "upvotes": 13,
+          "observedAt": "2026-12-22T20:41:30.620Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 27,
+          "upvotes": 13,
+          "observedAt": "2026-12-22T20:41:30.620Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.19105",
+        "upvotes": 13,
+        "observedAt": "2026-12-22T20:41:30.620Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2612.08468",
+    "kind": "arxiv",
+    "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+    "titleZh": "基于小型视觉语言模型的隐私保护视频理解",
+    "line": "提出端侧小型VLM编码器生成隐私保护视频嵌入，配合冻结云端解码器，在保持动作问答精度的同时显著降低身份与录像关联泄露。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.08468",
+    "date": "2026-12-08",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-08T04:25:23.559107+00:00",
+    "url": "https://arxiv.org/abs/2612.08468",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.08468",
+    "authors": [
+      "Carlos Hinojosa",
+      "Jhon Lopez",
+      "Bernard Ghanem"
+    ],
+    "arxivId": "2612.08468",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-home",
+        "zh": "居家服务",
+        "en": "Home Assistance"
+      },
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.08468",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-08T05:15:27.763Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 28,
+          "upvotes": 13,
+          "observedAt": "2026-12-22T20:41:30.620Z"
+        }
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-22T11:10:48.328Z",
+        "repository": "carlosh93/ppvlm"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.08468",
+        "upvotes": 13,
+        "observedAt": "2026-12-22T20:41:30.620Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "title:1516054f96b45ddb6d485cdf65bd94d59126b6a043bddc3e6346f12a9a1f7211",
+    "kind": "arxiv",
+    "title": "Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs",
+    "titleZh": "更少Token，更少层：高效视觉Token剪枝与在线策略蒸馏加速VLM",
+    "line": "提出FlashPruner视觉token剪枝与LoFT在线策略蒸馏，加速VLM预填充与解码并保持精度。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-12-22",
+    "dateType": "arxiv-announced",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:44:03.65572+00:00",
+    "url": "https://openreview.net/pdf?id=T7WbWqjpqm",
+    "site": "https://mmaihot.com/papers/title%3A1516054f96b45ddb6d485cdf65bd94d59126b6a043bddc3e6346f12a9a1f7211",
+    "authors": [
+      "Shuai Wang",
+      "Shitong Shao",
+      "Qi Xuan",
+      "Zhaowei Zhu",
+      "Jiaheng Wei"
+    ],
+    "arxivId": "2612.34850",
+    "conferenceUrl": "https://openreview.net/pdf?id=T7WbWqjpqm",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.34850",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T13:10:50.420Z"
+      },
+      "paperLinks": {
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2602.11743",
+    "kind": "arxiv",
+    "title": "Adaptive Debiasing Tsallis Entropy for Test-Time Adaptation",
+    "titleZh": "面向测试时适应的自适应去偏Tsallis熵",
+    "line": "提出自适应去偏Tsallis熵ADTE，缓解CLIP预训练偏差导致的测试时适应不确定性估计偏差，在多个基准上超越现有方法。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:50.128501+00:00",
+    "url": "https://openreview.net/pdf?id=dHj8hC081K",
+    "site": "https://mmaihot.com/papers/arxiv%3A2602.11743",
+    "authors": [
+      "Xiangyu Wu",
+      "Dongming Jiang",
+      "Feng Yu",
+      "Yueying Tian",
+      "Jiaqi Tang",
+      "Qing-Guo Chen",
+      "Yang Yang",
+      "Jianfeng Lu"
+    ],
+    "arxivId": "2602.11743",
+    "conferenceUrl": "https://openreview.net/pdf?id=dHj8hC081K",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.11743",
+        "likes": 5,
+        "views": 87,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T03:14:56.078Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "github": {
+        "stars": 7,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:55:09.239Z",
+        "repository": "Jinx630/ADTE"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2602.11743",
+        "upvotes": 0,
+        "observedAt": "2026-12-21T07:11:21.969Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "title:52be8220d6b29a15e695b601685cf6d5445dd1aaea7eff34aa6528da93d8aa79",
+    "kind": "conference",
+    "title": "Adaptive Gated Simplicial Propagation for Node Classification in Multimodal Graphs",
+    "titleZh": "面向多模态图节点分类的自适应门控单纯复形传播",
+    "line": "提出AGSP框架，用单纯复形传播捕捉高阶关系并以自适应门控融合多阶拓扑，提升多模态图节点分类性能。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=ggQrbEi624",
+    "site": "https://mmaihot.com/papers/title%3A52be8220d6b29a15e695b601685cf6d5445dd1aaea7eff34aa6528da93d8aa79",
+    "authors": [
+      "Linlin Ye",
+      "FangFang Li",
+      "Huihui Zhang",
+      "Lincheng Jiang",
+      "Wei Wu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=ggQrbEi624",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2511.09921",
+    "kind": "arxiv",
+    "title": "Adaptive Hyperbolic Kernels: Modulated Embedding in de Branges-Rovnyak Spaces",
+    "titleZh": "自适应双曲核：de Branges-Rovnyak空间中的调制嵌入",
+    "line": "提出曲率感知的de Branges-Rovnyak空间与自适应双曲核，在视觉和语言基准上更好地建模层级依赖。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:09.396796+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39738",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.09921",
+    "authors": [
+      "Leping Si",
+      "Meimei Yang",
+      "Hui Xue",
+      "Shipeng Zhu",
+      "Pengfei Fang"
+    ],
+    "arxivId": "2511.09921",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/39738",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.09921",
+        "likes": 2,
+        "views": 16,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T07:15:55.646Z"
+      },
+      "paperLinks": {
+        "arxivId": "2511.09921",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/39738",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "title:156249bee06cff497e8ee05a4ae27f6a2d0787ada61a7ad19a3250803376b332",
+    "kind": "conference",
+    "title": "Adaptive Internal Readout for Native Multimodal Models",
+    "titleZh": "面向原生多模态模型的自适应内部读出",
+    "line": "研究原生多模态模型中间状态的可读性差距，提出冻结主干的AIR自适应内部读出，在六项基准上优于最终状态读出。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=OqX7hyaqf9",
+    "site": "https://mmaihot.com/papers/title%3A156249bee06cff497e8ee05a4ae27f6a2d0787ada61a7ad19a3250803376b332",
+    "authors": [
+      "Yunpeng Zhou"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=OqX7hyaqf9",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "title:bbceb6044e99a03b2b076f8e0c35f36bfdaafc0e852d1b99520b2163d9bbeec3",
+    "kind": "conference",
+    "title": "Adaptive Logit Adjustment for Debiasing Multimodal Language Models",
+    "titleZh": "面向多模态语言模型去偏的自适应Logit调整",
+    "line": "提出自适应Logit调整ALA，在自回归生成时选择性修正token概率，以缓解多模态模型偏见并保持上下文准确性。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:48:14.341947+00:00",
+    "url": "https://openreview.net/pdf?id=u02Tgg4UYg",
+    "site": "https://mmaihot.com/papers/title%3Abbceb6044e99a03b2b076f8e0c35f36bfdaafc0e852d1b99520b2163d9bbeec3",
+    "authors": [
+      "Hoin Jung",
+      "Junyi Chai",
+      "Xiaoqian Wang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=u02Tgg4UYg",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://openreview.net/pdf?id=u02Tgg4UYg",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "title:4c8ac6e267057f5bb32c8130961a51ddab95d50dfd0b3a0454dfa9b19c4087b6",
+    "kind": "arxiv",
+    "title": "Adaptive Robust Estimator for Policy Optimization in Reinforcement Learning",
+    "titleZh": "面向强化学习策略优化的自适应鲁棒估计器",
+    "line": "提出即插即用的自适应鲁棒估计器ARE，用两级鲁棒位置估计替代GRPO的批均值，提升噪声奖励下策略优化稳定性。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:44:01.913355+00:00",
+    "url": "https://openreview.net/pdf?id=H47ygC2MKi",
+    "site": "https://mmaihot.com/papers/title%3A4c8ac6e267057f5bb32c8130961a51ddab95d50dfd0b3a0454dfa9b19c4087b6",
+    "authors": [
+      "Zhongyi Li",
+      "Wan Tian",
+      "Jingyu Chen",
+      "Kangyao Huang",
+      "Huiming Zhang",
+      "Hui Yang",
+      "Tao Ren",
+      "Ruijie Wang",
+      "Fuzhen Zhuang",
+      "Yijie Peng",
+      "Yikun Ban"
+    ],
+    "arxivId": "2603.21574",
+    "conferenceUrl": "https://openreview.net/pdf?id=H47ygC2MKi",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.21574",
+        "likes": 7,
+        "views": 69,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-07T13:16:26.748Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.21574",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "arxiv:2602.18645",
+    "kind": "arxiv",
+    "title": "Adaptive Time Series Reasoning via Segment Selection",
+    "titleZh": "通过片段选择的自适应时间序列推理",
+    "line": "ARTIST将时间序列推理建模为顺序决策，用强化学习训练控制器选择信息片段并由推理器生成答案，平均准确率提升6.46个百分点。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:20:43.034861+00:00",
+    "url": "https://proceedings.mlr.press/v306/messica26a.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2602.18645",
+    "authors": [
+      "Shvat Messica",
+      "Jiawen Zhang",
+      "Kevin Li",
+      "Theodoros Tsiligkaridis",
+      "Marinka Zitnik"
+    ],
+    "arxivId": "2602.18645",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/messica26a.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.18645",
+        "likes": 11,
+        "views": 160,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T03:10:54.281Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 10,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:57:00.763Z",
+        "repository": "mims-harvard/ARTIST"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2602.18645",
+        "upvotes": 0,
+        "observedAt": "2026-12-20T18:11:11.205Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "title:67990e9dc7445670c822d3d0291698eac44ee4fda02479c36a9aeb8a25d28e7c",
+    "kind": "conference",
+    "title": "Adaptive Token Refinement in Long-Tailed Large Vision-Language Models Fine-Tuning",
+    "titleZh": "长尾大型视觉语言模型微调中的自适应Token精炼",
+    "line": "提出自适应Token精炼框架，通过输出token重加权与输入视觉token掩码缓解长尾微调偏置，提升性能与泛化。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:49.000515+00:00",
+    "url": "https://proceedings.mlr.press/v306/miao26c.html",
+    "site": "https://mmaihot.com/papers/title%3A67990e9dc7445670c822d3d0291698eac44ee4fda02479c36a9aeb8a25d28e7c",
+    "authors": [
+      "Wenjun Miao",
+      "Mingda Li",
+      "Yanchao Hao",
+      "Zheng Wei"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://proceedings.mlr.press/v306/miao26c.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://proceedings.mlr.press/v306/miao26c.html",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-23"
+  },
+  {
+    "id": "title:7a81334150d8e7e2de89ccf7a859c2952ddfcaf7b70692ae7be9507e9893e4b2",
+    "kind": "arxiv",
+    "title": "Addressing Exacerbated Attention Sink for Source-Free Cross-Domain Few-Shot Learning",
+    "titleZh": "缓解源无关跨域小样本学习中加剧的注意力汇问题",
+    "line": "论文发现跨域小样本微调会加剧VLM的注意力汇，提出按token与目标类相关性动态重加权以提升判别性。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:20.020698+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yi_Addressing_Exacerbated_Attention_Sink_for_Source-Free_Cross-Domain_Few-Shot_Learning_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3A7a81334150d8e7e2de89ccf7a859c2952ddfcaf7b70692ae7be9507e9893e4b2",
+    "authors": [
+      "Yi, Shuai",
+      "Zou, Yixiong",
+      "Li, Yuhua",
+      "Li, Ruixuan"
+    ],
+    "arxivId": "2605.25799",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yi_Addressing_Exacerbated_Attention_Sink_for_Source-Free_Cross-Domain_Few-Shot_Learning_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.25799",
+        "likes": 5,
+        "views": 30,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T00:10:51.818Z"
+      },
+      "paperLinks": {
+        "arxivId": "2605.25799",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yi_Addressing_Exacerbated_Attention_Sink_for_Source-Free_Cross-Domain_Few-Shot_Learning_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:49:48.374Z",
+        "repository": "shuaiyi308/TIR"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-23"
+  },
+  {
     "id": "arxiv:2612.29796",
     "kind": "arxiv",
     "title": "Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning",
