@@ -97,7 +97,7 @@ node scripts/read-papers.mjs \
 論文 **30 本** · 7 分野 · 15 リポジトリ
 
 **Keep Moving, Robot**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.35234>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.35234>) · [コード](<https://github.com/SuhZhang/AsyncRUA>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35234>) 12/22 · #4</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.35234>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.35234>) · [コード](<https://github.com/SuhZhang/AsyncRUA>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35234>) 12/22 · #5</sub>
 
 **Where Thought Meets the World: Anatomy of Embodied Agent Harnesses**<br>
 <sub>[原文](<https://arxiv.org/abs/2612.33998>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.33998>) · [コード](<https://github.com/xiarunyang/awesome-Rua-Harness>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.33998>) Hot · #18</sub>

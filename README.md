@@ -45,8 +45,8 @@
 ### 近 48 小时热榜 · 2026-12-23
 
 1. [OpenAI 推出 Voyager 计划开放 GPT-Ada，同步暂停 EIM1 实验](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>163 个来源 · 343 篇报道</sub>
-2. [美国会通过 AI 芯片出口管制法案待签署，中国誓言反制](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>83 个来源 · 181 篇报道</sub>
-3. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，登顶评测但安全限制引争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>77 个来源 · 116 篇报道</sub>
+2. [美国会通过 AI 芯片出口管制法案待签署，中国誓言反制](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>82 个来源 · 184 篇报道</sub>
+3. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，登顶评测但安全限制引争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>78 个来源 · 117 篇报道</sub>
 4. [OpenAI 发布网络安全模型 GPT-6.2 Cyber 与内部模型 GPT-Ada](<https://mmaihot.com/zh/story/2177279d-a8ec-4214-936f-2a27fe50c89e>)　<sub>35 个来源 · 41 篇报道</sub>
 5. [Anthropic 发布 Opus 5.6 并限制外部预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>42 个来源 · 137 篇报道</sub>
 <!-- trending:end -->
@@ -120,7 +120,7 @@ node scripts/read-papers.mjs \
 
 **Keep Moving, Robot：面向原生机器人使用智能体的异步框架 AsyncRUA**<br>
 AsyncRUA 通过推测预测、指令修正和动作混合将机器人使用智能体的同步控制改为异步执行，在保持成功率的同时提升运动连续性与平滑度。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.35234>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.35234>) · [代码](<https://github.com/SuhZhang/AsyncRUA>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35234>) 12/22 · #4</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.35234>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.35234>) · [代码](<https://github.com/SuhZhang/AsyncRUA>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35234>) 12/22 · #5</sub>
 
 **思维遇见世界：具身智能体运行框架的剖析**<br>
 论文将具身智能体运行框架确立为一级架构研究对象，提出连接推理与底层控制的闭环分析框架，分解 grounding、continuity、experience 三缺口并综合评测指标。<br>

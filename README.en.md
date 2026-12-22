@@ -45,8 +45,8 @@ The website is available in English and Chinese. This repository archives digest
 ### Top stories in the past 48 hours · 2026-12-23
 
 1. [OpenAI launches the Voyager program to open GPT-Ada while pausing EIM1 experiments](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>163 sources · 343 reports</sub>
-2. [U.S. Congress Passes AI Chip Export Control Bill Awaiting Signature; China Vows Retaliation](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>83 sources · 181 reports</sub>
-3. [Anthropic Releases Claude Opus 5.6 and Sonnet 5.6: Same-Price Upgrade Tops Benchmarks, but Safety Restrictions Spark Controversy](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>77 sources · 116 reports</sub>
+2. [U.S. Congress Passes AI Chip Export Control Bill Awaiting Signature; China Vows Retaliation](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>82 sources · 184 reports</sub>
+3. [Anthropic Releases Claude Opus 5.6 and Sonnet 5.6: Same-Price Upgrade Tops Benchmarks, but Safety Restrictions Spark Controversy](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>78 sources · 117 reports</sub>
 4. [OpenAI releases cybersecurity model GPT-6.2 Cyber and internal model GPT-Ada](<https://mmaihot.com/en/story/2177279d-a8ec-4214-936f-2a27fe50c89e>)　<sub>35 sources · 41 reports</sub>
 5. [Anthropic releases Opus 5.6 and restricts external pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>42 sources · 137 reports</sub>
 <!-- trending:end -->
@@ -119,7 +119,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 **30 papers** · 7 topics · 15 repositories
 
 **Keep Moving, Robot**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.35234>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.35234>) · [Code](<https://github.com/SuhZhang/AsyncRUA>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35234>) 12/22 · #4</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.35234>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.35234>) · [Code](<https://github.com/SuhZhang/AsyncRUA>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35234>) 12/22 · #5</sub>
 
 **Where Thought Meets the World: Anatomy of Embodied Agent Harnesses**<br>
 <sub>[Paper](<https://arxiv.org/abs/2612.33998>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.33998>) · [Code](<https://github.com/xiarunyang/awesome-Rua-Harness>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.33998>) Hot · #18</sub>
