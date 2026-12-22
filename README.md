@@ -30,13 +30,13 @@
 <a id="news"></a>
 
 <!-- today:start -->
-## 多模日报 · 2026-12-21
+## 多模日报 · 2026-12-22
 
-- OpenAI 发布 896 页 BSD 秩猜想证明及配套 Lean 形式化代码　<sub>新智元</sub>
-- 大学生用 Anthropic 新语言 Rattle 重写 Blender：1.08 MB 引擎 Bob 48 小时获 1.8k Stars　<sub>机智流</sub>
-- Fermion Research 在 modded-nanogpt 上以 2,265 步训练 GPT-2 创新世界纪录　<sub>fermionresearch.com</sub>
+- Anthropic 发布 Opus 5.6 与 Sonnet 5.6　<sub>Box Blog</sub>
+- OpenAI 发布 GPT-6.2 Cyber，用于发现漏洞利用并修补其背后的缺陷　<sub>SiliconANGLE</sub>
+- World Labs 发布 Martel：从单张图像直接生成可编辑的持久 3D 世界　<sub>World Labs Blog</sub>
 
-[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-21)
+[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-22)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-22
 
-1. [OpenAI 推出 Voyager 开放 GPT-Ada，同时暂停 EIM1 实验](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>131 个来源 · 239 篇报道</sub>
-2. [美众议院 331 比 0 通过 AI 芯片出口管制法案送交总统](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>50 个来源 · 74 篇报道</sub>
-3. [Anthropic 发布 Opus 5.6 并限制外部预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>47 个来源 · 121 篇报道</sub>
-4. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，评测登顶但安全测试存争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>27 个来源 · 37 篇报道</sub>
-5. [OpenAI 发布 BSD 秩猜想证明，Lean 检查通过但待数学界审查](<https://mmaihot.com/zh/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>31 个来源 · 38 篇报道</sub>
+1. [OpenAI 推出 Voyager 计划开放 GPT-Ada，同时暂停 EIM1 实验](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>140 个来源 · 283 篇报道</sub>
+2. [美国国会通过 AI 芯片出口管制法案送交特朗普签署](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>59 个来源 · 102 篇报道</sub>
+3. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，强化空间与 3D 能力](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>44 个来源 · 72 篇报道</sub>
+4. [Anthropic 发布 Opus 5.6 并限制外部预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>46 个来源 · 128 篇报道</sub>
+5. [OpenAI 发布网络安全模型 GPT-6.2 Cyber 与内部模型 GPT-Ada](<https://mmaihot.com/zh/story/2177279d-a8ec-4214-936f-2a27fe50c89e>)　<sub>22 个来源 · 27 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,13 +118,13 @@ node scripts/read-papers.mjs \
 
 本期收录 **30 篇论文**，覆盖 6 个方向，附 9 个代码仓库。
 
-**WorldMirror 3：基于几何感知稀疏注意力的可扩展前馈三维重建**<br>
-提出几何感知稀疏注意力机制，使前馈三维重建模型在数千视角的大规模场景下保持精度与效率，在 SpatialBench 上大幅超越 VGGT。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.30758>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.30758>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.30758>) 12/21 · #8</sub>
-
 **AdaReasoner：面向迭代视觉推理的动态工具编排**<br>
 AdaReasoner 通过长程工具交互数据与 Tool-GRPO 强化学习，让多模态模型学会自主选择与组合工具进行视觉推理。<br>
 <sub>[原文](<https://openreview.net/pdf?id=nUGPEmQ2ut>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2601.18631>) · [GitHub](<https://github.com/ssmisya/AdaReasoner>) ★ 84</sub>
+
+**PITA：原始像素空间中的统一多模态流建模**<br>
+PITA 在原始像素空间用流匹配 Transformer 统一建模图像与文本，双教师对齐内化几何与语义先验，实现高效文生图、视觉问答与局部编辑。<br>
+<sub>[原文](<https://arxiv.org/abs/2612.30448>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.30448>) · [GitHub](<https://github.com/yizhangagi/PITA>) ★ 22</sub>
 
 **AdaOcc：面向具身任务的自适应 3D 占据预测**<br>
 提出点云自适应 3D 占据预测方法 AdaOcc，通过双分支编码器处理多传感器输入并支持灵活调整计算预算。<br>
@@ -180,7 +180,7 @@ AdaReasoner 通过长程工具交互数据与 Tool-GRPO 强化学习，让多模
 
 `02` **[PITA：原始像素空间中的统一多模态流建模](<https://arxiv.org/abs/2612.30448>)**<br>
 PITA 在原始像素空间用流匹配 Transformer 统一建模图像与文本，双教师对齐内化几何与语义先验，实现高效文生图、视觉问答与局部编辑。<br>
-<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;16](<https://github.com/yizhangagi/PITA>)</sub>
+<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;22](<https://github.com/yizhangagi/PITA>)</sub>
 
 `05` **[RankGPO：基于列表排序的高效视频流模型奖励对齐](<https://arxiv.org/abs/2612.29448>)**<br>
 RankGPO 利用组内样本相对排序构造可微分交叉熵目标，直接优化视频流匹配模型，在保留确定性 ODE 采样器的同时实现高效奖励对齐。<br>

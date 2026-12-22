@@ -96,11 +96,11 @@ node scripts/read-papers.mjs \
 
 論文 **30 本** · 6 分野 · 9 リポジトリ
 
-**WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.30758>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.30758>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.30758>) 12/21 · #8</sub>
-
 **AdaReasoner: Dynamic Tool Orchestration for Iterative Visual Reasoning**<br>
 <sub>[原文](<https://openreview.net/pdf?id=nUGPEmQ2ut>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2601.18631>) · [GitHub](<https://github.com/ssmisya/AdaReasoner>) ★ 84</sub>
+
+**PITA: Unified Multimodal Flow Modeling in Raw Pixel Space**<br>
+<sub>[原文](<https://arxiv.org/abs/2612.30448>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub](<https://github.com/yizhangagi/PITA>) ★ 22</sub>
 
 **AdaOcc: Adaptive 3D Occupancy Prediction for Embodied Tasks**<br>
 <sub>[原文](<https://openreview.net/pdf?id=QlTrxoZXUR>) · [英語で読む](<https://mmaihot.com/en/papers/title%3A54ece20bf72f5840b15fb15280de1bc758ad81ac8639135fd6331969e72949e0>) · [GitHub](<https://github.com/wangjl-nb/AdaOcc>) ★ 18</sub>
@@ -146,7 +146,7 @@ node scripts/read-papers.mjs \
 #### 生成と 3D &nbsp; <sub>6 本 · 1 リポジトリ</sub>
 
 `02` **[PITA: Unified Multimodal Flow Modeling in Raw Pixel Space](<https://arxiv.org/abs/2612.30448>)**<br>
-<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;16](<https://github.com/yizhangagi/PITA>)</sub>
+<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;22](<https://github.com/yizhangagi/PITA>)</sub>
 
 `05` **[RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking](<https://arxiv.org/abs/2612.29448>)**<br>
 <sub>Connor Dunlop, Pinar Yanardag · arXiv 2612.29448 · 2026-12-18 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.29448>)</sub>

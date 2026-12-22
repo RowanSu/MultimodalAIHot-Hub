@@ -30,13 +30,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="news"></a>
 
 <!-- today:start -->
-## Daily digest · 2026-12-21
+## Daily digest · 2026-12-22
 
-- OpenAI releases a 896-page proof of the BSD rank conjecture, along with accompanying Lean formalization code　<sub>AI Era</sub>
-- Student rewrites Blender with Anthropic’s new language Rattle: 1.08 MB engine Bob gains 1.8k stars in 48 hours　<sub>Jizhiliu</sub>
-- Fermion Research sets a new world record for training GPT-2 in 2,265 steps on modded-nanogpt　<sub>fermionresearch.com</sub>
+- Anthropic Releases Opus 5.6 and Sonnet 5.6　<sub>Box Blog</sub>
+- OpenAI releases GPT-6.2 Cyber to discover exploits and patch the flaws behind them　<sub>SiliconANGLE</sub>
+- World Labs releases Martel: generating editable persistent 3D worlds directly from a single image　<sub>World Labs Blog</sub>
 
-[Read the full digest](https://mmaihot.com/en/daily/2026-12-21)
+[Read the full digest](https://mmaihot.com/en/daily/2026-12-22)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-22
 
-1. [OpenAI launches Voyager to open up GPT-Ada while pausing EIM1 experiments](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>131 sources · 239 reports</sub>
-2. [The U.S. House of Representatives passes AI chip export control bill 331-0 and sends it to the president.](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>50 sources · 74 reports</sub>
-3. [Anthropic releases Opus 5.6 and restricts external pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>47 sources · 121 reports</sub>
-4. [Anthropic releases Claude Opus 5.6 and Sonnet 5.6, topping evaluations but raising controversy over safety testing](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>27 sources · 37 reports</sub>
-5. [OpenAI releases a proof of the BSD rank conjecture; Lean checks it, but the mathematical community still needs to review it](<https://mmaihot.com/en/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>31 sources · 38 reports</sub>
+1. [OpenAI launches Voyager program to open GPT-Ada while pausing EIM1 experiments](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>140 sources · 283 reports</sub>
+2. [U.S. Congress passes AI chip export control bill and sends it to Trump for signature](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>59 sources · 102 reports</sub>
+3. [Anthropic Releases Claude Opus 5.6 and Sonnet 5.6: Same-Price Upgrade with Enhanced Spatial and 3D Capabilities](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>44 sources · 72 reports</sub>
+4. [Anthropic releases Opus 5.6 and restricts external pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>46 sources · 128 reports</sub>
+5. [OpenAI releases the cybersecurity model GPT-6.2 Cyber and the internal model GPT-Ada](<https://mmaihot.com/en/story/2177279d-a8ec-4214-936f-2a27fe50c89e>)　<sub>22 sources · 27 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,11 +118,11 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 **30 papers** · 6 topics · 9 repositories
 
-**WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.30758>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.30758>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.30758>) 12/21 · #8</sub>
-
 **AdaReasoner: Dynamic Tool Orchestration for Iterative Visual Reasoning**<br>
 <sub>[Paper](<https://openreview.net/pdf?id=nUGPEmQ2ut>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2601.18631>) · [GitHub](<https://github.com/ssmisya/AdaReasoner>) ★ 84</sub>
+
+**PITA: Unified Multimodal Flow Modeling in Raw Pixel Space**<br>
+<sub>[Paper](<https://arxiv.org/abs/2612.30448>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub](<https://github.com/yizhangagi/PITA>) ★ 22</sub>
 
 **AdaOcc: Adaptive 3D Occupancy Prediction for Embodied Tasks**<br>
 <sub>[Paper](<https://openreview.net/pdf?id=QlTrxoZXUR>) · [Overview](<https://mmaihot.com/en/papers/title%3A54ece20bf72f5840b15fb15280de1bc758ad81ac8639135fd6331969e72949e0>) · [GitHub](<https://github.com/wangjl-nb/AdaOcc>) ★ 18</sub>
@@ -168,7 +168,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 #### Generation &amp; 3D &nbsp; <sub>6 papers · 1 repository</sub>
 
 `02` **[PITA: Unified Multimodal Flow Modeling in Raw Pixel Space](<https://arxiv.org/abs/2612.30448>)**<br>
-<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;16](<https://github.com/yizhangagi/PITA>)</sub>
+<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;22](<https://github.com/yizhangagi/PITA>)</sub>
 
 `05` **[RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking](<https://arxiv.org/abs/2612.29448>)**<br>
 <sub>Connor Dunlop, Pinar Yanardag · arXiv 2612.29448 · 2026-12-18 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.29448>)</sub>
