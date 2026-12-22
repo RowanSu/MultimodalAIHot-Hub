@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-22
 
-1. [OpenAI launches the Voyager program to open GPT-Ada while pausing EIM1 experiments](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>140 sources · 285 reports</sub>
-2. [U.S. Congress passes AI chip export control bill and sends it to Trump for signature](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>61 sources · 108 reports</sub>
-3. [Anthropic Releases Claude Opus 5.6 and Sonnet 5.6: Same-Price Upgrade with Enhanced Spatial and 3D Capabilities](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>46 sources · 74 reports</sub>
-4. [Anthropic releases Opus 5.6 and restricts external pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>46 sources · 128 reports</sub>
-5. [OpenAI releases the cybersecurity model GPT-6.2 Cyber and the internal model GPT-Ada](<https://mmaihot.com/en/story/2177279d-a8ec-4214-936f-2a27fe50c89e>)　<sub>22 sources · 27 reports</sub>
+1. [OpenAI launches the Voyager program to open GPT-Ada while pausing EIM1 experiments](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>155 sources · 326 reports</sub>
+2. [U.S. Congress passes AI chip export control bill awaiting Trump's signature](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>78 sources · 159 reports</sub>
+3. [Anthropic Releases Claude Opus 5.6 and Sonnet 5.6: Same-Price Upgrade with Enhanced Spatial and 3D Capabilities](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>69 sources · 105 reports</sub>
+4. [Anthropic releases Opus 5.6 and restricts external pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>46 sources · 136 reports</sub>
+5. [Anthropic releases Claude’s Constitution v2, adding multi-agent collaboration oversight rules and seven prohibitions](<https://mmaihot.com/en/story/248e33c6-9c24-41aa-80be-6a82edd08668>)　<sub>25 sources · 28 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -122,7 +122,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 <sub>[Paper](<https://openreview.net/pdf?id=nUGPEmQ2ut>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2601.18631>) · [GitHub](<https://github.com/ssmisya/AdaReasoner>) ★ 84</sub>
 
 **PITA: Unified Multimodal Flow Modeling in Raw Pixel Space**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.30448>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub](<https://github.com/yizhangagi/PITA>) ★ 22</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.30448>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub](<https://github.com/yizhangagi/PITA>) ★ 24</sub>
 
 **AdaOcc: Adaptive 3D Occupancy Prediction for Embodied Tasks**<br>
 <sub>[Paper](<https://openreview.net/pdf?id=QlTrxoZXUR>) · [Overview](<https://mmaihot.com/en/papers/title%3A54ece20bf72f5840b15fb15280de1bc758ad81ac8639135fd6331969e72949e0>) · [GitHub](<https://github.com/wangjl-nb/AdaOcc>) ★ 18</sub>
@@ -168,7 +168,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 #### Generation &amp; 3D &nbsp; <sub>6 papers · 1 repository</sub>
 
 `02` **[PITA: Unified Multimodal Flow Modeling in Raw Pixel Space](<https://arxiv.org/abs/2612.30448>)**<br>
-<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;22](<https://github.com/yizhangagi/PITA>)</sub>
+<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;24](<https://github.com/yizhangagi/PITA>)</sub>
 
 `05` **[RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking](<https://arxiv.org/abs/2612.29448>)**<br>
 <sub>Connor Dunlop, Pinar Yanardag · arXiv 2612.29448 · 2026-12-18 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.29448>)</sub>
@@ -192,7 +192,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 #### Agents &nbsp; <sub>5 papers · 3 repositories</sub>
 
 `04` **[WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents](<https://arxiv.org/abs/2612.30215>)**<br>
-<sub>Yang Zhou et al. · arXiv 2612.30215 · 2026-12-21 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.30215>) · [GitHub ★&nbsp;2](<https://github.com/ZYT-AIM/WorldWalker>)</sub>
+<sub>Yang Zhou et al. · arXiv 2612.30215 · 2026-12-21 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.30215>) · [GitHub ★&nbsp;3](<https://github.com/ZYT-AIM/WorldWalker>)</sub>
 
 `08` **[ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving](<https://arxiv.org/abs/2612.29987>)**<br>
 <sub>Xiaohan Zhang et al. · arXiv 2612.29987 · 2026-12-21 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.29987>)</sub>

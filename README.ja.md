@@ -100,7 +100,7 @@ node scripts/read-papers.mjs \
 <sub>[原文](<https://openreview.net/pdf?id=nUGPEmQ2ut>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2601.18631>) · [GitHub](<https://github.com/ssmisya/AdaReasoner>) ★ 84</sub>
 
 **PITA: Unified Multimodal Flow Modeling in Raw Pixel Space**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.30448>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub](<https://github.com/yizhangagi/PITA>) ★ 22</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.30448>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub](<https://github.com/yizhangagi/PITA>) ★ 24</sub>
 
 **AdaOcc: Adaptive 3D Occupancy Prediction for Embodied Tasks**<br>
 <sub>[原文](<https://openreview.net/pdf?id=QlTrxoZXUR>) · [英語で読む](<https://mmaihot.com/en/papers/title%3A54ece20bf72f5840b15fb15280de1bc758ad81ac8639135fd6331969e72949e0>) · [GitHub](<https://github.com/wangjl-nb/AdaOcc>) ★ 18</sub>
@@ -146,7 +146,7 @@ node scripts/read-papers.mjs \
 #### 生成と 3D &nbsp; <sub>6 本 · 1 リポジトリ</sub>
 
 `02` **[PITA: Unified Multimodal Flow Modeling in Raw Pixel Space](<https://arxiv.org/abs/2612.30448>)**<br>
-<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;22](<https://github.com/yizhangagi/PITA>)</sub>
+<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;24](<https://github.com/yizhangagi/PITA>)</sub>
 
 `05` **[RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking](<https://arxiv.org/abs/2612.29448>)**<br>
 <sub>Connor Dunlop, Pinar Yanardag · arXiv 2612.29448 · 2026-12-18 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.29448>)</sub>
@@ -170,7 +170,7 @@ node scripts/read-papers.mjs \
 #### エージェント &nbsp; <sub>5 本 · 3 リポジトリ</sub>
 
 `04` **[WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents](<https://arxiv.org/abs/2612.30215>)**<br>
-<sub>Yang Zhou et al. · arXiv 2612.30215 · 2026-12-21 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.30215>) · [GitHub ★&nbsp;2](<https://github.com/ZYT-AIM/WorldWalker>)</sub>
+<sub>Yang Zhou et al. · arXiv 2612.30215 · 2026-12-21 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.30215>) · [GitHub ★&nbsp;3](<https://github.com/ZYT-AIM/WorldWalker>)</sub>
 
 `08` **[ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving](<https://arxiv.org/abs/2612.29987>)**<br>
 <sub>Xiaohan Zhang et al. · arXiv 2612.29987 · 2026-12-21 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.29987>)</sub>

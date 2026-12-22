@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-22
 
-1. [OpenAI 推出 Voyager 计划开放 GPT-Ada，同步暂停 EIM1 实验](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>140 个来源 · 285 篇报道</sub>
-2. [美国国会通过 AI 芯片出口管制法案送交特朗普签署](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>61 个来源 · 108 篇报道</sub>
-3. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，强化空间与 3D 能力](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>46 个来源 · 74 篇报道</sub>
-4. [Anthropic 发布 Opus 5.6 并限制外部预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>46 个来源 · 128 篇报道</sub>
-5. [OpenAI 发布网络安全模型 GPT-6.2 Cyber 与内部模型 GPT-Ada](<https://mmaihot.com/zh/story/2177279d-a8ec-4214-936f-2a27fe50c89e>)　<sub>22 个来源 · 27 篇报道</sub>
+1. [OpenAI 推出 Voyager 计划开放 GPT-Ada，同步暂停 EIM1 实验](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>155 个来源 · 326 篇报道</sub>
+2. [美国会通过 AI 芯片出口管制法案待特朗普签署](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>78 个来源 · 159 篇报道</sub>
+3. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，强化空间与 3D 能力](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>69 个来源 · 105 篇报道</sub>
+4. [Anthropic 发布 Opus 5.6 并限制外部预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>46 个来源 · 136 篇报道</sub>
+5. [Anthropic 发布 Claude 宪法 v2，新增多智能体协作监督规则与七项禁令](<https://mmaihot.com/zh/story/248e33c6-9c24-41aa-80be-6a82edd08668>)　<sub>25 个来源 · 28 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -124,7 +124,7 @@ AdaReasoner 通过长程工具交互数据与 Tool-GRPO 强化学习，让多模
 
 **PITA：原始像素空间中的统一多模态流建模**<br>
 PITA 在原始像素空间用流匹配 Transformer 统一建模图像与文本，双教师对齐内化几何与语义先验，实现高效文生图、视觉问答与局部编辑。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.30448>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.30448>) · [GitHub](<https://github.com/yizhangagi/PITA>) ★ 22</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.30448>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.30448>) · [GitHub](<https://github.com/yizhangagi/PITA>) ★ 24</sub>
 
 **AdaOcc：面向具身任务的自适应 3D 占据预测**<br>
 提出点云自适应 3D 占据预测方法 AdaOcc，通过双分支编码器处理多传感器输入并支持灵活调整计算预算。<br>
@@ -180,7 +180,7 @@ PITA 在原始像素空间用流匹配 Transformer 统一建模图像与文本�
 
 `02` **[PITA：原始像素空间中的统一多模态流建模](<https://arxiv.org/abs/2612.30448>)**<br>
 PITA 在原始像素空间用流匹配 Transformer 统一建模图像与文本，双教师对齐内化几何与语义先验，实现高效文生图、视觉问答与局部编辑。<br>
-<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;22](<https://github.com/yizhangagi/PITA>)</sub>
+<sub>Yi Zhang et al. · arXiv 2612.30448 · 2026-12-21 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.30448>) · [GitHub ★&nbsp;24](<https://github.com/yizhangagi/PITA>)</sub>
 
 `05` **[RankGPO：基于列表排序的高效视频流模型奖励对齐](<https://arxiv.org/abs/2612.29448>)**<br>
 RankGPO 利用组内样本相对排序构造可微分交叉熵目标，直接优化视频流匹配模型，在保留确定性 ODE 采样器的同时实现高效奖励对齐。<br>
@@ -210,7 +210,7 @@ RankGPO 利用组内样本相对排序构造可微分交叉熵目标，直接优
 
 `04` **[WorldWalker：将具身导航作为通用智能体的子任务](<https://arxiv.org/abs/2612.30215>)**<br>
 WorldWalker 通过扩展通用编码智能体并结合 SFT 与闭环强化学习赋予其具身导航能力，在四个导航基准上平均成功率达 83.4%。<br>
-<sub>Yang Zhou et al. · arXiv 2612.30215 · 2026-12-21 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.30215>) · [GitHub ★&nbsp;2](<https://github.com/ZYT-AIM/WorldWalker>)</sub>
+<sub>Yang Zhou et al. · arXiv 2612.30215 · 2026-12-21 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.30215>) · [GitHub ★&nbsp;3](<https://github.com/ZYT-AIM/WorldWalker>)</sub>
 
 `08` **[ARDrive：面向自动驾驶的自适应检索增强生成框架](<https://arxiv.org/abs/2612.29987>)**<br>
 ARDrive 提出可学习\[RAG\]token 作为动态检索门控，通过两阶段训练优化推理准确性与检索成本的权衡，减少推理延迟与 RAG 激活。<br>
