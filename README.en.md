@@ -44,9 +44,9 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-22
 
-1. [OpenAI launches Voyager program to open GPT-Ada while pausing EIM1 experiments](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>140 sources · 283 reports</sub>
-2. [U.S. Congress passes AI chip export control bill and sends it to Trump for signature](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>59 sources · 102 reports</sub>
-3. [Anthropic Releases Claude Opus 5.6 and Sonnet 5.6: Same-Price Upgrade with Enhanced Spatial and 3D Capabilities](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>44 sources · 72 reports</sub>
+1. [OpenAI launches the Voyager program to open GPT-Ada while pausing EIM1 experiments](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>140 sources · 285 reports</sub>
+2. [U.S. Congress passes AI chip export control bill and sends it to Trump for signature](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>61 sources · 108 reports</sub>
+3. [Anthropic Releases Claude Opus 5.6 and Sonnet 5.6: Same-Price Upgrade with Enhanced Spatial and 3D Capabilities](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>46 sources · 74 reports</sub>
 4. [Anthropic releases Opus 5.6 and restricts external pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>46 sources · 128 reports</sub>
 5. [OpenAI releases the cybersecurity model GPT-6.2 Cyber and the internal model GPT-Ada](<https://mmaihot.com/en/story/2177279d-a8ec-4214-936f-2a27fe50c89e>)　<sub>22 sources · 27 reports</sub>
 <!-- trending:end -->

@@ -44,9 +44,9 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-22
 
-1. [OpenAI 推出 Voyager 计划开放 GPT-Ada，同时暂停 EIM1 实验](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>140 个来源 · 283 篇报道</sub>
-2. [美国国会通过 AI 芯片出口管制法案送交特朗普签署](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>59 个来源 · 102 篇报道</sub>
-3. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，强化空间与 3D 能力](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>44 个来源 · 72 篇报道</sub>
+1. [OpenAI 推出 Voyager 计划开放 GPT-Ada，同步暂停 EIM1 实验](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>140 个来源 · 285 篇报道</sub>
+2. [美国国会通过 AI 芯片出口管制法案送交特朗普签署](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>61 个来源 · 108 篇报道</sub>
+3. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，强化空间与 3D 能力](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>46 个来源 · 74 篇报道</sub>
 4. [Anthropic 发布 Opus 5.6 并限制外部预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>46 个来源 · 128 篇报道</sub>
 5. [OpenAI 发布网络安全模型 GPT-6.2 Cyber 与内部模型 GPT-Ada](<https://mmaihot.com/zh/story/2177279d-a8ec-4214-936f-2a27fe50c89e>)　<sub>22 个来源 · 27 篇报道</sub>
 <!-- trending:end -->
