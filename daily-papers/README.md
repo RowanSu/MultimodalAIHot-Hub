@@ -24,7 +24,7 @@
 
 - 2026-12-23 · [DNPMorph：基于直接噪声路径优化的平滑一致扩散变形](<https://arxiv.org/abs/2612.33102>) · [GitHub ★&nbsp;2](<https://github.com/harel147/DNPMorph>)
 - 2026-12-23 · [Pixel Perceiver：将潜空间视频扩散 Transformer 转化为像素空间生成器](<https://arxiv.org/abs/2612.32684>)
-- 2026-12-23 · [GenMap：以视频生成先验扩展前馈三维重建](<https://arxiv.org/abs/2612.22925>) · [GitHub ★&nbsp;43](<https://github.com/szqwu/GenMap>)
+- 2026-12-23 · [GenMap：以视频生成先验扩展前馈三维重建](<https://arxiv.org/abs/2612.22925>) · [GitHub ★&nbsp;44](<https://github.com/szqwu/GenMap>)
 
 <a id="topic-agent"></a>
 

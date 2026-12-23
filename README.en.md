@@ -30,13 +30,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="news"></a>
 
 <!-- today:start -->
-## Daily digest · 2026-12-22
+## Daily digest · 2026-12-23
 
-- Anthropic Releases Opus 5.6 and Sonnet 5.6　<sub>Box Blog</sub>
-- OpenAI releases GPT-6.2 Cyber to discover exploits and patch the flaws behind them　<sub>SiliconANGLE</sub>
-- World Labs releases Martel: generating editable persistent 3D worlds directly from a single image　<sub>World Labs Blog</sub>
+- Moonshot AI releases Kimi K3.2 Flash: the first Flash model for everyday work　<sub>Moonshot AI</sub>
+- How to Make the Most of Opus 5.6’s Capabilities　<sub>X</sub>
+- Claude Opus 5.6 and Sonnet 5.6 evaluated on Senior SWE-Bench　<sub>Snorkel AI</sub>
 
-[Read the full digest](https://mmaihot.com/en/daily/2026-12-22)
+[Read the full digest](https://mmaihot.com/en/daily/2026-12-23)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-23
 
-1. [OpenAI launches the Voyager program to open GPT-Ada while pausing EIM1 experiments](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>163 sources · 343 reports</sub>
-2. [U.S. Congress Passes AI Chip Export Control Bill Awaiting Signature; China Vows Retaliation](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>82 sources · 184 reports</sub>
-3. [Anthropic Releases Claude Opus 5.6 and Sonnet 5.6: Same-Price Upgrade Tops Benchmarks, but Safety Restrictions Spark Controversy](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>78 sources · 117 reports</sub>
+1. [OpenAI launches the Voyager program to open GPT-Ada while pausing EIM1 experiments](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>157 sources · 343 reports</sub>
+2. [U.S. Congress passes chip export-control bill awaiting signature; Trump responds, "We'll see"](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>85 sources · 201 reports</sub>
+3. [Anthropic Releases Claude Opus 5.6 and Sonnet 5.6: Same-Price Upgrade Tops Benchmarks, but Safety Restrictions Spark Controversy](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>77 sources · 120 reports</sub>
 4. [OpenAI releases cybersecurity model GPT-6.2 Cyber and internal model GPT-Ada](<https://mmaihot.com/en/story/2177279d-a8ec-4214-936f-2a27fe50c89e>)　<sub>35 sources · 41 reports</sub>
-5. [Anthropic releases Opus 5.6 and restricts external pretraining research](<https://mmaihot.com/en/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>42 sources · 137 reports</sub>
+5. [Anthropic releases Claude’s Constitution v2, adding multi-agent collaboration oversight rules and seven prohibitions](<https://mmaihot.com/en/story/248e33c6-9c24-41aa-80be-6a82edd08668>)　<sub>29 sources · 36 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -119,13 +119,13 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 **30 papers** · 7 topics · 15 repositories
 
 **Keep Moving, Robot**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.35234>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.35234>) · [Code](<https://github.com/SuhZhang/AsyncRUA>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35234>) 12/22 · #5</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.35234>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.35234>) · [Code](<https://github.com/SuhZhang/AsyncRUA>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35234>) 12/22 · #6</sub>
 
 **Where Thought Meets the World: Anatomy of Embodied Agent Harnesses**<br>
 <sub>[Paper](<https://arxiv.org/abs/2612.33998>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.33998>) · [Code](<https://github.com/xiarunyang/awesome-Rua-Harness>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.33998>) Hot · #18</sub>
 
 **GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.22925>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.22925>) · [GitHub](<https://github.com/szqwu/GenMap>) ★ 43</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.22925>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.22925>) · [GitHub](<https://github.com/szqwu/GenMap>) ★ 44</sub>
 
 [All 30 picks](daily-papers/2026/2026-12-23.md) · [BibTeX](daily-papers/2026/2026-12-23.bib) · [JSON](daily-papers/2026/2026-12-23.json)
 <!-- spotlight:end -->
@@ -216,7 +216,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 <sub>Quan Dao et al. · arXiv 2612.32684 · 2026-12-22 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.32684>)</sub>
 
 `11` **[GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors](<https://arxiv.org/abs/2612.22925>)**<br>
-<sub>Qi Wu et al. · arXiv 2612.22925 · 2026-12-15 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.22925>) · [GitHub ★&nbsp;43](<https://github.com/szqwu/GenMap>)</sub>
+<sub>Qi Wu et al. · arXiv 2612.22925 · 2026-12-15 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.22925>) · [GitHub ★&nbsp;44](<https://github.com/szqwu/GenMap>)</sub>
 
 [More papers ↗](https://mmaihot.com/en/papers?direction=generation)
 

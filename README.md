@@ -30,13 +30,13 @@
 <a id="news"></a>
 
 <!-- today:start -->
-## 多模日报 · 2026-12-22
+## 多模日报 · 2026-12-23
 
-- Anthropic 发布 Opus 5.6 与 Sonnet 5.6　<sub>Box Blog</sub>
-- OpenAI 发布 GPT-6.2 Cyber，用于发现漏洞利用并修补其背后的缺陷　<sub>SiliconANGLE</sub>
-- World Labs 发布 Martel：从单张图像直接生成可编辑的持久 3D 世界　<sub>World Labs Blog</sub>
+- 月之暗面发布 Kimi K3.2 Flash：面向日常工作的首个 Flash 模型　<sub>Moonshot AI</sub>
+- 如何充分发挥 Opus 5.6 的能力　<sub>X</sub>
+- Claude Opus 5.6 与 Sonnet 5.6 在 Senior SWE-Bench 上的评测　<sub>Snorkel AI</sub>
 
-[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-22)
+[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-23)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-23
 
-1. [OpenAI 推出 Voyager 计划开放 GPT-Ada，同步暂停 EIM1 实验](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>163 个来源 · 343 篇报道</sub>
-2. [美国会通过 AI 芯片出口管制法案待签署，中国誓言反制](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>82 个来源 · 184 篇报道</sub>
-3. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，登顶评测但安全限制引争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>78 个来源 · 117 篇报道</sub>
+1. [OpenAI 推出 Voyager 计划开放 GPT-Ada，同步暂停 EIM1 实验](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>157 个来源 · 343 篇报道</sub>
+2. [美国会通过芯片出口管制法案待签署，特朗普回应"We'll see"](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>85 个来源 · 201 篇报道</sub>
+3. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，登顶评测但安全限制引争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>77 个来源 · 120 篇报道</sub>
 4. [OpenAI 发布网络安全模型 GPT-6.2 Cyber 与内部模型 GPT-Ada](<https://mmaihot.com/zh/story/2177279d-a8ec-4214-936f-2a27fe50c89e>)　<sub>35 个来源 · 41 篇报道</sub>
-5. [Anthropic 发布 Opus 5.6 并限制外部预训练研究](<https://mmaihot.com/zh/story/4c0080fa-9689-4a84-90ce-9c4e637a7d71>)　<sub>42 个来源 · 137 篇报道</sub>
+5. [Anthropic 发布 Claude 宪法 v2，新增多智能体协作监督规则与七项禁令](<https://mmaihot.com/zh/story/248e33c6-9c24-41aa-80be-6a82edd08668>)　<sub>29 个来源 · 36 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -120,7 +120,7 @@ node scripts/read-papers.mjs \
 
 **Keep Moving, Robot：面向原生机器人使用智能体的异步框架 AsyncRUA**<br>
 AsyncRUA 通过推测预测、指令修正和动作混合将机器人使用智能体的同步控制改为异步执行，在保持成功率的同时提升运动连续性与平滑度。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.35234>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.35234>) · [代码](<https://github.com/SuhZhang/AsyncRUA>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35234>) 12/22 · #5</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.35234>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.35234>) · [代码](<https://github.com/SuhZhang/AsyncRUA>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35234>) 12/22 · #6</sub>
 
 **思维遇见世界：具身智能体运行框架的剖析**<br>
 论文将具身智能体运行框架确立为一级架构研究对象，提出连接推理与底层控制的闭环分析框架，分解 grounding、continuity、experience 三缺口并综合评测指标。<br>
@@ -128,7 +128,7 @@ AsyncRUA 通过推测预测、指令修正和动作混合将机器人使用智�
 
 **GenMap：以视频生成先验扩展前馈三维重建**<br>
 GenMap 用视频扩散 Transformer 先验做前馈三维重建，14B 模型点图精度超越 VGGT-\$Ω\$等，误差较 MapAnything 降超 30%。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.22925>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.22925>) · [GitHub](<https://github.com/szqwu/GenMap>) ★ 43</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.22925>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.22925>) · [GitHub](<https://github.com/szqwu/GenMap>) ★ 44</sub>
 
 [完整清单与作者](daily-papers/2026/2026-12-23.md) · [BibTeX](daily-papers/2026/2026-12-23.bib) · [JSON](daily-papers/2026/2026-12-23.json)
 <!-- spotlight:end -->
@@ -242,7 +242,7 @@ Pixel Perceiver 将预训练潜在视频扩散 Transformer 改造为像素空间
 
 `11` **[GenMap：以视频生成先验扩展前馈三维重建](<https://arxiv.org/abs/2612.22925>)**<br>
 GenMap 用视频扩散 Transformer 先验做前馈三维重建，14B 模型点图精度超越 VGGT-\$Ω\$等，误差较 MapAnything 降超 30%。<br>
-<sub>Qi Wu et al. · arXiv 2612.22925 · 2026-12-15 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.22925>) · [GitHub ★&nbsp;43](<https://github.com/szqwu/GenMap>)</sub>
+<sub>Qi Wu et al. · arXiv 2612.22925 · 2026-12-15 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.22925>) · [GitHub ★&nbsp;44](<https://github.com/szqwu/GenMap>)</sub>
 
 [更多论文 ↗](https://mmaihot.com/zh/papers?direction=generation)
 

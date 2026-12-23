@@ -97,13 +97,13 @@ node scripts/read-papers.mjs \
 論文 **30 本** · 7 分野 · 15 リポジトリ
 
 **Keep Moving, Robot**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.35234>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.35234>) · [コード](<https://github.com/SuhZhang/AsyncRUA>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35234>) 12/22 · #5</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.35234>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.35234>) · [コード](<https://github.com/SuhZhang/AsyncRUA>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35234>) 12/22 · #6</sub>
 
 **Where Thought Meets the World: Anatomy of Embodied Agent Harnesses**<br>
 <sub>[原文](<https://arxiv.org/abs/2612.33998>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.33998>) · [コード](<https://github.com/xiarunyang/awesome-Rua-Harness>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.33998>) Hot · #18</sub>
 
 **GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.22925>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.22925>) · [GitHub](<https://github.com/szqwu/GenMap>) ★ 43</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.22925>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.22925>) · [GitHub](<https://github.com/szqwu/GenMap>) ★ 44</sub>
 
 [全 30 件](daily-papers/2026/2026-12-23.md) · [BibTeX](daily-papers/2026/2026-12-23.bib) · [JSON](daily-papers/2026/2026-12-23.json)
 <!-- spotlight:end -->
@@ -194,7 +194,7 @@ node scripts/read-papers.mjs \
 <sub>Quan Dao et al. · arXiv 2612.32684 · 2026-12-22 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.32684>)</sub>
 
 `11` **[GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors](<https://arxiv.org/abs/2612.22925>)**<br>
-<sub>Qi Wu et al. · arXiv 2612.22925 · 2026-12-15 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.22925>) · [GitHub ★&nbsp;43](<https://github.com/szqwu/GenMap>)</sub>
+<sub>Qi Wu et al. · arXiv 2612.22925 · 2026-12-15 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.22925>) · [GitHub ★&nbsp;44](<https://github.com/szqwu/GenMap>)</sub>
 
 [この分野の論文 ↗](https://mmaihot.com/en/papers?direction=generation)
 

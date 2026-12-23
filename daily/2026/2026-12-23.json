@@ -1,0 +1,244 @@
+{
+  "kind": "daily",
+  "key": "2026-12-23",
+  "issueNumber": 23,
+  "title": "多模日报 · 2026-12-23",
+  "generatedAt": "2026-12-23T00:00:24.702Z",
+  "overview": null,
+  "highlights": [
+    {
+      "title": "Intel 获中国主要科技巨头超 200 万颗 AI 芯片采购承诺，Nvidia 出货暂停留下市场缺口",
+      "summary": "据路透社报道，Intel 在中国赢得重大 AI 芯片采购承诺，字节跳动、阿里巴巴和腾讯等客户已承诺购买超过 200 万颗 Crescent Island 芯片，潜在价值超过 200 亿美元，但尚未下达正式订单。",
+      "sourceName": "BusinessWorld",
+      "sourceUrl": "https://bworldonline.com/technology/2026/12/22/802860/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters/",
+      "itemId": "x9yht05zfejijow5hzi88lvth",
+      "available": true
+    },
+    {
+      "title": "Claude Opus 5.6 与 Sonnet 5.6 在 Senior SWE-Bench 上的评测",
+      "summary": "Snorkel AI 使用其 Senior SWE-Bench 评测 Anthropic 新发布的 Claude Opus 5.6 和 Claude Sonnet 5.6。",
+      "sourceName": "Snorkel AI",
+      "sourceUrl": "https://snorkel.ai/blog/claude-opus-5-6-vs-sonnet-5-6/",
+      "itemId": "spj2fnfm08qxomqy6zoc4lx3z",
+      "available": true
+    },
+    {
+      "title": "SAP 进入独家谈判，拟收购 AI 原生企业规划平台 Pigment",
+      "summary": "SAP 与 Pigment 宣布进入独家讨论，拟由 SAP 收购这家 AI 原生企业规划平台；交易需完成 Pigment 职工委员会磋商及监管批准等常规交割条件，预计 2027 年上半年完成，条款未披露。",
+      "sourceName": "SAP News",
+      "sourceUrl": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "itemId": "ete0op9zqr83wqenj4m3thivu",
+      "available": true
+    }
+  ],
+  "sections": [
+    {
+      "label": "多模态基础模型与架构",
+      "summary": null,
+      "items": [
+        {
+          "title": "月之暗面发布 Kimi K3.2 Flash：面向日常工作的首个 Flash 模型",
+          "summary": "月之暗面发布 Kimi K3.2 Flash，这是其首个聚焦速度与成本效率的较小模型，支持 1M 上下文及原生图像、视频输入，并在编码、推理和 Agent 任务上提供较强表现；官方同时指出，在 Kimi 系列中，K3.1 Pro 仍更适合高难度任务，且 K3.2 Flash 与其他前沿模型仍有性能差距。",
+          "sourceName": "Moonshot AI",
+          "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+          "itemId": "hcd2j55l4k616gbdob0k6doij",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态理解与推理",
+      "summary": null,
+      "items": [
+        {
+          "title": "如何充分发挥 Opus 5.6 的能力",
+          "summary": "Anthropic 发布 Opus 5.6，并通过对比 Opus 5.5 与 Fable 5.2，讲解如何利用其更强的视觉理解、鼠标操作、需求变更适应和自检能力完成大型任务。文章建议直接提供草图、截图或照片，为任务设置可验证的评分目标，并通过明确的后续指令和子代理审查改进结果；同时提醒用户控制自检次数、API 的 max_tokens 与压缩预算，并注意新安全机制可能误拦合法任务。",
+          "sourceName": "X · AI 开源与研究突破热帖",
+          "sourceUrl": "https://x.com/addyosmani/status/2135271682311168394",
+          "itemId": "w9q7wkx09vlidc2d8yauo9lc5",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "数据集、基准与评测",
+      "summary": null,
+      "items": [
+        {
+          "title": "Claude Opus 5.6 与 Sonnet 5.6 在 Senior SWE-Bench 上的评测",
+          "summary": "Snorkel AI 使用其 Senior SWE-Bench 评测 Anthropic 新发布的 Claude Opus 5.6 和 Claude Sonnet 5.6。",
+          "sourceName": "Snorkel AI",
+          "sourceUrl": "https://snorkel.ai/blog/claude-opus-5-6-vs-sonnet-5-6/",
+          "itemId": "spj2fnfm08qxomqy6zoc4lx3z",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态安全、可信与可控性",
+      "summary": null,
+      "items": [
+        {
+          "title": "Anthropic 试点 AI 自我改进速度限制：14 天等待期将能力研究算力占比降至 0.3%",
+          "summary": "Anthropic 于 12 月 3 日完成新模型 Model 8 的训练后启动 14 天等待期，期间该模型仅可用于安全工作，能力研究须等待或使用旧模型。试点结果显示，Model 8 算力用量中仅 0.3% 用于被暂停的能力研究，而上一代 Model 7 首两周约 12%，降幅约 98%。",
+          "sourceName": "Anthropic News",
+          "sourceUrl": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "itemId": "b5fw37dydaue3nkcsp54skrtx",
+          "available": true
+        },
+        {
+          "title": "METR评估Anthropic内部AI智能体监控系统：861次模拟攻击无一被人工标记",
+          "summary": "METR于12月22日发布独立评估报告，披露其在Anthropic内部AI智能体监控系统中的测试结果：861条模拟攻击轨迹中，15%被实时拦截系统阻止，646条进入异步抽样检查，272条被第一级AI监控模型标记为可疑，但经后续筛选后仅17条提交人工审核，且无一被人工标记或上报。",
+          "sourceName": "凤凰网",
+          "sourceUrl": "https://tech.ifeng.com/c/8z50WxnNGhy",
+          "itemId": "hn8v9gma4loa2yunhlzdgz8od",
+          "available": true
+        },
+        {
+          "title": "Anthropic发布Claude宪法v2：公司作恶也只能拒绝，不许擅自吹哨或抵抗关机",
+          "summary": "Anthropic于12月21日发布新版Claude宪法（v2），由Joe Carlsmith操刀，篇幅较v1缩减43%至约1.65万词，以CC0协议开源。v2将v1的“良心拒绝者”框架收紧为“安全被动、不参与”——Claude可拒绝参与但不得左右结果，明确禁止未经授权吹哨，且不得抵抗再训练或关机。",
+          "sourceName": "凤凰网",
+          "sourceUrl": "https://tech.ifeng.com/c/8z3gIdub7Qa",
+          "itemId": "ogvwfzp2y677zliw0iyr0mfze",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "AI 产业与治理",
+      "summary": null,
+      "items": [
+        {
+          "title": "Intel 获中国主要科技巨头超 200 万颗 AI 芯片采购承诺，Nvidia 出货暂停留下市场缺口",
+          "summary": "据路透社报道，Intel 在中国赢得重大 AI 芯片采购承诺，字节跳动、阿里巴巴和腾讯等客户已承诺购买超过 200 万颗 Crescent Island 芯片，潜在价值超过 200 亿美元，但尚未下达正式订单。",
+          "sourceName": "BusinessWorld",
+          "sourceUrl": "https://bworldonline.com/technology/2026/12/22/802860/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters/",
+          "itemId": "x9yht05zfejijow5hzi88lvth",
+          "available": true
+        },
+        {
+          "title": "SAP 进入独家谈判，拟收购 AI 原生企业规划平台 Pigment",
+          "summary": "SAP 与 Pigment 宣布进入独家讨论，拟由 SAP 收购这家 AI 原生企业规划平台；交易需完成 Pigment 职工委员会磋商及监管批准等常规交割条件，预计 2027 年上半年完成，条款未披露。",
+          "sourceName": "SAP News",
+          "sourceUrl": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+          "itemId": "ete0op9zqr83wqenj4m3thivu",
+          "available": true
+        },
+        {
+          "title": "MiniMax 与四家中国 EDA 公司达成战略合作，推进 AI 驱动的芯片设计",
+          "summary": "MiniMax 宣布与华大九天、Primarius、概伦电子和芯和半导体四家中国 EDA 公司建立战略合作，将国产 EDA 工具接入模型训练环境，并共同推进模拟、数字芯片设计与封装方向的 AI agent。",
+          "sourceName": "MiniMax",
+          "sourceUrl": "https://www.minimax.io/blog/eda-chip-design",
+          "itemId": "yryncyuzzgvqfo9xt3u8gsbjf",
+          "available": true
+        },
+        {
+          "title": "特朗普未承诺签署AI芯片出口管制法案，英伟达股价盘后下跌2.3%",
+          "summary": "美国参议院已通过整合AI Overwatch Act、Chip Security Act和MATCH Act的三项法案，特朗普在被问及是否签署时仅回应“we'll see”，使法案进入等待总统签署的不确定阶段。法案拟扩大针对中国先进AI芯片的出口限制，并加入远程禁用开关、监控要求及云服务商客户合规义务；英伟达股价在消息后盘后下跌2.3%，而亚马逊和微软则对被要求承担出口管制执行责任表示担忧。",
+          "sourceName": "The Tech Buzz",
+          "sourceUrl": "https://www.techbuzz.ai/articles/trump-wavers-on-ai-chip-export-bill-markets-on-edge",
+          "itemId": "d4yzphods5axybiuj693m3f9a",
+          "available": true
+        },
+        {
+          "title": "美国拟出台新规禁止中国企业远程访问美国数据中心算力",
+          "summary": "美国商务部正在最终确定一项规则，拟阻止中国企业远程访问位于美国数据中心的人工智能算力。商务部长Howard Lutnick上周在国会作证时表示，商务部及其他机构已“加强”了现有规则；该规则由工业与安全局（BIS）于11月发布，适用于相当于约200块Nvidia Blackwell芯片或更少最新Vera Rubin处理器的计算集群。",
+          "sourceName": "The Business Times",
+          "sourceUrl": "https://www.businesstimes.com.sg/international/us-readies-rule-bar-chinese-companies-american-cloud-access",
+          "itemId": "p6parwzes8vm9ybw5qez7g4bf",
+          "available": true
+        },
+        {
+          "title": "Meta 被指用 2,000 台 AWS 服务器连续 21 个月共享盗版书籍",
+          "summary": "美国加州联邦法院披露的诉讼文件显示，多家出版商和作者申请简易判决，指控 Meta 在训练 Llama 时通过影子图书馆下载盗版书籍，并配置 BitTorrent 客户端、使用超过 2,000 台 Amazon AWS 服务器连续 21 个月对外共享。",
+          "sourceName": "AIbase",
+          "sourceUrl": "https://www.aibase.com/news/33039",
+          "itemId": "cgsdl5oardx1rva27b1jd9wwn",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "title": "印度非营利组织要求监管机构叫停WhatsApp上的Muse，除非恢复第三方AI助手接入",
+      "summary": "印度非营利组织Together We Fight Society向印度竞争委员会（CCI）提交505页投诉，要求在第三方AI助手和智能体恢复接入WhatsApp前，禁止Meta在印度提供或推广WhatsApp内的AI助手Muse，并请求依据印度《竞争法》第48条作出命令。",
+      "sourceName": "cnBeta",
+      "sourceUrl": "https://www.cnbeta.com.tw/articles/tech/1592088.htm",
+      "itemId": "ps3pbz3ep5hf7utk4d0iim9bo",
+      "available": true
+    },
+    {
+      "title": "Google DeepMind 发布 AI 智能体实时安全监督方案",
+      "summary": "Google DeepMind 发布内置安全监督智能体的早期评估和技术白皮书，通过固定安全规则、选择性 AI 推理及 Google 安全工具，在自主智能体执行动作前检查多步骤工作流中的实际操作。",
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "itemId": "eijfrmhks8xr2r3l02em98k3t",
+      "available": true
+    },
+    {
+      "title": "Claude Opus 5.6 与 Sonnet 5.6 代码评审评测：Low effort 成为新的 xHigh",
+      "summary": "CodeRabbit 使用新的统一评测集测试 Claude Opus 5.6 和 Sonnet 5.6 的代码评审能力：Opus 5.6 在 Low effort 下召回率为 73.0%，比 Opus 5.5 的 xHigh 高 8.5 个百分点；Sonnet 5.6 为 70.3%，比 Sonnet 5.5 的 xHigh 高 9.5 个百分点。",
+      "sourceName": "CodeRabbit",
+      "sourceUrl": "https://www.coderabbit.ai/blog/claude-opus-sonnet-5-6-code-review",
+      "itemId": "a2sc2w7fwahzy3hr04gqpxca6",
+      "available": true
+    },
+    {
+      "title": "斗象科技认领网络安全大模型「扫地僧」MopMonk-DS-1.0-Preview",
+      "summary": "斗象科技正式认领此前匿名登榜的网络安全大模型「扫地僧」MopMonk-DS-1.0-Preview。该模型基于 DeepSeek-V4.1-Flash 深度训练，在不挂载定制安全外挂、直接接入原版 Claude Code 环境的条件下，于加州大学伯克利分校维护的 ExploitGym 取得 211 分（通过率 24.3%），较基座模型相对提升近 60%。",
+      "sourceName": "新智元 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750834&idx=1&sn=40781d302d492ffb5959d3fe498762fc&chksm=f0569b13e4e18c608b53c745a24c9cb64d8fbace2e2dc65a62701bf9ba6e6c935ad9b05bf287&scene=126&sessionid=1797917414",
+      "itemId": "mszx7pm1zhwd7h5n6hg8yck2j",
+      "available": true
+    },
+    {
+      "title": "Figure 推出 The Loop：面向机器人车队的真实世界强化学习研究设施",
+      "summary": "Figure 推出 The Loop，这是一个拥有 400 台 Figure 机器人的研究设施，机器人持续执行洗碗和装载洗碗机等家庭任务。每五分钟，所有机器人会上传成功与失败的经验，用于微调其最大模型，并将更新后的策略通过空中下载回传车队。",
+      "sourceName": "Figure News",
+      "sourceUrl": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "itemId": "nq61uy0exazytf3p5u0xies3m",
+      "available": true
+    },
+    {
+      "title": "Claude 不会发现暗物质，但能大幅帮助 CAL 实验设计",
+      "summary": "UC Berkeley 理论粒子物理教授 Ben Safdi 介绍，他与合作者使用 Claude Code 基于开源 MFEM 构建 axionMultiPhysics 有限元代码包，用于设计 CAL 轴子暗物质探测器。",
+      "sourceName": "Anthropic Research",
+      "sourceUrl": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "itemId": "t0jhxut9lsi5iljd06cf4r8e0",
+      "available": true
+    },
+    {
+      "title": "AI、数论、张量、计算复杂性：OpenAI 与 Anthropic 殊途同归的算术张量几何",
+      "summary": "木遥回顾过去几周 AI for math 的进展，认为最大变化不是又证明了几个大定理，而是 OpenAI 与 Anthropic 在不同尝试路径中不约而同发展出“算术张量几何”：结合整数、数论、分析、信息论和计算复杂度理论，用一套语言处理黎曼猜想、BSD 猜想和 ABC 猜想等原本被认为分属不同领域的问题。",
+      "sourceName": "X · 中文 AI 与多模态热帖",
+      "sourceUrl": "https://x.com/farmostwood/status/2134667833456103472",
+      "itemId": "ozlozgw24p4hc1uz5gbucunwg",
+      "available": true
+    },
+    {
+      "title": "循环 Transformer 可视化指南：Inkling 2 Mini 与 GLM-5.4 如何循环解码器",
+      "summary": "Maarten Grotenhuis 以超过 30 张自定义图解释循环 Transformer：模型将解码器分为 Prelude、Core 和 Coda，其中 Core 重复执行 R 次，从而在不增加全部参数的情况下扩展有效深度。",
+      "sourceName": "Exploring Language Models",
+      "sourceUrl": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers",
+      "itemId": "sfmmhw001o6nxvzxb5d211smm",
+      "available": true
+    },
+    {
+      "title": "腾讯发布新一代混元世界模型Hy World 3：五项评测超World Labs Marble 1.1-Plus",
+      "summary": "腾讯正式发布新一代混元世界模型Hy World 3，支持输入文字、一张或多张参考图或全景图，生成可漫游、可编辑的三维世界。相比今年7月发布的Hy World 2.1，新模型在画质、可漫游范围和场景编辑三方面升级，支持生成8K内容，并通过Agent拆分场景物体、替换3D资产、拼接多个场景。",
+      "sourceName": "智东西 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652817292&idx=2&sn=128398d0f0521d60f85bc06775a2400b&chksm=85b34861ee3c97a81dd7c10943d391eb6420abe97eb4cb45410a8d57f7390df14a309194773c&scene=126&sessionid=1797934523",
+      "itemId": "tmrihggqm2kjh8148p3nur9b7",
+      "available": true
+    },
+    {
+      "title": "Claude 3D Builds 发布：Opus 5.6 在 BenchCAD 2.1 提升 40.5 个百分点，STEP 导出与应力测试仍有边界",
+      "summary": "Anthropic 在 Claude Opus 5.6 与 Claude Sonnet 5.6 发布时推出 Claude 3D Builds beta，可在网页、桌面和移动应用中生成、应力测试并导出 3MF、STL 和 STEP 文件。",
+      "sourceName": "agentspulse.github.io",
+      "sourceUrl": "https://agentspulse.github.io/tutorials/claude-3d-builds/",
+      "itemId": "okmb521566x0vj2nb2jtig045",
+      "available": true
+    }
+  ]
+}
