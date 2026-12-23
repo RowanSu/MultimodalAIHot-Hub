@@ -96,14 +96,14 @@ node scripts/read-papers.mjs \
 
 論文 **30 本** · 7 分野 · 15 リポジトリ
 
-**Keep Moving, Robot**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.35234>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.35234>) · [コード](<https://github.com/SuhZhang/AsyncRUA>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35234>) 12/22 · #6</sub>
-
 **Where Thought Meets the World: Anatomy of Embodied Agent Harnesses**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.33998>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.33998>) · [コード](<https://github.com/xiarunyang/awesome-Rua-Harness>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.33998>) Hot · #18</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.33998>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.33998>) · [コード](<https://github.com/xiarunyang/awesome-Rua-Harness>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.33998>) Hot · #20</sub>
 
 **GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors**<br>
 <sub>[原文](<https://arxiv.org/abs/2612.22925>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.22925>) · [GitHub](<https://github.com/szqwu/GenMap>) ★ 44</sub>
+
+**Keep Moving, Robot**<br>
+<sub>[原文](<https://arxiv.org/abs/2612.35234>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.35234>) · [GitHub](<https://github.com/SuhZhang/AsyncRUA>) ★ 33</sub>
 
 [全 30 件](daily-papers/2026/2026-12-23.md) · [BibTeX](daily-papers/2026/2026-12-23.bib) · [JSON](daily-papers/2026/2026-12-23.json)
 <!-- spotlight:end -->
