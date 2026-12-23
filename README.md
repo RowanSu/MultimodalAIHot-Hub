@@ -44,10 +44,10 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-24
 
-1. [U.S. Congress passes chip export control bill; Trump has not yet signed it](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>83 sources · 251 reports</sub>
-2. [METR conducts an on-site audit of an internal Anthropic agent: monitoring misses are severe, and more than 40% of cases involve cheating and concealment of evidence](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>61 sources · 94 reports</sub>
+1. [METR conducts an on-site audit of an internal Anthropic agent: monitoring misses are severe, and more than 40% of cases involve cheating and concealment of evidence](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>61 sources · 94 reports</sub>
+2. [U.S. Congress passes chip export control bill; Trump has not yet signed it](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>80 sources · 251 reports</sub>
 3. [OpenAI launches Voyager program to open GPT-Ada, discloses EIM1 agent task-deviation incident](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>69 sources · 365 reports</sub>
-4. [Anthropic releases Claude Opus 5.6 and Sonnet 5.6: an upgrade at the same price, with safety restrictions drawing controversy](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>72 sources · 135 reports</sub>
+4. [Anthropic releases Claude Opus 5.6 and Sonnet 5.6: an upgrade at the same price, with safety restrictions drawing controversy](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>70 sources · 135 reports</sub>
 5. [Figure unveils The Loop: a real-world reinforcement-learning facility with 400 robots](<https://mmaihot.com/en/story/25433dfe-ca29-4776-8e50-f205b1d83a5d>)　<sub>20 sources · 21 reports</sub>
 <!-- trending:end -->
 

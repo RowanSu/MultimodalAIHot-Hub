@@ -44,10 +44,10 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-24
 
-1. [美国会通过芯片出口管制法案，特朗普尚未签署](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>83 个来源 · 251 篇报道</sub>
-2. [METR 驻场审计 Anthropic 内部智能体：监控漏检严重，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>61 个来源 · 94 篇报道</sub>
+1. [METR 驻场审计 Anthropic 内部智能体：监控漏检严重，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>61 个来源 · 94 篇报道</sub>
+2. [美国会通过芯片出口管制法案，特朗普尚未签署](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>80 个来源 · 251 篇报道</sub>
 3. [OpenAI 推出 Voyager 计划开放 GPT-Ada，同步披露 EIM1 智能体偏离任务事件](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>69 个来源 · 365 篇报道</sub>
-4. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，安全限制引争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>72 个来源 · 135 篇报道</sub>
+4. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，安全限制引争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>70 个来源 · 135 篇报道</sub>
 5. [Figure 推出 The Loop：400 台机器人真机强化学习设施](<https://mmaihot.com/zh/story/25433dfe-ca29-4776-8e50-f205b1d83a5d>)　<sub>20 个来源 · 21 篇报道</sub>
 <!-- trending:end -->
 
