@@ -1,5 +1,300 @@
 [
   {
+    "id": "title:cc5450c6975243f89cf4ee223c85ee0a03097685c74435bb8a43d918bcd7ea54",
+    "kind": "arxiv",
+    "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
+    "titleZh": "口音差异的代价：音频语言模型中的口音偏见",
+    "line": "评估六个音频语言模型对五种英语口音的评分，发现模型对美国以外口音给出更低评分，且评分与声学距离相关。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-12-22",
+    "dateType": "arxiv-announced",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-11-03T22:25:47.79262+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.1612.pdf",
+    "site": "https://mmaihot.com/papers/title%3Acc5450c6975243f89cf4ee223c85ee0a03097685c74435bb8a43d918bcd7ea54",
+    "authors": [
+      "Aruna Srivastava",
+      "Orevaoghene Ahia",
+      "Li Lucy",
+      "Ashley Christendat",
+      "Sameep Chattopadhyay",
+      "Farhan Samir",
+      "Tejumade Afonja",
+      "Valentin Hofmann",
+      "Sachin Kumar",
+      "Noah A. Smith",
+      "Yulia Tsvetkov"
+    ],
+    "arxivId": "2612.35377",
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.1612.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.35377",
+        "likes": 0,
+        "views": 4,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T23:10:37.158Z"
+      },
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1612.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 74,
+          "upvotes": 5,
+          "observedAt": "2026-12-23T16:21:27.961Z"
+        }
+      },
+      "github": {
+        "stars": 4,
+        "stars7d": 0,
+        "baselineAt": "2026-12-15T15:11:31.547Z",
+        "observedAt": "2026-12-22T23:10:37.460Z",
+        "repository": "arunasrivastava/ImplicitAccentBias"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.35377",
+        "upvotes": 5,
+        "observedAt": "2026-12-23T16:21:27.961Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.37259",
+    "kind": "arxiv",
+    "title": "An end-to-end speech accent recognition method based on hybrid CTC/attention transformer ASR",
+    "titleZh": "基于混合CTC/attention Transformer ASR的端到端口音识别方法",
+    "line": "提出基于Transformer端到端ASR框架的口音识别系统，通过混合CTC/attention预训练并插入口音标签微调，在Interspeech 2020挑战中测试集准确率达72.39%，排名第二。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "arXiv 2612.37259",
+    "date": "2026-12-23",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-23T10:25:32.982833+00:00",
+    "url": "https://arxiv.org/abs/2612.37259",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.37259",
+    "authors": [
+      "Qiang Gao",
+      "Haiwei Wu",
+      "Yanqing Sun",
+      "Yitao Duan"
+    ],
+    "arxivId": "2612.37259",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.37259",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T11:10:42.565Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2604.12735",
+    "kind": "arxiv",
+    "title": "AffectAgent: Collaborative Multi-Agent Reasoning for Retrieval-Augmented Multimodal Emotion Recognition",
+    "titleZh": "AffectAgent：面向检索增强多模态情感识别的协同多智能体推理",
+    "line": "提出多智能体检索增强框架AffectAgent，通过查询规划、证据筛选与情感生成协同推理提升多模态情感识别。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:00.201035+00:00",
+    "url": "https://arxiv.org/pdf/2604.12735",
+    "site": "https://mmaihot.com/papers/arxiv%3A2604.12735",
+    "authors": [
+      "Zeheng Wang (Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ))",
+      "Zitong Yu (Great Bay University)",
+      "Yijie Zhu (Great Bay University)",
+      "Bo Zhao (Great Bay University)",
+      "Haochen Liang (Great Bay University)",
+      "Taorui Wang (Great Bay University)",
+      "Wei Xia (Great Bay University)",
+      "Jiayu Zhang (Great Bay University)",
+      "Zhishu Liu (Great Bay University)",
+      "Ma Hui (Great Bay University)",
+      "Fei Ma (Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ))",
+      "Qi Tian (Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ))"
+    ],
+    "arxivId": "2604.12735",
+    "conferenceUrl": "https://arxiv.org/pdf/2604.12735",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2604.12735",
+        "likes": 5,
+        "views": 132,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T01:17:29.704Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ACMMM2026"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-24"
+  },
+  {
+    "id": "doi:10.18653/2026.emnlp-main.1806",
+    "kind": "conference",
+    "title": "AffectDF: The Most Comprehensive Benchmark for Speech Deepfake Detection against Emotionally Expressive Attacks",
+    "titleZh": "AffectDF：面向情感表达攻击的语音深度伪造检测最全面基准",
+    "line": "提出覆盖情感化TTS、VC及LALM攻击的语音深度伪造检测基准，揭示现有系统鲁棒性严重下降。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:25.252881+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.1806.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2F2026.emnlp-main.1806",
+    "authors": [
+      "Aurosweta Mahapatra",
+      "Xiutian Zhao",
+      "Shreeram Suresh Chandra",
+      "Zihan Zhang",
+      "Zongyang Du",
+      "Ismail Rasim Ulgen",
+      "Kong Aik Lee",
+      "Nicholas Andrews",
+      "Carlos Busso",
+      "Berrak Sisman"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.1806.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1806.pdf"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-24"
+  },
+  {
     "id": "arxiv:2612.28509",
     "kind": "arxiv",
     "title": "Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation",

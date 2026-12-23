@@ -1,5 +1,240 @@
 [
   {
+    "id": "arxiv:2612.16076",
+    "kind": "arxiv",
+    "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+    "titleZh": "Video-CER：基于反事实证据奖励的无标注定位视频理解",
+    "line": "提出Video-CER强化学习框架，仅用问答标签训练视频问答模型引用支撑答案的时序片段，在多个基准上提升定位与答案准确率。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.16076",
+    "date": "2026-12-11",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-11T04:25:27.650553+00:00",
+    "url": "https://arxiv.org/abs/2612.16076",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.16076",
+    "authors": [
+      "Yeyao Tao",
+      "Liaoyaqi Wang",
+      "Elias Stengel-Eskin",
+      "Hong Xu"
+    ],
+    "arxivId": "2612.16076",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.16076",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T05:13:05.156Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-23",
+          "rank": 17,
+          "upvotes": 13,
+          "observedAt": "2026-12-23T16:21:27.961Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 48,
+          "upvotes": 13,
+          "observedAt": "2026-12-23T16:21:27.961Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.16076",
+        "upvotes": 14,
+        "observedAt": "2026-12-23T16:25:34.355Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-24"
+  },
+  {
+    "id": "title:779c714e58401cd9cecbf97069ef783f63d1e86ea2d020c6664d08c74205b561",
+    "kind": "conference",
+    "title": "Advancing Video Anomaly Retrieval via Action-Focused Temporal Reasoning and Query-Adaptive Routing",
+    "titleZh": "通过动作聚焦时序推理与查询自适应路由推进视频异常检索",
+    "line": "提出AVAR框架，用动作聚焦表征、双路径时序推理和查询自适应路由，实现视频异常检索并取得领先性能。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:34:01.002075+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Advancing%20Video%20Anomaly%20Retrieval%20via%20Action-Focused%20Temporal%20Reasoning%20and%20Query-Adaptive%20Routing",
+    "site": "https://mmaihot.com/papers/title%3A779c714e58401cd9cecbf97069ef783f63d1e86ea2d020c6664d08c74205b561",
+    "authors": [
+      "Xinyi Wang",
+      "Fang Liu",
+      "Licheng Jiao",
+      "Hanyuan Ge",
+      "Puhua Chen"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Advancing%20Video%20Anomaly%20Retrieval%20via%20Action-Focused%20Temporal%20Reasoning%20and%20Query-Adaptive%20Routing",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "action-event",
+        "zh": "动作事件",
+        "en": "Actions & Events"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "anomaly",
+        "zh": "异常理解",
+        "en": "Anomaly Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Advancing%20Video%20Anomaly%20Retrieval%20via%20Action-Focused%20Temporal%20Reasoning%20and%20Query-Adaptive%20Routing"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2511.21053",
+    "kind": "arxiv",
+    "title": "AerialMind: Towards Referring Multi-Object Tracking in UAV Scenarios",
+    "titleZh": "AerialMind：面向无人机场景的指代多目标跟踪",
+    "line": "提出首个无人机场景指代多目标跟踪基准AerialMind及半自动标注框架COALA，并设计HawkEyeTrack方法提升视觉语言表征与无人机场景感知。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:03.944326+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37270",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.21053",
+    "authors": [
+      "Chenglizhao Chen",
+      "Shaofeng Liang",
+      "Runwei Guan",
+      "Xiaolou Sun",
+      "Haocheng Zhao",
+      "Haiyun Jiang",
+      "Tao Huang",
+      "Henghui Ding",
+      "Qing-Long Han"
+    ],
+    "arxivId": "2511.21053",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37270",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "tracking",
+        "zh": "定位跟踪",
+        "en": "Tracking"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.21053",
+        "likes": 16,
+        "views": 248,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T09:12:02.792Z"
+      },
+      "paperLinks": {
+        "arxivId": "2511.21053",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37270",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-24"
+  },
+  {
     "id": "arxiv:2512.00953",
     "kind": "arxiv",
     "title": "Adaptive Evidential Learning for Temporal-Semantic Robustness in Moment Retrieval",

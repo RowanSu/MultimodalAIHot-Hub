@@ -1,5 +1,165 @@
 [
   {
+    "id": "arxiv:2602.13670",
+    "kind": "arxiv",
+    "title": "Advancing Analytic Class-Incremental Learning through Vision-Language Calibration",
+    "titleZh": "通过视觉-语言校准推进解析式类增量学习",
+    "line": "论文剖析解析式类增量学习的失败模式，提出双分支视觉-语言校准框架VILA，在保持高效的同时提升稳定性。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:12:37.172504+00:00",
+    "url": "https://proceedings.mlr.press/v306/zhao26ca.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2602.13670",
+    "authors": [
+      "Binyu Zhao",
+      "Wei ZHANG",
+      "Xingrui Yu",
+      "Zhaonian Zou",
+      "Ivor Tsang"
+    ],
+    "arxivId": "2602.13670",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/zhao26ca.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.13670",
+        "likes": 1,
+        "views": 46,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T17:15:58.007Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 10,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:55:09.739Z",
+        "repository": "byzhaoAI/VILA"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2602.13670",
+        "upvotes": 0,
+        "observedAt": "2026-12-21T08:10:56.116Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2606.06186",
+    "kind": "arxiv",
+    "title": "Adversarial Attacks Already Tell the Answer: Directional Bias-Guided Test-time Defense for Vision-Language Models",
+    "titleZh": "对抗攻击早已给出答案：面向视觉语言模型的方向性偏差引导测试时防御",
+    "line": "发现对抗图像在CLIP特征空间沿主导方向偏移，据此提出测试时防御DBD，在15个数据集上兼顾鲁棒性与干净精度。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:40.46528+00:00",
+    "url": "https://openreview.net/pdf?id=UqC2oFRRyc",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.06186",
+    "authors": [
+      "Liangsheng Liu",
+      "Si Chen",
+      "Jiamin Wu",
+      "Weiwei Feng",
+      "Zhixin Cheng",
+      "Xiaotian Yin",
+      "Wenfei Yang",
+      "Tianzhu Zhang"
+    ],
+    "arxivId": "2606.06186",
+    "conferenceUrl": "https://openreview.net/pdf?id=UqC2oFRRyc",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.06186",
+        "likes": 11,
+        "views": 133,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T19:15:31.371Z"
+      },
+      "paperLinks": {
+        "arxivId": "2606.06186",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=UqC2oFRRyc",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-24"
+  },
+  {
     "id": "arxiv:2612.19105",
     "kind": "arxiv",
     "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",

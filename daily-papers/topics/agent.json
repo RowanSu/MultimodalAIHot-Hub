@@ -1,5 +1,165 @@
 [
   {
+    "id": "arxiv:2612.35593",
+    "kind": "arxiv",
+    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "titleZh": "MiniSkydive：探索面向实时计算机使用与交互的开源全双工智能体",
+    "line": "提出免训练全双工桌面智能体MiniSkydive，解耦音视频感知与动作执行，统一快慢系统并管理滚动上下文，实现实时人机协作。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.35593",
+    "date": "2026-12-23",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-23T02:51:28.755896+00:00",
+    "url": "https://arxiv.org/abs/2612.35593",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.35593",
+    "authors": [
+      "Chang Nie",
+      "Xiaoyu Liu",
+      "Yuhao Ji",
+      "Shaoqi Dong",
+      "Yuxuan Du",
+      "Chaoyou Fu"
+    ],
+    "arxivId": "2612.35593",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-office",
+        "zh": "办公处理",
+        "en": "Office Work"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      },
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.35593",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T03:10:45.069Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-23",
+          "rank": 2,
+          "upvotes": 80,
+          "observedAt": "2026-12-23T16:21:27.961Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 8,
+          "upvotes": 80,
+          "observedAt": "2026-12-23T16:21:27.961Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 42,
+          "upvotes": 80,
+          "observedAt": "2026-12-23T16:21:27.961Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.35593",
+        "upvotes": 80,
+        "observedAt": "2026-12-23T16:25:34.356Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.37717",
+    "kind": "arxiv",
+    "title": "Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking",
+    "titleZh": "Bandera：级联多模态全双工系统中的音视频话轮管理",
+    "line": "提出级联多模态全双工系统Bandera，将推理与实时话轮决策解耦，在AV-DuplexBench上交互得分70.4，超过GPT-Realtime-2.1达17.7分。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.37717",
+    "date": "2026-12-23",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-23T10:25:32.724935+00:00",
+    "url": "https://arxiv.org/abs/2612.37717",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.37717",
+    "authors": [
+      "Zeyuan Yang",
+      "Jiaben Chen",
+      "Yuncong Yang",
+      "Haoyu Zhen"
+    ],
+    "arxivId": "2612.37717",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "voice-agent",
+        "zh": "语音Agent",
+        "en": "Voice Agents"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.37717",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T11:10:47.404Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-24"
+  },
+  {
     "id": "arxiv:2612.33569",
     "kind": "arxiv",
     "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",

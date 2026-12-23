@@ -1,5 +1,81 @@
 [
   {
+    "id": "arxiv:2512.20548",
+    "kind": "arxiv",
+    "title": "Advancing Multimodal Teacher Sentiment Analysis: The Large-Scale T-MED Dataset & the Effective AAM-TSA Model",
+    "titleZh": "推进多模态教师情感分析：大规模T-MED数据集与有效的AAM-TSA模型",
+    "line": "构建首个大规模教师多模态情感数据集T-MED，并提出非对称注意力模型AAM-TSA，显著提升情感分类准确率与可解释性。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:22.235767+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37157",
+    "site": "https://mmaihot.com/papers/arxiv%3A2512.20548",
+    "authors": [
+      "Zhiyi Duan",
+      "Xiangren Wang",
+      "Hongyu Yuan",
+      "QianLi Xing"
+    ],
+    "arxivId": "2512.20548",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37157",
+    "domains": [
+      "education"
+    ],
+    "scenarios": [
+      {
+        "id": "app-education",
+        "zh": "教育辅导",
+        "en": "Education & Tutoring"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "education",
+        "zh": "教育学习",
+        "en": "Education"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2512.20548",
+        "likes": 1,
+        "views": 33,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T02:12:09.572Z"
+      },
+      "paperLinks": {
+        "arxivId": "2512.20548",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37157",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-24"
+  },
+  {
     "id": "title:2ca8556636cfef3764f20c84ebb23e8b1f592708476303913dbe718cc3c23647",
     "kind": "arxiv",
     "title": "MindShape: Superquadric-Constrained High-Fidelity 3D Reconstruction from fMRI",

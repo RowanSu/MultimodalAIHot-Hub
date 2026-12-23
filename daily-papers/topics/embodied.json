@@ -1,5 +1,372 @@
 [
   {
+    "id": "arxiv:2612.36454",
+    "kind": "arxiv",
+    "title": "Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models",
+    "titleZh": "Alignment-Keyed Replay：按执行阶段检索以特化视觉-语言-动作模型",
+    "line": "提出阶段感知回放方法，用因果时序编码器按执行阶段而非外观检索回放样本，提升VLA模型低数据特化成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.36454",
+    "date": "2026-12-23",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-23T04:25:33.987968+00:00",
+    "url": "https://arxiv.org/abs/2612.36454",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.36454",
+    "authors": [
+      "Mateo Andrés Valcárcel Ríos",
+      "Eleni Dimitra Papadopoulou",
+      "Gabriel Esteban Quiñones Morales",
+      "Akira Tatsuya Shigemori",
+      "Mariana Isabel Cifuentes Robledo",
+      "Jason Scott"
+    ],
+    "arxivId": "2612.36454",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.36454",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T05:10:54.323Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2607.11063",
+    "kind": "arxiv",
+    "title": "AdvNav: Behavior-Guided Black-Box Adversarial Attacks on Vision-Language Navigation",
+    "titleZh": "AdvNav：面向视觉语言导航的行为引导黑盒对抗攻击",
+    "line": "提出行为引导的黑盒对抗攻击框架AdvNav，仅凭可观测输入输出扰动第一人称视角，在R2R上对HAMT和MapGPT取得最高87.30%攻击成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:02.884982+00:00",
+    "url": "https://arxiv.org/pdf/2607.11063",
+    "site": "https://mmaihot.com/papers/arxiv%3A2607.11063",
+    "authors": [
+      "Chenyang Li (The Hong Kong University of Science and Technology (Guangzhou))",
+      "Kaige Li (Shenzhen Campus of Sun Yat-sen University)",
+      "Zeyu Jiang (The Hong Kong University of Science and Technology (Guangzhou))",
+      "Changhao Chen (The Hong Kong University of Science and Technology (Guangzhou))"
+    ],
+    "arxivId": "2607.11063",
+    "conferenceUrl": "https://arxiv.org/pdf/2607.11063",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2607.11063",
+        "likes": 4,
+        "views": 89,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T23:12:40.612Z"
+      },
+      "paperLinks": {
+        "arxivId": "2607.11063",
+        "matched": true,
+        "pdfUrl": "https://arxiv.org/pdf/2607.11063",
+        "portalUrl": "https://hongsong-wang.github.io/ACMMM2026"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ACMMM2026"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2607.11063",
+        "upvotes": 0,
+        "observedAt": "2026-12-20T14:36:28.850Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-24"
+  },
+  {
+    "id": "title:4d459b3128768a4ca83c91a182821b090833ae51e1f8b32b003f9c426624d6cc",
+    "kind": "conference",
+    "title": "AerialVLA: A Vision-Language-Action Model for Aerial Navigation with Online Dialogue",
+    "titleZh": "AerialVLA：面向在线对话空中导航的视觉-语言-动作模型",
+    "line": "提出AerialVLA端到端无人机导航框架，融合对话理解、动作决策与导航提问生成，实现主动交互式视觉对话导航。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:32.461954+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38878",
+    "site": "https://mmaihot.com/papers/title%3A4d459b3128768a4ca83c91a182821b090833ae51e1f8b32b003f9c426624d6cc",
+    "authors": [
+      "Jinyu Chen",
+      "Hongyu Li",
+      "Zongheng Tang",
+      "Xiaoduo Li",
+      "Wenjun Wu",
+      "Si Liu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38878",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38878",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2603.14363",
+    "kind": "arxiv",
+    "title": "AeroVLA: A Vision-Language-Action Model for UAV Navigation via Minimalist End-to-End Control",
+    "titleZh": "AeroVLA：面向无人机导航的极简端到端视觉-语言-动作模型",
+    "line": "提出AerialVLA端到端视觉-语言-动作框架，用双视角感知与模糊方向提示实现无人机导航，在未见场景成功率约为基线三倍。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:00.796644+00:00",
+    "url": "https://hongsong-wang.github.io/ECCV2026/",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.14363",
+    "authors": [
+      "Peng Xu",
+      "Zhengnan Deng",
+      "Jiayan Deng",
+      "Zonghua Gu",
+      "Shaohua Wan"
+    ],
+    "arxivId": "2603.14363",
+    "conferenceUrl": "https://hongsong-wang.github.io/ECCV2026/",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.14363",
+        "likes": 32,
+        "views": 772,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T13:11:59.315Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "github": {
+        "stars": 220,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:55:24.656Z",
+        "repository": "XuPeng23/AeroVLA"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-24"
+  },
+  {
+    "id": "title:b5a1843581c6a9a4fb264d021cb040a1c01bb8e7ac650a09e8a6a4ee6ad14ced",
+    "kind": "conference",
+    "title": "AffIn-Space: Learning Affine-Invariant Representations for 3D Spatial Understanding with MLLMs",
+    "titleZh": "AffIn-Space：为MLLM的3D空间理解学习仿射不变表征",
+    "line": "提出两阶段显式解耦框架AffIn-Space，通过几何重采样与正交投影约束学习仿射不变表征，提升MLLM的3D空间理解稳定性。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:52:43.720675+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lu26r/lu26r.pdf",
+    "site": "https://mmaihot.com/papers/title%3Ab5a1843581c6a9a4fb264d021cb040a1c01bb8e7ac650a09e8a6a4ee6ad14ced",
+    "authors": [
+      "Zhenyu Lu",
+      "Liupeng Li",
+      "Jinpeng Wang",
+      "Haoqian Kang",
+      "Manyuan Zhang",
+      "Yan Feng",
+      "Ke Chen",
+      "Yaowei Wang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lu26r/lu26r.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lu26r/lu26r.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:39:26.543Z",
+        "repository": "ZhenyuLU-Heliodore/AffIn-Space"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-24"
+  },
+  {
     "id": "arxiv:2612.34071",
     "kind": "arxiv",
     "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",

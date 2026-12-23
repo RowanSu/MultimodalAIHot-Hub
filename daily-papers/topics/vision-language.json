@@ -1,5 +1,173 @@
 [
   {
+    "id": "arxiv:2612.36561",
+    "kind": "arxiv",
+    "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+    "titleZh": "MedTrace：面向医学图像推理的步骤可验证数据与强化学习",
+    "line": "提出MedTrace系列医疗视觉语言模型，通过步骤级可验证强化学习将普通标注转化为过程监督，在单图与多图医学问答上取得领先表现。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.36561",
+    "date": "2026-12-23",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-23T04:25:33.945862+00:00",
+    "url": "https://arxiv.org/abs/2612.36561",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.36561",
+    "authors": [
+      "Yifan Lu",
+      "Haolin Yang",
+      "Ziyun Zou",
+      "Adinath Madhavrao Dukre",
+      "Yulong Li",
+      "Xiwei Liu",
+      "Jianxu Chen",
+      "Abhijit Das",
+      "Youssef Mohamed",
+      "Huifa Li",
+      "Imran Razzak"
+    ],
+    "arxivId": "2612.36561",
+    "conferenceUrl": null,
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "multi-image",
+        "zh": "多图理解",
+        "en": "Multi-image"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.36561",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T05:10:56.399Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-23",
+          "rank": 34,
+          "upvotes": 2,
+          "observedAt": "2026-12-23T16:21:27.961Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.36561",
+        "upvotes": 6,
+        "observedAt": "2026-12-23T16:25:34.354Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2606.24484",
+    "kind": "arxiv",
+    "title": "Advancing WordArt-Oriented Scene Text Recognition: Datasets and Methods",
+    "titleZh": "推进面向艺术字的场景文字识别：数据集与方法",
+    "line": "构建200万规模艺术字合成数据集WATER-S并提出WATERec模型，在WordArt-Bench上达90.40%准确率。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:55.049601+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2573.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.24484",
+    "authors": [
+      "Xingsong Ye",
+      "Yongkun Du",
+      "Jiaxin Zhang",
+      "Haojie Zhang",
+      "Chong Sun",
+      "Chen Li",
+      "Jing Lyu",
+      "Zhineng Chen"
+    ],
+    "arxivId": "2606.24484",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2573.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "document",
+        "zh": "文档OCR",
+        "en": "Documents & OCR"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.24484",
+        "likes": 9,
+        "views": 122,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T15:12:08.854Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "github": {
+        "stars": 17,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:56:23.420Z",
+        "repository": "YesianRohn/WATER"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2606.24484",
+        "upvotes": 6,
+        "observedAt": "2026-12-20T22:10:51.304Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-24"
+  },
+  {
     "id": "arxiv:2511.10292",
     "kind": "arxiv",
     "title": "Adaptive Residual-Update Steering for Low-Overhead Hallucination Mitigation in Large Vision-Language Models",

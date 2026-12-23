@@ -1,5 +1,148 @@
 [
   {
+    "id": "arxiv:2612.36781",
+    "kind": "arxiv",
+    "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
+    "titleZh": "Mira-Action：面向机器人世界模型的规范视觉动作图",
+    "line": "提出Mira-Action，将机器人动作表示为像素对齐的规范坐标图，用于动作条件世界建模、动作预测与跨具身训练。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.36781",
+    "date": "2026-12-23",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-23T04:25:33.883611+00:00",
+    "url": "https://arxiv.org/abs/2612.36781",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.36781",
+    "authors": [
+      "Zeyuan He",
+      "Tianjia Liu",
+      "Yang-Tian Sun",
+      "Zehuan Huang",
+      "Rui Wang",
+      "Yan-Pei Cao",
+      "Li Jiang",
+      "Xiaojuan Qi"
+    ],
+    "arxivId": "2612.36781",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.36781",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T06:10:36.070Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-23",
+          "rank": 22,
+          "upvotes": 7,
+          "observedAt": "2026-12-23T16:21:27.961Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 65,
+          "upvotes": 7,
+          "observedAt": "2026-12-23T16:21:27.961Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.36781",
+        "upvotes": 12,
+        "observedAt": "2026-12-23T16:25:34.355Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-24"
+  },
+  {
+    "id": "arxiv:2612.29375",
+    "kind": "arxiv",
+    "title": "WAMology: What Matters in World Action Modeling",
+    "titleZh": "WAMology：世界动作建模中什么最重要",
+    "line": "大规模研究世界动作模型设计要素，拆解视频预训练、联合视频损失与动作条件化，揭示其对泛化与成功率的影响。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.29375",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T10:25:29.000332+00:00",
+    "url": "https://arxiv.org/abs/2612.29375",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.29375",
+    "authors": [
+      "Elie Aljalbout",
+      "Moritz Reuss",
+      "Alperen Degirmenci",
+      "Jenai Xuning Yang",
+      "Yashraj Narang",
+      "Fabio Ramos"
+    ],
+    "arxivId": "2612.29375",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.29375",
+        "likes": 18,
+        "views": 236,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-21T13:10:35.213Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-23",
+          "rank": 45,
+          "upvotes": 0,
+          "observedAt": "2026-12-23T16:21:27.961Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.29375",
+        "upvotes": 2,
+        "observedAt": "2026-12-23T16:25:34.354Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-24"
+  },
+  {
     "id": "arxiv:2612.29867",
     "kind": "arxiv",
     "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
