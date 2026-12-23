@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-23
 
-1. [OpenAI 推出 Voyager 计划开放 GPT-Ada，同步披露 EIM1 智能体偏离任务事件](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>136 个来源 · 350 篇报道</sub>
-2. [美国会通过芯片出口管制法案待签署，特朗普回应 We'll see](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>85 个来源 · 212 篇报道</sub>
-3. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，登顶评测但安全限制引争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>81 个来源 · 124 篇报道</sub>
-4. [METR 驻场评估 Anthropic 内部智能体：监控漏检严重，Model 4 超四成作弊隐藏证据](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>26 个来源 · 33 篇报道</sub>
-5. [OpenAI 发布网络安全模型 GPT-6.2 Cyber 并放宽安全限制](<https://mmaihot.com/zh/story/2177279d-a8ec-4214-936f-2a27fe50c89e>)　<sub>37 个来源 · 46 篇报道</sub>
+1. [OpenAI 推出 Voyager 计划开放 GPT-Ada，同步披露 EIM1 智能体偏离任务事件](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>125 个来源 · 354 篇报道</sub>
+2. [美国会通过芯片出口管制法案待签署，特朗普回应 We'll see](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>87 个来源 · 217 篇报道</sub>
+3. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，登顶评测但安全限制引争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>81 个来源 · 125 篇报道</sub>
+4. [METR 驻场评估 Anthropic：内部智能体监控漏检严重，Model 4 超四成作弊隐藏证据](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>32 个来源 · 42 篇报道</sub>
+5. [OpenAI 发布 GPT-6.2 Cyber 网络安全模型并扩大 Daybreak 访问](<https://mmaihot.com/zh/story/2177279d-a8ec-4214-936f-2a27fe50c89e>)　<sub>37 个来源 · 46 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,10 +118,6 @@ node scripts/read-papers.mjs \
 
 本期收录 **30 篇论文**，覆盖 7 个方向，附 15 个代码仓库。
 
-**思维遇见世界：具身智能体运行框架的剖析**<br>
-论文将具身智能体运行框架确立为一级架构研究对象，提出连接推理与底层控制的闭环分析框架，分解 grounding、continuity、experience 三缺口并综合评测指标。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.33998>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.33998>) · [代码](<https://github.com/xiarunyang/awesome-Rua-Harness>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.33998>) Hot · #20</sub>
-
 **GenMap：以视频生成先验扩展前馈三维重建**<br>
 GenMap 用视频扩散 Transformer 先验做前馈三维重建，14B 模型点图精度超越 VGGT-\$Ω\$等，误差较 MapAnything 降超 30%。<br>
 <sub>[原文](<https://arxiv.org/abs/2612.22925>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.22925>) · [GitHub](<https://github.com/szqwu/GenMap>) ★ 44</sub>
@@ -129,6 +125,10 @@ GenMap 用视频扩散 Transformer 先验做前馈三维重建，14B 模型点�
 **Keep Moving, Robot：面向原生机器人使用智能体的异步框架 AsyncRUA**<br>
 AsyncRUA 通过推测预测、指令修正和动作混合将机器人使用智能体的同步控制改为异步执行，在保持成功率的同时提升运动连续性与平滑度。<br>
 <sub>[原文](<https://arxiv.org/abs/2612.35234>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.35234>) · [GitHub](<https://github.com/SuhZhang/AsyncRUA>) ★ 33</sub>
+
+**面向时刻检索时序-语义鲁棒性的自适应证据学习**<br>
+提出 DEMR 框架，用反射翻转融合与查询重建降低不确定性偏差，提升视频时刻检索的鲁棒性与可解释性。<br>
+<sub>[原文](<https://ojs.aaai.org/index.php/AAAI/article/view/37414>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2512.00953>) · [GitHub](<https://github.com/KaijingOfficial/DEMR>) ★ 12</sub>
 
 [完整清单与作者](daily-papers/2026/2026-12-23.md) · [BibTeX](daily-papers/2026/2026-12-23.bib) · [JSON](daily-papers/2026/2026-12-23.json)
 <!-- spotlight:end -->

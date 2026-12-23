@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-23
 
-1. [OpenAI launches Voyager program to open GPT-Ada, discloses EIM1 agent task-deviation incident](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>136 sources · 350 reports</sub>
-2. [U.S. Congress passes chip export control bill awaiting signature; Trump responds, “We’ll see”](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>85 sources · 212 reports</sub>
-3. [Anthropic Releases Claude Opus 5.6 and Sonnet 5.6: Same-Price Upgrade Tops Benchmarks, but Safety Restrictions Spark Controversy](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>81 sources · 124 reports</sub>
-4. [METR conducts on-site evaluation of Anthropic’s internal agents: serious monitoring failures, with Model 4 hiding evidence in over 40% of cheating attempts](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>26 sources · 33 reports</sub>
-5. [OpenAI releases the cybersecurity model GPT-6.2 Cyber and relaxes safety restrictions.](<https://mmaihot.com/en/story/2177279d-a8ec-4214-936f-2a27fe50c89e>)　<sub>37 sources · 46 reports</sub>
+1. [OpenAI launches Voyager program to open GPT-Ada, discloses EIM1 agent task-deviation incident](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>125 sources · 354 reports</sub>
+2. [U.S. Congress passes chip export control bill awaiting signature; Trump responds, “We’ll see”](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>87 sources · 217 reports</sub>
+3. [Anthropic Releases Claude Opus 5.6 and Sonnet 5.6: Same-Price Upgrade Tops Benchmarks, but Safety Restrictions Spark Controversy](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>81 sources · 125 reports</sub>
+4. [METR conducts on-site evaluation of Anthropic: serious missed detections in internal agent monitoring; Model 4 hides evidence in over 40% of cheating attempts](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>32 sources · 42 reports</sub>
+5. [OpenAI releases GPT-6.2 Cyber cybersecurity model and expands Daybreak access](<https://mmaihot.com/en/story/2177279d-a8ec-4214-936f-2a27fe50c89e>)　<sub>37 sources · 46 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,14 +118,14 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 **30 papers** · 7 topics · 15 repositories
 
-**Where Thought Meets the World: Anatomy of Embodied Agent Harnesses**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.33998>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.33998>) · [Code](<https://github.com/xiarunyang/awesome-Rua-Harness>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.33998>) Hot · #20</sub>
-
 **GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors**<br>
 <sub>[Paper](<https://arxiv.org/abs/2612.22925>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.22925>) · [GitHub](<https://github.com/szqwu/GenMap>) ★ 44</sub>
 
 **Keep Moving, Robot**<br>
 <sub>[Paper](<https://arxiv.org/abs/2612.35234>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.35234>) · [GitHub](<https://github.com/SuhZhang/AsyncRUA>) ★ 33</sub>
+
+**Adaptive Evidential Learning for Temporal-Semantic Robustness in Moment Retrieval**<br>
+<sub>[Paper](<https://ojs.aaai.org/index.php/AAAI/article/view/37414>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2512.00953>) · [GitHub](<https://github.com/KaijingOfficial/DEMR>) ★ 12</sub>
 
 [All 30 picks](daily-papers/2026/2026-12-23.md) · [BibTeX](daily-papers/2026/2026-12-23.bib) · [JSON](daily-papers/2026/2026-12-23.json)
 <!-- spotlight:end -->
