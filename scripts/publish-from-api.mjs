@@ -280,9 +280,9 @@ const spotlightBlock = /<!-- spotlight:start -->[\s\S]*?<!-- spotlight:end -->/;
 const paperBlock = /<!-- papers:start -->[\s\S]*?<!-- papers:end -->/;
 const digestBlock = /<!-- today:start -->[\s\S]*?<!-- today:end -->/;
 const trendingBlock = /<!-- trending:start -->[\s\S]*?<!-- trending:end -->/;
-for (const [filename, locale] of [["README.md", "zh"], ["README.en.md", "en"], ["README.ja.md", "ja"]]) {
+for (const [filename, locale] of [["README.md", "en"], ["README.zh.md", "zh"], ["README.ja.md", "ja"]]) {
   let readme = await readFile(path.join(out, filename), "utf8").catch(error => {
-    if (locale !== "zh" && error.code === "ENOENT") return null;
+    if (filename !== "README.md" && error.code === "ENOENT") return null;
     throw error;
   });
   if (readme === null) continue;

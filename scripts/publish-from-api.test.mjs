@@ -34,7 +34,7 @@ async function fixture(t) {
 test("a late paper edition cannot block the digest or replace existing files with empty lists", async t => {
   const { args, put, read } = await fixture(t);
   const templates = new Map();
-  for (const file of ["README.md", "README.en.md", "README.ja.md"]) {
+  for (const file of ["README.md", "README.zh.md", "README.ja.md"]) {
     const template = await readFile(new URL("../" + file, import.meta.url), "utf8");
     templates.set(file, template);
     await put(file, template);
@@ -67,9 +67,14 @@ test("a late paper edition cannot block the digest or replace existing files wit
     const positions = order.map(marker => published.indexOf(marker));
     assert.ok(positions.every((pos, i) => pos >= 0 && (!i || pos > positions[i - 1])), file);
   }
-  const readme = await read("README.md");
-  assert.match(readme, /多模日报 · 2026-12-02/);
-  assert.match(readme, /每日论文推荐 · 2026-12-01/);
+  const english = await read("README.md");
+  assert.match(english, /Daily digest · 2026-12-02/);
+  assert.match(english, /Paper picks · 2026-12-01/);
+  const chinese = await read("README.zh.md");
+  assert.match(chinese, /多模日报 · 2026-12-02/);
+  assert.match(chinese, /每日论文推荐 · 2026-12-01/);
+  assert.match(await read("README.ja.md"), /おすすめ論文 · 2026-12-01/);
+  assert.ok((await read("daily-papers/README.md")).includes("../README.zh.md#papers"));
   assert.equal(JSON.parse(await read("daily/2026/2026-12-01.json")).issueNumber, 1);
   assert.doesNotMatch(await read("daily/README.md"), /2026-11-30/);
   assert.equal(JSON.parse(await read("papers/2026/2026-12-01.json"))[0].id, "late");
@@ -131,7 +136,7 @@ test("hourly sync keeps live links through delayed responses and ignores observa
   }
   await sync("ready");
   assert.match(await read("README.md"), /Report 2026-12-02/);
-  assert.match(await read("README.md"), /每日论文推荐 · 2026-12-02/);
+  assert.match(await read("README.md"), /Paper picks · 2026-12-02/);
   assert.match(await read("daily/README.md"), /2026-12-02\.md/);
   assert.match(await read(`daily/2026/${day}.md`), /Report 2026-12-02/);
 });

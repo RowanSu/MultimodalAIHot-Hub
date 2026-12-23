@@ -1,6 +1,6 @@
 # Multimodal AI HOT · 每日论文
 
-**23 期 · 654 条推荐**　[本期速读](../README.md#papers) · [按推荐日下载](#dates) · [arXiv 公告日归档](../papers/README.md)
+**23 期 · 654 条推荐**　[本期速读](../README.zh.md#papers) · [按推荐日下载](#dates) · [arXiv 公告日归档](../papers/README.md)
 
 <a id="topics"></a>
 

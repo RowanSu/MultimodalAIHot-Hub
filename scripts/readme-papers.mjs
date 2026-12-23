@@ -236,7 +236,7 @@ export function renderArchive(editions, byTopic = new Map()) {
   const total = sorted.reduce((count, [, rows]) => count + rows.length, 0);
   const lines = [
     "# Multimodal AI HOT · 每日论文", "",
-    `**${sorted.length} 期 · ${total} 条推荐**　[本期速读](../README.md#papers) · [按推荐日下载](#dates) · [arXiv 公告日归档](../papers/README.md)`, "",
+    `**${sorted.length} 期 · ${total} 条推荐**　[本期速读](../README.zh.md#papers) · [按推荐日下载](#dates) · [arXiv 公告日归档](../papers/README.md)`, "",
   ];
   if (byTopic.size) {
     const groups = [...byTopic].map(([slug, rows]) => {
