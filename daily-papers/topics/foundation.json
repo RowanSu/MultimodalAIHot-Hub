@@ -1,5 +1,406 @@
 [
   {
+    "id": "arxiv:2612.38500",
+    "kind": "arxiv",
+    "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+    "titleZh": "Imagining：面向流式全模态交互的纯文本训练方法",
+    "line": "提出Imagining纯文本流训练方法，将Qwen3-Omni微调为流式全模态交互模型，在六个基准中五个超越四个开源SOIM。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.38500",
+    "date": "2026-12-24",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-24T02:41:40.745291+00:00",
+    "url": "https://arxiv.org/abs/2612.38500",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.38500",
+    "authors": [
+      "Haolin He",
+      "Zheqi Dai",
+      "Yuan Feng",
+      "Kexin Huang",
+      "Yudi Shi",
+      "Qi Chen",
+      "Dongchao Yang",
+      "Ziyue Jiang",
+      "Qize Yang",
+      "Hangrui Hu",
+      "Yunfei Chu",
+      "Qiuqiang Kong"
+    ],
+    "arxivId": "2612.38500",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.38500",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-24T03:10:53.707Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-24",
+          "rank": 15,
+          "upvotes": 13,
+          "observedAt": "2026-12-24T17:10:09.955Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 68,
+          "upvotes": 13,
+          "observedAt": "2026-12-24T17:10:09.955Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.38500",
+        "upvotes": 13,
+        "observedAt": "2026-12-24T17:10:09.955Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.30987",
+    "kind": "arxiv",
+    "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+    "titleZh": "一次校准，多次请求：基于跨模型拒绝坐标的摊销式黑盒多模态越狱",
+    "line": "提出UniCal，利用跨模型拒绝坐标实现一次校准后多请求复用的黑盒多模态越狱攻击。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.30987",
+    "date": "2026-12-21",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-21T10:25:22.543977+00:00",
+    "url": "https://arxiv.org/abs/2612.30987",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.30987",
+    "authors": [
+      "Mengqi He",
+      "Xin Shen",
+      "Xinyu Tian",
+      "Shu Zou",
+      "Jinhong Ni",
+      "Linwei Zhang",
+      "Zhaoyuan Yang",
+      "Xuesong Li",
+      "Jing Zhang"
+    ],
+    "arxivId": "2612.30987",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.30987",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-21T12:10:43.826Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 50,
+          "upvotes": 19,
+          "observedAt": "2026-12-24T17:10:09.955Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.30987",
+        "upvotes": 19,
+        "observedAt": "2026-12-24T17:10:09.955Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.15424",
+    "kind": "arxiv",
+    "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+    "titleZh": "OmniSyntax：以代码作为智能体的统一多模态表征",
+    "line": "OmniSyntax将多模态输入表示为可执行程序，无需模态编码器即可让智能体跨模态推理与融合。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.15424",
+    "date": "2026-12-10",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-10T10:25:28.81493+00:00",
+    "url": "https://arxiv.org/abs/2612.15424",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.15424",
+    "authors": [
+      "Yuanhao Ban",
+      "Hengguang Zhou",
+      "Jiaqi Feng",
+      "Xiaohuan Pei",
+      "Justin Cui",
+      "Cho-Jui Hsieh"
+    ],
+    "arxivId": "2612.15424",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.15424",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T11:12:00.979Z"
+      },
+      "huggingfaceLists": {
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 94,
+          "upvotes": 6,
+          "observedAt": "2026-12-24T17:10:09.955Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.15424",
+        "upvotes": 6,
+        "observedAt": "2026-12-24T17:10:09.955Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "title:d5e9fe30e4927254e6deaa73f2b17c1989ae6b270270aeee75081fda56d854e6",
+    "kind": "arxiv",
+    "title": "SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval",
+    "titleZh": "SkillCIR：意图引导的技能组合用于免训练合成图像检索",
+    "line": "提出免训练框架SkillCIR，将MLLM推断的编辑约束路由到专用检索技能，在三个基准上显著提升召回率并大幅降低延迟。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-12-24",
+    "dateType": "arxiv-announced",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:57.114969+00:00",
+    "url": "https://openreview.net/pdf?id=mabFRBx8a2",
+    "site": "https://mmaihot.com/papers/title%3Ad5e9fe30e4927254e6deaa73f2b17c1989ae6b270270aeee75081fda56d854e6",
+    "authors": [
+      "Yuanmin Tang",
+      "Lin Li",
+      "Yang Du",
+      "Yuan Gao",
+      "Massimiliano Mancini",
+      "Jun Song",
+      "Gaopeng Gou",
+      "Gang Xiong",
+      "Meikang Qiu",
+      "Cheng Yu",
+      "Bo Zheng"
+    ],
+    "arxivId": "2612.38192",
+    "conferenceUrl": "https://openreview.net/pdf?id=mabFRBx8a2",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.38192",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-24T06:10:51.987Z"
+      },
+      "paperLinks": {
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "github": {
+        "stars": 9,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:50:56.943Z",
+        "repository": "Pter61/skillcir"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.39523",
+    "kind": "arxiv",
+    "title": "Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition",
+    "titleZh": "评估现代LLM在瓜拉尼语上的能力：从分词到语言理解、推理与语音识别",
+    "line": "通过四项实验评估现代LLM在瓜拉尼语上的分词、翻译、数学推理与语音识别能力，揭示低资源语言AI支持现状与挑战。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.39523",
+    "date": "2026-12-24",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-24T10:25:19.242461+00:00",
+    "url": "https://arxiv.org/abs/2612.39523",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.39523",
+    "authors": [
+      "Jorge Saldivar",
+      "Marvin Aguero",
+      "Luca Cernuzzi"
+    ],
+    "arxivId": "2612.39523",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.39523",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-24T11:10:22.849Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
     "id": "arxiv:2602.13670",
     "kind": "arxiv",
     "title": "Advancing Analytic Class-Incremental Learning through Vision-Language Calibration",

@@ -1,5 +1,84 @@
 [
   {
+    "id": "arxiv:2612.38306",
+    "kind": "arxiv",
+    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+    "titleZh": "WorldRUA：内置世界模型的零样本机器人使用智能体",
+    "line": "WorldRUA让语言模型智能体在操作机器人时构建世界模型，对每步程序进行安全预演后再执行，在RoboTwin 2.0上成功率90.6%。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.38306",
+    "date": "2026-12-24",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-24T04:25:47.245762+00:00",
+    "url": "https://arxiv.org/abs/2612.38306",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.38306",
+    "authors": [
+      "Guangyang Wu",
+      "Zhibin Qin",
+      "Wenting Luan",
+      "Xiufeng Song",
+      "Wenzhen Li",
+      "Xinchao Wang",
+      "Yongbin Zheng",
+      "Xiaohong Liu"
+    ],
+    "arxivId": "2612.38306",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.38306",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-24T05:11:02.899Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-24",
+          "rank": 8,
+          "upvotes": 30,
+          "observedAt": "2026-12-24T17:10:09.955Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 33,
+          "upvotes": 30,
+          "observedAt": "2026-12-24T17:10:09.955Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.38306",
+        "upvotes": 30,
+        "observedAt": "2026-12-24T17:10:09.955Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-25"
+  },
+  {
     "id": "arxiv:2612.36781",
     "kind": "arxiv",
     "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",

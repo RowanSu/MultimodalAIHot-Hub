@@ -1,5 +1,903 @@
 [
   {
+    "id": "arxiv:2612.38446",
+    "kind": "arxiv",
+    "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+    "titleZh": "JevBot：将具身决策模型作为高效的机器人使用智能体",
+    "line": "JevBot提出不生成文本的具身决策模型，通过一次前向回答八个关键帧选择问题并由运动规划器执行，在RLBench-18上以0.331秒每轮达到59.1%成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.38446",
+    "date": "2026-12-24",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-24T04:25:47.165452+00:00",
+    "url": "https://arxiv.org/abs/2612.38446",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.38446",
+    "authors": [
+      "Tianshan Zhang",
+      "Arsh Chawla",
+      "Akira Zhao",
+      "Yue Yang",
+      "Hao Tang",
+      "Zeyu Zhang"
+    ],
+    "arxivId": "2612.38446",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.38446",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-24T05:11:07.296Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-24",
+          "rank": 14,
+          "upvotes": 13,
+          "observedAt": "2026-12-24T17:10:09.955Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 67,
+          "upvotes": 13,
+          "observedAt": "2026-12-24T17:10:09.955Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.38446",
+        "upvotes": 13,
+        "observedAt": "2026-12-24T17:10:09.955Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.39328",
+    "kind": "arxiv",
+    "title": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
+    "titleZh": "超越表征坍塌：动作学习如何重塑JEPA特征用于机器人操作",
+    "line": "研究JEPA训练中表征坍塌问题，发现SIGReg正则化匹配度与操作性能无一致关联，端到端微调视觉编码器使LIBERO任务成功率从54.77%提升至91.54%。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.39328",
+    "date": "2026-12-24",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-24T04:25:46.460649+00:00",
+    "url": "https://arxiv.org/abs/2612.39328",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.39328",
+    "authors": [
+      "Kunyi Tang",
+      "Shupei Gong",
+      "Haojie Zhang",
+      "Jing Wang",
+      "Shuailong Mou",
+      "Jun Wu",
+      "Qiuguo Zhu"
+    ],
+    "arxivId": "2612.39328",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.39328",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-24T06:10:50.752Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2506.12009",
+    "kind": "arxiv",
+    "title": "AffoGato: Open-Vocabulary Affordance Grounding with Automated Data Generation at Scale",
+    "titleZh": "AffoGato：基于大规模自动化数据生成的开放词汇可供性定位",
+    "line": "提出自动化流水线构建75万3D可供性热图数据集，并训练统一架构模型提升开放词汇可供性定位。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:59.95027+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5452.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2506.12009",
+    "authors": [
+      "Junha Lee",
+      "Eunha Park",
+      "Chunghyun Park",
+      "Dahyun Kang",
+      "Minsu Cho"
+    ],
+    "arxivId": "2506.12009",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5452.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2506.12009",
+        "likes": 12,
+        "views": 304,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T13:12:12.533Z"
+      },
+      "paperLinks": {
+        "arxivId": "2506.12009",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5452.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2506.12009",
+        "upvotes": 3,
+        "observedAt": "2026-12-20T03:13:09.641Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "title:942fb4ebd18a48d81d8d59eda5d01ca4d4fadbad481691b224e284e3d1ad67d3",
+    "kind": "arxiv",
+    "title": "AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Affordance Correspondence",
+    "titleZh": "AffordGen：利用可供性对应生成多样化示范以实现可泛化物体操作",
+    "line": "AffordGen利用3D生成模型与视觉基础模型的关键点语义对应生成多样化操作轨迹，训练闭环策略实现对新物体的零样本泛化。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:31:03.21472+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_AffordGen_Generating_Diverse_Demonstrations_for_Generalizable_Object_Manipulation_with_Affordance_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3A942fb4ebd18a48d81d8d59eda5d01ca4d4fadbad481691b224e284e3d1ad67d3",
+    "authors": [
+      "Jiawei Zhang",
+      "Kaizhe Hu",
+      "Yingqian Huang",
+      "Yuanchen Ju",
+      "Zhengrong Xue",
+      "Huazhe Xu"
+    ],
+    "arxivId": "2604.10579",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_AffordGen_Generating_Diverse_Demonstrations_for_Generalizable_Object_Manipulation_with_Affordance_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-home",
+        "zh": "居家服务",
+        "en": "Home Assistance"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2604.10579",
+        "likes": 8,
+        "views": 264,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T13:10:51.356Z"
+      },
+      "paperLinks": {
+        "arxivId": "2604.10579",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_AffordGen_Generating_Diverse_Demonstrations_for_Generalizable_Object_Manipulation_with_Affordance_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "title:247b9ba6094e4617da4d2a1baa4dbb3e62cecf8154868d5e3f9501a9474080a6",
+    "kind": "arxiv",
+    "title": "AffordSim: A Scalable Data Generator and Benchmark for Affordance-Aware Robotic Manipulation",
+    "titleZh": "AffordSim：面向可供性感知机器人操作的可扩展数据生成器与基准",
+    "line": "提出AffordSim，将开放词汇3D可供性预测集成到仿真轨迹生成中，构建50任务基准并支持VLA策略零样本迁移到真实机器人。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-20T19:46:07.467351+00:00",
+    "url": "https://openreview.net/pdf?id=e25kaYnRu0",
+    "site": "https://mmaihot.com/papers/title%3A247b9ba6094e4617da4d2a1baa4dbb3e62cecf8154868d5e3f9501a9474080a6",
+    "authors": [
+      "Mingyang Li",
+      "Haofan Xu",
+      "Haowen Sun",
+      "Xinzhe Chen",
+      "Sihua Ren",
+      "Liqi Huang",
+      "Chenyang Miao",
+      "Xinyang Sui",
+      "jiawei Ye",
+      "Qiongjie Cui",
+      "Xingyu Chen",
+      "Zeyang Liu",
+      "Xuguang Lan"
+    ],
+    "arxivId": "2604.11674",
+    "conferenceUrl": "https://openreview.net/pdf?id=e25kaYnRu0",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2604.11674",
+        "likes": 4,
+        "views": 338,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-20T22:10:56.934Z"
+      },
+      "paperLinks": {
+        "arxivId": "2604.11674",
+        "matched": true,
+        "projectUrl": "https://affordsim-platform.github.io/AffordSim.io/"
+      },
+      "conferenceAuthority": "official",
+      "github": {
+        "stars": 19,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-20T21:11:07.718Z",
+        "repository": "AffordSim-Platform/AffordSim"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2604.11674",
+        "upvotes": 0,
+        "observedAt": "2026-12-20T20:33:48.330Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2512.07472",
+    "kind": "arxiv",
+    "title": "Affordance Field Intervention: Enabling VLAs to Escape Memory Traps in Robotic Manipulation",
+    "titleZh": "可供性场干预：使VLA摆脱机器人操作中的记忆陷阱",
+    "line": "提出可供性场干预框架，用3D空间可供性场按需引导VLA，在分布偏移下提升机器人操作鲁棒性。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:16.663447+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Xu_Affordance_Field_Intervention_Enabling_VLAs_to_Escape_Memory_Traps_in_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2512.07472",
+    "authors": [
+      "Siyu Xu",
+      "Zijian Wang",
+      "Yunke Wang",
+      "Chenghao Xia",
+      "Tao Huang",
+      "Chang Xu"
+    ],
+    "arxivId": "2512.07472",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Xu_Affordance_Field_Intervention_Enabling_VLAs_to_Escape_Memory_Traps_in_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2512.07472",
+        "likes": 14,
+        "views": 256,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T14:10:54.369Z"
+      },
+      "paperLinks": {
+        "arxivId": "2512.07472",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Xu_Affordance_Field_Intervention_Enabling_VLAs_to_Escape_Memory_Traps_in_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2511.06240",
+    "kind": "arxiv",
+    "title": "Affordance-Guided Coarse-to-Fine Exploration for Base Placement in Open-Vocabulary Mobile Manipulation",
+    "titleZh": "面向开放词汇移动操作的可供性引导由粗到细探索基座放置",
+    "line": "提出可供性引导由粗到细探索的零样本框架，结合VLM语义与几何优化选择机器人基座放置，在五项开放词汇移动操作任务上达到85%成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:12.637936+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38909",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.06240",
+    "authors": [
+      "Tzu-Jung Lin",
+      "Jia-Fong Yeh",
+      "Hung-Ting Su",
+      "Chung-Yi Lin",
+      "Yi-Ting Chen",
+      "Winston H. Hsu"
+    ],
+    "arxivId": "2511.06240",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38909",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.06240",
+        "likes": 6,
+        "views": 163,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T07:14:04.719Z"
+      },
+      "paperLinks": {
+        "arxivId": "2511.06240",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38909",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2510.00506",
+    "kind": "arxiv",
+    "title": "Affordance-Guided Diffusion Prior for 3D Hand Reconstruction",
+    "titleZh": "可供性引导的扩散先验用于3D手部重建",
+    "line": "提出可供性引导的扩散先验，利用VLM推断手物交互描述，精化被遮挡的3D手部姿态。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:05.277602+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5001.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2510.00506",
+    "authors": [
+      "Naru Suzuki",
+      "Takehiko Ohkawa",
+      "Tatsuro Banno",
+      "Jihyun Lee",
+      "Ryosuke Furuta",
+      "Yoichi Sato"
+    ],
+    "arxivId": "2510.00506",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5001.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2510.00506",
+        "likes": 11,
+        "views": 114,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T11:12:03.406Z"
+      },
+      "paperLinks": {
+        "arxivId": "2510.00506",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5001.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2510.00506",
+        "upvotes": 0,
+        "observedAt": "2026-12-20T03:13:09.935Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2601.09211",
+    "kind": "arxiv",
+    "title": "Affostruction: 3D Affordance Grounding with Generative Reconstruction",
+    "titleZh": "Affostruction：结合生成式重建的3D可供性定位",
+    "line": "提出生成式框架Affostruction，从部分RGBD观测重建完整物体几何，并在含未观测区域的完整形状上定位文本查询对应的可供性。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:17.214273+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Park_Affostruction_3D_Affordance_Grounding_with_Generative_Reconstruction_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2601.09211",
+    "authors": [
+      "Chunghyun Park",
+      "Seunghyeon Lee",
+      "Minsu Cho"
+    ],
+    "arxivId": "2601.09211",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Park_Affostruction_3D_Affordance_Grounding_with_Generative_Reconstruction_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2601.09211",
+        "likes": 14,
+        "views": 276,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T13:10:59.228Z"
+      },
+      "paperLinks": {
+        "arxivId": "2601.09211",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Park_Affostruction_3D_Affordance_Grounding_with_Generative_Reconstruction_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2601.09211",
+        "upvotes": 0,
+        "observedAt": "2026-12-20T17:27:50.356Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2412.06465",
+    "kind": "arxiv",
+    "title": "Agent Journey Beyond RGB: Hierarchical Semantic-Spatial Representation Enrichment for Vision-and-Language Navigation",
+    "titleZh": "超越RGB的智能体之旅：面向视觉语言导航的分层语义-空间表征增强",
+    "line": "提出分层语义-空间表征增强架构SUSA，融合视图级文本语义与轨迹级深度空间布局，提升视觉语言导航性能。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:15.916546+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38948",
+    "site": "https://mmaihot.com/papers/arxiv%3A2412.06465",
+    "authors": [
+      "Xuesong Zhang",
+      "Yunbo Xu",
+      "Jia Li",
+      "Ruonan Liu",
+      "Zhenzhen Hu"
+    ],
+    "arxivId": "2412.06465",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38948",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2412.06465",
+        "likes": 2,
+        "views": 149,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T04:17:56.648Z"
+      },
+      "paperLinks": {
+        "arxivId": "2412.06465",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38948",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2603.17670",
+    "kind": "arxiv",
+    "title": "AgentVLN: Towards Agentic Vision-and-Language Navigation",
+    "titleZh": "AgentVLN：迈向智能体式视觉语言导航",
+    "line": "提出AgentVLN具身导航框架，以VLM为大脑解耦语义推理与感知规划，在长程VLN基准上超越此前最优方法。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:51.459789+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2630.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.17670",
+    "authors": [
+      "Zihao Xin",
+      "Wentong Li",
+      "Yixuan Jiang",
+      "Ziyuan Huang",
+      "Bin Wang",
+      "Piji Li",
+      "Jianke Zhu",
+      "Jie Qin",
+      "Sheng-Jun Huang"
+    ],
+    "arxivId": "2603.17670",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2630.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.17670",
+        "likes": 36,
+        "views": 1087,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T16:19:36.548Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "github": {
+        "stars": 293,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:55:28.338Z",
+        "repository": "Allenxinn/AgentVLN"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.17670",
+        "upvotes": 2,
+        "observedAt": "2026-12-20T21:10:53.526Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
     "id": "arxiv:2612.36454",
     "kind": "arxiv",
     "title": "Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models",

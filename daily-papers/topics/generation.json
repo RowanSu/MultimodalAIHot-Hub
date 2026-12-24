@@ -1,5 +1,231 @@
 [
   {
+    "id": "arxiv:2612.39604",
+    "kind": "arxiv",
+    "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+    "titleZh": "视频编辑即编程问题：通过3D场景程序编辑视频",
+    "line": "提出将视频编辑从像素空间转向可执行3D场景代码，由编码智能体双循环完成编辑，在四个基准上排名第一。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.39604",
+    "date": "2026-12-24",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-24T07:10:38.698054+00:00",
+    "url": "https://arxiv.org/abs/2612.39604",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.39604",
+    "authors": [
+      "Zhengxuan Wei",
+      "Hanzhuo Huang",
+      "Xinghui Li",
+      "Xu Guo",
+      "Xunzhi Xiang",
+      "Zixuan Duan",
+      "Yucheng Wang",
+      "Qi Fan"
+    ],
+    "arxivId": "2612.39604",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.39604",
+        "likes": 1,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-24T07:10:44.566Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-24",
+          "rank": 19,
+          "upvotes": 7,
+          "observedAt": "2026-12-24T17:10:09.955Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 87,
+          "upvotes": 7,
+          "observedAt": "2026-12-24T17:10:09.955Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.39604",
+        "upvotes": 7,
+        "observedAt": "2026-12-24T17:10:09.955Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.38254",
+    "kind": "arxiv",
+    "title": "Anchor Frame Bridging for Coherent First-Last Frame Video Generation",
+    "titleZh": "Anchor Frame Bridging：面向连贯首尾帧视频生成的锚帧桥接方法",
+    "line": "提出免训练锚帧桥接方法，通过自适应选择锚帧并引导语义传播，改善首尾帧视频生成的中间帧语义退化与时序一致性。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.38254",
+    "date": "2026-12-24",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-24T04:25:47.250457+00:00",
+    "url": "https://arxiv.org/abs/2612.38254",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.38254",
+    "authors": [
+      "Xuehan Hou",
+      "Meng Fan",
+      "Pengchong Qiao",
+      "Zesen Cheng",
+      "Yian Zhao",
+      "Lei Zhu",
+      "Kaiwen Cheng",
+      "Chang Liu",
+      "Jie Chen"
+    ],
+    "arxivId": "2612.38254",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.38254",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-24T05:11:02.637Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2605.17583",
+    "kind": "arxiv",
+    "title": "AgentSteerTTS: A Multi-Agent Closed-Loop Framework for Composite-Instruction Text-to-Speech",
+    "titleZh": "AgentSteerTTS：面向复合指令文本到语音的多智能体闭环框架",
+    "line": "提出多智能体闭环框架AgentSteerTTS，通过解耦、锚定与快慢反馈实现复合指令的忠实表达控制。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:12:09.710605+00:00",
+    "url": "https://proceedings.mlr.press/v306/kang26p.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2605.17583",
+    "authors": [
+      "Bin Kang",
+      "Shaoguo Wen",
+      "Yang Fan",
+      "Shunlong Wu",
+      "Junjie Wang",
+      "Yulin Li",
+      "Junzhi Zhao",
+      "Junle Wang",
+      "Zhuotao Tian"
+    ],
+    "arxivId": "2605.17583",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/kang26p.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-gen",
+        "zh": "音频生成",
+        "en": "Audio Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.17583",
+        "likes": 5,
+        "views": 119,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T18:15:37.459Z"
+      },
+      "paperLinks": {
+        "arxivId": "2605.17583",
+        "matched": true,
+        "pdfUrl": "https://proceedings.mlr.press/v306/kang26p.html",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
     "id": "arxiv:2612.36757",
     "kind": "arxiv",
     "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",

@@ -1,5 +1,77 @@
 [
   {
+    "id": "title:65c08b9b4392f7323fe93d8e8906a8aeae1745b5cf3c262a90e71c6ce6d754b3",
+    "kind": "arxiv",
+    "title": "Afrispeech Semantics: Evaluating Audio–Semantic Reasoning in Spoken Language Models Across Domains and Accents",
+    "titleZh": "Afrispeech Semantics：跨领域与口音的语音语言模型音频语义推理评测",
+    "line": "提出五项语音语义与副语言推理任务，评测音频语言模型在口音变化与领域偏移下的推理能力。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:54.312515+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.343.pdf",
+    "site": "https://mmaihot.com/papers/title%3A65c08b9b4392f7323fe93d8e8906a8aeae1745b5cf3c262a90e71c6ce6d754b3",
+    "authors": [
+      "Chibuzor Okocha",
+      "Christan Grant"
+    ],
+    "arxivId": "2606.11219",
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.343.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      },
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.11219",
+        "likes": 0,
+        "views": 18,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T08:10:47.368Z"
+      },
+      "paperLinks": {
+        "arxivId": "2606.11219",
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.343.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
     "id": "title:cc5450c6975243f89cf4ee223c85ee0a03097685c74435bb8a43d918bcd7ea54",
     "kind": "arxiv",
     "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",

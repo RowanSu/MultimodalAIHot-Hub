@@ -1,5 +1,270 @@
 [
   {
+    "id": "title:1d08ba41451875099738d911a667070872ff9f68f875fdc2c08307904a2d38de",
+    "kind": "arxiv",
+    "title": "Agent Explorative Policy Optimization for Agentic Multimodal Reasoning",
+    "titleZh": "面向智能体多模态推理的智能体探索式策略优化",
+    "line": "提出AXPO，针对思考与工具使用的不对称，重采样全错工具调用轨迹，提升多模态智能体推理。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:36.39606+00:00",
+    "url": "https://openreview.net/pdf?id=ceOxtMigKk",
+    "site": "https://mmaihot.com/papers/title%3A1d08ba41451875099738d911a667070872ff9f68f875fdc2c08307904a2d38de",
+    "authors": [
+      "Minki Kang",
+      "Shizhe Diao",
+      "Ryo Hachiuma",
+      "Sung Ju Hwang",
+      "Pavlo Molchanov",
+      "Frank Wang",
+      "Byung-Kwan Lee"
+    ],
+    "arxivId": "2605.28774",
+    "conferenceUrl": "https://openreview.net/pdf?id=ceOxtMigKk",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.28774",
+        "likes": 38,
+        "views": 496,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T18:10:43.437Z"
+      },
+      "paperLinks": {
+        "arxivId": "2605.28774",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "projectUrl": "https://byungkwanlee.github.io/AXPO-page/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2605.28774",
+        "upvotes": 88,
+        "observedAt": "2026-12-20T01:12:00.226Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2511.19900",
+    "kind": "arxiv",
+    "title": "Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning",
+    "titleZh": "Agent0-VL：探索用于工具集成视觉语言推理的自进化智能体",
+    "line": "提出Agent0-VL，将工具用于推理、自评与自修复，通过自进化循环实现无外部奖励的持续自我提升。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": {
+      "url": "https://icml.cc/virtual/2026/oral/71164",
+      "kind": "oral"
+    },
+    "discoveredAt": "2026-12-04T01:11:53.980952+00:00",
+    "url": "https://proceedings.mlr.press/v306/liu26fa.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.19900",
+    "authors": [
+      "Jiaqi Liu",
+      "Kaiwen Xiong",
+      "Peng Xia",
+      "Yiyang Zhou",
+      "Haonian Ji",
+      "Lu Feng",
+      "Siwei Han",
+      "Mingyu Ding",
+      "Huaxiu Yao"
+    ],
+    "arxivId": "2511.19900",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/liu26fa.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.19900",
+        "likes": 96,
+        "views": 1643,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T18:16:06.595Z"
+      },
+      "conferenceAuthority": "official",
+      "conferencePresentation": {
+        "url": "https://icml.cc/virtual/2026/oral/71164",
+        "kind": "oral"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 1298,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:54:30.127Z",
+        "repository": "aiming-lab/Agent0"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2511.19900",
+        "upvotes": 48,
+        "observedAt": "2026-12-21T08:10:39.295Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2509.12546",
+    "kind": "arxiv",
+    "title": "Agent4FaceForgery: Multi-Agent LLM Framework for Realistic Face Forgery Detection",
+    "titleZh": "Agent4FaceForgery：面向真实人脸伪造检测的多智能体LLM框架",
+    "line": "提出多智能体LLM框架模拟人脸伪造创建与社交图文交互，生成高质量数据以提升检测器性能。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:31.926894+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lai_Agent4FaceForgery_Multi-Agent_LLM_Framework_for_Realistic_Face_Forgery_Detection_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2509.12546",
+    "authors": [
+      "Yingxin Lai",
+      "Zitong YU",
+      "Jun Wang",
+      "Linlin Shen",
+      "Yong Xu",
+      "Xiaochun Cao"
+    ],
+    "arxivId": "2509.12546",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lai_Agent4FaceForgery_Multi-Agent_LLM_Framework_for_Realistic_Face_Forgery_Detection_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      },
+      {
+        "id": "multi-agent",
+        "zh": "多智能体",
+        "en": "Multi-agent"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2509.12546",
+        "likes": 20,
+        "views": 349,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T19:23:00.273Z"
+      },
+      "paperLinks": {
+        "arxivId": "2509.12546",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lai_Agent4FaceForgery_Multi-Agent_LLM_Framework_for_Realistic_Face_Forgery_Detection_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 208,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:57:23.096Z",
+        "repository": "laiyingxin2/Agent4FaceForgery"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
     "id": "arxiv:2612.35593",
     "kind": "arxiv",
     "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",

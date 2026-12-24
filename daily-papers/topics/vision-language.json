@@ -1,5 +1,279 @@
 [
   {
+    "id": "arxiv:2612.39464",
+    "kind": "arxiv",
+    "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+    "titleZh": "SegScale：探索可泛化医学图像分割的Scaling Laws",
+    "line": "SegScale将医学图像分割重构为视觉语言模型的边界坐标自回归生成，在270个数据集上验证模型规模与数据量提升分割性能。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.39464",
+    "date": "2026-12-24",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-24T05:51:36.148175+00:00",
+    "url": "https://arxiv.org/abs/2612.39464",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.39464",
+    "authors": [
+      "Sicheng Yang",
+      "Hongqiu Wang",
+      "Haipeng Zhou",
+      "Fei Song",
+      "Jiashu Xu",
+      "Rui Tang",
+      "Long Bai",
+      "Guang Yang",
+      "Nassir Navab",
+      "Yike Guo",
+      "Lei Zhu"
+    ],
+    "arxivId": "2612.39464",
+    "conferenceUrl": null,
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.39464",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-24T06:10:47.363Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-24",
+          "rank": 22,
+          "upvotes": 5,
+          "observedAt": "2026-12-24T17:10:09.955Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 100,
+          "upvotes": 5,
+          "observedAt": "2026-12-24T17:10:09.955Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.39464",
+        "upvotes": 5,
+        "observedAt": "2026-12-24T17:10:09.955Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.38642",
+    "kind": "arxiv",
+    "title": "Auditing Attention-Level Oracles with Held-Out and Shuffled Targets",
+    "titleZh": "用留出与打乱目标审计注意力级预言机",
+    "line": "HOST通过留出参考、打乱目标和匹配干预控制，审计注意力规划图像描述器是否真正学到图像知识而非仅命中特定目标。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.38642",
+    "date": "2026-12-24",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-24T04:25:47.076596+00:00",
+    "url": "https://arxiv.org/abs/2612.38642",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.38642",
+    "authors": [
+      "Farizeh Aldabbas",
+      "Lorenz Sparrenberg",
+      "Hossam Elsafty",
+      "Rafet Sifa"
+    ],
+    "arxivId": "2612.38642",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.38642",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-24T05:11:13.117Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "arxiv:2612.39449",
+    "kind": "arxiv",
+    "title": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
+    "titleZh": "BatonKV：面向未见多轮查询的视觉KV组选择方法",
+    "line": "提出BatonKV沿GQA头维度静态选择视觉KV组，在25%组预算下多轮未见查询平均分接近Full KV，并优于多种基线。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.39449",
+    "date": "2026-12-24",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-24T04:25:46.329775+00:00",
+    "url": "https://arxiv.org/abs/2612.39449",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.39449",
+    "authors": [
+      "Xiyao Wang",
+      "Peijiang Yuan",
+      "Haoran Wang",
+      "Feng Su"
+    ],
+    "arxivId": "2612.39449",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      },
+      {
+        "id": "document",
+        "zh": "文档OCR",
+        "en": "Documents & OCR"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.39449",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-24T06:10:51.745Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
+    "id": "title:0e9ac150fbcfadfe9fa5d61f5ad2f68370ae6be465592a873addb45b481a7cd6",
+    "kind": "conference",
+    "title": "AgentDet: A Shared-Blackboard Multi-Agent Framework for Zero-/Few-Shot Object Detection",
+    "titleZh": "AgentDet：面向零样本/少样本目标检测的共享黑板多智能体框架",
+    "line": "提出共享黑板多智能体框架AgentDet，通过伪增量学习统一零样本与少样本目标检测，仅训练Agent-Judge即可泛化到新类别。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:20.717672+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_AgentDet_A_Shared-Blackboard_Multi-Agent_Framework_for_Zero-Few-Shot_Object_Detection_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3A0e9ac150fbcfadfe9fa5d61f5ad2f68370ae6be465592a873addb45b481a7cd6",
+    "authors": [
+      "Li, Haolin",
+      "Wang, Yaohua",
+      "Yan, Ze",
+      "Wen, Lijie",
+      "Huang, Biqing"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_AgentDet_A_Shared-Blackboard_Multi-Agent_Framework_for_Zero-Few-Shot_Object_Detection_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "industrial-anomaly",
+        "zh": "工业异常",
+        "en": "Industrial Anomalies"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_AgentDet_A_Shared-Blackboard_Multi-Agent_Framework_for_Zero-Few-Shot_Object_Detection_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-25"
+  },
+  {
     "id": "arxiv:2612.36561",
     "kind": "arxiv",
     "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
