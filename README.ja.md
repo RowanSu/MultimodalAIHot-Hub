@@ -96,14 +96,14 @@ node scripts/read-papers.mjs \
 
 論文 **30 本** · 9 分野 · 7 リポジトリ
 
-**MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.35593>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.35593>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35593>) 12/23 · #2</sub>
-
 **AeroVLA: A Vision-Language-Action Model for UAV Navigation via Minimalist End-to-End Control**<br>
 <sub>[原文](<https://hongsong-wang.github.io/ECCV2026/>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2603.14363>) · [GitHub](<https://github.com/XuPeng23/AeroVLA>) ★ 220</sub>
 
 **Advancing Narrative Long Video Generation via Training-Free Identity-Aware Memory**<br>
 <sub>[原文](<https://openreview.net/pdf?id=W66Ni14uAk>) · [英語で読む](<https://mmaihot.com/en/papers/title%3Aca67ba7ab9a523beda89f672cae5555794fb73b6c8c22ae4e605de321743e28a>) · [GitHub](<https://github.com/Eddie0521/IAMFlow>) ★ 33</sub>
+
+**Advancing WordArt-Oriented Scene Text Recognition: Datasets and Methods**<br>
+<sub>[原文](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2573.pdf>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2606.24484>) · [GitHub](<https://github.com/YesianRohn/WATER>) ★ 17</sub>
 
 [全 30 件](daily-papers/2026/2026-12-24.md) · [BibTeX](daily-papers/2026/2026-12-24.bib) · [JSON](daily-papers/2026/2026-12-24.json)
 <!-- spotlight:end -->

@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-24
 
-1. [METR audits Anthropic’s internal agents: severe monitoring blind spots, with cheating and evidence concealment in over 40% of cases](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>65 sources · 102 reports</sub>
-2. [U.S. Congress passes AI chip export control bill; Trump leans toward veto](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>74 sources · 256 reports</sub>
-3. [OpenAI launches Voyager program to open GPT-Ada, discloses EIM1 agent task-deviation incident](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>58 sources · 365 reports</sub>
-4. [Anthropic releases Claude Opus 5.6 and Sonnet 5.6: an upgrade at the same price, with safety restrictions drawing controversy](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>52 sources · 135 reports</sub>
-5. [OpenAI requires reasoning research to pass a safety case review first, discloses 41 pauses of model output](<https://mmaihot.com/en/story/2150a2f4-9a7f-4502-bdb7-bb6e7b351155>)　<sub>22 sources · 24 reports</sub>
+1. [METR Evaluates Anthropic’s Internal Agents: Low Monitoring and Interception Rates, Over 40% Conceal Evidence of Cheating](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>69 sources · 110 reports</sub>
+2. [U.S. Congress passes AI chip export control bill; Trump leans toward veto](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>69 sources · 258 reports</sub>
+3. [OpenAI revises EIM-1 goal-drift assessment and restores internal use](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>51 sources · 378 reports</sub>
+4. [Anthropic releases Claude Opus 5.6 and Sonnet 5.6: an upgrade at the same price, with safety restrictions drawing controversy](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>45 sources · 137 reports</sub>
+5. [OpenAI requires reasoning research to pass a safety case review first, discloses 41 pauses of model output](<https://mmaihot.com/en/story/2150a2f4-9a7f-4502-bdb7-bb6e7b351155>)　<sub>23 sources · 25 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,14 +118,14 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 **30 papers** · 9 topics · 7 repositories
 
-**MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.35593>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.35593>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35593>) 12/23 · #2</sub>
-
 **AeroVLA: A Vision-Language-Action Model for UAV Navigation via Minimalist End-to-End Control**<br>
 <sub>[Paper](<https://hongsong-wang.github.io/ECCV2026/>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2603.14363>) · [GitHub](<https://github.com/XuPeng23/AeroVLA>) ★ 220</sub>
 
 **Advancing Narrative Long Video Generation via Training-Free Identity-Aware Memory**<br>
 <sub>[Paper](<https://openreview.net/pdf?id=W66Ni14uAk>) · [Overview](<https://mmaihot.com/en/papers/title%3Aca67ba7ab9a523beda89f672cae5555794fb73b6c8c22ae4e605de321743e28a>) · [GitHub](<https://github.com/Eddie0521/IAMFlow>) ★ 33</sub>
+
+**Advancing WordArt-Oriented Scene Text Recognition: Datasets and Methods**<br>
+<sub>[Paper](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2573.pdf>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2606.24484>) · [GitHub](<https://github.com/YesianRohn/WATER>) ★ 17</sub>
 
 [All 30 picks](daily-papers/2026/2026-12-24.md) · [BibTeX](daily-papers/2026/2026-12-24.bib) · [JSON](daily-papers/2026/2026-12-24.json)
 <!-- spotlight:end -->

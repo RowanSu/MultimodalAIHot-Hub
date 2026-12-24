@@ -4,7 +4,7 @@
     "kind": "arxiv",
     "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
     "titleZh": "Mira-Action：面向机器人世界模型的规范视觉动作图",
-    "line": "提出Mira-Action，将机器人动作表示为像素对齐的规范坐标图，用于动作条件世界建模、动作预测与跨具身训练。",
+    "line": "提出Mira-Action，将机器人动作表示为像素对齐的规范坐标图，作为世界建模条件信号和动作预测目标，在RoboTwin2.0上验证视频预测、动作恢复与策略性能提升。",
     "topics": [
       {
         "slug": "world-model",
@@ -55,23 +55,17 @@
         "observedAt": "2026-12-23T06:10:36.070Z"
       },
       "huggingfaceLists": {
-        "daily": {
-          "key": "2026-12-23",
-          "rank": 23,
-          "upvotes": 7,
-          "observedAt": "2026-12-23T21:21:31.987Z"
-        },
         "weekly": {
           "key": "2026-W52",
-          "rank": 66,
+          "rank": 79,
           "upvotes": 7,
-          "observedAt": "2026-12-23T21:21:31.987Z"
+          "observedAt": "2026-12-24T06:31:37.199Z"
         }
       },
       "huggingface": {
         "url": "https://huggingface.co/papers/2612.36781",
         "upvotes": 7,
-        "observedAt": "2026-12-23T21:21:31.987Z"
+        "observedAt": "2026-12-24T06:31:37.199Z"
       }
     },
     "huggingFaceTrending": true,
@@ -125,18 +119,11 @@
         "comments": 0,
         "observedAt": "2026-12-21T13:10:35.213Z"
       },
-      "huggingfaceLists": {
-        "daily": {
-          "key": "2026-12-23",
-          "rank": 47,
-          "upvotes": 1,
-          "observedAt": "2026-12-24T02:10:37.424Z"
-        }
-      },
+      "huggingfaceLists": {},
       "huggingface": {
         "url": "https://huggingface.co/papers/2612.29375",
-        "upvotes": 1,
-        "observedAt": "2026-12-24T02:10:37.424Z"
+        "upvotes": 2,
+        "observedAt": "2026-12-24T04:25:48.482Z"
       }
     },
     "huggingFaceTrending": true,

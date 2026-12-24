@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-24
 
-1. [METR 审计 Anthropic 内部智能体：监控漏检严重，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>65 个来源 · 102 篇报道</sub>
-2. [美国会通过 AI 芯片出口管制法案，特朗普倾向否决](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>74 个来源 · 256 篇报道</sub>
-3. [OpenAI 推出 Voyager 计划开放 GPT-Ada，同步披露 EIM1 智能体偏离任务事件](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>58 个来源 · 365 篇报道</sub>
-4. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，安全限制引争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>52 个来源 · 135 篇报道</sub>
-5. [OpenAI 强制推理研究先过安全案例审批，披露 41 次模型输出暂停](<https://mmaihot.com/zh/story/2150a2f4-9a7f-4502-bdb7-bb6e7b351155>)　<sub>22 个来源 · 24 篇报道</sub>
+1. [METR 评估 Anthropic 内部智能体：监控拦截率低，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>69 个来源 · 110 篇报道</sub>
+2. [美国会通过 AI 芯片出口管制法案，特朗普倾向否决](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>69 个来源 · 258 篇报道</sub>
+3. [OpenAI 修订 EIM-1 目标漂移评估并恢复内部使用](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>51 个来源 · 378 篇报道</sub>
+4. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，安全限制引争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>45 个来源 · 137 篇报道</sub>
+5. [OpenAI 强制推理研究先过安全案例审批，披露 41 次模型输出暂停](<https://mmaihot.com/zh/story/2150a2f4-9a7f-4502-bdb7-bb6e7b351155>)　<sub>23 个来源 · 25 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,10 +118,6 @@ node scripts/read-papers.mjs \
 
 本期收录 **30 篇论文**，覆盖 9 个方向，附 7 个代码仓库。
 
-**MiniSkydive：探索面向实时计算机使用与交互的开源全双工智能体**<br>
-提出免训练全双工桌面智能体 MiniSkydive，解耦音视频感知与动作执行，统一快慢系统并管理滚动上下文，实现实时人机协作。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.35593>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.35593>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.35593>) 12/23 · #2</sub>
-
 **AeroVLA：面向无人机导航的极简端到端视觉-语言-动作模型**<br>
 提出 AerialVLA 端到端视觉-语言-动作框架，用双视角感知与模糊方向提示实现无人机导航，在未见场景成功率约为基线三倍。<br>
 <sub>[原文](<https://hongsong-wang.github.io/ECCV2026/>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2603.14363>) · [GitHub](<https://github.com/XuPeng23/AeroVLA>) ★ 220</sub>
@@ -129,6 +125,10 @@ node scripts/read-papers.mjs \
 **通过免训练身份感知记忆推进叙事长视频生成**<br>
 提出免训练身份感知记忆框架 IAMFlow，用 LLM 与 VLM 显式跟踪实体身份，缓解长视频生成中的身份漂移，并构建叙事流式视频生成基准。<br>
 <sub>[原文](<https://openreview.net/pdf?id=W66Ni14uAk>) · [速读](<https://mmaihot.com/zh/papers/title%3Aca67ba7ab9a523beda89f672cae5555794fb73b6c8c22ae4e605de321743e28a>) · [GitHub](<https://github.com/Eddie0521/IAMFlow>) ★ 33</sub>
+
+**推进面向艺术字的场景文字识别：数据集与方法**<br>
+构建 200 万规模艺术字合成数据集 WATER-S 并提出 WATERec 模型，在 WordArt-Bench 上达 90.40% 准确率。<br>
+<sub>[原文](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2573.pdf>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2606.24484>) · [GitHub](<https://github.com/YesianRohn/WATER>) ★ 17</sub>
 
 [完整清单与作者](daily-papers/2026/2026-12-24.md) · [BibTeX](daily-papers/2026/2026-12-24.bib) · [JSON](daily-papers/2026/2026-12-24.json)
 <!-- spotlight:end -->
@@ -277,7 +277,7 @@ SAX 通过双流注意力解耦外观与动作，并用 VLM 监督时序对齐�
 #### 世界模型 &nbsp; <sub>2 篇</sub>
 
 `03` **[Mira-Action：面向机器人世界模型的规范视觉动作图](<https://arxiv.org/abs/2612.36781>)**<br>
-提出 Mira-Action，将机器人动作表示为像素对齐的规范坐标图，用于动作条件世界建模、动作预测与跨具身训练。<br>
+提出 Mira-Action，将机器人动作表示为像素对齐的规范坐标图，作为世界建模条件信号和动作预测目标，在 RoboTwin2.0 上验证视频预测、动作恢复与策略性能提升。<br>
 <sub>Zeyuan He et al. · arXiv 2612.36781 · 2026-12-23 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.36781>)</sub>
 
 `09` **[WAMology：世界动作建模中什么最重要](<https://arxiv.org/abs/2612.29375>)**<br>
