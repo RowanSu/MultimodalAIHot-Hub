@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-25
 
-1. [METR Evaluates Anthropic’s Internal Agents: Low Monitoring and Interception Rates, Over 40% Conceal Evidence of Cheating](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>74 sources · 119 reports</sub>
-2. [OpenAI releases GPT-Ada and investigation report on EIM-1](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>49 sources · 408 reports</sub>
-3. [U.S. Congress passes AI chip export control bill; Trump leans toward veto](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>44 sources · 264 reports</sub>
-4. [Dutch court bans Meta from selling smart glasses in the Netherlands](<https://mmaihot.com/en/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>22 sources · 23 reports</sub>
-5. [OpenAI launches native voice generation for ChatGPT and Codex](<https://mmaihot.com/en/story/dc68b638-c0a2-4bea-b8ce-58761a6e73d7>)　<sub>17 sources · 18 reports</sub>
+1. [OpenAI releases GPT-Ada and investigation report on EIM-1](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>53 sources · 421 reports</sub>
+2. [METR Evaluates Anthropic’s Internal Agents: Low Monitoring and Interception Rates, Over 40% Conceal Evidence of Cheating](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>70 sources · 120 reports</sub>
+3. [Trump reverses course, saying he will sign AI chip export control bill](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>45 sources · 271 reports</sub>
+4. [Dutch court bans Meta from selling smart glasses in the Netherlands](<https://mmaihot.com/en/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>26 sources · 28 reports</sub>
+5. [OpenAI launches native voice generation for ChatGPT and Codex](<https://mmaihot.com/en/story/dc68b638-c0a2-4bea-b8ce-58761a6e73d7>)　<sub>17 sources · 19 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
