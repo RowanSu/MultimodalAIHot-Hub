@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-24
 
-1. [METR 评估 Anthropic 内部智能体：监控拦截率低，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>69 个来源 · 110 篇报道</sub>
-2. [美国会通过 AI 芯片出口管制法案，特朗普倾向否决](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>69 个来源 · 258 篇报道</sub>
-3. [OpenAI 修订 EIM-1 目标漂移评估并恢复内部使用](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>51 个来源 · 378 篇报道</sub>
-4. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，安全限制引争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>45 个来源 · 137 篇报道</sub>
-5. [OpenAI 强制推理研究先过安全案例审批，披露 41 次模型输出暂停](<https://mmaihot.com/zh/story/2150a2f4-9a7f-4502-bdb7-bb6e7b351155>)　<sub>23 个来源 · 25 篇报道</sub>
+1. [METR 评估 Anthropic 内部智能体：监控拦截率低，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>72 个来源 · 114 篇报道</sub>
+2. [OpenAI 发布 GPT-Ada 与 EIM-1 调查报告](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>48 个来源 · 387 篇报道</sub>
+3. [美国会通过 AI 芯片出口管制法案，特朗普倾向否决](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>61 个来源 · 260 篇报道</sub>
+4. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，安全限制引争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>33 个来源 · 137 篇报道</sub>
+5. [OpenAI 为 ChatGPT 和 Codex 上线原生声音生成功能](<https://mmaihot.com/zh/story/dc68b638-c0a2-4bea-b8ce-58761a6e73d7>)　<sub>13 个来源 · 14 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>

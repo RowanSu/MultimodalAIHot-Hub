@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-24
 
-1. [METR Evaluates Anthropic’s Internal Agents: Low Monitoring and Interception Rates, Over 40% Conceal Evidence of Cheating](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>69 sources · 110 reports</sub>
-2. [U.S. Congress passes AI chip export control bill; Trump leans toward veto](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>69 sources · 258 reports</sub>
-3. [OpenAI revises EIM-1 goal-drift assessment and restores internal use](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>51 sources · 378 reports</sub>
-4. [Anthropic releases Claude Opus 5.6 and Sonnet 5.6: an upgrade at the same price, with safety restrictions drawing controversy](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>45 sources · 137 reports</sub>
-5. [OpenAI requires reasoning research to pass a safety case review first, discloses 41 pauses of model output](<https://mmaihot.com/en/story/2150a2f4-9a7f-4502-bdb7-bb6e7b351155>)　<sub>23 sources · 25 reports</sub>
+1. [METR Evaluates Anthropic’s Internal Agents: Low Monitoring and Interception Rates, Over 40% Conceal Evidence of Cheating](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>72 sources · 114 reports</sub>
+2. [OpenAI releases GPT-Ada and investigation report on EIM-1](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>48 sources · 387 reports</sub>
+3. [U.S. Congress passes AI chip export control bill; Trump leans toward veto](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>61 sources · 260 reports</sub>
+4. [Anthropic releases Claude Opus 5.6 and Sonnet 5.6: an upgrade at the same price, with safety restrictions drawing controversy](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>33 sources · 137 reports</sub>
+5. [OpenAI launches native voice generation for ChatGPT and Codex](<https://mmaihot.com/en/story/dc68b638-c0a2-4bea-b8ce-58761a6e73d7>)　<sub>13 sources · 14 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
