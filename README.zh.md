@@ -44,10 +44,10 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-25
 
-1. [OpenAI 发布 GPT-Ada 与 EIM-1 调查报告](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>53 个来源 · 421 篇报道</sub>
-2. [METR 评估 Anthropic 内部智能体：监控拦截率低，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>70 个来源 · 120 篇报道</sub>
-3. [特朗普改口将签署 AI 芯片出口管制法案](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>45 个来源 · 271 篇报道</sub>
-4. [荷兰法院禁止 Meta 在荷兰销售智能眼镜](<https://mmaihot.com/zh/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>26 个来源 · 28 篇报道</sub>
+1. [OpenAI 发布 GPT-Ada 与 EIM-1 调查报告](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>53 个来源 · 422 篇报道</sub>
+2. [METR 评估 Anthropic 内部智能体：监控拦截率低，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>70 个来源 · 121 篇报道</sub>
+3. [特朗普将签署 AI 芯片出口管制法案，国会一致通过](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>45 个来源 · 274 篇报道</sub>
+4. [荷兰法院禁止 Meta 在荷兰销售智能眼镜](<https://mmaihot.com/zh/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>28 个来源 · 30 篇报道</sub>
 5. [OpenAI 为 ChatGPT 和 Codex 上线原生声音生成功能](<https://mmaihot.com/zh/story/dc68b638-c0a2-4bea-b8ce-58761a6e73d7>)　<sub>17 个来源 · 19 篇报道</sub>
 <!-- trending:end -->
 
@@ -120,7 +120,7 @@ node scripts/read-papers.mjs \
 
 **WorldRUA：内置世界模型的零样本机器人使用智能体**<br>
 WorldRUA 让语言模型智能体在操作机器人时构建世界模型，对每步程序进行安全预演后再执行，在 RoboTwin 2.0 上成功率 90.6%。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.38306>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.38306>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.38306>) 12/24 · #8</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.38306>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.38306>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.38306>) 12/24 · #9</sub>
 
 **Agent0-VL：探索用于工具集成视觉语言推理的自进化智能体**<br>
 提出 Agent0-VL，将工具用于推理、自评与自修复，通过自进化循环实现无外部奖励的持续自我提升。<br>

@@ -97,7 +97,7 @@ node scripts/read-papers.mjs \
 論文 **30 本** · 8 分野 · 5 リポジトリ
 
 **WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.38306>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.38306>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.38306>) 12/24 · #8</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.38306>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.38306>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.38306>) 12/24 · #9</sub>
 
 **Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning**<br>
 <sub>[原文](<https://proceedings.mlr.press/v306/liu26fa.html>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2511.19900>) · [GitHub](<https://github.com/aiming-lab/Agent0>) ★ 1,298</sub>
