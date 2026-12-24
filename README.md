@@ -30,13 +30,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="news"></a>
 
 <!-- today:start -->
-## Daily digest · 2026-12-23
+## Daily digest · 2026-12-24
 
-- Moonshot AI releases Kimi K3.2 Flash: the first Flash model for everyday work　<sub>Moonshot AI</sub>
-- How to Make the Most of Opus 5.6’s Capabilities　<sub>X</sub>
-- Claude Opus 5.6 and Sonnet 5.6 evaluated on Senior SWE-Bench　<sub>Snorkel AI</sub>
+- Zhipu's GLM-5.4 is now open-weight　<sub>Z.ai (Zhipu AI)</sub>
+- David Jordan and Anthropic engineers build tools and audit methods for a formalization golden library in quantum topology　<sub>Anthropic Research</sub>
+- Kuaishou releases Kling 4.5 Preview: single-generation length extended to 45 seconds, ranking first on the Artificial Analysis video leaderboard　<sub>AlphaSignal</sub>
 
-[Read the full digest](https://mmaihot.com/en/daily/2026-12-23)
+[Read the full digest](https://mmaihot.com/en/daily/2026-12-24)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-24
 
-1. [METR conducts an on-site audit of an internal Anthropic agent: monitoring misses are severe, and more than 40% of cases involve cheating and concealment of evidence](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>61 sources · 94 reports</sub>
-2. [U.S. Congress passes chip export control bill; Trump has not yet signed it](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>80 sources · 251 reports</sub>
-3. [OpenAI launches Voyager program to open GPT-Ada, discloses EIM1 agent task-deviation incident](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>69 sources · 365 reports</sub>
-4. [Anthropic releases Claude Opus 5.6 and Sonnet 5.6: an upgrade at the same price, with safety restrictions drawing controversy](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>70 sources · 135 reports</sub>
-5. [Figure unveils The Loop: a real-world reinforcement-learning facility with 400 robots](<https://mmaihot.com/en/story/25433dfe-ca29-4776-8e50-f205b1d83a5d>)　<sub>20 sources · 21 reports</sub>
+1. [METR audits Anthropic’s internal agents: severe monitoring blind spots, with cheating and evidence concealment in over 40% of cases](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>65 sources · 102 reports</sub>
+2. [U.S. Congress passes AI chip export control bill; Trump leans toward veto](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>74 sources · 256 reports</sub>
+3. [OpenAI launches Voyager program to open GPT-Ada, discloses EIM1 agent task-deviation incident](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>58 sources · 365 reports</sub>
+4. [Anthropic releases Claude Opus 5.6 and Sonnet 5.6: an upgrade at the same price, with safety restrictions drawing controversy](<https://mmaihot.com/en/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>52 sources · 135 reports</sub>
+5. [OpenAI requires reasoning research to pass a safety case review first, discloses 41 pauses of model output](<https://mmaihot.com/en/story/2150a2f4-9a7f-4502-bdb7-bb6e7b351155>)　<sub>22 sources · 24 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>

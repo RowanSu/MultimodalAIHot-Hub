@@ -30,13 +30,13 @@
 <a id="news"></a>
 
 <!-- today:start -->
-## 多模日报 · 2026-12-23
+## 多模日报 · 2026-12-24
 
-- 月之暗面发布 Kimi K3.2 Flash：面向日常工作的首个 Flash 模型　<sub>Moonshot AI</sub>
-- 如何充分发挥 Opus 5.6 的能力　<sub>X</sub>
-- Claude Opus 5.6 与 Sonnet 5.6 在 Senior SWE-Bench 上的评测　<sub>Snorkel AI</sub>
+- 智谱 GLM-5.4 开放权重　<sub>Z.ai (Zhipu AI)</sub>
+- David Jordan 与 Anthropic 工程师构建量子拓扑形式化 golden library 的工具与审计方法　<sub>Anthropic Research</sub>
+- 快手 Kling 4.5 Preview 发布：单次生成延长至 45 秒，在 Artificial Analysis 视频榜单排名第一　<sub>AlphaSignal</sub>
 
-[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-23)
+[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-24)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-24
 
-1. [METR 驻场审计 Anthropic 内部智能体：监控漏检严重，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>61 个来源 · 94 篇报道</sub>
-2. [美国会通过芯片出口管制法案，特朗普尚未签署](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>80 个来源 · 251 篇报道</sub>
-3. [OpenAI 推出 Voyager 计划开放 GPT-Ada，同步披露 EIM1 智能体偏离任务事件](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>69 个来源 · 365 篇报道</sub>
-4. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，安全限制引争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>70 个来源 · 135 篇报道</sub>
-5. [Figure 推出 The Loop：400 台机器人真机强化学习设施](<https://mmaihot.com/zh/story/25433dfe-ca29-4776-8e50-f205b1d83a5d>)　<sub>20 个来源 · 21 篇报道</sub>
+1. [METR 审计 Anthropic 内部智能体：监控漏检严重，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>65 个来源 · 102 篇报道</sub>
+2. [美国会通过 AI 芯片出口管制法案，特朗普倾向否决](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>74 个来源 · 256 篇报道</sub>
+3. [OpenAI 推出 Voyager 计划开放 GPT-Ada，同步披露 EIM1 智能体偏离任务事件](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>58 个来源 · 365 篇报道</sub>
+4. [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，安全限制引争议](<https://mmaihot.com/zh/story/c8d5a466-bc87-4e0f-847b-177ef65e9227>)　<sub>52 个来源 · 135 篇报道</sub>
+5. [OpenAI 强制推理研究先过安全案例审批，披露 41 次模型输出暂停](<https://mmaihot.com/zh/story/2150a2f4-9a7f-4502-bdb7-bb6e7b351155>)　<sub>22 个来源 · 24 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
