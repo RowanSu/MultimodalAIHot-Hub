@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-25
 
-1. [OpenAI restores internal use of EIM-1, correcting attribution of the agent wedding incident](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>60 sources · 443 reports</sub>
-2. [Trump says he will sign AI chip export-control bill; Chinese embassy in US strongly objects](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>44 sources · 293 reports</sub>
-3. [Dutch court bans Meta from selling smart glasses in the Netherlands](<https://mmaihot.com/en/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>38 sources · 40 reports</sub>
-4. [METR Evaluates Anthropic’s Internal Agents: Low Monitoring and Interception Rates, Over 40% Conceal Evidence of Cheating](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>52 sources · 122 reports</sub>
-5. [OpenAI launches native voice generation for ChatGPT and Codex](<https://mmaihot.com/en/story/dc68b638-c0a2-4bea-b8ce-58761a6e73d7>)　<sub>19 sources · 21 reports</sub>
+1. [OpenAI restores internal use of EIM-1, correcting attribution of the agent wedding incident](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>57 sources · 448 reports</sub>
+2. [Dutch court bans Meta from selling smart glasses in the Netherlands](<https://mmaihot.com/en/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>44 sources · 47 reports</sub>
+3. [Trump says he will sign AI chip export-control bill; Chinese embassy in US strongly objects](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>45 sources · 297 reports</sub>
+4. [METR Evaluates Anthropic’s Internal Agents: Low Monitoring and Interception Rates, Over 40% Conceal Evidence of Cheating](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>43 sources · 122 reports</sub>
+5. [U.S. and China extend trade truce to July 2027 as Trump pledges not to veto chip bill](<https://mmaihot.com/en/story/66833e44-644a-43a7-9e69-47db4ac9ccd3>)　<sub>21 sources · 22 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
