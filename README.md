@@ -30,13 +30,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="news"></a>
 
 <!-- today:start -->
-## Daily digest · 2026-12-24
+## Daily digest · 2026-12-25
 
-- Zhipu's GLM-5.4 is now open-weight　<sub>Z.ai (Zhipu AI)</sub>
-- David Jordan and Anthropic engineers build tools and audit methods for a formalization golden library in quantum topology　<sub>Anthropic Research</sub>
-- Kuaishou releases Kling 4.5 Preview: single-generation length extended to 45 seconds, ranking first on the Artificial Analysis video leaderboard　<sub>AlphaSignal</sub>
+- Tencent Hunyuan open-sources Hy4.1 flash: 220B parameters, 12B activated, with upgrades to document processing, frontend generation, and computer operation　<sub>ModelScope Community</sub>
+- ChatGPT and Codex support generating audio from text　<sub>Brief IA</sub>
+- Tesla Makes First Delivery of Steering-Wheel-Free Cybercab to Private Customer　<sub>Forschung und Wissen</sub>
 
-[Read the full digest](https://mmaihot.com/en/daily/2026-12-24)
+[Read the full digest](https://mmaihot.com/en/daily/2026-12-25)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-25
 
-1. [OpenAI releases GPT-Ada and investigation report on EIM-1](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>53 sources · 422 reports</sub>
-2. [METR Evaluates Anthropic’s Internal Agents: Low Monitoring and Interception Rates, Over 40% Conceal Evidence of Cheating](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>70 sources · 121 reports</sub>
-3. [Trump to sign AI chip export control bill passed unanimously by Congress](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>45 sources · 274 reports</sub>
-4. [Dutch court bans Meta from selling smart glasses in the Netherlands](<https://mmaihot.com/en/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>28 sources · 30 reports</sub>
-5. [OpenAI launches native voice generation for ChatGPT and Codex](<https://mmaihot.com/en/story/dc68b638-c0a2-4bea-b8ce-58761a6e73d7>)　<sub>17 sources · 19 reports</sub>
+1. [OpenAI restores internal use of EIM-1, correcting attribution of the agent wedding incident](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>53 sources · 433 reports</sub>
+2. [Dutch court bans Meta from selling smart glasses in the Netherlands](<https://mmaihot.com/en/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>36 sources · 38 reports</sub>
+3. [Trump says he will sign AI chip export-control bill; Chinese embassy in US strongly objects](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>46 sources · 286 reports</sub>
+4. [METR Evaluates Anthropic’s Internal Agents: Low Monitoring and Interception Rates, Over 40% Conceal Evidence of Cheating](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>63 sources · 122 reports</sub>
+5. [U.S. and China extend trade truce to July 2027 as Trump pledges not to veto chip bill](<https://mmaihot.com/en/story/66833e44-644a-43a7-9e69-47db4ac9ccd3>)　<sub>19 sources · 20 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,14 +118,14 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 **30 papers** · 8 topics · 5 repositories
 
-**WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.38306>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.38306>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.38306>) 12/24 · #9</sub>
-
 **Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning**<br>
 <sub>[Paper](<https://proceedings.mlr.press/v306/liu26fa.html>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2511.19900>) · [GitHub](<https://github.com/aiming-lab/Agent0>) ★ 1,298</sub>
 
 **AgentVLN: Towards Agentic Vision-and-Language Navigation**<br>
 <sub>[Paper](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2630.pdf>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2603.17670>) · [GitHub](<https://github.com/Allenxinn/AgentVLN>) ★ 293</sub>
+
+**SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval**<br>
+<sub>[Paper](<https://openreview.net/pdf?id=mabFRBx8a2>) · [Overview](<https://mmaihot.com/en/papers/title%3Ad5e9fe30e4927254e6deaa73f2b17c1989ae6b270270aeee75081fda56d854e6>) · [GitHub](<https://github.com/Pter61/skillcir>) ★ 9</sub>
 
 [All 30 picks](daily-papers/2026/2026-12-25.md) · [BibTeX](daily-papers/2026/2026-12-25.bib) · [JSON](daily-papers/2026/2026-12-25.json)
 <!-- spotlight:end -->

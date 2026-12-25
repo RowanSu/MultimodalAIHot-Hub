@@ -30,13 +30,13 @@
 <a id="news"></a>
 
 <!-- today:start -->
-## 多模日报 · 2026-12-24
+## 多模日报 · 2026-12-25
 
-- 智谱 GLM-5.4 开放权重　<sub>Z.ai (Zhipu AI)</sub>
-- David Jordan 与 Anthropic 工程师构建量子拓扑形式化 golden library 的工具与审计方法　<sub>Anthropic Research</sub>
-- 快手 Kling 4.5 Preview 发布：单次生成延长至 45 秒，在 Artificial Analysis 视频榜单排名第一　<sub>AlphaSignal</sub>
+- 腾讯混元开源 Hy4.1 flash：220B 参数、12B 激活，升级文档处理、前端生成与电脑操作　<sub>魔搭 ModelScope 社区</sub>
+- ChatGPT 与 Codex 支持从文本生成音频　<sub>Brief IA</sub>
+- Tesla 首次向私人客户交付无方向盘 Cybercab　<sub>Forschung und Wissen</sub>
 
-[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-24)
+[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-25)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-25
 
-1. [OpenAI 发布 GPT-Ada 与 EIM-1 调查报告](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>53 个来源 · 422 篇报道</sub>
-2. [METR 评估 Anthropic 内部智能体：监控拦截率低，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>70 个来源 · 121 篇报道</sub>
-3. [特朗普将签署 AI 芯片出口管制法案，国会一致通过](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>45 个来源 · 274 篇报道</sub>
-4. [荷兰法院禁止 Meta 在荷兰销售智能眼镜](<https://mmaihot.com/zh/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>28 个来源 · 30 篇报道</sub>
-5. [OpenAI 为 ChatGPT 和 Codex 上线原生声音生成功能](<https://mmaihot.com/zh/story/dc68b638-c0a2-4bea-b8ce-58761a6e73d7>)　<sub>17 个来源 · 19 篇报道</sub>
+1. [OpenAI 恢复 EIM-1 内部使用，修正智能体婚礼事件归因](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>53 个来源 · 433 篇报道</sub>
+2. [荷兰法院禁止 Meta 在荷兰销售智能眼镜](<https://mmaihot.com/zh/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>36 个来源 · 38 篇报道</sub>
+3. [特朗普称将签署 AI 芯片出口管制法案，中国驻美使馆强烈反对](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>46 个来源 · 286 篇报道</sub>
+4. [METR 评估 Anthropic 内部智能体：监控拦截率低，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>63 个来源 · 122 篇报道</sub>
+5. [美中延长贸易休战至 2027 年 7 月，特朗普承诺不否决芯片法案](<https://mmaihot.com/zh/story/66833e44-644a-43a7-9e69-47db4ac9ccd3>)　<sub>19 个来源 · 20 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,10 +118,6 @@ node scripts/read-papers.mjs \
 
 本期收录 **30 篇论文**，覆盖 8 个方向，附 5 个代码仓库。
 
-**WorldRUA：内置世界模型的零样本机器人使用智能体**<br>
-WorldRUA 让语言模型智能体在操作机器人时构建世界模型，对每步程序进行安全预演后再执行，在 RoboTwin 2.0 上成功率 90.6%。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.38306>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.38306>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.38306>) 12/24 · #9</sub>
-
 **Agent0-VL：探索用于工具集成视觉语言推理的自进化智能体**<br>
 提出 Agent0-VL，将工具用于推理、自评与自修复，通过自进化循环实现无外部奖励的持续自我提升。<br>
 <sub>[原文](<https://proceedings.mlr.press/v306/liu26fa.html>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2511.19900>) · [GitHub](<https://github.com/aiming-lab/Agent0>) ★ 1,298</sub>
@@ -129,6 +125,10 @@ WorldRUA 让语言模型智能体在操作机器人时构建世界模型，对�
 **AgentVLN：迈向智能体式视觉语言导航**<br>
 提出 AgentVLN 具身导航框架，以 VLM 为大脑解耦语义推理与感知规划，在长程 VLN 基准上超越此前最优方法。<br>
 <sub>[原文](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2630.pdf>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2603.17670>) · [GitHub](<https://github.com/Allenxinn/AgentVLN>) ★ 293</sub>
+
+**SkillCIR：意图引导的技能组合用于免训练合成图像检索**<br>
+提出免训练框架 SkillCIR，将 MLLM 推断的编辑约束路由到专用检索技能，在三个基准上显著提升召回率并大幅降低延迟。<br>
+<sub>[原文](<https://openreview.net/pdf?id=mabFRBx8a2>) · [速读](<https://mmaihot.com/zh/papers/title%3Ad5e9fe30e4927254e6deaa73f2b17c1989ae6b270270aeee75081fda56d854e6>) · [GitHub](<https://github.com/Pter61/skillcir>) ★ 9</sub>
 
 [完整清单与作者](daily-papers/2026/2026-12-25.md) · [BibTeX](daily-papers/2026/2026-12-25.bib) · [JSON](daily-papers/2026/2026-12-25.json)
 <!-- spotlight:end -->

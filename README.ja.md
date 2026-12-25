@@ -96,14 +96,14 @@ node scripts/read-papers.mjs \
 
 論文 **30 本** · 8 分野 · 5 リポジトリ
 
-**WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.38306>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.38306>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.38306>) 12/24 · #9</sub>
-
 **Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning**<br>
 <sub>[原文](<https://proceedings.mlr.press/v306/liu26fa.html>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2511.19900>) · [GitHub](<https://github.com/aiming-lab/Agent0>) ★ 1,298</sub>
 
 **AgentVLN: Towards Agentic Vision-and-Language Navigation**<br>
 <sub>[原文](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2630.pdf>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2603.17670>) · [GitHub](<https://github.com/Allenxinn/AgentVLN>) ★ 293</sub>
+
+**SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval**<br>
+<sub>[原文](<https://openreview.net/pdf?id=mabFRBx8a2>) · [英語で読む](<https://mmaihot.com/en/papers/title%3Ad5e9fe30e4927254e6deaa73f2b17c1989ae6b270270aeee75081fda56d854e6>) · [GitHub](<https://github.com/Pter61/skillcir>) ★ 9</sub>
 
 [全 30 件](daily-papers/2026/2026-12-25.md) · [BibTeX](daily-papers/2026/2026-12-25.bib) · [JSON](daily-papers/2026/2026-12-25.json)
 <!-- spotlight:end -->
