@@ -1,5 +1,649 @@
 [
   {
+    "id": "arxiv:2612.39846",
+    "kind": "arxiv",
+    "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+    "titleZh": "Spatial Coding First Exam：评估VLM在度量空间中的原生空间编码能力",
+    "line": "提出基准评估VLM将单张RGB图像重建为可执行3D程序的能力，并验证重建场景可支持机器人操作。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.39846",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T03:31:15.487009+00:00",
+    "url": "https://arxiv.org/abs/2612.39846",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.39846",
+    "authors": [
+      "Wanshui Gan",
+      "Jinghao Yan",
+      "Kaixu Chen",
+      "Xinyu Lian",
+      "Qiao Yu",
+      "Junjie Liu",
+      "Jinlong Jiang",
+      "Yingxiang Xu",
+      "Xueyuan Wei",
+      "Yixuan Yang",
+      "Xudong Xu",
+      "Peizhou Cao",
+      "Tao Lu",
+      "Linna Yin",
+      "Zhaoyang Lyu",
+      "Tianfan Xue",
+      "Bin Zhao",
+      "Chunhua Shen",
+      "Weinan Zhang"
+    ],
+    "arxivId": "2612.39846",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      },
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.39846",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T04:10:30.967Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-25",
+          "rank": 14,
+          "upvotes": 10,
+          "observedAt": "2026-12-25T17:31:22.932Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 92,
+          "upvotes": 10,
+          "observedAt": "2026-12-25T17:31:22.932Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.39846",
+        "upvotes": 10,
+        "observedAt": "2026-12-25T17:31:22.932Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2612.41454",
+    "kind": "arxiv",
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "titleZh": "WAM在受控比较中于多数任务上击败VLA",
+    "line": "在相同骨干、动作专家与训练数据下比较VLA和WAM，WAM在多数机器人操作任务上表现更优。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.41454",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T05:10:23.621983+00:00",
+    "url": "https://arxiv.org/abs/2612.41454",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.41454",
+    "authors": [
+      "Ying Wu",
+      "Boxuan Dong",
+      "Heshuai Li",
+      "Xuanchen Liu",
+      "Yuanhao Guo",
+      "Junyi Hu",
+      "Weijia Wu",
+      "Zhenxiong Tan",
+      "Weihao Yu"
+    ],
+    "arxivId": "2612.41454",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.41454",
+        "likes": 1,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:33.366Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-25",
+          "rank": 13,
+          "upvotes": 11,
+          "observedAt": "2026-12-25T17:31:22.932Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 90,
+          "upvotes": 11,
+          "observedAt": "2026-12-25T17:31:22.932Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.41454",
+        "upvotes": 11,
+        "observedAt": "2026-12-25T17:31:22.932Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2612.30876",
+    "kind": "arxiv",
+    "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+    "titleZh": "SpaceNeXt：空间理解的核心在于语言-几何一致性",
+    "line": "SpaceNeXt通过实例识别与共享3D空间提升观测建立语言-几何一致性，用冻结27B VLM在ReVSI-1K上达85.9分。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.30876",
+    "date": "2026-12-21",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-21T10:25:22.564983+00:00",
+    "url": "https://arxiv.org/abs/2612.30876",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.30876",
+    "authors": [
+      "Yunheng Li",
+      "Hao Li",
+      "Yi Zhang",
+      "Yanqing Sheng",
+      "Qibin Hou",
+      "Ming-Ming Cheng"
+    ],
+    "arxivId": "2612.30876",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.30876",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-21T12:10:42.219Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-25",
+          "rank": 25,
+          "upvotes": 6,
+          "observedAt": "2026-12-25T17:31:22.932Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.30876",
+        "upvotes": 6,
+        "observedAt": "2026-12-25T17:31:22.932Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2612.40608",
+    "kind": "arxiv",
+    "title": "Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation",
+    "titleZh": "Auriga-Atom：面向双臂操作的审慎规划器与动作模型分层组合",
+    "line": "提出四层分层控制架构，组合冻结的视觉语言规划器与动作模型，在双臂操作任务中提升完成率并降低token消耗。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.40608",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.184147+00:00",
+    "url": "https://arxiv.org/abs/2612.40608",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40608",
+    "authors": [
+      "Chengcheng Wang",
+      "Yuheng Shi",
+      "Jinjing Zhao",
+      "Yutong Wang",
+      "Siyu Xu",
+      "Chenghao Xia",
+      "Yuechuan Ma",
+      "Wenbo Wang",
+      "Yanxiang Ma",
+      "Zijian Wang",
+      "Minjing Dong",
+      "Xiu Su",
+      "Yunke Wang",
+      "Chengbin Du",
+      "Tao Huang",
+      "Jianyuan Guo",
+      "Chang Xu"
+    ],
+    "arxivId": "2612.40608",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40608",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:46.412Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2606.24649",
+    "kind": "arxiv",
+    "title": "Agentic Collaborative Cognition for Zero-Shot 3D Understanding",
+    "titleZh": "面向零样本3D理解的智能体协作认知",
+    "line": "提出规划与感知双智能体闭环协作框架，通过视角规划与结构化认知地图实现零样本3D理解。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:52.628065+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4266.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.24649",
+    "authors": [
+      "Wenxin Wang",
+      "Bo Zhang",
+      "Feng Chen",
+      "Zixuan Wang",
+      "Wen Li",
+      "Changsheng Li",
+      "Yinjie Lei"
+    ],
+    "arxivId": "2606.24649",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4266.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.24649",
+        "likes": 13,
+        "views": 123,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T16:18:49.530Z"
+      },
+      "paperLinks": {
+        "arxivId": "2606.24649",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4266.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "title:3b6923914c9075a0971d5d2d6b4cbb055a311befbd551dbb02e69d636f686145",
+    "kind": "conference",
+    "title": "AiSCREAM: Absolute Target Localization with Language-Conditioned Cross-View Alignment for Autonomous Vehicles",
+    "titleZh": "AiSCREAM：面向自动驾驶的语言条件跨视角对齐绝对目标定位",
+    "line": "提出AiSCREAM，用文本条件生成航拍语义视图并与前视图对齐，实现单图语言指令的绝对目标定位。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T10:06:30.989513+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5680.pdf",
+    "site": "https://mmaihot.com/papers/title%3A3b6923914c9075a0971d5d2d6b4cbb055a311befbd551dbb02e69d636f686145",
+    "authors": [
+      "Kei Katsumata",
+      "Jun Piao",
+      "Naoki Hosomi",
+      "Kentaro Yamada",
+      "Komei Sugiura"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5680.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5680.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2511.11025",
+    "kind": "arxiv",
+    "title": "AirCopBench: A Benchmark for Multi-drone Collaborative Embodied Perception and Reasoning",
+    "titleZh": "AirCopBench：多无人机协同具身感知与推理基准",
+    "line": "提出首个多无人机协同具身空中感知基准AirCopBench，含14.6k+问题，评测40个MLLM并验证仿真到真实迁移。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:11.352464+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37126",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.11025",
+    "authors": [
+      "Jirong Zha",
+      "Yuxuan Fan",
+      "Tianyu Zhang",
+      "Geng Chen",
+      "Yingfeng Chen",
+      "Chen Gao",
+      "Xinlei Chen"
+    ],
+    "arxivId": "2511.11025",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37126",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.11025",
+        "likes": 10,
+        "views": 187,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T07:14:53.754Z"
+      },
+      "paperLinks": {
+        "arxivId": "2511.11025",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37126",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2511.11025",
+        "upvotes": 0,
+        "observedAt": "2026-12-20T09:33:18.880Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2608.12835",
+    "kind": "arxiv",
+    "title": "AirForesight: Current-to-Future Spatial Map Imagination with Cross-Space Planning Consistency for UAV-VLN",
+    "titleZh": "AirForesight：面向UAV-VLN的当前到未来空间地图想象与跨空间规划一致性",
+    "line": "提出AirForesight，从多视角观测想象当前与未来空间地图并预测3D航点，提升UAV视觉语言导航性能。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:05.875275+00:00",
+    "url": "https://arxiv.org/pdf/2608.12835",
+    "site": "https://mmaihot.com/papers/arxiv%3A2608.12835",
+    "authors": [
+      "Yutong Liu (Harbin Institute of Technology",
+      "Shenzhen)",
+      "Xiaojie Li (Harbin Institute of Technology",
+      "Shenzhen)",
+      "Mingzhu Xu (Shandong University)",
+      "Jianlong Wu (Harbin Institute of Technology",
+      "Shenzhen)"
+    ],
+    "arxivId": "2608.12835",
+    "conferenceUrl": "https://arxiv.org/pdf/2608.12835",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2608.12835",
+        "likes": 8,
+        "views": 105,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T22:12:25.509Z"
+      },
+      "paperLinks": {
+        "arxivId": "2608.12835",
+        "matched": true,
+        "pdfUrl": "https://arxiv.org/pdf/2608.12835",
+        "portalUrl": "https://hongsong-wang.github.io/ACMMM2026"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ACMMM2026"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
     "id": "arxiv:2612.38446",
     "kind": "arxiv",
     "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",

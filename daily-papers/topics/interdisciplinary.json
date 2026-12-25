@@ -1,5 +1,182 @@
 [
   {
+    "id": "title:963cd44ad018010eb9ec5420aba59eeb70934d70692e283ae3d382ce8c4643ef",
+    "kind": "arxiv",
+    "title": "AgroOmni: A Large-Scale Multi-view Agricultural Dataset for Cross-Scale Multimodal Reasoning",
+    "titleZh": "AgroOmni：面向跨尺度多模态推理的大规模多视角农业数据集",
+    "line": "构建26.8万条跨尺度农业VQA数据集并训练AgroNVILA，缓解多视角尺度混淆，在AgroMind达59.86%。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=SGObw0CXzN",
+    "site": "https://mmaihot.com/papers/title%3A963cd44ad018010eb9ec5420aba59eeb70934d70692e283ae3d382ce8c4643ef",
+    "authors": [
+      "Jiarui Zhang",
+      "Junqi Hu",
+      "Zurong Mai",
+      "Yang Liu",
+      "Yuhang Chen",
+      "Loushuohong",
+      "Henglian Huang",
+      "Hong Cheng",
+      "Lingyuan Zhao",
+      "Huang Jianxi",
+      "Yutong Lu",
+      "Haohuan Fu",
+      "Juepeng Zheng"
+    ],
+    "arxivId": "2603.14342",
+    "conferenceUrl": "https://openreview.net/pdf?id=SGObw0CXzN",
+    "domains": [
+      "remote-sensing"
+    ],
+    "scenarios": [
+      {
+        "id": "app-environment",
+        "zh": "环境监测",
+        "en": "Environmental Monitoring"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "remote-sensing",
+        "zh": "遥感地理",
+        "en": "Geospatial"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.14342",
+        "likes": 4,
+        "views": 125,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T14:11:22.297Z"
+      },
+      "paperLinks": {
+        "matched": true
+      },
+      "conferenceAuthority": "official",
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:50:04.064Z",
+        "repository": "Jrookie2005/AgroOmni"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.14342",
+        "upvotes": 0,
+        "observedAt": "2026-12-20T21:11:23.708Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2604.26567",
+    "kind": "arxiv",
+    "title": "AirZoo: A Unified Large-Scale Dataset for Grounding Aerial Geometric 3D Vision",
+    "titleZh": "AirZoo：面向航拍几何3D视觉的统一大规模数据集",
+    "line": "提出AirZoo大规模航拍几何3D数据集，含像素级深度与6-DoF位姿，微调后显著提升多个SoTA模型性能。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:14.423096+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10521.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2604.26567",
+    "authors": [
+      "Xiaoya Cheng",
+      "Rouwan Wu",
+      "Xinyi Liu",
+      "Zeyu Cui",
+      "Yan Liu",
+      "Na Zhao",
+      "Yu Liu",
+      "Maojun Zhang",
+      "Shen Yan"
+    ],
+    "arxivId": "2604.26567",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10521.pdf",
+    "domains": [
+      "remote-sensing"
+    ],
+    "scenarios": [
+      {
+        "id": "app-environment",
+        "zh": "环境监测",
+        "en": "Environmental Monitoring"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "remote-sensing",
+        "zh": "遥感地理",
+        "en": "Geospatial"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2604.26567",
+        "likes": 9,
+        "views": 189,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T08:13:26.825Z"
+      },
+      "paperLinks": {
+        "arxivId": "2604.26567",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10521.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2604.26567",
+        "upvotes": 2,
+        "observedAt": "2026-12-20T04:18:01.664Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
     "id": "arxiv:2512.20548",
     "kind": "arxiv",
     "title": "Advancing Multimodal Teacher Sentiment Analysis: The Large-Scale T-MED Dataset & the Effective AAM-TSA Model",

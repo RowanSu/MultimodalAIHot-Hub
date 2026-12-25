@@ -1,5 +1,211 @@
 [
   {
+    "id": "title:5088336423a967f8225d0af8c6766a9bb7ad0ccd38974c64dd1183a026e4fa40",
+    "kind": "arxiv",
+    "title": "Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation",
+    "titleZh": "取、框、聚焦：面向可缩放矢量图形生成的检索增强全景-聚光记忆",
+    "line": "提出F³SVG，用检索参考SVG构建全景与聚光记忆注入冻结解码器，提升文本到SVG生成质量。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:34:00.774818+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Fetch%2C%20Frame%2C%20and%20Focus%3A%20Retrieval-Augmented%20Panoramic-Spotlight%20Memory%20for%20Scalable%20Vector%20Graphics%20Generation",
+    "site": "https://mmaihot.com/papers/title%3A5088336423a967f8225d0af8c6766a9bb7ad0ccd38974c64dd1183a026e4fa40",
+    "authors": [
+      "Qingman Wu",
+      "Hanhui Li",
+      "Xujie Zhang",
+      "Kun Xiang",
+      "Terry Jingchen Zhang",
+      "Xiaodan Liang"
+    ],
+    "arxivId": "2612.40242",
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Fetch%2C%20Frame%2C%20and%20Focus%3A%20Retrieval-Augmented%20Panoramic-Spotlight%20Memory%20for%20Scalable%20Vector%20Graphics%20Generation",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40242",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T06:10:31.444Z"
+      },
+      "paperLinks": {
+        "arxivId": "2612.40242",
+        "matched": true,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Fetch%2C%20Frame%2C%20and%20Focus%3A%20Retrieval-Augmented%20Panoramic-Spotlight%20Memory%20for%20Scalable%20Vector%20Graphics%20Generation"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2612.39991",
+    "kind": "arxiv",
+    "title": "\"Draw Me the Moon that Looks Like a Boat\": Evaluating Visual Simile Canonicity in Text-to-Image Models",
+    "titleZh": "\"Draw Me the Moon that Looks Like a Boat\"：文本到图像模型中视觉明喻规范性的评测",
+    "line": "论文提出视觉明喻生成任务VSG，构建VSG-Bench与CanonScore指标，评测16个文生图系统发现无一能同时满足主体锚定、属性转移与避免字面化三项要求。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.39991",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.332553+00:00",
+    "url": "https://arxiv.org/abs/2612.39991",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.39991",
+    "authors": [
+      "Yiran Luo",
+      "Souradeep Mukhopadhyay",
+      "Rishabh Baral",
+      "Yezhou Yang",
+      "Chitta Baral"
+    ],
+    "arxivId": "2612.39991",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.39991",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:35.254Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2603.25129",
+    "kind": "arxiv",
+    "title": "AirSplat: Alignment and Rating for Robust Feed-Forward 3D Gaussian Splatting",
+    "titleZh": "AirSplat：面向鲁棒前馈3D高斯泼溅的对齐与评分",
+    "line": "提出AirSplat训练框架，通过自洽位姿对齐与评分式不透明度匹配，将3DVFM几何先验适配为无位姿高保真新视角合成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:58.201206+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1902.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.25129",
+    "authors": [
+      "Minh-Quan Bui",
+      "Jaeho Moon",
+      "Munchurl Kim"
+    ],
+    "arxivId": "2603.25129",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1902.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.25129",
+        "likes": 12,
+        "views": 188,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T14:21:07.147Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.25129",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1902.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.25129",
+        "upvotes": 0,
+        "observedAt": "2026-12-20T21:45:32.895Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
     "id": "arxiv:2612.39604",
     "kind": "arxiv",
     "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",

@@ -1,5 +1,296 @@
 [
   {
+    "id": "arxiv:2612.39353",
+    "kind": "arxiv",
+    "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+    "titleZh": "Multivac-RSI：统一循环与门控实现通用递归自我改进",
+    "line": "提出Multivac-RSI平台，通过统一循环与统一门控实现进化算法的自适应迭代与异构环境安全执行，在多模态多场景中验证。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.39353",
+    "date": "2026-12-24",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-24T04:25:46.405451+00:00",
+    "url": "https://arxiv.org/abs/2612.39353",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.39353",
+    "authors": [
+      "Guanxu Chen",
+      "Qihao Lin",
+      "Jingyi Yang",
+      "Xiaoya Lu",
+      "Xuhao Hu",
+      "Bo Zhang",
+      "Xia Hu",
+      "Zhuan Shi",
+      "Jing Shao"
+    ],
+    "arxivId": "2612.39353",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.39353",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-24T06:10:50.999Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-25",
+          "rank": 4,
+          "upvotes": 47,
+          "observedAt": "2026-12-25T17:31:22.932Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 22,
+          "upvotes": 47,
+          "observedAt": "2026-12-25T17:31:22.932Z"
+        },
+        "monthly": {
+          "key": "2026-12",
+          "rank": 91,
+          "upvotes": 47,
+          "observedAt": "2026-12-25T17:31:22.932Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.39353",
+        "upvotes": 47,
+        "observedAt": "2026-12-25T17:31:22.932Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2612.40235",
+    "kind": "arxiv",
+    "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+    "titleZh": "AAC-BENCH：以音频为上下文的主动式语音Agent评测基准",
+    "line": "提出AAC-Bench评测语音Agent能否将环境音频作为上下文主动调整行为，发现前沿模型因音频感知与利用不足而显著下降。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.40235",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.292224+00:00",
+    "url": "https://arxiv.org/abs/2612.40235",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40235",
+    "authors": [
+      "The Hieu Pham",
+      "Phuc Huynh",
+      "Long Quan Ton",
+      "Duc Dung Nguyen"
+    ],
+    "arxivId": "2612.40235",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "voice-agent",
+        "zh": "语音Agent",
+        "en": "Voice Agents"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40235",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:40.997Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "title:7b00c8a7f4c66358bd3b10668ad168f03bbed741028270360bf1b6ab25ee05b5",
+    "kind": "arxiv",
+    "title": "Agentic Tool-Augmented Reasoning for Explainable Image Forgery Detection",
+    "titleZh": "面向可解释图像伪造检测的智能体工具增强推理",
+    "line": "提出ATAR框架，用22种取证工具进行多轮推理，实现可解释的图像伪造检测、定位与解释。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:34:01.002075+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Agentic%20Tool-Augmented%20Reasoning%20for%20Explainable%20Image%20Forgery%20Detection",
+    "site": "https://mmaihot.com/papers/title%3A7b00c8a7f4c66358bd3b10668ad168f03bbed741028270360bf1b6ab25ee05b5",
+    "authors": [
+      "Zhiya Tan",
+      "Jing Huang",
+      "Changtao Miao",
+      "Lin Tan",
+      "Xin Zhang",
+      "Weiwei Feng",
+      "Jianshu Li",
+      "Joey Zhou"
+    ],
+    "arxivId": "2609.39066",
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Agentic%20Tool-Augmented%20Reasoning%20for%20Explainable%20Image%20Forgery%20Detection",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2609.39066",
+        "likes": 7,
+        "views": 119,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T18:10:46.011Z"
+      },
+      "paperLinks": {
+        "arxivId": "2609.39066",
+        "matched": true,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Agentic%20Tool-Augmented%20Reasoning%20for%20Explainable%20Image%20Forgery%20Detection"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "title:c3fdedc587e92ab7723e7d93849766369760ca6878f2bf991a0b2ae9a33c3471",
+    "kind": "conference",
+    "title": "AgenticVBench: Can AI Agents Complete Real-World Video Production Tasks?",
+    "titleZh": "AgenticVBench：AI智能体能否完成真实世界视频制作任务？",
+    "line": "提出AgenticVBench基准，用100项真实视频后期任务评估多模态智能体，最佳模型得分不足30%。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=BZpjhtRxCt",
+    "site": "https://mmaihot.com/papers/title%3Ac3fdedc587e92ab7723e7d93849766369760ca6878f2bf991a0b2ae9a33c3471",
+    "authors": [
+      "Zongheng Cao",
+      "Yi Zheng",
+      "Xinyu Hu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=BZpjhtRxCt",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "projectUrl": "https://agenticvbench.com/"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
     "id": "title:1d08ba41451875099738d911a667070872ff9f68f875fdc2c08307904a2d38de",
     "kind": "arxiv",
     "title": "Agent Explorative Policy Optimization for Agentic Multimodal Reasoning",

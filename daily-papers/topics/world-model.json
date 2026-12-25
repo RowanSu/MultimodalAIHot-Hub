@@ -1,5 +1,71 @@
 [
   {
+    "id": "arxiv:2612.41084",
+    "kind": "arxiv",
+    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+    "titleZh": "World2Code：重新思考视频扩散在代码世界模型中的角色",
+    "line": "提出World2Code框架，结合视频扩散与逆代码世界建模，从单目视频生成可交互3D世界，实现世界可控性与生成灵活性。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.41084",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:26.927093+00:00",
+    "url": "https://arxiv.org/abs/2612.41084",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.41084",
+    "authors": [
+      "Xuechen Wang",
+      "Yangguang Zhang",
+      "Yanming Yang",
+      "Bingshan Hu",
+      "Wenguan Wang",
+      "Weiwei Xu",
+      "Chi Zhang"
+    ],
+    "arxivId": "2612.41084",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.41084",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:53.499Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-25",
+          "rank": 40,
+          "upvotes": 1,
+          "observedAt": "2026-12-25T17:31:22.932Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.41084",
+        "upvotes": 1,
+        "observedAt": "2026-12-25T17:31:22.932Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-26"
+  },
+  {
     "id": "arxiv:2612.38306",
     "kind": "arxiv",
     "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",

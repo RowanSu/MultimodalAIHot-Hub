@@ -1,5 +1,72 @@
 [
   {
+    "id": "title:ecc455809d8b2f05ba6feff1228c46df7e9bab72784cfc7cae3439ac75bbcefa",
+    "kind": "conference",
+    "title": "Agentic Video Summarization via Self-Reflecting Multimodal Understanding",
+    "titleZh": "AgenticVS：基于自反思多模态理解的智能体视频摘要",
+    "line": "提出首个智能体视频摘要工作流AgenticVS，利用MLLM完成摘要-验证-反思闭环，在SumMe和TVSum上超越现有方法。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:20.340697+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Guo_Agentic_Video_Summarization_via_Self-Reflecting_Multimodal_Understanding_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3Aecc455809d8b2f05ba6feff1228c46df7e9bab72784cfc7cae3439ac75bbcefa",
+    "authors": [
+      "Guo, Miaotian",
+      "Dou, Shuguang",
+      "Li, Yin",
+      "Men, Aidong",
+      "Jiang, Dongsheng"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Guo_Agentic_Video_Summarization_via_Self-Reflecting_Multimodal_Understanding_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "video-caption",
+        "zh": "描述摘要",
+        "en": "Caption & Summary"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Guo_Agentic_Video_Summarization_via_Self-Reflecting_Multimodal_Understanding_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
     "id": "arxiv:2612.35372",
     "kind": "arxiv",
     "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",

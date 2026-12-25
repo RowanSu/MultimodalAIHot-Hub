@@ -1,5 +1,274 @@
 [
   {
+    "id": "arxiv:2510.01304",
+    "kind": "arxiv",
+    "title": "Agentic Jigsaw Interaction Learning for Enhancing Visual Perception and Reasoning in Vision-Language Models",
+    "titleZh": "面向视觉语言模型感知与推理增强的智能体拼图交互学习",
+    "line": "提出AGILE，将拼图求解建模为交互式智能体学习过程，通过代码动作与视觉反馈迭代提升VLM感知推理能力。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:10:03.265761+00:00",
+    "url": "https://openreview.net/pdf?id=3kouij8BWi",
+    "site": "https://mmaihot.com/papers/arxiv%3A2510.01304",
+    "authors": [
+      "Yu Zeng",
+      "Wenxuan Huang",
+      "Shiting Huang",
+      "Xikun Bao",
+      "Yukun Qi",
+      "Yiming Zhao",
+      "Qiuchen Wang",
+      "Lin Chen",
+      "Zehui Chen",
+      "Huaian Chen",
+      "Wanli Ouyang",
+      "Feng Zhao"
+    ],
+    "arxivId": "2510.01304",
+    "conferenceUrl": "https://openreview.net/pdf?id=3kouij8BWi",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2510.01304",
+        "likes": 14,
+        "views": 443,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T01:11:39.593Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "github": {
+        "stars": 117,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:53:16.942Z",
+        "repository": "yuzeng0-0/AGILE"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2510.01304",
+        "upvotes": 11,
+        "observedAt": "2026-12-21T07:10:54.189Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "title:6a123348e32f9b9be5317eb62f51e198d6f908c2be568d77232ad1d8119b2db7",
+    "kind": "arxiv",
+    "title": "AgenticOCR: Parsing Only What You Need for Efficient Retrieval-Augmented Generation",
+    "titleZh": "AgenticOCR：按需解析以提升检索增强生成效率",
+    "line": "提出查询驱动的按需OCR解析方法，选择性识别文档感兴趣区域，提升视觉文档RAG的准确性与效率。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=NtBkgEhEww",
+    "site": "https://mmaihot.com/papers/title%3A6a123348e32f9b9be5317eb62f51e198d6f908c2be568d77232ad1d8119b2db7",
+    "authors": [
+      "Zhengren Wang",
+      "Dongsheng Ma",
+      "Huaping Zhong",
+      "Jiayu Li",
+      "Yijie Wang",
+      "Tianyao He",
+      "Wentao Zhang",
+      "Bin Wang",
+      "Conghui He"
+    ],
+    "arxivId": "2602.24134",
+    "conferenceUrl": "https://openreview.net/pdf?id=NtBkgEhEww",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.24134",
+        "likes": 31,
+        "views": 613,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T17:10:57.632Z"
+      },
+      "paperLinks": {
+        "matched": true
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "github": {
+        "stars": 19,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:49:33.879Z",
+        "repository": "opendatalab/AgenticOCR"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2602.24134",
+        "upvotes": 0,
+        "observedAt": "2026-12-21T14:11:07.045Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2603.01236",
+    "kind": "arxiv",
+    "title": "AgilePruner: An Empirical Study of Attention and Diversity for Adaptive Visual Token Pruning in Large Vision-Language Models",
+    "titleZh": "AgilePruner：大型视觉语言模型中自适应视觉token剪枝的注意力与多样性实证研究",
+    "line": "论文以有效秩和注意力熵实证分析视觉token剪枝的注意力与多样性方法，并提出图像感知的自适应剪枝机制。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:43.619985+00:00",
+    "url": "https://openreview.net/pdf?id=2NLkhPex1M",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.01236",
+    "authors": [
+      "Changwoo Baek",
+      "Jouwon Song",
+      "Sohyeon Kim",
+      "Kyeongbo Kong"
+    ],
+    "arxivId": "2603.01236",
+    "conferenceUrl": "https://openreview.net/pdf?id=2NLkhPex1M",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.01236",
+        "likes": 21,
+        "views": 337,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-09T18:16:07.124Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.01236",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=2NLkhPex1M",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "github": {
+        "stars": 33,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:00:38.264Z",
+        "repository": "cvsp-lab/AgilePruner"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.01236",
+        "upvotes": 12,
+        "observedAt": "2026-12-21T07:12:16.443Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
     "id": "arxiv:2612.38500",
     "kind": "arxiv",
     "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",

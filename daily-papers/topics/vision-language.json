@@ -1,5 +1,624 @@
 [
   {
+    "id": "arxiv:2612.32047",
+    "kind": "arxiv",
+    "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+    "titleZh": "Human-Venus：面向以人为中心的图像与视频理解的视觉语言模型",
+    "line": "提出Identity-Aware Human Understanding框架与Human-Venus模型，在Individua基准及多个以人为中心基准上取得领先表现。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.32047",
+    "date": "2026-12-22",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-22T04:25:33.125575+00:00",
+    "url": "https://arxiv.org/abs/2612.32047",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.32047",
+    "authors": [
+      "Xiaoyang Yi",
+      "Wei Zhang",
+      "Qi Guo",
+      "Xiang Zeng",
+      "Tong Niu",
+      "Yuge Huang",
+      "Jian Liu",
+      "Weiqiang Wang"
+    ],
+    "arxivId": "2612.32047",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      },
+      {
+        "id": "multi-image",
+        "zh": "多图理解",
+        "en": "Multi-image"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.32047",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T05:10:54.591Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-25",
+          "rank": 17,
+          "upvotes": 9,
+          "observedAt": "2026-12-25T17:31:22.932Z"
+        },
+        "weekly": {
+          "key": "2026-W52",
+          "rank": 98,
+          "upvotes": 9,
+          "observedAt": "2026-12-25T17:31:22.932Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.32047",
+        "upvotes": 9,
+        "observedAt": "2026-12-25T17:31:22.932Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2612.33738",
+    "kind": "arxiv",
+    "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+    "titleZh": "SingVL：增强并统一视觉语言模型中的专家能力",
+    "line": "SingVL通过四阶段构建循环增强并整合视觉语言模型的专家能力，同时保留通用能力并支持规则引导评估。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.33738",
+    "date": "2026-12-22",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-22T10:25:24.737306+00:00",
+    "url": "https://arxiv.org/abs/2612.33738",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.33738",
+    "authors": [
+      "SingVL Team",
+      "Yichen Bai",
+      "Jialun Cai",
+      "Zhihao Chen",
+      "Liangbo He",
+      "Yan Hong",
+      "Lan Li",
+      "Siyuan Li",
+      "Wei Li",
+      "Yan Li",
+      "Zongyi Li",
+      "Zhongcai Lyu",
+      "Chuanbiao Song",
+      "Taoyang Wang",
+      "Chao Xu",
+      "Zeyu Yan",
+      "Xiaofei Yin",
+      "Linhan Cao",
+      "Xinran Duan",
+      "Yatai Li",
+      "Zhiheng Li",
+      "Ziheng Peng",
+      "Haozhan Shen",
+      "Lai Wei",
+      "Beibei Zhang",
+      "Yunxiang Zhang",
+      "Yujie Zhou",
+      "Jun Lan",
+      "Weiqiang Wang",
+      "Shuheng Zhou",
+      "Huijia Zhu"
+    ],
+    "arxivId": "2612.33738",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      },
+      {
+        "id": "document",
+        "zh": "文档OCR",
+        "en": "Documents & OCR"
+      },
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      },
+      {
+        "id": "multi-image",
+        "zh": "多图理解",
+        "en": "Multi-image"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.33738",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T11:10:50.722Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-25",
+          "rank": 24,
+          "upvotes": 7,
+          "observedAt": "2026-12-25T17:31:22.932Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.33738",
+        "upvotes": 7,
+        "observedAt": "2026-12-25T17:31:22.932Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2612.40825",
+    "kind": "arxiv",
+    "title": "Are Images Necessary for Visual Safety Alignment?",
+    "titleZh": "图像对视觉安全对齐真的必要吗？",
+    "line": "提出TVSA方法，仅用文本训练即可实现VLM视觉安全对齐，无需安全训练图像，在三个VLM家族和四个基准上显著降低攻击成功率。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.40825",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.129492+00:00",
+    "url": "https://arxiv.org/abs/2612.40825",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40825",
+    "authors": [
+      "Langqi Yang",
+      "Tianhang Zheng",
+      "Yuhan Li",
+      "Kedong Xiu",
+      "Mengnan Zhao",
+      "Youbang Sun",
+      "Qiaosheng Zhang",
+      "Chaochao Lu",
+      "Zhan Qin",
+      "Kui Ren"
+    ],
+    "arxivId": "2612.40825",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40825",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:49.267Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2612.40377",
+    "kind": "arxiv",
+    "title": "Attending Yet Hallucinating: Inhibitory Evidence Deficits in Vision-language Models",
+    "titleZh": "Attending Yet Hallucinating: 视觉语言模型中的抑制性证据缺失",
+    "line": "研究LVLM视觉问答幻觉问题，发现相关区域视觉token存在竞争证据失衡，提出免训练方法SPEAR优先利用抑制性支持token校准答案概率。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.40377",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.24633+00:00",
+    "url": "https://arxiv.org/abs/2612.40377",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40377",
+    "authors": [
+      "Xian Li",
+      "Hongwei Zhu",
+      "Yuanhe Tian",
+      "Tianyu Li",
+      "Guoqing Wang",
+      "Yan Song"
+    ],
+    "arxivId": "2612.40377",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40377",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:42.376Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2612.40152",
+    "kind": "arxiv",
+    "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
+    "titleZh": "Chain-of-Thought帮助多模态大语言模型透过退化图像进行推理",
+    "line": "研究CoT推理在图像退化条件下对多模态大模型视觉问答的影响，发现CoT在退化加剧时更有效地保留视觉证据敏感性。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.40152",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.307445+00:00",
+    "url": "https://arxiv.org/abs/2612.40152",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40152",
+    "authors": [
+      "Chaerin Kong",
+      "Nojun Kwak"
+    ],
+    "arxivId": "2612.40152",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40152",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:40.465Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "arxiv:2612.40959",
+    "kind": "arxiv",
+    "title": "ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation",
+    "titleZh": "ComplexLU：面向复杂土地利用分割的证据辅助多模态数据集",
+    "line": "提出ComplexLU遥感数据集与证据辅助分割方法，发现显式推理描述不一定提升分割性能，监督局部关键元素可增强LLM分割。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.40959",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.094997+00:00",
+    "url": "https://arxiv.org/abs/2612.40959",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40959",
+    "authors": [
+      "Guanjun Zhou",
+      "Jienan Lyu",
+      "Keyang Zhang",
+      "Yihao Gu",
+      "Junfei Gou",
+      "Yiwen Hu",
+      "Miao Yang",
+      "Jiyao Zhao",
+      "Weihuan Zheng",
+      "Runmin Dong"
+    ],
+    "arxivId": "2612.40959",
+    "conferenceUrl": null,
+    "domains": [
+      "remote-sensing"
+    ],
+    "scenarios": [
+      {
+        "id": "app-environment",
+        "zh": "环境监测",
+        "en": "Environmental Monitoring"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40959",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:50.795Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "title:ce47bc6eee72768c79b43eaa8a83424ea701045e501e936f8b78a14995b41809",
+    "kind": "conference",
+    "title": "Agri-Cure: Curriculum Remedy Unlocks GRPO for Imbalanced Agricultural Disease Reasoning",
+    "titleZh": "Agri-Cure：课程式补救解锁不平衡农业病害推理中的GRPO",
+    "line": "提出统一SFT与RL的课程学习框架Agri-Cure，按难度渐进训练并分层奖励加权，缓解农业VQA罕见类崩溃。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:33:59.28834+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Agri-Cure%3A%20Curriculum%20Remedy%20Unlocks%20GRPO%20for%20Imbalanced%20Agricultural%20Disease%20Reasoning",
+    "site": "https://mmaihot.com/papers/title%3Ace47bc6eee72768c79b43eaa8a83424ea701045e501e936f8b78a14995b41809",
+    "authors": [
+      "Wentao Zhang",
+      "Mingkun Xu",
+      "Keyan Jin",
+      "Derek Wong",
+      "Tao Fang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Agri-Cure%3A%20Curriculum%20Remedy%20Unlocks%20GRPO%20for%20Imbalanced%20Agricultural%20Disease%20Reasoning",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Agri-Cure%3A%20Curriculum%20Remedy%20Unlocks%20GRPO%20for%20Imbalanced%20Agricultural%20Disease%20Reasoning"
+      },
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:41:40.693Z",
+        "repository": "CPJ-Agricultural/Agri-Cure"
+      },
+      "codeOrigin": "paper"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
+    "id": "title:175673d8d4855a82331b76fa89af37f83349485ae988de34161f40027ab451dc",
+    "kind": "arxiv",
+    "title": "AirIAD: Agentic Iterative Reasoning for Industrial Anomaly Detection",
+    "titleZh": "AirIAD：面向工业异常检测的智能体迭代推理",
+    "line": "提出AirIAD智能体迭代推理框架，结合感知缩放与知识检索工具及两阶段训练，实现工业异常检测与细粒度诊断的交叉验证。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=KGsOIl5BNC",
+    "site": "https://mmaihot.com/papers/title%3A175673d8d4855a82331b76fa89af37f83349485ae988de34161f40027ab451dc",
+    "authors": [
+      "Huan Yu",
+      "TIECHENG ZHANG",
+      "Jin Wang",
+      "Jingru Yang",
+      "Kaixiang Huang",
+      "Zhongyang Sun",
+      "Guodong Lu",
+      "Shengfeng He"
+    ],
+    "arxivId": "2512.13671",
+    "conferenceUrl": "https://openreview.net/pdf?id=KGsOIl5BNC",
+    "domains": [
+      "industry"
+    ],
+    "scenarios": [
+      {
+        "id": "app-inspection",
+        "zh": "工业质检",
+        "en": "Industrial Inspection"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "industrial-anomaly",
+        "zh": "工业异常",
+        "en": "Industrial Anomalies"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2512.13671",
+        "likes": 26,
+        "views": 754,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T17:10:56.420Z"
+      },
+      "paperLinks": {
+        "matched": true,
+        "projectUrl": "https://github.com/FisherYuuri/AirIAD"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "github": {
+        "stars": 7,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:48:48.915Z",
+        "repository": "FisherYuuri/AirIAD"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2512.13671",
+        "upvotes": 1,
+        "observedAt": "2026-12-21T14:10:35.300Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-26"
+  },
+  {
     "id": "arxiv:2612.39464",
     "kind": "arxiv",
     "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",

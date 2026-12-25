@@ -1,6 +1,6 @@
 # Multimodal AI HOT · 每日论文
 
-**25 期 · 714 条推荐**　[本期速读](../README.zh.md#papers) · [按推荐日下载](#dates) · [arXiv 公告日归档](../papers/README.md)
+**26 期 · 744 条推荐**　[本期速读](../README.zh.md#papers) · [按推荐日下载](#dates) · [arXiv 公告日归档](../papers/README.md)
 
 <a id="topics"></a>
 
@@ -8,55 +8,71 @@
 
 各方向列出最近推荐的 3 篇不同原文。点击标题读论文，点击 JSON 获取该方向的全部记录。
 
-[通用研究](#topic-foundation) · [空间具身](#topic-embodied) · [图文理解](#topic-vision-language) · [生成与 3D 建模](#topic-generation) · [世界模型](#topic-world-model) · [视频理解](#topic-video) · [音频语音](#topic-audio) · [Agent](#topic-agent) · [交叉学科](#topic-interdisciplinary)
-
-<a id="topic-foundation"></a>
-
-### 通用研究　<sub>[116 条 · JSON](topics/foundation.json)</sub>
-
-- 2026-12-25 · [Imagining：面向流式全模态交互的纯文本训练方法](<https://arxiv.org/abs/2612.38500>)
-- 2026-12-25 · [一次校准，多次请求：基于跨模型拒绝坐标的摊销式黑盒多模态越狱](<https://arxiv.org/abs/2612.30987>)
-- 2026-12-25 · [OmniSyntax：以代码作为智能体的统一多模态表征](<https://arxiv.org/abs/2612.15424>)
+[空间具身](#topic-embodied) · [世界模型](#topic-world-model) · [Agent](#topic-agent) · [图文理解](#topic-vision-language) · [生成与 3D 建模](#topic-generation) · [通用研究](#topic-foundation) · [视频理解](#topic-video) · [交叉学科](#topic-interdisciplinary) · [音频语音](#topic-audio)
 
 <a id="topic-embodied"></a>
 
-### 空间具身　<sub>[174 条 · JSON](topics/embodied.json)</sub>
+### 空间具身　<sub>[182 条 · JSON](topics/embodied.json)</sub>
 
-- 2026-12-25 · [JevBot：将具身决策模型作为高效的机器人使用智能体](<https://arxiv.org/abs/2612.38446>)
-- 2026-12-25 · [超越表征坍塌：动作学习如何重塑 JEPA 特征用于机器人操作](<https://arxiv.org/abs/2612.39328>)
-- 2026-12-25 · [AffoGato：基于大规模自动化数据生成的开放词汇可供性定位](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5452.pdf>)
-
-<a id="topic-vision-language"></a>
-
-### 图文理解　<sub>[66 条 · JSON](topics/vision-language.json)</sub>
-
-- 2026-12-25 · [SegScale：探索可泛化医学图像分割的 Scaling Laws](<https://arxiv.org/abs/2612.39464>)
-- 2026-12-25 · [用留出与打乱目标审计注意力级预言机](<https://arxiv.org/abs/2612.38642>)
-- 2026-12-25 · [BatonKV：面向未见多轮查询的视觉 KV 组选择方法](<https://arxiv.org/abs/2612.39449>)
-
-<a id="topic-generation"></a>
-
-### 生成与 3D 建模　<sub>[155 条 · JSON](topics/generation.json)</sub>
-
-- 2026-12-25 · [视频编辑即编程问题：通过 3D 场景程序编辑视频](<https://arxiv.org/abs/2612.39604>)
-- 2026-12-25 · [Anchor Frame Bridging：面向连贯首尾帧视频生成的锚帧桥接方法](<https://arxiv.org/abs/2612.38254>)
-- 2026-12-25 · [AgentSteerTTS：面向复合指令文本到语音的多智能体闭环框架](<https://proceedings.mlr.press/v306/kang26p.html>)
+- 2026-12-26 · [Spatial Coding First Exam：评估 VLM 在度量空间中的原生空间编码能力](<https://arxiv.org/abs/2612.39846>)
+- 2026-12-26 · [WAM 在受控比较中于多数任务上击败 VLA](<https://arxiv.org/abs/2612.41454>)
+- 2026-12-26 · [SpaceNeXt：空间理解的核心在于语言-几何一致性](<https://arxiv.org/abs/2612.30876>)
 
 <a id="topic-world-model"></a>
 
-### 世界模型　<sub>[24 条 · JSON](topics/world-model.json)</sub>
+### 世界模型　<sub>[25 条 · JSON](topics/world-model.json)</sub>
 
+- 2026-12-26 · [World2Code：重新思考视频扩散在代码世界模型中的角色](<https://arxiv.org/abs/2612.41084>)
 - 2026-12-25 · [WorldRUA：内置世界模型的零样本机器人使用智能体](<https://arxiv.org/abs/2612.38306>)
 - 2026-12-24 · [Mira-Action：面向机器人世界模型的规范视觉动作图](<https://arxiv.org/abs/2612.36781>)
-- 2026-12-24 · [WAMology：世界动作建模中什么最重要](<https://arxiv.org/abs/2612.29375>)
+
+<a id="topic-agent"></a>
+
+### Agent　<sub>[62 条 · JSON](topics/agent.json)</sub>
+
+- 2026-12-26 · [Multivac-RSI：统一循环与门控实现通用递归自我改进](<https://arxiv.org/abs/2612.39353>)
+- 2026-12-26 · [AAC-BENCH：以音频为上下文的主动式语音 Agent 评测基准](<https://arxiv.org/abs/2612.40235>)
+- 2026-12-26 · [面向可解释图像伪造检测的智能体工具增强推理](<https://2026.acmmm.org/site/technical-programme.html#:~:text=Agentic%20Tool-Augmented%20Reasoning%20for%20Explainable%20Image%20Forgery%20Detection>)
+
+<a id="topic-vision-language"></a>
+
+### 图文理解　<sub>[74 条 · JSON](topics/vision-language.json)</sub>
+
+- 2026-12-26 · [Human-Venus：面向以人为中心的图像与视频理解的视觉语言模型](<https://arxiv.org/abs/2612.32047>)
+- 2026-12-26 · [SingVL：增强并统一视觉语言模型中的专家能力](<https://arxiv.org/abs/2612.33738>)
+- 2026-12-26 · [图像对视觉安全对齐真的必要吗？](<https://arxiv.org/abs/2612.40825>)
+
+<a id="topic-generation"></a>
+
+### 生成与 3D 建模　<sub>[158 条 · JSON](topics/generation.json)</sub>
+
+- 2026-12-26 · [取、框、聚焦：面向可缩放矢量图形生成的检索增强全景-聚光记忆](<https://2026.acmmm.org/site/technical-programme.html#:~:text=Fetch%2C%20Frame%2C%20and%20Focus%3A%20Retrieval-Augmented%20Panoramic-Spotlight%20Memory%20for%20Scalable%20Vector%20Graphics%20Generation>)
+- 2026-12-26 · ["Draw Me the Moon that Looks Like a Boat"：文本到图像模型中视觉明喻规范性的评测](<https://arxiv.org/abs/2612.39991>)
+- 2026-12-26 · [AirSplat：面向鲁棒前馈 3D 高斯泼溅的对齐与评分](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1902.pdf>)
+
+<a id="topic-foundation"></a>
+
+### 通用研究　<sub>[119 条 · JSON](topics/foundation.json)</sub>
+
+- 2026-12-26 · [面向视觉语言模型感知与推理增强的智能体拼图交互学习](<https://openreview.net/pdf?id=3kouij8BWi>) · [GitHub ★&nbsp;117](<https://github.com/yuzeng0-0/AGILE>)
+- 2026-12-26 · [AgenticOCR：按需解析以提升检索增强生成效率](<https://openreview.net/pdf?id=NtBkgEhEww>) · [GitHub ★&nbsp;19](<https://github.com/opendatalab/AgenticOCR>)
+- 2026-12-26 · [AgilePruner：大型视觉语言模型中自适应视觉 token 剪枝的注意力与多样性实证研究](<https://openreview.net/pdf?id=2NLkhPex1M>) · [GitHub ★&nbsp;33](<https://github.com/cvsp-lab/AgilePruner>)
 
 <a id="topic-video"></a>
 
-### 视频理解　<sub>[47 条 · JSON](topics/video.json)</sub>
+### 视频理解　<sub>[48 条 · JSON](topics/video.json)</sub>
 
+- 2026-12-26 · [AgenticVS：基于自反思多模态理解的智能体视频摘要](<https://openaccess.thecvf.com/content/CVPR2026/papers/Guo_Agentic_Video_Summarization_via_Self-Reflecting_Multimodal_Understanding_CVPR_2026_paper.pdf>)
 - 2026-12-25 · [OmniSpeak：野外全维度说话人定位——谁、何时、何地](<https://arxiv.org/abs/2612.35372>)
 - 2026-12-25 · [问题到来之前：面向流式视频理解的因果证据预算分配](<https://arxiv.org/abs/2612.39466>)
-- 2026-12-24 · [Video-CER：基于反事实证据奖励的无标注定位视频理解](<https://arxiv.org/abs/2612.16076>)
+
+<a id="topic-interdisciplinary"></a>
+
+### 交叉学科　<sub>[26 条 · JSON](topics/interdisciplinary.json)</sub>
+
+- 2026-12-26 · [AgroOmni：面向跨尺度多模态推理的大规模多视角农业数据集](<https://openreview.net/pdf?id=SGObw0CXzN>) · [GitHub ★&nbsp;1](<https://github.com/Jrookie2005/AgroOmni>)
+- 2026-12-26 · [AirZoo：面向航拍几何 3D 视觉的统一大规模数据集](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10521.pdf>)
+- 2026-12-24 · [推进多模态教师情感分析：大规模 T-MED 数据集与有效的 AAM-TSA 模型](<https://ojs.aaai.org/index.php/AAAI/article/view/37157>)
 
 <a id="topic-audio"></a>
 
@@ -66,22 +82,6 @@
 - 2026-12-24 · [口音差异的代价：音频语言模型中的口音偏见](<https://aclanthology.org/2026.emnlp-main.1612.pdf>) · [GitHub ★&nbsp;4](<https://github.com/arunasrivastava/ImplicitAccentBias>)
 - 2026-12-24 · [基于混合 CTC/attention Transformer ASR 的端到端口音识别方法](<https://arxiv.org/abs/2612.37259>)
 
-<a id="topic-agent"></a>
-
-### Agent　<sub>[58 条 · JSON](topics/agent.json)</sub>
-
-- 2026-12-25 · [面向智能体多模态推理的智能体探索式策略优化](<https://openreview.net/pdf?id=ceOxtMigKk>)
-- 2026-12-25 · [Agent0-VL：探索用于工具集成视觉语言推理的自进化智能体](<https://proceedings.mlr.press/v306/liu26fa.html>) · [GitHub ★&nbsp;1,298](<https://github.com/aiming-lab/Agent0>)
-- 2026-12-25 · [Agent4FaceForgery：面向真实人脸伪造检测的多智能体 LLM 框架](<https://openaccess.thecvf.com/content/CVPR2026/papers/Lai_Agent4FaceForgery_Multi-Agent_LLM_Framework_for_Realistic_Face_Forgery_Detection_CVPR_2026_paper.pdf>) · [GitHub ★&nbsp;208](<https://github.com/laiyingxin2/Agent4FaceForgery>)
-
-<a id="topic-interdisciplinary"></a>
-
-### 交叉学科　<sub>[24 条 · JSON](topics/interdisciplinary.json)</sub>
-
-- 2026-12-24 · [推进多模态教师情感分析：大规模 T-MED 数据集与有效的 AAM-TSA 模型](<https://ojs.aaai.org/index.php/AAAI/article/view/37157>)
-- 2026-12-23 · [MindShape：基于超二次曲面约束的 fMRI 高保真 3D 重建](<https://openreview.net/pdf?id=t5aqllPnlD>)
-- 2026-12-20 · [像病理学家一样思考：组织感知的全切片图像推理](<https://openaccess.thecvf.com/content/CVPR2026/papers/Huang_Act_Like_a_Pathologist_Tissue-Aware_Whole_Slide_Image_Reasoning_CVPR_2026_paper.pdf>) · [GitHub ★&nbsp;31](<https://github.com/winston52/HistoSelect>)
-
 <a id="dates"></a>
 
 ## 按推荐日下载
@@ -90,6 +90,7 @@
 
 | 推荐日 | 推荐数 | 本期文件 |
 | :--- | ---: | :--- |
+| [2026-12-26](./2026/2026-12-26.md) | 30 | [BibTeX](./2026/2026-12-26.bib) · [JSON](./2026/2026-12-26.json) |
 | [2026-12-25](./2026/2026-12-25.md) | 30 | [BibTeX](./2026/2026-12-25.bib) · [JSON](./2026/2026-12-25.json) |
 | [2026-12-24](./2026/2026-12-24.md) | 30 | [BibTeX](./2026/2026-12-24.bib) · [JSON](./2026/2026-12-24.json) |
 | [2026-12-23](./2026/2026-12-23.md) | 30 | [BibTeX](./2026/2026-12-23.bib) · [JSON](./2026/2026-12-23.json) |
