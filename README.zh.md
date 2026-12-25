@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-25
 
-1. [OpenAI 恢复 EIM-1 内部使用，修正智能体婚礼事件归因](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>53 个来源 · 433 篇报道</sub>
-2. [荷兰法院禁止 Meta 在荷兰销售智能眼镜](<https://mmaihot.com/zh/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>36 个来源 · 38 篇报道</sub>
-3. [特朗普称将签署 AI 芯片出口管制法案，中国驻美使馆强烈反对](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>46 个来源 · 286 篇报道</sub>
-4. [METR 评估 Anthropic 内部智能体：监控拦截率低，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>63 个来源 · 122 篇报道</sub>
-5. [美中延长贸易休战至 2027 年 7 月，特朗普承诺不否决芯片法案](<https://mmaihot.com/zh/story/66833e44-644a-43a7-9e69-47db4ac9ccd3>)　<sub>19 个来源 · 20 篇报道</sub>
+1. [OpenAI 恢复 EIM-1 内部使用，修正智能体婚礼事件归因](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>60 个来源 · 443 篇报道</sub>
+2. [特朗普称将签署 AI 芯片出口管制法案，中国驻美使馆强烈反对](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>44 个来源 · 293 篇报道</sub>
+3. [荷兰法院禁止 Meta 在荷兰销售智能眼镜](<https://mmaihot.com/zh/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>38 个来源 · 40 篇报道</sub>
+4. [METR 评估 Anthropic 内部智能体：监控拦截率低，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>52 个来源 · 122 篇报道</sub>
+5. [OpenAI 为 ChatGPT 和 Codex 上线原生声音生成功能](<https://mmaihot.com/zh/story/dc68b638-c0a2-4bea-b8ce-58761a6e73d7>)　<sub>19 个来源 · 21 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
