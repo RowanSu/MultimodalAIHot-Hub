@@ -44,10 +44,10 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-26
 
-1. [OpenAI restores internal use of EIM-1, correcting attribution of the agent wedding incident](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>60 sources · 454 reports</sub>
+1. [OpenAI restores internal use of EIM-1, correcting attribution of the agent wedding incident](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>61 sources · 457 reports</sub>
 2. [Dutch court bans Meta from selling smart glasses in the Netherlands](<https://mmaihot.com/en/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>52 sources · 56 reports</sub>
-3. [Trump Says He Will Sign AI Chip Export Control Bill; China Vows Retaliation](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>42 sources · 312 reports</sub>
-4. [METR Evaluates Anthropic’s Internal Agents: Low Monitoring and Interception Rates, Over 40% Conceal Evidence of Cheating](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>26 sources · 123 reports</sub>
+3. [Trump Says He Will Sign AI Chip Export Control Bill; China Vows Retaliation](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>42 sources · 314 reports</sub>
+4. [METR Evaluates Anthropic’s Internal Agents: Low Monitoring and Interception Rates, Over 40% Conceal Evidence of Cheating](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>21 sources · 125 reports</sub>
 5. [Tencent Hunyuan releases and open-sources Hy4.1 flash: 220B parameters, 12B activated](<https://mmaihot.com/en/story/bc60675e-087d-4135-8e4a-02dc84241aa1>)　<sub>16 sources · 24 reports</sub>
 <!-- trending:end -->
 
@@ -119,7 +119,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 **30 papers** · 8 topics · 6 repositories
 
 **Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.39353>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.39353>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.39353>) 12/25 · #4</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.39353>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.39353>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.39353>) 12/25 · #5</sub>
 
 **Agentic Jigsaw Interaction Learning for Enhancing Visual Perception and Reasoning in Vision-Language Models**<br>
 <sub>[Paper](<https://openreview.net/pdf?id=3kouij8BWi>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2510.01304>) · [GitHub](<https://github.com/yuzeng0-0/AGILE>) ★ 117</sub>

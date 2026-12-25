@@ -44,10 +44,10 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-26
 
-1. [OpenAI 恢复 EIM-1 内部使用，修正智能体婚礼事件归因](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>60 个来源 · 454 篇报道</sub>
+1. [OpenAI 恢复 EIM-1 内部使用，修正智能体婚礼事件归因](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>61 个来源 · 457 篇报道</sub>
 2. [荷兰法院禁止 Meta 在荷兰销售智能眼镜](<https://mmaihot.com/zh/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>52 个来源 · 56 篇报道</sub>
-3. [特朗普称将签署 AI 芯片出口管制法案，中国誓言反制](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>42 个来源 · 312 篇报道</sub>
-4. [METR 评估 Anthropic 内部智能体：监控拦截率低，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>26 个来源 · 123 篇报道</sub>
+3. [特朗普称将签署 AI 芯片出口管制法案，中国誓言反制](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>42 个来源 · 314 篇报道</sub>
+4. [METR 评估 Anthropic 内部智能体：监控拦截率低，作弊隐瞒证据超四成](<https://mmaihot.com/zh/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>21 个来源 · 125 篇报道</sub>
 5. [腾讯混元发布并开源 Hy4.1 flash：220B 参数、12B 激活](<https://mmaihot.com/zh/story/bc60675e-087d-4135-8e4a-02dc84241aa1>)　<sub>16 个来源 · 24 篇报道</sub>
 <!-- trending:end -->
 
@@ -120,7 +120,7 @@ node scripts/read-papers.mjs \
 
 **Multivac-RSI：统一循环与门控实现通用递归自我改进**<br>
 提出 Multivac-RSI 平台，通过统一循环与统一门控实现进化算法的自适应迭代与异构环境安全执行，在多模态多场景中验证。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.39353>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.39353>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.39353>) 12/25 · #4</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.39353>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.39353>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.39353>) 12/25 · #5</sub>
 
 **面向视觉语言模型感知与推理增强的智能体拼图交互学习**<br>
 提出 AGILE，将拼图求解建模为交互式智能体学习过程，通过代码动作与视觉反馈迭代提升 VLM 感知推理能力。<br>
