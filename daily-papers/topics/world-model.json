@@ -1,5 +1,119 @@
 [
   {
+    "id": "arxiv:2612.41074",
+    "kind": "arxiv",
+    "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+    "titleZh": "ForeGuard：面向具身智能体的任务锚定预测式多模态安全框架",
+    "line": "ForeGuard利用世界模型预测未来观测并结合智能体策略预判动作后果，在UAV-ON上提前检测风险并提升任务成功率。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.41074",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.013633+00:00",
+    "url": "https://arxiv.org/abs/2612.41074",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.41074",
+    "authors": [
+      "Bohao Liao",
+      "Boyu Deng",
+      "Qipeng Song",
+      "Jin Cao",
+      "Jieling Wang",
+      "Jingchao Wang"
+    ],
+    "arxivId": "2612.41074",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.41074",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:53.224Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "arxiv:2612.40652",
+    "kind": "arxiv",
+    "title": "Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model",
+    "titleZh": "异质驾驶风格下反事实交通世界推断：多样化交互世界模型",
+    "line": "提出DIWM世界模型，通过配对递归架构同时演化事实与反事实交通世界，建模多智能体交互与驾驶风格异质性，用于自动驾驶闭环安全测试。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.40652",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.15602+00:00",
+    "url": "https://arxiv.org/abs/2612.40652",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40652",
+    "authors": [
+      "Jipu Li",
+      "Shan Tian",
+      "Marco Diana",
+      "Ye Li",
+      "Helai Huang",
+      "Zhongbin Luo"
+    ],
+    "arxivId": "2612.40652",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40652",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:47.888Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
     "id": "arxiv:2612.41084",
     "kind": "arxiv",
     "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",

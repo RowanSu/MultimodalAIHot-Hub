@@ -1,5 +1,441 @@
 [
   {
+    "id": "arxiv:2612.39947",
+    "kind": "arxiv",
+    "title": "Domain Robust, Fast, And Compact Neural Language Models",
+    "titleZh": "领域鲁棒、快速且紧凑的神经语言模型",
+    "line": "提出结合知识蒸馏与噪声对比估计损失的多领域语言模型训练方法，使模型紧凑、领域鲁棒并支持快速解码。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.39947",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.340002+00:00",
+    "url": "https://arxiv.org/abs/2612.39947",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.39947",
+    "authors": [
+      "Alexander Gerstenberger",
+      "Kazuki Irie",
+      "Pavel Golik",
+      "Eugen Beck",
+      "Hermann Ney"
+    ],
+    "arxivId": "2612.39947",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.39947",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:34.771Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "arxiv:2612.41283",
+    "kind": "arxiv",
+    "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+    "titleZh": "HyLin：面向高效长上下文视觉语言模型的模态感知混合注意力",
+    "line": "提出模态感知混合线性注意力架构HLWA，在VLM与视频DiT中结合全局压缩与精确检索，实现长上下文高效推理。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.41283",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:26.880471+00:00",
+    "url": "https://arxiv.org/abs/2612.41283",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.41283",
+    "authors": [
+      "Xuerui Qiu",
+      "FangZhi Zhong",
+      "Shaowei Gu",
+      "Jianing Liu",
+      "JiaKui Hu",
+      "Jiabo Tong",
+      "Anjie Hu",
+      "Yitong Duan",
+      "Bo XU",
+      "Guoqi Li"
+    ],
+    "arxivId": "2612.41283",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.41283",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T06:10:30.350Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "title:144a5e72395f31554fa45bdae9fa960adf8bc8283bd0226c932c82ba05a14d5a",
+    "kind": "conference",
+    "title": "AlignedNorm: Prompting Vision–Language Models via Coupled Prompt Field",
+    "titleZh": "AlignedNorm：通过耦合提示场引导视觉-语言模型",
+    "line": "提出AlignedNorm，将提示范数对齐到VLM原生尺度，在耦合提示场中联合优化基任务与新任务，缓解提示学习的局部最优问题。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:48.737797+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ma26ai/ma26ai.pdf",
+    "site": "https://mmaihot.com/papers/title%3A144a5e72395f31554fa45bdae9fa960adf8bc8283bd0226c932c82ba05a14d5a",
+    "authors": [
+      "Qi Ma",
+      "Chen-Yang Wang",
+      "Dehong Gao",
+      "Deng-Ping Fan"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ma26ai/ma26ai.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ma26ai/ma26ai.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 13,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:11:42.052Z",
+        "repository": "QByteM/AlignedNorm"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "title:aa8fb593d1502b9e3dff2618730748996e0cd25130bb461426f2579624fb6cd5",
+    "kind": "arxiv",
+    "title": "Aligning Forest and Trees in Images & Long Captions for Visually Grounded Understanding",
+    "titleZh": "在图像与长描述中对齐森林与树木以实现视觉接地理解",
+    "line": "提出CAFT分层对齐局部文本-区域与全局图文表征，在六个长文本检索基准上取得最优性能。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=3zxG6gSB4n",
+    "site": "https://mmaihot.com/papers/title%3Aaa8fb593d1502b9e3dff2618730748996e0cd25130bb461426f2579624fb6cd5",
+    "authors": [
+      "Byeongju Woo",
+      "Zilin Wang",
+      "Byeonghyun Pak",
+      "Sangwoo Mo",
+      "Stella X. Yu"
+    ],
+    "arxivId": "2602.02977",
+    "conferenceUrl": "https://openreview.net/pdf?id=3zxG6gSB4n",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.02977",
+        "likes": 3,
+        "views": 78,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T17:10:56.881Z"
+      },
+      "paperLinks": {
+        "arxivId": "2602.02977",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "projectUrl": "https://neurips.cc/byeongju.me/CAFT"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2602.02977",
+        "upvotes": 0,
+        "observedAt": "2026-12-20T03:13:28.265Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "title:e3cdd59e67f23b39780dce18f70119cded58b416a99ffa523e2fcc23e79d5dc0",
+    "kind": "arxiv",
+    "title": "Aligning Large Vision–Language Models at Test Time: A Trajectory-Guided Structured Sampling Approach",
+    "titleZh": "在测试时对齐大型视觉语言模型：一种轨迹引导的结构化采样方法",
+    "line": "提出轨迹引导的结构化采样测试时对齐方法，用推理记忆库与MCMC局部优化提升LVLM视觉推理准确率。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:34:01.235053+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Aligning%20Large%20Vision%E2%80%93Language%20Models%20at%20Test%20Time%3A%20A%20Trajectory-Guided%20Structured%20Sampling%20Approach",
+    "site": "https://mmaihot.com/papers/title%3Ae3cdd59e67f23b39780dce18f70119cded58b416a99ffa523e2fcc23e79d5dc0",
+    "authors": [
+      "Tianbao Jiang",
+      "Weicong Ni",
+      "Gerard Melo",
+      "Linlin Wang"
+    ],
+    "arxivId": "2608.03204",
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Aligning%20Large%20Vision%E2%80%93Language%20Models%20at%20Test%20Time%3A%20A%20Trajectory-Guided%20Structured%20Sampling%20Approach",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2608.03204",
+        "likes": 3,
+        "views": 35,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T17:11:12.075Z"
+      },
+      "paperLinks": {
+        "arxivId": "2608.03204",
+        "matched": true,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Aligning%20Large%20Vision%E2%80%93Language%20Models%20at%20Test%20Time%3A%20A%20Trajectory-Guided%20Structured%20Sampling%20Approach"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "arxiv:2603.05566",
+    "kind": "arxiv",
+    "title": "Aligning the True Semantics: Constrained Decoupling and Distribution Sampling for Cross-Modal Alignment",
+    "titleZh": "对齐真实语义：面向跨模态对齐的约束解耦与分布采样",
+    "line": "提出约束解耦与分布采样方法，分离嵌入中的语义与模态成分，实现更准确的视觉-语言语义对齐。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:19.172367+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39609",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.05566",
+    "authors": [
+      "Xiang Ma",
+      "Lexin Fang",
+      "Litian Xu",
+      "Caiming Zhang"
+    ],
+    "arxivId": "2603.05566",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/39609",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.05566",
+        "likes": 17,
+        "views": 424,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T03:14:48.065Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.05566",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/39609",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
     "id": "arxiv:2510.01304",
     "kind": "arxiv",
     "title": "Agentic Jigsaw Interaction Learning for Enhancing Visual Perception and Reasoning in Vision-Language Models",

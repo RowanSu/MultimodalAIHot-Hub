@@ -1,5 +1,235 @@
 [
   {
+    "id": "arxiv:2612.40991",
+    "kind": "arxiv",
+    "title": "EmoLoop: A Looped Vision-Language Model for Emotion Recognition and Understanding",
+    "titleZh": "EmoLoop：面向情感识别与理解的循环视觉语言模型",
+    "line": "提出EmoLoop循环式视觉语言模型，通过参数共享内部迭代增强情感识别与理解，在情感和多模态基准上优于现有方法。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.40991",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.073052+00:00",
+    "url": "https://arxiv.org/abs/2612.40991",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40991",
+    "authors": [
+      "Zijia Song",
+      "Zhengyi Ma",
+      "Yelin Wang",
+      "Haomiao Qiu",
+      "Zitong Yu",
+      "Yan Li",
+      "Miao Zhang"
+    ],
+    "arxivId": "2612.40991",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40991",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:51.675Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "arxiv:2612.40730",
+    "kind": "arxiv",
+    "title": "How Visual Encoder Features Shape Interpretations of Ambiguous Figures",
+    "titleZh": "视觉编码器特征如何塑造歧义图像的解释",
+    "line": "用SAE分析ViT视觉编码器特征池，揭示VLM对歧义图像的竞争解释由中间层特征共存驱动。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.40730",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.145341+00:00",
+    "url": "https://arxiv.org/abs/2612.40730",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40730",
+    "authors": [
+      "Junfei Lin",
+      "Jiehui Qian"
+    ],
+    "arxivId": "2612.40730",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40730",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:48.419Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "title:7c3579b923f96703ab1ad736f4f57a74944b92c65da45b3e70c38790de323441",
+    "kind": "conference",
+    "title": "Aligning with Your Own Voice: Self-Corrected Preference Learning for Hallucination Mitigation in LVLM s",
+    "titleZh": "与自身声音对齐：用于缓解LVLM幻觉的自纠正偏好学习",
+    "line": "提出AVES-DPO框架，利用模型内在知识构建分布内偏好数据，通过共识验证与自纠正缓解LVLM幻觉。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:27:56.247282+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.1784.pdf",
+    "site": "https://mmaihot.com/papers/title%3A7c3579b923f96703ab1ad736f4f57a74944b92c65da45b3e70c38790de323441",
+    "authors": [
+      "Byeonggeuk Lim",
+      "JungMin Yun",
+      "Junehyoung Kwon",
+      "Kyeonghyun Kim",
+      "YoungBin Kim"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.1784.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.1784.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "doi:10.18653/v1/2026.findings-acl.1784",
+    "kind": "conference",
+    "title": "Aligning with Your Own Voice: Self-Corrected Preference Learning for Hallucination Mitigation in LVLMs",
+    "titleZh": "与自身声音对齐：用于缓解LVLM幻觉的自纠正偏好学习",
+    "line": "提出AVES-DPO，用共识验证引导LVLM自我纠正生成分布内偏好对，仅需5.2k样本即超越基线缓解幻觉。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:30:40.867495+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.1784.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2Fv1%2F2026.findings-acl.1784",
+    "authors": [
+      "Byeonggeuk Lim",
+      "JungMin Yun",
+      "Junehyoung Kwon",
+      "Kyeonghyun Kim",
+      "YoungBin Kim"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.1784.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.1784.pdf"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
     "id": "arxiv:2612.32047",
     "kind": "arxiv",
     "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",

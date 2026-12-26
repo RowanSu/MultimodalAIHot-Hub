@@ -1,5 +1,392 @@
 [
   {
+    "id": "arxiv:2612.40587",
+    "kind": "arxiv",
+    "title": "EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation",
+    "titleZh": "EquiKey：面向一次示范VLA适配的以物体为中心的SE(3)-等变关键点姿态引导",
+    "line": "提出SE(3)-等变关键点预测与关键点条件化VLA策略，实现仅凭一次示范完成新机器人操作任务。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.40587",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.19525+00:00",
+    "url": "https://arxiv.org/abs/2612.40587",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40587",
+    "authors": [
+      "Zhian Su",
+      "Wei Yu",
+      "Yicheng Ma",
+      "Xidan Zhang",
+      "Weijie Kong",
+      "Huixu Dong"
+    ],
+    "arxivId": "2612.40587",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40587",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:45.741Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "arxiv:2612.40603",
+    "kind": "arxiv",
+    "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+    "titleZh": "GRAM：面向机器人操作的几何关系动作模型",
+    "line": "GRAM提出融合几何感知、关系建模与动作提议的统一模型，缓解视觉目标条件下的捷径学习，提升机器人操作的空间泛化。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.40603",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.190259+00:00",
+    "url": "https://arxiv.org/abs/2612.40603",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40603",
+    "authors": [
+      "Yingji Zhong",
+      "Xiaoji Zheng",
+      "Xiaoyang Guo",
+      "Xiaoyu Yue",
+      "Jiawang Bai",
+      "Jiacheng Wei",
+      "Yixiao Ge",
+      "Dan Xu"
+    ],
+    "arxivId": "2612.40603",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40603",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:46.067Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "arxiv:2612.40699",
+    "kind": "arxiv",
+    "title": "LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning",
+    "titleZh": "LitchiCore：面向任务的真实到仿真再到真实机器人学习物理引擎",
+    "line": "提出任务导向的LitchiCore物理引擎，通过真实到仿真再到真实闭环校准模型，75个任务中新求解器需求从68%降至24%，120次硬件试验成功率99次。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.40699",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.150298+00:00",
+    "url": "https://arxiv.org/abs/2612.40699",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40699",
+    "authors": [
+      "Jiankun Zhong",
+      "Kexu Li",
+      "Tianyu Xin",
+      "Wanqi Zhong",
+      "Jiakang Jin",
+      "Fanghao Li",
+      "Chuyang Ye",
+      "Zhuoran Li",
+      "Chenfeng Fu",
+      "Haoxi Ran",
+      "Haozhe Lou",
+      "Jun-Hai Yong",
+      "Bin Wang",
+      "Yiming Li"
+    ],
+    "arxivId": "2612.40699",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40699",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:48.163Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "arxiv:2509.02055",
+    "kind": "arxiv",
+    "title": "Align-Then-stEer: Adapting the Vision-Language Action Models through Unified Latent Guidance",
+    "titleZh": "Align-Then-stEer：通过统一潜在引导适配视觉-语言-动作模型",
+    "line": "提出ATE框架，先对齐动作空间再引导生成，数据高效地适配VLA模型至新机器人平台与任务。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:19.53484+00:00",
+    "url": "https://openreview.net/pdf?id=T3i7Ifeatk",
+    "site": "https://mmaihot.com/papers/arxiv%3A2509.02055",
+    "authors": [
+      "Yang Zhang",
+      "Chenwei Wang",
+      "ouyang lu",
+      "Yuan Zhao",
+      "Yunfei Ge",
+      "Zhenglong Sun",
+      "Xiu Li",
+      "Chi Zhang",
+      "Chenjia Bai",
+      "Xuelong Li"
+    ],
+    "arxivId": "2509.02055",
+    "conferenceUrl": "https://openreview.net/pdf?id=T3i7Ifeatk",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2509.02055",
+        "likes": 48,
+        "views": 727,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T20:10:46.666Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "github": {
+        "stars": 67,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:52:49.075Z",
+        "repository": "TeleHuman/Align-Then-Steer"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2509.02055",
+        "upvotes": 2,
+        "observedAt": "2026-12-21T07:10:41.645Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "arxiv:2506.08002",
+    "kind": "arxiv",
+    "title": "Aligning Text, Images and 3D Structure Token-by-Token",
+    "titleZh": "逐token对齐文本、图像与3D结构",
+    "line": "提出统一LLM框架逐token对齐语言、图像与结构化3D场景，在四类3D任务上验证有效性。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:13.313131+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Sahoo_Aligning_Text_Images_and_3D_Structure_Token-by-Token_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2506.08002",
+    "authors": [
+      "Aadarsh Sahoo",
+      "Vansh Tibrewal",
+      "Georgia Gkioxari"
+    ],
+    "arxivId": "2506.08002",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Sahoo_Aligning_Text_Images_and_3D_Structure_Token-by-Token_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2506.08002",
+        "likes": 22,
+        "views": 447,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-10T21:14:45.437Z"
+      },
+      "paperLinks": {
+        "arxivId": "2506.08002",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Sahoo_Aligning_Text_Images_and_3D_Structure_Token-by-Token_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 50,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:57:15.156Z",
+        "repository": "AadSah/kyvo"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2506.08002",
+        "upvotes": 21,
+        "observedAt": "2026-12-20T17:12:03.932Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
     "id": "arxiv:2612.39846",
     "kind": "arxiv",
     "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",

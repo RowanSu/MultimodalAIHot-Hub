@@ -1,5 +1,81 @@
 [
   {
+    "id": "doi:10.18653/2026.emnlp-main.1978",
+    "kind": "arxiv",
+    "title": "Aligned but Not Partner-Specific: How Multimodal LLM Agents Succeed in Reference Games Without Forming Conceptual Pacts",
+    "titleZh": "对齐但不具伙伴特异性：多模态LLM智能体如何在指称游戏中不形成概念契约而成功",
+    "line": "研究比较多模态LLM智能体与人类在重复指称游戏中的协作，发现智能体靠冗长描述而非伙伴特定概念契约实现对齐。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:10:19.078442+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.1978.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2F2026.emnlp-main.1978",
+    "authors": [
+      "Po-Ya Angela Wang",
+      "Chinmaya Mishra",
+      "Asli Ozyurek",
+      "Paula Rubio-Fernandez",
+      "Esam Ghaleb"
+    ],
+    "arxivId": "2606.08081",
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.1978.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      },
+      {
+        "id": "multi-agent",
+        "zh": "多智能体",
+        "en": "Multi-agent"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.08081",
+        "likes": 3,
+        "views": 70,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-14T17:10:57.460Z"
+      },
+      "paperLinks": {
+        "arxivId": "2606.08081",
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1978.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
     "id": "arxiv:2612.39353",
     "kind": "arxiv",
     "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",

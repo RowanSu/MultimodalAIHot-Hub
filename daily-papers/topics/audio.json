@@ -1,5 +1,140 @@
 [
   {
+    "id": "arxiv:2612.40611",
+    "kind": "arxiv",
+    "title": "Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting",
+    "titleZh": "利用Whisper从语音检测阿尔茨海默病：双重声-语言分析与全转录提示",
+    "line": "提出基于Whisper的双重声-语言分析框架，通过全转录提示策略实现阿尔茨海默病语音检测，在ADReSSo上达85.92%准确率。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "arXiv 2612.40611",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.174212+00:00",
+    "url": "https://arxiv.org/abs/2612.40611",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40611",
+    "authors": [
+      "Jinpeng Li",
+      "Wei-Qiang Zhang"
+    ],
+    "arxivId": "2612.40611",
+    "conferenceUrl": null,
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      },
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40611",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:46.710Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "title:dbd46f256c56e0c497d4975a778e77ca8971212671b80c15eb1294b2bed5a641",
+    "kind": "conference",
+    "title": "AlignSep: Temporally-Aligned Video-Queried Sound Separation with Flow Matching",
+    "titleZh": "AlignSep：基于Flow Matching的时序对齐视频查询声音分离",
+    "line": "提出首个基于flow matching的视频查询声音分离模型AlignSep，通过时序一致性机制增强音视频对齐，并构建VGGSound-Hard困难基准。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:48:14.364957+00:00",
+    "url": "https://openreview.net/pdf?id=DVDkFcxU1D",
+    "site": "https://mmaihot.com/papers/title%3Adbd46f256c56e0c497d4975a778e77ca8971212671b80c15eb1294b2bed5a641",
+    "authors": [
+      "Xize Cheng",
+      "Chenyuhao Wen",
+      "Slytherin Wang",
+      "Yongqi Wang",
+      "Zehan Wang",
+      "Rongjie Huang",
+      "Tao Jin",
+      "Zhou Zhao"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=DVDkFcxU1D",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      },
+      {
+        "id": "audiovisual",
+        "zh": "音视频",
+        "en": "Audio-Visual"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://openreview.net/pdf?id=DVDkFcxU1D",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
     "id": "title:65c08b9b4392f7323fe93d8e8906a8aeae1745b5cf3c262a90e71c6ce6d754b3",
     "kind": "arxiv",
     "title": "Afrispeech Semantics: Evaluating Audio–Semantic Reasoning in Spoken Language Models Across Domains and Accents",

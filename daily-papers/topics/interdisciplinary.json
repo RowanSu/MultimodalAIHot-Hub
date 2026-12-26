@@ -1,5 +1,78 @@
 [
   {
+    "id": "arxiv:2612.41372",
+    "kind": "arxiv",
+    "title": "Disease Foundation",
+    "titleZh": "Disease Foundation：基于放射学报告的医学基础模型",
+    "line": "提出Disease Foundation，从放射学报告监督3D CT疾病检测与分割，在113种疾病检测上超越RADAR达+6%平均AUC。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "arXiv 2612.41372",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:26.858982+00:00",
+    "url": "https://arxiv.org/abs/2612.41372",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.41372",
+    "authors": [
+      "Pedro R. A. S. Bassi",
+      "Szymon Płotka",
+      "Wenxuan Li",
+      "Fabian Ozga",
+      "Ignacy Kolton",
+      "Timing Yang",
+      "Feng Wang",
+      "Arkadiusz Sitek",
+      "Ulas Bagci",
+      "Jiancheng Yang",
+      "Kang Wang",
+      "Yang Yang",
+      "Alan L. Yuille",
+      "Zongwei Zhou"
+    ],
+    "arxivId": "2612.41372",
+    "conferenceUrl": null,
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.41372",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T06:10:31.077Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
     "id": "title:963cd44ad018010eb9ec5420aba59eeb70934d70692e283ae3d382ce8c4643ef",
     "kind": "arxiv",
     "title": "AgroOmni: A Large-Scale Multi-view Agricultural Dataset for Cross-Scale Multimodal Reasoning",

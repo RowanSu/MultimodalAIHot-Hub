@@ -1,5 +1,196 @@
 [
   {
+    "id": "arxiv:2612.40101",
+    "kind": "arxiv",
+    "title": "Confidence Inflation from RL Post-Training in Video Language Models",
+    "titleZh": "视频语言模型中RL后训练导致的置信度膨胀",
+    "line": "研究RL后训练对视频多模态LLM置信度的影响，提出RMA方法缓解置信度膨胀。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.40101",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.314245+00:00",
+    "url": "https://arxiv.org/abs/2612.40101",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40101",
+    "authors": [
+      "Yunsoo Kim",
+      "Jiacheng Qiu",
+      "Charles B. Mikell",
+      "Petar M. Djurić",
+      "Sima Mofakham"
+    ],
+    "arxivId": "2612.40101",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40101",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:40.165Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "arxiv:2612.40574",
+    "kind": "arxiv",
+    "title": "Do Video-LLMs Write Good Lecture Summaries? Measuring What They Keep of Speech and Screen",
+    "titleZh": "视频大语言模型能写出好的讲座摘要吗？测量其对语音与屏幕内容的保留情况",
+    "line": "提出AVLecSumm基准，评估视频大语言模型讲座摘要对语音与屏幕信息的保留，发现单次生成摘要表现差，分段记笔记可显著提升保留效果。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.40574",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.205687+00:00",
+    "url": "https://arxiv.org/abs/2612.40574",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40574",
+    "authors": [
+      "Hyeonwoo Jung",
+      "Hyunwook Yoon",
+      "Sanghee Park",
+      "Jinbae Im",
+      "Geewook Kim"
+    ],
+    "arxivId": "2612.40574",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "long-video",
+        "zh": "长视频",
+        "en": "Long Video"
+      },
+      {
+        "id": "video-caption",
+        "zh": "描述摘要",
+        "en": "Caption & Summary"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40574",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:45.087Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "title:762a23a7691747ceecf03e3fa8394f9fd1ee7fe7ee21c5031e5bbfe031f53755",
+    "kind": "conference",
+    "title": "Alert-CLIP: Abnormality-aware Latent-Enhanced Representation Tuning of CLIP for Video Anomaly Detection",
+    "titleZh": "Alert-CLIP：面向视频异常检测的异常感知潜在增强CLIP表征调优",
+    "line": "提出Alert-CLIP多级对齐调优框架，缓解CLIP异常感知弱的问题，在四个基准上优于原始CLIP。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:21.181659+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhu_Alert-CLIP_Abnormality-aware_Latent-Enhanced_Representation_Tuning_of_CLIP_for_Video_Anomaly_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3A762a23a7691747ceecf03e3fa8394f9fd1ee7fe7ee21c5031e5bbfe031f53755",
+    "authors": [
+      "Zhu, Yiyan",
+      "Zhang, Menghao",
+      "Sun, Haifeng",
+      "Ren, Pengfei",
+      "Chu, Xianao",
+      "Xu, Chenye",
+      "Tan, Hong",
+      "Wang, Jinghan",
+      "Qi, Qi",
+      "Wang, Jingyu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhu_Alert-CLIP_Abnormality-aware_Latent-Enhanced_Representation_Tuning_of_CLIP_for_Video_Anomaly_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "anomaly",
+        "zh": "异常理解",
+        "en": "Anomaly Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhu_Alert-CLIP_Abnormality-aware_Latent-Enhanced_Representation_Tuning_of_CLIP_for_Video_Anomaly_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
     "id": "title:ecc455809d8b2f05ba6feff1228c46df7e9bab72784cfc7cae3439ac75bbcefa",
     "kind": "conference",
     "title": "Agentic Video Summarization via Self-Reflecting Multimodal Understanding",

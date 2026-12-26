@@ -1,5 +1,425 @@
 [
   {
+    "id": "arxiv:2612.40975",
+    "kind": "arxiv",
+    "title": "DRAFT: Detail Representations as Flow-generated continuous Text-latents for Image Generation",
+    "titleZh": "DRAFT：将细节表示作为流生成的连续文本潜变量用于图像生成",
+    "line": "DRAFT在冻结文本编码器的连续空间中直接生成详细描述，与提示词共同输入像素空间图像流，无需外部语言模型或VAE即可完成文本到图像生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.40975",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.086982+00:00",
+    "url": "https://arxiv.org/abs/2612.40975",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40975",
+    "authors": [
+      "Bingyin Mei",
+      "Alexander Ye",
+      "Aziel Huang",
+      "Kaiqi Liu",
+      "Haoqin Hong",
+      "Yuzhuo Chen",
+      "Weibang Wang",
+      "Yifan Dai",
+      "Jun Huang",
+      "Jie Huang",
+      "Chen Gong",
+      "Peiling Liu",
+      "Jiahao Yuan",
+      "Jialin Li"
+    ],
+    "arxivId": "2612.40975",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40975",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:51.095Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "arxiv:2612.41004",
+    "kind": "arxiv",
+    "title": "Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees",
+    "titleZh": "基于保形保证的文本到图像扩散输出高效过滤与选择",
+    "line": "提出早期质量预测结合保形校准的方法，对文本到图像扩散生成结果进行过滤和种子选择，并提供统计保证。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.41004",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.067387+00:00",
+    "url": "https://arxiv.org/abs/2612.41004",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.41004",
+    "authors": [
+      "Yahav Cohen",
+      "Tom Tirer"
+    ],
+    "arxivId": "2612.41004",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.41004",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:51.936Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "arxiv:2506.23150",
+    "kind": "arxiv",
+    "title": "AlignCVC: Aligning Cross-View Consistency for Single-Image-to-3D Generation",
+    "titleZh": "AlignCVC：对齐跨视图一致性用于单图到3D生成",
+    "line": "AlignCVC通过分布对齐统一生成与重建的多视图分布，提升单图到3D生成的跨视图一致性并加速推理。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:01.947956+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37622",
+    "site": "https://mmaihot.com/papers/arxiv%3A2506.23150",
+    "authors": [
+      "Xinyue Liang",
+      "Zhiyuan Ma",
+      "Lingchen Sun",
+      "Yanjun Guo",
+      "Lei Zhang"
+    ],
+    "arxivId": "2506.23150",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37622",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2506.23150",
+        "likes": 6,
+        "views": 81,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-11T09:12:10.336Z"
+      },
+      "paperLinks": {
+        "arxivId": "2506.23150",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37622",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "title:1478eac0930d92787e3c02761f4f0ba56b54f3563dd46c7e7abb683112db7e1e",
+    "kind": "conference",
+    "title": "AlignVid: Taming Visual Dominance via Training-Free Attention Modulation in Text-guided Image-to-Video Generation",
+    "titleZh": "AlignVid：通过免训练注意力调制缓解文本引导图像到视频生成中的视觉主导",
+    "line": "AlignVid用免训练注意力调制缓解参考图视觉主导，提升图像到视频生成的文本编辑遵循度。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:50.376632+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26du/liu26du.pdf",
+    "site": "https://mmaihot.com/papers/title%3A1478eac0930d92787e3c02761f4f0ba56b54f3563dd46c7e7abb683112db7e1e",
+    "authors": [
+      "Yexin Liu",
+      "Wen-Jie Shu",
+      "Zile Huang",
+      "Haoze Zheng",
+      "Yueze Wang",
+      "Manyuan Zhang",
+      "Jinjing Zhu",
+      "Ser-Nam Lim",
+      "Harry Yang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26du/liu26du.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26du/liu26du.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 23,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:11:43.030Z",
+        "repository": "LAW1223/AlignVid"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "title:96456e538e176ad7d29519c2b37c376df656e78a9e7e1be8cf107da805f0064d",
+    "kind": "conference",
+    "title": "Aligning Multi-Character Narrative Image Generation with Multi-Aspect Human Preferences",
+    "titleZh": "对齐多角色叙事图像生成与多维度人类偏好",
+    "line": "构建多维度人类偏好数据集与可解释奖励模型NIReward，并提出ADPO优化多角色叙事图像生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:20.654247+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Gao_Aligning_Multi-Character_Narrative_Image_Generation_with_Multi-Aspect_Human_Preferences_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3A96456e538e176ad7d29519c2b37c376df656e78a9e7e1be8cf107da805f0064d",
+    "authors": [
+      "Gao, Ziyi",
+      "Wei, Zhipeng",
+      "Chen, Jingjing",
+      "Tan, Zhiyu",
+      "Li, Hao",
+      "Chen, Yi-Ping Phoebe"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Gao_Aligning_Multi-Character_Narrative_Image_Generation_with_Multi-Aspect_Human_Preferences_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Gao_Aligning_Multi-Character_Narrative_Image_Generation_with_Multi-Aspect_Human_Preferences_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
+    "id": "title:c9e15549f19c81353bd6a50ebcb003def249d0ba3d8aebc051baffe569ad9014",
+    "kind": "arxiv",
+    "title": "Aligning Visual Foundation Encoders to Tokenizers for Diffusion Models",
+    "titleZh": "将视觉基础编码器对齐为扩散模型的tokenizer",
+    "line": "提出AlignTok三阶段对齐策略，将预训练视觉编码器转为语义丰富的图像tokenizer，加速扩散模型收敛并提升生成质量。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:48:13.930753+00:00",
+    "url": "https://hongsong-wang.github.io/ICLR2026/",
+    "site": "https://mmaihot.com/papers/title%3Ac9e15549f19c81353bd6a50ebcb003def249d0ba3d8aebc051baffe569ad9014",
+    "authors": [
+      "Bowei Chen",
+      "Sai Bi",
+      "Hao Tan",
+      "He Zhang",
+      "Tianyuan Zhang",
+      "Zhengqi Li",
+      "Yuanjun Xiong",
+      "Jianming Zhang",
+      "Kai Zhang"
+    ],
+    "arxivId": "2509.25162",
+    "conferenceUrl": "https://hongsong-wang.github.io/ICLR2026/",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2509.25162",
+        "likes": 40,
+        "views": 559,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T13:10:46.379Z"
+      },
+      "paperLinks": {
+        "arxivId": "2509.25162",
+        "matched": true,
+        "pdfUrl": "https://hongsong-wang.github.io/ICLR2026/",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2509.25162",
+        "upvotes": 1,
+        "observedAt": "2026-12-20T02:18:25.784Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-27"
+  },
+  {
     "id": "title:5088336423a967f8225d0af8c6766a9bb7ad0ccd38974c64dd1183a026e4fa40",
     "kind": "arxiv",
     "title": "Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation",
