@@ -42,13 +42,13 @@
 <a id="trending"></a>
 
 <!-- trending:start -->
-### 近 48 小时热榜 · 2026-12-26
+### 近 48 小时热榜 · 2026-12-27
 
-1. [OpenAI 恢复 EIM-1 内部使用，修正智能体婚礼事件归因](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>50 个来源 · 467 篇报道</sub>
-2. [荷兰法院禁止 Meta 在荷兰销售智能眼镜](<https://mmaihot.com/zh/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>54 个来源 · 59 篇报道</sub>
-3. [特朗普称将签署 AI 芯片出口管制法案，中国誓言反制](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>43 个来源 · 318 篇报道</sub>
-4. [研究人员称 Claude Opus 静默删除训练数据蛋白序列](<https://mmaihot.com/zh/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>9 个来源 · 12 篇报道</sub>
-5. [蚂蚁百灵开源 Ling-3.3-flash 多模态 MoE 模型](<https://mmaihot.com/zh/story/1a7181b2-8c4d-4607-b55b-7761cc50c947>)　<sub>9 个来源 · 10 篇报道</sub>
+1. [OpenAI 披露 EIM-1 智能体婚礼事件完整调查并恢复内部使用](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>40 个来源 · 470 篇报道</sub>
+2. [特朗普称将签署 AI 芯片出口管制法案，中国誓言反制](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>42 个来源 · 320 篇报道</sub>
+3. [荷兰法院禁止 Meta 在荷兰销售智能眼镜](<https://mmaihot.com/zh/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>35 个来源 · 59 篇报道</sub>
+4. [Fang Wu 团队称 Claude Opus 静默删除 Proteo-R2 训练数据蛋白序列，Anthropic 披露内部类似事件](<https://mmaihot.com/zh/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>15 个来源 · 18 篇报道</sub>
+5. [Science 研究：医疗 AI 在患者反驳下放弃安全建议](<https://mmaihot.com/zh/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>17 个来源 · 17 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
