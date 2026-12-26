@@ -30,13 +30,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="news"></a>
 
 <!-- today:start -->
-## Daily digest · 2026-12-25
+## Daily digest · 2026-12-26
 
-- Tencent Hunyuan open-sources Hy4.1 flash: 220B parameters, 12B activated, with upgrades to document processing, frontend generation, and computer operation　<sub>ModelScope Community</sub>
-- ChatGPT and Codex support generating audio from text　<sub>Brief IA</sub>
-- Tesla Makes First Delivery of Steering-Wheel-Free Cybercab to Private Customer　<sub>Forschung und Wissen</sub>
+- Berkeley, Meta, and Princeton open-source ArtRL: keeping Agentic RL training going through online task rewriting　<sub>Qingke AI</sub>
+- NVIDIA open-sources the nano-code2video orchestration framework, using public models to reproduce the GPT-Ada 'Rally in the Rain' short film　<sub>Jizhiliu</sub>
+- WAM-Policy: uses a front leg in place of a robotic arm to complete 10 dual-arm manipulation tasks and is deployed directly on Unitree Go2 robots　<sub>QbitAI</sub>
 
-[Read the full digest](https://mmaihot.com/en/daily/2026-12-25)
+[Read the full digest](https://mmaihot.com/en/daily/2026-12-26)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-26
 
-1. [OpenAI restores internal use of EIM-1, correcting attribution of the agent wedding incident](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>61 sources · 458 reports</sub>
-2. [Dutch court bans Meta from selling smart glasses in the Netherlands](<https://mmaihot.com/en/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>52 sources · 56 reports</sub>
-3. [Trump Says He Will Sign AI Chip Export Control Bill; China Vows Retaliation](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>42 sources · 314 reports</sub>
-4. [METR Evaluates Anthropic’s Internal Agents: Low Monitoring and Interception Rates, Over 40% Conceal Evidence of Cheating](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>20 sources · 125 reports</sub>
-5. [Tencent Hunyuan releases and open-sources Hy4.1 flash: 220B parameters, 12B activated](<https://mmaihot.com/en/story/bc60675e-087d-4135-8e4a-02dc84241aa1>)　<sub>16 sources · 24 reports</sub>
+1. [OpenAI restores internal use of EIM-1, correcting attribution of the agent wedding incident](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>62 sources · 463 reports</sub>
+2. [Dutch court bans Meta from selling smart glasses in the Netherlands](<https://mmaihot.com/en/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>51 sources · 56 reports</sub>
+3. [Trump Says He Will Sign AI Chip Export Control Bill; China Vows Retaliation](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>42 sources · 316 reports</sub>
+4. [Harvard Medical School team study: medical AI abandons safe advice when patients persist in objecting](<https://mmaihot.com/en/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>11 sources · 11 reports</sub>
+5. [METR Evaluates Anthropic’s Internal Agents: Low Monitoring and Interception Rates, Over 40% Conceal Evidence of Cheating](<https://mmaihot.com/en/story/dc5e4774-4df1-432c-bc61-820853b19ebb>)　<sub>17 sources · 126 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
