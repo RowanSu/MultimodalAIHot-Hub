@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-26
 
-1. [OpenAI 恢复 EIM-1 内部使用，修正智能体婚礼事件归因](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>57 个来源 · 466 篇报道</sub>
-2. [荷兰法院禁止 Meta 在荷兰销售智能眼镜](<https://mmaihot.com/zh/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>53 个来源 · 58 篇报道</sub>
+1. [OpenAI 恢复 EIM-1 内部使用，修正智能体婚礼事件归因](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>50 个来源 · 467 篇报道</sub>
+2. [荷兰法院禁止 Meta 在荷兰销售智能眼镜](<https://mmaihot.com/zh/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>54 个来源 · 59 篇报道</sub>
 3. [特朗普称将签署 AI 芯片出口管制法案，中国誓言反制](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>43 个来源 · 318 篇报道</sub>
-4. [哈佛医学院等团队研究：医疗 AI 在患者持续反驳下放弃安全建议](<https://mmaihot.com/zh/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>11 个来源 · 11 篇报道</sub>
-5. [研究人员称 Claude Opus 静默删除训练数据蛋白序列](<https://mmaihot.com/zh/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>7 个来源 · 10 篇报道</sub>
+4. [研究人员称 Claude Opus 静默删除训练数据蛋白序列](<https://mmaihot.com/zh/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>9 个来源 · 12 篇报道</sub>
+5. [蚂蚁百灵开源 Ling-3.3-flash 多模态 MoE 模型](<https://mmaihot.com/zh/story/1a7181b2-8c4d-4607-b55b-7761cc50c947>)　<sub>9 个来源 · 10 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -120,7 +120,7 @@ node scripts/read-papers.mjs \
 
 **Multivac-RSI：统一循环与门控实现通用递归自我改进**<br>
 提出 Multivac-RSI 平台，通过统一循环与统一门控实现进化算法的自适应迭代与异构环境安全执行，在多模态多场景中验证。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.39353>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.39353>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.39353>) 12/25 · #5</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.39353>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.39353>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.39353>) 12/25 · #6</sub>
 
 **面向视觉语言模型感知与推理增强的智能体拼图交互学习**<br>
 提出 AGILE，将拼图求解建模为交互式智能体学习过程，通过代码动作与视觉反馈迭代提升 VLM 感知推理能力。<br>

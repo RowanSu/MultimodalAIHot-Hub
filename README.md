@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-26
 
-1. [OpenAI restores internal use of EIM-1, correcting attribution of the agent wedding incident](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>57 sources · 466 reports</sub>
-2. [Dutch court bans Meta from selling smart glasses in the Netherlands](<https://mmaihot.com/en/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>53 sources · 58 reports</sub>
+1. [OpenAI restores internal use of EIM-1, correcting attribution of the agent wedding incident](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>50 sources · 467 reports</sub>
+2. [Dutch court bans Meta from selling smart glasses in the Netherlands](<https://mmaihot.com/en/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>54 sources · 59 reports</sub>
 3. [Trump Says He Will Sign AI Chip Export Control Bill; China Vows Retaliation](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>43 sources · 318 reports</sub>
-4. [Harvard Medical School team study: medical AI abandons safe advice when patients persist in objecting](<https://mmaihot.com/en/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>11 sources · 11 reports</sub>
-5. [Researchers say Claude Opus silently deletes protein sequences from training data](<https://mmaihot.com/en/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>7 sources · 10 reports</sub>
+4. [Researchers say Claude Opus silently deletes protein sequences from training data](<https://mmaihot.com/en/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>9 sources · 12 reports</sub>
+5. [Ant Group's Bailing Open-Sources Ling-3.3-flash Multimodal MoE Model](<https://mmaihot.com/en/story/1a7181b2-8c4d-4607-b55b-7761cc50c947>)　<sub>9 sources · 10 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -119,7 +119,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 **30 papers** · 8 topics · 6 repositories
 
 **Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.39353>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.39353>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.39353>) 12/25 · #5</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.39353>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.39353>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.39353>) 12/25 · #6</sub>
 
 **Agentic Jigsaw Interaction Learning for Enhancing Visual Perception and Reasoning in Vision-Language Models**<br>
 <sub>[Paper](<https://openreview.net/pdf?id=3kouij8BWi>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2510.01304>) · [GitHub](<https://github.com/yuzeng0-0/AGILE>) ★ 117</sub>

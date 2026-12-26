@@ -97,7 +97,7 @@ node scripts/read-papers.mjs \
 論文 **30 本** · 8 分野 · 6 リポジトリ
 
 **Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.39353>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.39353>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.39353>) 12/25 · #5</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.39353>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.39353>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.39353>) 12/25 · #6</sub>
 
 **Agentic Jigsaw Interaction Learning for Enhancing Visual Perception and Reasoning in Vision-Language Models**<br>
 <sub>[原文](<https://openreview.net/pdf?id=3kouij8BWi>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2510.01304>) · [GitHub](<https://github.com/yuzeng0-0/AGILE>) ★ 117</sub>
