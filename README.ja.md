@@ -97,7 +97,7 @@ node scripts/read-papers.mjs \
 論文 **30 本** · 8 分野 · 6 リポジトリ
 
 **Motion World Models for Robot Control**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.41448>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.41448>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.41448>) Hot · #17</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.41448>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.41448>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.41448>) Hot · #14</sub>
 
 **AlphaGRPO: Unlocking Self-Reflective Multimodal Generation in Unified Multimodal Models via Decompositional Verifiable Reward**<br>
 <sub>[原文](<https://proceedings.mlr.press/v306/huang26bm.html>) · [英語で読む](<https://mmaihot.com/en/papers/title%3Ad44a0a23544bd3b078b944a248a389230c4c6982287e52d111cdb4c4a7601e1e>) · [GitHub](<https://github.com/huangrh99/AlphaGRPO>) ★ 86</sub>

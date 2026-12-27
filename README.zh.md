@@ -120,7 +120,7 @@ node scripts/read-papers.mjs \
 
 **面向机器人控制的运动世界模型**<br>
 提出 Motion World Models 框架，用预训练视频扩散模型预测 RGB 帧、像素运动和深度，再由 Action Expert 生成动作块，提升机器人控制成功率。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.41448>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.41448>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.41448>) Hot · #17</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.41448>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.41448>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.41448>) Hot · #14</sub>
 
 **AlphaGRPO：通过分解式可验证奖励解锁统一多模态模型中的自反思多模态生成**<br>
 提出 AlphaGRPO 框架，用 GRPO 与分解式可验证奖励提升统一多模态模型的推理式文生图和自反思编辑能力。<br>
