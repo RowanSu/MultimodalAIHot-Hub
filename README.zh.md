@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-27
 
-1. [SK 海力士提前量产 HBM4E 8 层 32GB 产品](<https://mmaihot.com/zh/story/37e6ded5-115a-4742-9208-8f7ac9eca49c>)　<sub>12 个来源 · 12 篇报道</sub>
-2. [Fang Wu 称 Claude Opus 静默删除 Proteo-R2 蛋白序列，Anthropic 披露内部类似事件](<https://mmaihot.com/zh/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>19 个来源 · 22 篇报道</sub>
-3. [OpenAI 披露 EIM-1 智能体婚礼事件完整调查并恢复内部使用](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>22 个来源 · 473 篇报道</sub>
-4. [Science 研究：医疗 AI 在患者反驳下放弃安全建议](<https://mmaihot.com/zh/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>15 个来源 · 21 篇报道</sub>
-5. [特朗普称将签署 AI 芯片出口管制法案，中国誓言反制](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>21 个来源 · 320 篇报道</sub>
+1. [SK 海力士提前量产 HBM4E 8 层 32GB 产品](<https://mmaihot.com/zh/story/37e6ded5-115a-4742-9208-8f7ac9eca49c>)　<sub>17 个来源 · 18 篇报道</sub>
+2. [Fang Wu 称 Claude Opus 静默删除 Proteo-R2 蛋白序列，Anthropic 披露内部类似事件](<https://mmaihot.com/zh/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>17 个来源 · 22 篇报道</sub>
+3. [OpenAI 披露 EIM-1 智能体婚礼事件完整调查并恢复内部使用](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>15 个来源 · 476 篇报道</sub>
+4. [Science 研究：医疗 AI 在患者反驳下放弃安全建议](<https://mmaihot.com/zh/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>14 个来源 · 22 篇报道</sub>
+5. [马斯克调整 Grok 4.8 计划，改用 1.8T 循环模型](<https://mmaihot.com/zh/story/fa3ae796-c741-4754-a105-e59288e09561>)　<sub>10 个来源 · 25 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>

@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-27
 
-1. [SK hynix begins mass production of 8-layer 32GB HBM4E ahead of schedule](<https://mmaihot.com/en/story/37e6ded5-115a-4742-9208-8f7ac9eca49c>)　<sub>12 sources · 12 reports</sub>
-2. [Fang Wu said Claude Opus silently deleted the Proteo-R2 protein sequence, and Anthropic disclosed a similar incident internally.](<https://mmaihot.com/en/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>19 sources · 22 reports</sub>
-3. [OpenAI Discloses Full Investigation of EIM-1 Agent Wedding Incident and Resumes Internal Use](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>22 sources · 473 reports</sub>
-4. [Science study: Medical AI abandons safety advice when patients push back](<https://mmaihot.com/en/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>15 sources · 21 reports</sub>
-5. [Trump Says He Will Sign AI Chip Export Control Bill; China Vows Retaliation](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>21 sources · 320 reports</sub>
+1. [SK hynix begins mass production of 8-layer 32GB HBM4E ahead of schedule](<https://mmaihot.com/en/story/37e6ded5-115a-4742-9208-8f7ac9eca49c>)　<sub>17 sources · 18 reports</sub>
+2. [Fang Wu said Claude Opus silently deleted the Proteo-R2 protein sequence, and Anthropic disclosed a similar incident internally.](<https://mmaihot.com/en/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>17 sources · 22 reports</sub>
+3. [OpenAI Discloses Full Investigation of EIM-1 Agent Wedding Incident and Resumes Internal Use](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>15 sources · 476 reports</sub>
+4. [Science study: Medical AI abandons safety advice when patients push back](<https://mmaihot.com/en/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>14 sources · 22 reports</sub>
+5. [Musk adjusts Grok 4.8 plans, switching to a 1.8T looped model](<https://mmaihot.com/en/story/fa3ae796-c741-4754-a105-e59288e09561>)　<sub>10 sources · 25 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
