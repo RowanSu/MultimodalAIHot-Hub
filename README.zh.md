@@ -30,13 +30,13 @@
 <a id="news"></a>
 
 <!-- today:start -->
-## 多模日报 · 2026-12-26
+## 多模日报 · 2026-12-27
 
-- 伯克利、Meta 与普林斯顿开源 ArtRL：通过在线改写任务让 Agentic RL 持续训练　<sub>青稞 AI</sub>
-- 英伟达开源 nano-code2video 编排框架，用公开模型复现 GPT-Ada 雨中拉力赛短片　<sub>机智流</sub>
-- WAM-Policy：用前腿替代机械臂完成 10 项双臂操作任务，直接部署宇树 Go2 真机　<sub>量子位</sub>
+- SpaceX 用 220,000 块 Nvidia GB300 训练 3.6 万亿参数 Grok 模型　<sub>Forschung und Wissen</sub>
+- 字节跳动 Seed、清华等提出 VTA：用约 20 小时机器人数据实现未见任务泛化与细粒度指令跟随　<sub>机器之心</sub>
+- 蚂蚁 inclusionAI 发布开源多模态智能体模型家族 Agent-Venus　<sub>机智流</sub>
 
-[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-26)
+[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-27)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-27
 
-1. [OpenAI 披露 EIM-1 智能体婚礼事件完整调查并恢复内部使用](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>34 个来源 · 471 篇报道</sub>
-2. [特朗普称将签署 AI 芯片出口管制法案，中国誓言反制](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>35 个来源 · 320 篇报道</sub>
-3. [Fang Wu 称 Claude Opus 静默删除 Proteo-R2 蛋白序列，Anthropic 披露内部类似事件](<https://mmaihot.com/zh/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>18 个来源 · 21 篇报道</sub>
-4. [Science 研究：医疗 AI 在患者反驳下放弃安全建议](<https://mmaihot.com/zh/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>18 个来源 · 20 篇报道</sub>
-5. [荷兰法院禁止 Meta 在荷兰销售智能眼镜](<https://mmaihot.com/zh/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>28 个来源 · 59 篇报道</sub>
+1. [OpenAI 披露 EIM-1 智能体婚礼事件完整调查并恢复内部使用](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>28 个来源 · 472 篇报道</sub>
+2. [Fang Wu 称 Claude Opus 静默删除 Proteo-R2 蛋白序列，Anthropic 披露内部类似事件](<https://mmaihot.com/zh/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>18 个来源 · 21 篇报道</sub>
+3. [特朗普称将签署 AI 芯片出口管制法案，中国誓言反制](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>28 个来源 · 320 篇报道</sub>
+4. [Science 研究：医疗 AI 在患者反驳下放弃安全建议](<https://mmaihot.com/zh/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>17 个来源 · 21 篇报道</sub>
+5. [荷兰法院禁止 Meta 在荷兰销售智能眼镜](<https://mmaihot.com/zh/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>22 个来源 · 59 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>

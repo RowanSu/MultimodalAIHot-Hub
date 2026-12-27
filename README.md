@@ -30,13 +30,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="news"></a>
 
 <!-- today:start -->
-## Daily digest · 2026-12-26
+## Daily digest · 2026-12-27
 
-- Berkeley, Meta, and Princeton open-source ArtRL: keeping Agentic RL training going through online task rewriting　<sub>Qingke AI</sub>
-- NVIDIA open-sources the nano-code2video orchestration framework, using public models to reproduce the GPT-Ada 'Rally in the Rain' short film　<sub>Jizhiliu</sub>
-- WAM-Policy: uses a front leg in place of a robotic arm to complete 10 dual-arm manipulation tasks and is deployed directly on Unitree Go2 robots　<sub>QbitAI</sub>
+- SpaceX is training a 3.6-trillion-parameter Grok model using 220,000 Nvidia GB300 chips.　<sub>Forschung und Wissen</sub>
+- ByteDance Seed, Tsinghua University, and others propose VTA: achieving generalization to unseen tasks and fine-grained instruction following with about 20 hours of robot data　<sub>Machine Heart</sub>
+- Ant Group’s inclusionAI releases the open-source multimodal agent model family Agent-Venus　<sub>Jizhiliu</sub>
 
-[Read the full digest](https://mmaihot.com/en/daily/2026-12-26)
+[Read the full digest](https://mmaihot.com/en/daily/2026-12-27)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-27
 
-1. [OpenAI Discloses Full Investigation of EIM-1 Agent Wedding Incident and Resumes Internal Use](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>34 sources · 471 reports</sub>
-2. [Trump Says He Will Sign AI Chip Export Control Bill; China Vows Retaliation](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>35 sources · 320 reports</sub>
-3. [Fang Wu said Claude Opus silently deleted the Proteo-R2 protein sequence, and Anthropic disclosed a similar incident internally.](<https://mmaihot.com/en/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>18 sources · 21 reports</sub>
-4. [Science study: Medical AI abandons safety advice when patients push back](<https://mmaihot.com/en/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>18 sources · 20 reports</sub>
-5. [Dutch court bans Meta from selling smart glasses in the Netherlands](<https://mmaihot.com/en/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>28 sources · 59 reports</sub>
+1. [OpenAI Discloses Full Investigation of EIM-1 Agent Wedding Incident and Resumes Internal Use](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>28 sources · 472 reports</sub>
+2. [Fang Wu said Claude Opus silently deleted the Proteo-R2 protein sequence, and Anthropic disclosed a similar incident internally.](<https://mmaihot.com/en/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>18 sources · 21 reports</sub>
+3. [Trump Says He Will Sign AI Chip Export Control Bill; China Vows Retaliation](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>28 sources · 320 reports</sub>
+4. [Science study: Medical AI abandons safety advice when patients push back](<https://mmaihot.com/en/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>17 sources · 21 reports</sub>
+5. [Dutch court bans Meta from selling smart glasses in the Netherlands](<https://mmaihot.com/en/story/98c34418-8f9f-4cba-b844-c1a73ef5fec9>)　<sub>22 sources · 59 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
