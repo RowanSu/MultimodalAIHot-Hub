@@ -1,5 +1,195 @@
 [
   {
+    "id": "arxiv:2612.41448",
+    "kind": "arxiv",
+    "title": "Motion World Models for Robot Control",
+    "titleZh": "面向机器人控制的运动世界模型",
+    "line": "提出Motion World Models框架，用预训练视频扩散模型预测RGB帧、像素运动和深度，再由Action Expert生成动作块，提升机器人控制成功率。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.41448",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T10:25:26.608288+00:00",
+    "url": "https://arxiv.org/abs/2612.41448",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.41448",
+    "authors": [
+      "Xiang Li",
+      "Yichi Zhang",
+      "Kanchana Ranasinghe",
+      "Ryan Burgert",
+      "Michael S. Ryoo"
+    ],
+    "arxivId": "2612.41448",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxivHot": {
+        "likes": 2,
+        "views": 53,
+        "position": 17,
+        "observedAt": "2026-12-27T19:31:17.592Z"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.41448",
+        "likes": 2,
+        "views": 53,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-27T14:10:56.812Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "arxiv:2612.40796",
+    "kind": "arxiv",
+    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+    "titleZh": "ORIGIN-0：拥抱以动作为中心的物理AI预训练",
+    "line": "提出以动作为中心的RAW学习范式与World Transformer，用下一潜变量预测统一表征、世界建模与策略预训练，在多领域物理AI基准上取得前沿表现。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.40796",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.134501+00:00",
+    "url": "https://arxiv.org/abs/2612.40796",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40796",
+    "authors": [
+      "Zikang Zhou",
+      "Chantong Wang",
+      "Hongxin Chen",
+      "Liang Zhong",
+      "Yangxin Wu",
+      "Yiming Wan",
+      "Bin Zhang",
+      "Ruixiang Sun",
+      "Yi Sun",
+      "Kai Liang",
+      "Ruoyu Chen",
+      "Hua Hu",
+      "Xingtai Gui",
+      "Chuangrong Chen",
+      "Jianming Li",
+      "Hao Sun",
+      "Haokun Wang",
+      "Linjunhao Xiao",
+      "Lu Zhang",
+      "Wei Zhang",
+      "Zhaoyuan Zou",
+      "Zichao Guo",
+      "Peiliang Li",
+      "Xiaozhi Chen"
+    ],
+    "arxivId": "2612.40796",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40796",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:48.939Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "title:7dffb15c30ba8dedd2af4f8a01fd1b126cb6d002b362d441a7ef8b7358912412",
+    "kind": "conference",
+    "title": "AmbiguousWorld: Benchmarking and Resolving Ambiguous Instructions in Video World Models",
+    "titleZh": "AmbiguousWorld：视频世界模型中模糊指令的基准测试与消解",
+    "line": "提出AmbiguousWorld推理框架，用VLM规划与评判消解模糊指令，提升视频生成任务成功率。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=5ORWSQZFqy",
+    "site": "https://mmaihot.com/papers/title%3A7dffb15c30ba8dedd2af4f8a01fd1b126cb6d002b362d441a7ef8b7358912412",
+    "authors": [
+      "Bo Wang",
+      "Sen Cui",
+      "Jin Li",
+      "Ming Hei Huang",
+      "Zhikang Chen",
+      "Min Zhang",
+      "Guocai Yao",
+      "Changshui Zhang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=5ORWSQZFqy",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
     "id": "arxiv:2612.41074",
     "kind": "arxiv",
     "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",

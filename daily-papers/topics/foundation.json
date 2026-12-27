@@ -1,5 +1,275 @@
 [
   {
+    "id": "arxiv:2612.40183",
+    "kind": "arxiv",
+    "title": "LiveDraft: Speculative Revision for Streaming Vision-Language Inference",
+    "titleZh": "LiveDraft：面向流式视觉语言推理的推测式修订",
+    "line": "LiveDraft将流式视觉语言推理重构为验证后修订的推测式修订循环，免训练地复用有效前缀，在视频解说与交互智能体上实现2.7-4.4倍加速并提升准确率。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.40183",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.297824+00:00",
+    "url": "https://arxiv.org/abs/2612.40183",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40183",
+    "authors": [
+      "Pengan Chen",
+      "Kaisheng Zheng",
+      "Liang Hong",
+      "Lixia Yi",
+      "Jiayi Li",
+      "Ziqian Lin",
+      "Xinyuan Liu",
+      "Jiyue Jiang",
+      "Yu Li",
+      "Zhanqiu Zhang",
+      "Yiwen Guo"
+    ],
+    "arxivId": "2612.40183",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40183",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:40.726Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "arxiv:2612.40043",
+    "kind": "arxiv",
+    "title": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
+    "titleZh": "Mixing Beats Cross-Fitting: 多视图集成用于多模态表格学习",
+    "line": "提出MMView多视图集成方法解决多模态表格学习中编码器微调导致的分布偏移，在MulTaBench上达到新SOTA。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.40043",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.322116+00:00",
+    "url": "https://arxiv.org/abs/2612.40043",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40043",
+    "authors": [
+      "Renat Sergazinov",
+      "Georgii Bulgakov",
+      "Artem Babenko"
+    ],
+    "arxivId": "2612.40043",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40043",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:39.842Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "title:10e387d980ed08208382d67ea7b59e40fcc33d4aa54664fb3f15838379e8b2a1",
+    "kind": "conference",
+    "title": "Almieyar-Oryx- B loom B ench: A Bilingual Multimodal Benchmark for Cognitively Informed Evaluation of Vision-Language Models",
+    "titleZh": "Almieyar-Oryx-BloomBench：面向视觉语言模型认知评估的双语多模态基准",
+    "line": "提出基于Bloom认知层级的英阿双语图像问答基准，诊断VLM认知不对称与跨语言差距。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:55.536794+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.1416.pdf",
+    "site": "https://mmaihot.com/papers/title%3A10e387d980ed08208382d67ea7b59e40fcc33d4aa54664fb3f15838379e8b2a1",
+    "authors": [
+      "Mohammad Mahdi Abootorabi",
+      "Omid Ghahroodi",
+      "Anas Madkoor",
+      "Marzia Nouri",
+      "Doratossadat Dastgheib",
+      "Ehsaneddin Asgari"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.1416.pdf",
+    "domains": [
+      "science"
+    ],
+    "scenarios": [
+      {
+        "id": "app-discovery",
+        "zh": "科研发现",
+        "en": "Scientific Discovery"
+      },
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.1416.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "github": {
+        "stars": 7,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:18:18.550Z",
+        "repository": "qcri/Almieyar-Oryx-BloomBench"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "title:2881c613aff3518ed4953a78949fc680e8d0e6d29db99be684aec479f958f156",
+    "kind": "conference",
+    "title": "An Image Is Worth Ten Thousand Words: Verbose-Text Induction Attacks on VLM s",
+    "titleZh": "一图胜万言：对VLM的冗长文本诱导攻击",
+    "line": "提出灰盒冗长文本诱导攻击VTIA，用两阶段框架在图像中注入不可感知扰动，诱导VLM生成冗长输出。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T09:09:54.357537+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.1496.pdf",
+    "site": "https://mmaihot.com/papers/title%3A2881c613aff3518ed4953a78949fc680e8d0e6d29db99be684aec479f958f156",
+    "authors": [
+      "Zhi Luo",
+      "Zenghui Yuan",
+      "Daizong Liu",
+      "Wenqi Wei",
+      "Pan Zhou"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.1496.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1496.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
     "id": "arxiv:2612.39947",
     "kind": "arxiv",
     "title": "Domain Robust, Fast, And Compact Neural Language Models",

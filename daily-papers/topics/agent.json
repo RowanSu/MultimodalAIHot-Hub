@@ -1,5 +1,68 @@
 [
   {
+    "id": "arxiv:2612.40861",
+    "kind": "arxiv",
+    "title": "OphENV: Do VLM Agents Selectively Rely on Real, Imperfect Ophthalmic Diagnostic Tools?",
+    "titleZh": "OphENV：VLM智能体会选择性依赖真实但不完美的眼科诊断工具吗？",
+    "line": "研究VLM智能体调用不完美眼科诊断工具时能否识别静默失败，发现工具调用未带来稳定准确率提升。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.40861",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.110397+00:00",
+    "url": "https://arxiv.org/abs/2612.40861",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40861",
+    "authors": [
+      "Zhuo Deng",
+      "Zhicheng Du",
+      "Menghui Zhang",
+      "Lan Ma"
+    ],
+    "arxivId": "2612.40861",
+    "conferenceUrl": null,
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40861",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:50.199Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
     "id": "doi:10.18653/2026.emnlp-main.1978",
     "kind": "arxiv",
     "title": "Aligned but Not Partner-Specific: How Multimodal LLM Agents Succeed in Reference Games Without Forming Conceptual Pacts",

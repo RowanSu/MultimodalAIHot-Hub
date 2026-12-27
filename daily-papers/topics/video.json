@@ -1,5 +1,158 @@
 [
   {
+    "id": "arxiv:2508.15360",
+    "kind": "arxiv",
+    "title": "An Empirical Study on How Video-LLMs Answer Video Questions",
+    "titleZh": "Video-LLM如何回答视频问题的实证研究",
+    "line": "本文用注意力敲除系统分析Video-LLM内部机制，发现视频信息提取集中于浅层并呈两阶段过程，时空建模更依赖语言引导检索。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:30.84458+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Gou_An_Empirical_Study_on_How_Video-LLMs_Answer_Video_Questions_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2508.15360",
+    "authors": [
+      "Chenhui Gou",
+      "Ziyu Ma",
+      "Zicheng Duan",
+      "Haoyu He",
+      "Feng Chen",
+      "Akide Liu",
+      "Bohan Zhuang",
+      "Jianfei Cai",
+      "Hamid Rezatofighi"
+    ],
+    "arxivId": "2508.15360",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Gou_An_Empirical_Study_on_How_Video-LLMs_Answer_Video_Questions_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2508.15360",
+        "likes": 16,
+        "views": 190,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T19:10:38.826Z"
+      },
+      "paperLinks": {
+        "arxivId": "2508.15360",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Gou_An_Empirical_Study_on_How_Video-LLMs_Answer_Video_Questions_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "title:04c147d9b65dcd646692acc070c29f83a79d447616dea26e95dc7d8b7812e40a",
+    "kind": "conference",
+    "title": "An Evidence Framework for Event-Grounded Multimodal Retrieval and Video Question Answering",
+    "titleZh": "面向事件锚定多模态检索与视频问答的证据框架",
+    "line": "提出事件锚定证据框架，将长视频表示为源-时间证据记录并检索相关帧与转录，聚合后支撑视频问答。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:34:00.448335+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=An%20Evidence%20Framework%20for%20Event-Grounded%20Multimodal%20Retrieval%20and%20Video%20Question%20Answering",
+    "site": "https://mmaihot.com/papers/title%3A04c147d9b65dcd646692acc070c29f83a79d447616dea26e95dc7d8b7812e40a",
+    "authors": [
+      "Hongkang Yuan",
+      "Pengyue Lin",
+      "Zeping Wang",
+      "Ruifan Li"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=An%20Evidence%20Framework%20for%20Event-Grounded%20Multimodal%20Retrieval%20and%20Video%20Question%20Answering",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "long-video",
+        "zh": "长视频",
+        "en": "Long Video"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=An%20Evidence%20Framework%20for%20Event-Grounded%20Multimodal%20Retrieval%20and%20Video%20Question%20Answering"
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:09:50.560Z",
+        "repository": "LatitudeLongitude/event-grounded-mr-and-vqa"
+      },
+      "codeOrigin": "paper"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
     "id": "arxiv:2612.40101",
     "kind": "arxiv",
     "title": "Confidence Inflation from RL Post-Training in Video Language Models",

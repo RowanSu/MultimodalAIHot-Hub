@@ -1,5 +1,453 @@
 [
   {
+    "id": "arxiv:2612.40579",
+    "kind": "arxiv",
+    "title": "MMedVLM-GR: A Task-Aware Group-Relative Optimization Framework for Medical Visual Question Answering and Radiology Report Generation",
+    "titleZh": "MMedVLM-GR：面向医学视觉问答与放射学报告生成的任务感知组相对优化框架",
+    "line": "提出MMedVLM-GR框架，用组相对策略优化分别训练医学VQA与放射报告生成模型，通过配对损失建模检查间发现概率变化。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.40579",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.200022+00:00",
+    "url": "https://arxiv.org/abs/2612.40579",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40579",
+    "authors": [
+      "Haichao Du",
+      "Jie Zhao",
+      "FangFang Cui",
+      "Yaliang Zhao",
+      "An Guo",
+      "Jia Li"
+    ],
+    "arxivId": "2612.40579",
+    "conferenceUrl": null,
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40579",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:45.396Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "arxiv:2612.40490",
+    "kind": "arxiv",
+    "title": "Measure, Then Decide: Small Vision-Language Models for Reading Charts",
+    "titleZh": "先测量再决策：面向图表阅读的小规模视觉语言模型",
+    "line": "研究小参数开源VLM从金融图表图像中读取价格水平并输出结构化测量值，供规则代码做交易决策。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.40490",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.230448+00:00",
+    "url": "https://arxiv.org/abs/2612.40490",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40490",
+    "authors": [
+      "Rishabh Upadhyay"
+    ],
+    "arxivId": "2612.40490",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40490",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:43.191Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "arxiv:2612.40296",
+    "kind": "arxiv",
+    "title": "MedScissor: Towards General and Efficient Medical Image Understanding with Vision-Language Models",
+    "titleZh": "MedScissor：面向医学视觉语言模型的通用高效医学图像理解",
+    "line": "提出MedScissor，通过语义相似度与邻域一致性压缩医学视觉token，在2D/3D医学影像基准上减少50%/70% token并保持98.6%/99.0%性能。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.40296",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.257117+00:00",
+    "url": "https://arxiv.org/abs/2612.40296",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40296",
+    "authors": [
+      "Junxi Wang",
+      "Te Sun",
+      "Xuyang Liu",
+      "Feng Wu",
+      "Hao Yang",
+      "Chishui Chen",
+      "Siyuan Li",
+      "Xinhua Zeng"
+    ],
+    "arxivId": "2612.40296",
+    "conferenceUrl": null,
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40296",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:41.597Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "arxiv:2612.40858",
+    "kind": "arxiv",
+    "title": "Mobius: Bridging Mutual Supervision and Compensation between LVLMs and SAMs for Trustworthy Medical Vision-Language Systems",
+    "titleZh": "Mobius：面向可信医学视觉语言系统的LVLM与SAM互监督补偿框架",
+    "line": "提出双向框架让LVLM与SAM互监督补偿，减少幻觉并提升分割与视觉问答能力。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.40858",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.115854+00:00",
+    "url": "https://arxiv.org/abs/2612.40858",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40858",
+    "authors": [
+      "Xiao Song",
+      "Haonan Qin",
+      "Jiaxin Liu",
+      "Yang Bai",
+      "Weijia Li",
+      "Yuqi Fang",
+      "Caifeng Shan"
+    ],
+    "arxivId": "2612.40858",
+    "conferenceUrl": null,
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40858",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:49.919Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "arxiv:2612.40363",
+    "kind": "arxiv",
+    "title": "MulGeCa: Anchoring Scattered Semantic Representations to Physical Entities",
+    "titleZh": "MulGeCa：将分散的语义表征锚定到物理实体",
+    "line": "提出MulGeCa，利用相对深度层级校准VLM语义表征，在开放词汇分割中提升像素级预测精度。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.40363",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.251133+00:00",
+    "url": "https://arxiv.org/abs/2612.40363",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40363",
+    "authors": [
+      "Sicen Guo",
+      "Han Luo",
+      "Yukki Hong",
+      "Jiahang Li",
+      "Ruiheng Wang",
+      "Jin Wu",
+      "Wei Ye",
+      "Hanli Wang",
+      "Rui Fan"
+    ],
+    "arxivId": "2612.40363",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40363",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:41.977Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "arxiv:2612.40838",
+    "kind": "arxiv",
+    "title": "Physical-Semantic Guided Underwater Image Enhancement via Label-Free Transmission Estimation",
+    "titleZh": "基于物理语义引导的无标签透射率估计水下图像增强",
+    "line": "提出PS-UIE方法，利用VLM语义先验与物理衰减空间进行无标签透射率估计，实现水下图像增强。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.40838",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.12462+00:00",
+    "url": "https://arxiv.org/abs/2612.40838",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40838",
+    "authors": [
+      "Ying Zhang",
+      "Yuquan Wu",
+      "Yali Li"
+    ],
+    "arxivId": "2612.40838",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      },
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40838",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:49.570Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "doi:10.18653/2026.emnlp-industry.141",
+    "kind": "conference",
+    "title": "An Empirical Study of VLM Pipelines for Long-Document QA",
+    "titleZh": "VLM流水线用于长文档问答的实证研究",
+    "line": "在两项长文档问答基准上系统比较VLM流水线的输入方式、检索模态与智能体化选择，发现检索模态比具体检索器更关键。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:29.523326+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-industry.141.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2F2026.emnlp-industry.141",
+    "authors": [
+      "Kenan E. Ak",
+      "Jay Mohta",
+      "Gwang Gook Lee",
+      "Yan Xu",
+      "Dimitrios Dimitriadis"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-industry.141.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "document",
+        "zh": "文档OCR",
+        "en": "Documents & OCR"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-industry.141.pdf"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
     "id": "arxiv:2612.40991",
     "kind": "arxiv",
     "title": "EmoLoop: A Looped Vision-Language Model for Emotion Recognition and Understanding",

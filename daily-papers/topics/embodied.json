@@ -1,5 +1,434 @@
 [
   {
+    "id": "arxiv:2612.41128",
+    "kind": "arxiv",
+    "title": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs",
+    "titleZh": "MF-OPD：面向多任务Flow VLA的On-Policy Distillation",
+    "line": "提出首个面向flow-based VLA的On-Policy Distillation框架，通过随机化流采样、离线观测缓冲与教师置信度加权实现多任务机器人操作后训练。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.41128",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:26.917397+00:00",
+    "url": "https://arxiv.org/abs/2612.41128",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.41128",
+    "authors": [
+      "Yifan Chang",
+      "Jiangnan Shao",
+      "Xiaofeng Wang",
+      "Guosheng Zhao",
+      "Xinyu Zhou",
+      "Hengtao Li",
+      "Boyuan Wang",
+      "Guan Huang",
+      "Zheng Zhu",
+      "Xingang Wang"
+    ],
+    "arxivId": "2612.41128",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.41128",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:53.833Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "arxiv:2612.40615",
+    "kind": "arxiv",
+    "title": "NetScribe: Learning to Write Robot Policy Networks from Expert Networks",
+    "titleZh": "NetScribe：从专家网络学习编写机器人策略网络",
+    "line": "NetScribe用VLM根据语言指令和场景图像自回归生成权重token，权重加入共享基础网络形成闭环视觉策略，在动态精细操作上无需示范或梯度更新即执行。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.40615",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.645498+00:00",
+    "url": "https://arxiv.org/abs/2612.40615",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40615",
+    "authors": [
+      "Wenzhen Li",
+      "Haojian Huang",
+      "Xiaofang Wu",
+      "Chenxu Zhang",
+      "Yunlong Jia",
+      "Weitao Ma",
+      "Xinjie Zhi",
+      "Peiwen Wu",
+      "Ming Li",
+      "Dongfu Yin"
+    ],
+    "arxivId": "2612.40615",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40615",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:33.951Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "arxiv:2612.40650",
+    "kind": "arxiv",
+    "title": "PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction",
+    "titleZh": "PanoDPG：面向高分辨率全景三维重建的解耦位姿与几何估计",
+    "line": "提出PanoDPG双分支框架，在低分辨率全景上做全局位姿推理，在高分辨率立方体贴图上做几何重建，大幅降低高分辨率全景三维重建的计算成本。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.40650",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.161608+00:00",
+    "url": "https://arxiv.org/abs/2612.40650",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40650",
+    "authors": [
+      "Jing Ou",
+      "Zidong Cao",
+      "Liaoyuan Fan",
+      "Shuai Zhang",
+      "Mengrui Yin",
+      "Dongli Wu",
+      "Zhuoxiao Li",
+      "Tongyan Hua",
+      "Haoang Li",
+      "Wufan Zhao"
+    ],
+    "arxivId": "2612.40650",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40650",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:47.641Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "arxiv:2603.14276",
+    "kind": "arxiv",
+    "title": "All-day Multi-scenes Lifelong Vision-and-Language Navigation with Tucker Adaptation",
+    "titleZh": "基于Tucker适配的全天候多场景终身视觉语言导航",
+    "line": "论文提出全天候多场景终身VLN问题，用Tucker适配解耦共享子空间与场景专家，构建AlldayWalker智能体并超越现有基线。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:10:58.505328+00:00",
+    "url": "https://openreview.net/pdf?id=qSak1Hjfdq",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.14276",
+    "authors": [
+      "Xudong Wang",
+      "Gan Li",
+      "Zhiyu Liu",
+      "Yao Wang",
+      "Lianqing Liu",
+      "Zhi Han"
+    ],
+    "arxivId": "2603.14276",
+    "conferenceUrl": "https://openreview.net/pdf?id=qSak1Hjfdq",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "navigation",
+        "zh": "视觉导航",
+        "en": "Navigation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.14276",
+        "likes": 5,
+        "views": 110,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T22:10:35.218Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.14276",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=qSak1Hjfdq",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "title:33ea7f124e372b137ba45fb6a30682edb7051c579643489f0792f2acf5a19c20",
+    "kind": "arxiv",
+    "title": "Allocentric Perceiver: Disentangling Allocentric Reasoning from Egocentric Visual Priors via Frame Instantiation",
+    "titleZh": "Allocentric Perceiver：通过参考系实例化从自我中心视觉先验中解耦异中心推理",
+    "line": "提出免训练Allocentric Perceiver，用几何专家重建3D并实例化查询参考系，使VLM异中心空间推理提升约10%。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=IchiIZiHVH",
+    "site": "https://mmaihot.com/papers/title%3A33ea7f124e372b137ba45fb6a30682edb7051c579643489f0792f2acf5a19c20",
+    "authors": [
+      "Hengyi Wang",
+      "RuiQiang Zhang",
+      "Chang Liu",
+      "Guanjie Wang",
+      "Zehua Ma",
+      "Han Fang",
+      "Weiming Zhang"
+    ],
+    "arxivId": "2602.05789",
+    "conferenceUrl": "https://openreview.net/pdf?id=IchiIZiHVH",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.05789",
+        "likes": 2,
+        "views": 145,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T17:10:57.381Z"
+      },
+      "paperLinks": {
+        "arxivId": "2602.05789",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "title:295266aa24427243991f840991750f6f3fe36993343d5744b63d47653f590d56",
+    "kind": "conference",
+    "title": "AmbiRefer3D: 3D Visual Grounding with Referential Ambiguity",
+    "titleZh": "AmbiRefer3D：带指代歧义的3D视觉定位",
+    "line": "论文提出带指代歧义的3D视觉定位新任务，构建含问答对话的大规模数据集，并用多轮问答交互框架消歧实现精确定位。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:48.174119+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhu26y/zhu26y.pdf",
+    "site": "https://mmaihot.com/papers/title%3A295266aa24427243991f840991750f6f3fe36993343d5744b63d47653f590d56",
+    "authors": [
+      "Rongjiang Zhu",
+      "Wei Kang",
+      "Zeqi Liu",
+      "Chen junyu",
+      "Shuo Yang",
+      "Xinxiao Wu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhu26y/zhu26y.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhu26y/zhu26y.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:00:01.408Z",
+        "repository": "yearnallover/AmbiRefer3D"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
     "id": "arxiv:2612.40587",
     "kind": "arxiv",
     "title": "EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation",

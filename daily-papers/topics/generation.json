@@ -1,5 +1,476 @@
 [
   {
+    "id": "arxiv:2612.40984",
+    "kind": "arxiv",
+    "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+    "titleZh": "OneCritic：基于自进化Harness与可验证强化学习的统一视频生成评测",
+    "line": "提出自进化评测系统OneCritic，通过双向harness-RL飞轮统一全模态视频生成评测，在21项生产级标准上缩小跨骨干差距并超越闭源前沿骨干。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.40984",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.078671+00:00",
+    "url": "https://arxiv.org/abs/2612.40984",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40984",
+    "authors": [
+      "Hongyi Fu",
+      "Bin Wen",
+      "Kai Cheng",
+      "Haonan Fan",
+      "Changyi Liu",
+      "Zeyu Wang",
+      "Xuanyu Zheng"
+    ],
+    "arxivId": "2612.40984",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40984",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:51.356Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "arxiv:2605.30038",
+    "kind": "arxiv",
+    "title": "Alignment-Guided Score Matching for Text-to-Image Alignment in Diffusion Models",
+    "titleZh": "对齐引导的分数匹配：扩散模型中文本到图像的对齐",
+    "line": "提出将对齐引导融入扩散模型分数匹配目标，改进软token后训练，缓解计数与重复失败并提升文生图对齐。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": {
+      "url": "https://openreview.net/forum?id=vKWxArobP3",
+      "kind": "spotlight"
+    },
+    "discoveredAt": "2026-12-04T01:11:54.042433+00:00",
+    "url": "https://proceedings.mlr.press/v306/lee26k.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2605.30038",
+    "authors": [
+      "Jaa-Yeon Lee",
+      "Yeobin Hong",
+      "Taesung Kwon",
+      "Jong Chul Ye"
+    ],
+    "arxivId": "2605.30038",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/lee26k.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.30038",
+        "likes": 9,
+        "views": 120,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T18:10:35.916Z"
+      },
+      "conferenceAuthority": "official",
+      "conferencePresentation": {
+        "url": "https://openreview.net/forum?id=vKWxArobP3",
+        "kind": "spotlight"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 36,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:02:59.849Z",
+        "repository": "jaayeon/AGSM"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2605.30038",
+        "upvotes": 2,
+        "observedAt": "2026-12-21T09:10:28.934Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "arxiv:2508.19195",
+    "kind": "arxiv",
+    "title": "All-in-One Slider for Attribute Manipulation in Diffusion Models",
+    "titleZh": "All-in-One Slider：扩散模型中属性操控的统一滑块",
+    "line": "提出All-in-One Slider，将文本嵌入空间分解为稀疏语义属性方向，实现扩散模型多属性连续操控与未见属性零样本编辑。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:14.52481+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ye_All-in-One_Slider_for_Attribute_Manipulation_in_Diffusion_Models_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2508.19195",
+    "authors": [
+      "Weixin Ye",
+      "Hongguang Zhu",
+      "Wei Wang",
+      "Yahui Liu",
+      "Mengyu Wang",
+      "Xuecheng Nie"
+    ],
+    "arxivId": "2508.19195",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ye_All-in-One_Slider_for_Attribute_Manipulation_in_Diffusion_Models_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2508.19195",
+        "likes": 9,
+        "views": 321,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T20:10:59.823Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2508.19195",
+        "upvotes": 0,
+        "observedAt": "2026-12-27T18:10:16.712Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "arxiv:2602.06422",
+    "kind": "arxiv",
+    "title": "Alleviating Sparse Rewards by Modeling Step-Wise and Long-Term Sampling Effects in Flow-Based GRPO",
+    "titleZh": "通过建模逐步与长期采样效应缓解稀疏奖励的Flow-Based GRPO",
+    "line": "提出TP-GRPO，用步级增量奖励和转折点长期奖励缓解Flow Matching模型GRPO的奖励稀疏问题。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:20:42.93268+00:00",
+    "url": "https://proceedings.mlr.press/v306/tong26h.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2602.06422",
+    "authors": [
+      "Yunze Tong",
+      "Mushui Liu",
+      "Canyu Zhao",
+      "Didi Zhu",
+      "Wanggui He",
+      "Shiyi Zhang",
+      "Hongwei Zhang",
+      "Peng Zhang",
+      "Jinlong Liu",
+      "Hao Jiang"
+    ],
+    "arxivId": "2602.06422",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/tong26h.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.06422",
+        "likes": 12,
+        "views": 207,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T04:10:24.061Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 28,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:54:29.792Z",
+        "repository": "YunzeTong/TurningPoint-GRPO"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2602.06422",
+        "upvotes": 47,
+        "observedAt": "2026-12-27T19:10:38.948Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "title:d44a0a23544bd3b078b944a248a389230c4c6982287e52d111cdb4c4a7601e1e",
+    "kind": "arxiv",
+    "title": "AlphaGRPO: Unlocking Self-Reflective Multimodal Generation in Unified Multimodal Models via Decompositional Verifiable Reward",
+    "titleZh": "AlphaGRPO：通过分解式可验证奖励解锁统一多模态模型中的自反思多模态生成",
+    "line": "提出AlphaGRPO框架，用GRPO与分解式可验证奖励提升统一多模态模型的推理式文生图和自反思编辑能力。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:52:43.234715+00:00",
+    "url": "https://proceedings.mlr.press/v306/huang26bm.html",
+    "site": "https://mmaihot.com/papers/title%3Ad44a0a23544bd3b078b944a248a389230c4c6982287e52d111cdb4c4a7601e1e",
+    "authors": [
+      "Runhui Huang",
+      "Jie Wu",
+      "Rui Yang",
+      "Zhe Liu",
+      "Hengshuang Zhao"
+    ],
+    "arxivId": "2605.12495",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/huang26bm.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.12495",
+        "likes": 26,
+        "views": 391,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T14:10:46.694Z"
+      },
+      "paperLinks": {
+        "arxivId": "2605.12495",
+        "matched": true,
+        "pdfUrl": "https://proceedings.mlr.press/v306/huang26bm.html",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 86,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:10:28.389Z",
+        "repository": "huangrh99/AlphaGRPO"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2605.12495",
+        "upvotes": 34,
+        "observedAt": "2026-12-21T18:10:28.229Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
+    "id": "arxiv:2601.10714",
+    "kind": "arxiv",
+    "title": "Alterbute: Editing Intrinsic Attributes of Objects in Images",
+    "titleZh": "Alterbute：编辑图像中物体的内在属性",
+    "line": "提出基于扩散模型的图像编辑方法Alterbute，通过放宽训练目标并借助视觉命名实体监督，在保持物体身份与场景上下文的同时修改其内在属性。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:12:08.74718+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/reiss26a/reiss26a.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2601.10714",
+    "authors": [
+      "Tal Reiss",
+      "Daniel Winter",
+      "Matan Yaakov Cohen",
+      "Alex Rav-Acha",
+      "Yael Pritch",
+      "Ariel Shamir",
+      "Yedid Hoshen"
+    ],
+    "arxivId": "2601.10714",
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/reiss26a/reiss26a.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2601.10714",
+        "likes": 29,
+        "views": 254,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T17:10:43.098Z"
+      },
+      "paperLinks": {
+        "arxivId": "2601.10714",
+        "matched": true,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/reiss26a/reiss26a.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2601.10714",
+        "upvotes": 31,
+        "observedAt": "2026-12-21T08:21:12.430Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
     "id": "arxiv:2612.40975",
     "kind": "arxiv",
     "title": "DRAFT: Detail Representations as Flow-generated continuous Text-latents for Image Generation",

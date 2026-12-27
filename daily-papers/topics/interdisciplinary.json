@@ -1,5 +1,80 @@
 [
   {
+    "id": "arxiv:2609.01757",
+    "kind": "arxiv",
+    "title": "AlphaRad: Grounded Zero-Shot Classification in Chest Radiology via α-Corrected Binary Cross Entropy and Factorized Latent Supervision",
+    "titleZh": "AlphaRad：基于α校正二元交叉熵与因子化潜在监督的胸部放射学grounded零样本分类",
+    "line": "AlphaRad用大模型解析报告构建医学概念空间，并以FLaS融合模块提升胸部影像零样本分类与定位。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:18.51576+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1341.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2609.01757",
+    "authors": [
+      "Jianzhong You",
+      "Yuan Gao",
+      "Chris Mcintosh"
+    ],
+    "arxivId": "2609.01757",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1341.pdf",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2609.01757",
+        "likes": 3,
+        "views": 38,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T06:10:44.209Z"
+      },
+      "paperLinks": {
+        "arxivId": "2609.01757",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1341.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-28"
+  },
+  {
     "id": "arxiv:2612.41372",
     "kind": "arxiv",
     "title": "Disease Foundation",
