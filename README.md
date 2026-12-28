@@ -42,13 +42,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="trending"></a>
 
 <!-- trending:start -->
-### Top stories in the past 48 hours · 2026-12-28
+### Top stories in the past 48 hours · 2026-12-29
 
-1. [Trump refuses to sign AI chip export control bill but allows it to take effect automatically](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>35 sources · 359 reports</sub>
-2. [SK hynix begins mass production of 8-layer 32GB HBM4E ahead of schedule](<https://mmaihot.com/en/story/37e6ded5-115a-4742-9208-8f7ac9eca49c>)　<sub>23 sources · 28 reports</sub>
-3. [Singapore charges Megaspeed: accused of conspiring to transfer 576 Nvidia servers](<https://mmaihot.com/en/story/9c015fc6-4d71-412b-a564-ec42bb96a8d5>)　<sub>13 sources · 34 reports</sub>
-4. [Science study: Medical AI abandons safety advice when patients push back](<https://mmaihot.com/en/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>18 sources · 30 reports</sub>
-5. [Six days after OpenAI claimed to have proved a weak form of the BSD conjecture, it claimed to have proved the strong form](<https://mmaihot.com/en/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>8 sources · 58 reports</sub>
+1. [Trump declines to sign AI chip export-control bill, which will take effect automatically](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>51 sources · 382 reports</sub>
+2. [Ertappt: Anthropic spioniert Nutzer per Spyware aus, nennt es "Test"](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>36 sources · 41 reports</sub>
+3. [Singapore charges Megaspeed: accused of conspiring to transfer 576 Nvidia servers](<https://mmaihot.com/en/story/9c015fc6-4d71-412b-a564-ec42bb96a8d5>)　<sub>23 sources · 44 reports</sub>
+4. [SK hynix begins mass production of 8-layer 32GB HBM4E ahead of schedule](<https://mmaihot.com/en/story/37e6ded5-115a-4742-9208-8f7ac9eca49c>)　<sub>26 sources · 32 reports</sub>
+5. [Science study: Medical AI abandons safety advice when patients push back](<https://mmaihot.com/en/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>20 sources · 39 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
