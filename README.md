@@ -30,13 +30,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="news"></a>
 
 <!-- today:start -->
-## Daily digest · 2026-12-27
+## Daily digest · 2026-12-28
 
-- SpaceX is training a 3.6-trillion-parameter Grok model using 220,000 Nvidia GB300 chips.　<sub>Forschung und Wissen</sub>
-- ByteDance Seed, Tsinghua University, and others propose VTA: achieving generalization to unseen tasks and fine-grained instruction following with about 20 hours of robot data　<sub>Machine Heart</sub>
-- Ant Group’s inclusionAI releases the open-source multimodal agent model family Agent-Venus　<sub>Jizhiliu</sub>
+- OpenAI claims that its AI has proved a strengthened form of the Birch and Swinnerton-Dyer conjecture　<sub>Brief IA</sub>
+- Uspace streaming 3D reconstruction: StreamLink, benchmarks, and limitations　<sub>agentspulse.github.io</sub>
+- A team from Nanyang Technological University and other institutions studies how to select cross-layer context for VLAs: memory and prediction are more effective than restating visual information　<sub>AI Era</sub>
 
-[Read the full digest](https://mmaihot.com/en/daily/2026-12-27)
+[Read the full digest](https://mmaihot.com/en/daily/2026-12-28)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-28
 
-1. [Trump refuses to sign AI chip export control bill but allows it to take effect automatically.](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>18 sources · 333 reports</sub>
-2. [SK hynix begins mass production of 8-layer 32GB HBM4E ahead of schedule](<https://mmaihot.com/en/story/37e6ded5-115a-4742-9208-8f7ac9eca49c>)　<sub>19 sources · 20 reports</sub>
-3. [Science study: Medical AI abandons safety advice when patients push back](<https://mmaihot.com/en/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>15 sources · 25 reports</sub>
-4. [OpenAI Discloses Full Investigation of EIM-1 Agent Wedding Incident and Resumes Internal Use](<https://mmaihot.com/en/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>13 sources · 477 reports</sub>
-5. [Fang Wu said Claude Opus silently deleted the Proteo-R2 protein sequence, and Anthropic disclosed a similar incident internally.](<https://mmaihot.com/en/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>16 sources · 22 reports</sub>
+1. [Trump refuses to sign AI chip export control bill but allows it to take effect automatically](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>32 sources · 356 reports</sub>
+2. [SK hynix begins mass production of 8-layer 32GB HBM4E ahead of schedule](<https://mmaihot.com/en/story/37e6ded5-115a-4742-9208-8f7ac9eca49c>)　<sub>23 sources · 28 reports</sub>
+3. [Science study: Medical AI abandons safety advice when patients push back](<https://mmaihot.com/en/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>17 sources · 29 reports</sub>
+4. [Singapore charges Megaspeed: accused of conspiring to transfer 576 Nvidia servers](<https://mmaihot.com/en/story/9c015fc6-4d71-412b-a564-ec42bb96a8d5>)　<sub>8 sources · 29 reports</sub>
+5. [Six days after OpenAI claimed to have proved a weak form of the BSD conjecture, it claimed to have proved the strong form](<https://mmaihot.com/en/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>8 sources · 58 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>

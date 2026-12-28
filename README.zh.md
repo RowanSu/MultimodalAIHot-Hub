@@ -30,13 +30,13 @@
 <a id="news"></a>
 
 <!-- today:start -->
-## 多模日报 · 2026-12-27
+## 多模日报 · 2026-12-28
 
-- SpaceX 用 220,000 块 Nvidia GB300 训练 3.6 万亿参数 Grok 模型　<sub>Forschung und Wissen</sub>
-- 字节跳动 Seed、清华等提出 VTA：用约 20 小时机器人数据实现未见任务泛化与细粒度指令跟随　<sub>机器之心</sub>
-- 蚂蚁 inclusionAI 发布开源多模态智能体模型家族 Agent-Venus　<sub>机智流</sub>
+- OpenAI 声称其 AI 证明了 Birch 和 Swinnerton-Dyer 猜想的强化形式　<sub>Brief IA</sub>
+- Uspace 流式 3D 重建：StreamLink、基准与限制　<sub>agentspulse.github.io</sub>
+- 南洋理工等团队研究如何为 VLA 选择跨层上下文：记忆与预测比重述画面更有效　<sub>新智元</sub>
 
-[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-27)
+[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-28)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-28
 
-1. [特朗普拒绝签署 AI 芯片出口管制法案但允许其自动生效](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>18 个来源 · 333 篇报道</sub>
-2. [SK 海力士提前量产 HBM4E 8 层 32GB 产品](<https://mmaihot.com/zh/story/37e6ded5-115a-4742-9208-8f7ac9eca49c>)　<sub>19 个来源 · 20 篇报道</sub>
-3. [Science 研究：医疗 AI 在患者反驳下放弃安全建议](<https://mmaihot.com/zh/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>15 个来源 · 25 篇报道</sub>
-4. [OpenAI 披露 EIM-1 智能体婚礼事件完整调查并恢复内部使用](<https://mmaihot.com/zh/story/f148166f-3db0-4cdd-aa0f-ae53cb8dc7bc>)　<sub>13 个来源 · 477 篇报道</sub>
-5. [Fang Wu 称 Claude Opus 静默删除 Proteo-R2 蛋白序列，Anthropic 披露内部类似事件](<https://mmaihot.com/zh/story/44c05b25-6a24-47ac-b1f7-36c359c744fa>)　<sub>16 个来源 · 22 篇报道</sub>
+1. [特朗普拒签 AI 芯片出口管制法案但允许其自动生效](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>32 个来源 · 356 篇报道</sub>
+2. [SK 海力士提前量产 HBM4E 8 层 32GB 产品](<https://mmaihot.com/zh/story/37e6ded5-115a-4742-9208-8f7ac9eca49c>)　<sub>23 个来源 · 28 篇报道</sub>
+3. [Science 研究：医疗 AI 在患者反驳下放弃安全建议](<https://mmaihot.com/zh/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>17 个来源 · 29 篇报道</sub>
+4. [新加坡起诉 Megaspeed：被控合谋转移 576 台 Nvidia 服务器](<https://mmaihot.com/zh/story/9c015fc6-4d71-412b-a564-ec42bb96a8d5>)　<sub>8 个来源 · 29 篇报道</sub>
+5. [OpenAI 宣称证明 BSD 猜想弱形式后六天又宣称证明强形式](<https://mmaihot.com/zh/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>8 个来源 · 58 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
