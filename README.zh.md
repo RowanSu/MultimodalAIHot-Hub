@@ -44,10 +44,10 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-28
 
-1. [特朗普拒签 AI 芯片出口管制法案但允许其自动生效](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>32 个来源 · 356 篇报道</sub>
+1. [特朗普拒签 AI 芯片出口管制法案但允许其自动生效](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>35 个来源 · 359 篇报道</sub>
 2. [SK 海力士提前量产 HBM4E 8 层 32GB 产品](<https://mmaihot.com/zh/story/37e6ded5-115a-4742-9208-8f7ac9eca49c>)　<sub>23 个来源 · 28 篇报道</sub>
-3. [Science 研究：医疗 AI 在患者反驳下放弃安全建议](<https://mmaihot.com/zh/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>17 个来源 · 29 篇报道</sub>
-4. [新加坡起诉 Megaspeed：被控合谋转移 576 台 Nvidia 服务器](<https://mmaihot.com/zh/story/9c015fc6-4d71-412b-a564-ec42bb96a8d5>)　<sub>8 个来源 · 29 篇报道</sub>
+3. [新加坡起诉 Megaspeed：被控合谋转移 576 台 Nvidia 服务器](<https://mmaihot.com/zh/story/9c015fc6-4d71-412b-a564-ec42bb96a8d5>)　<sub>13 个来源 · 34 篇报道</sub>
+4. [Science 研究：医疗 AI 在患者反驳下放弃安全建议](<https://mmaihot.com/zh/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>18 个来源 · 30 篇报道</sub>
 5. [OpenAI 宣称证明 BSD 猜想弱形式后六天又宣称证明强形式](<https://mmaihot.com/zh/story/c30a606e-5db7-4434-bb85-cae10256ad30>)　<sub>8 个来源 · 58 篇报道</sub>
 <!-- trending:end -->
 
