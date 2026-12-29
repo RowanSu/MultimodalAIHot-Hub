@@ -42,13 +42,13 @@
 <a id="trending"></a>
 
 <!-- trending:start -->
-### 近 48 小时热榜 · 2026-12-29
+### 近 48 小时热榜 · 2026-12-30
 
-1. [Anthropic 停用并移除 Claude Desktop 设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>63 个来源 · 86 篇报道</sub>
-2. [特朗普拒签对华芯片管制法案，法案将自动生效](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>61 个来源 · 401 篇报道</sub>
-3. [OpenAI Codex Cloud 上线 iPhone/iPad 应用浏览器实时预览](<https://mmaihot.com/zh/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>23 个来源 · 30 篇报道</sub>
-4. [新加坡起诉 Megaspeed：被控合谋转移 576 台 Nvidia 服务器](<https://mmaihot.com/zh/story/9c015fc6-4d71-412b-a564-ec42bb96a8d5>)　<sub>27 个来源 · 49 篇报道</sub>
-5. [美国防部将长鑫存储移出 1260H 涉军清单](<https://mmaihot.com/zh/story/4d243db0-1af0-4b72-9dea-8a7bc20d97d9>)　<sub>17 个来源 · 18 篇报道</sub>
+1. [Anthropic 停用 Claude Desktop 隐藏设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>76 个来源 · 117 篇报道</sub>
+2. [特朗普拒签对华芯片管制法案，法案将自动生效](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>65 个来源 · 408 篇报道</sub>
+3. [OpenAI Codex Cloud 上线 iPhone/iPad 应用浏览器实时预览](<https://mmaihot.com/zh/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>34 个来源 · 43 篇报道</sub>
+4. [Google 披露 Gemini 4 Hydrogen 与 Carbon 代码遭窃](<https://mmaihot.com/zh/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>19 个来源 · 19 篇报道</sub>
+5. [美国防部将长鑫存储移出 1260H 涉军清单](<https://mmaihot.com/zh/story/4d243db0-1af0-4b72-9dea-8a7bc20d97d9>)　<sub>21 个来源 · 23 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>

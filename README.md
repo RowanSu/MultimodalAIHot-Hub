@@ -42,13 +42,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="trending"></a>
 
 <!-- trending:start -->
-### Top stories in the past 48 hours · 2026-12-29
+### Top stories in the past 48 hours · 2026-12-30
 
-1. [Anthropic Disables and Removes Claude Desktop Device Detection Module Umber Finch](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>63 sources · 86 reports</sub>
-2. [Trump refuses to sign the China chip-control bill, which will take effect automatically.](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>61 sources · 401 reports</sub>
-3. [OpenAI Codex Cloud launches real-time browser previews of iPhone/iPad apps.](<https://mmaihot.com/en/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>23 sources · 30 reports</sub>
-4. [Singapore charges Megaspeed: accused of conspiring to transfer 576 Nvidia servers](<https://mmaihot.com/en/story/9c015fc6-4d71-412b-a564-ec42bb96a8d5>)　<sub>27 sources · 49 reports</sub>
-5. [U.S. Defense Department removes ChangXin Memory from 1260H military-linked list](<https://mmaihot.com/en/story/4d243db0-1af0-4b72-9dea-8a7bc20d97d9>)　<sub>17 sources · 18 reports</sub>
+1. [Anthropic Disables Hidden Device Detection Module Umber Finch in Claude Desktop](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>76 sources · 117 reports</sub>
+2. [Trump refuses to sign the China chip-control bill, which will take effect automatically.](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>65 sources · 408 reports</sub>
+3. [OpenAI Codex Cloud launches real-time browser previews of iPhone/iPad apps.](<https://mmaihot.com/en/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>34 sources · 43 reports</sub>
+4. [Google discloses theft of Gemini 4 Hydrogen and Carbon code](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>19 sources · 19 reports</sub>
+5. [U.S. Defense Department removes ChangXin Memory from 1260H military-linked list](<https://mmaihot.com/en/story/4d243db0-1af0-4b72-9dea-8a7bc20d97d9>)　<sub>21 sources · 23 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
