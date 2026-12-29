@@ -1,5 +1,116 @@
 [
   {
+    "id": "arxiv:2612.40948",
+    "kind": "arxiv",
+    "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+    "titleZh": "SplatWorlds：基于3D Gaussian Splatting世界模型扩展视觉环境多样性以实现可泛化机器人操作",
+    "line": "提出基于3DGS世界模型的机器人数据引擎，通过解耦静态环境与动态交互高效扩展环境多样性，提升跨环境泛化。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.40948",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.102816+00:00",
+    "url": "https://arxiv.org/abs/2612.40948",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40948",
+    "authors": [
+      "Wenzhi He",
+      "Yang Li"
+    ],
+    "arxivId": "2612.40948",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40948",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:50.497Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "arxiv:2612.39884",
+    "kind": "arxiv",
+    "title": "SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining",
+    "titleZh": "SwiftRTC：无需重训练加速世界动作模型中的实时分块",
+    "line": "SwiftRTC通过自动识别动作无关上下文、冻结上下文VJP和跨步重叠，在不重训练条件下将世界动作模型的实时分块加速1.71至2.40倍，机器人抓取成功率从13.3%提升至86.7%。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.39884",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.34598+00:00",
+    "url": "https://arxiv.org/abs/2612.39884",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.39884",
+    "authors": [
+      "Jiaming Tan",
+      "Guodong Lv",
+      "Yixing Zhang",
+      "Xiangrui Wang",
+      "Daquan Zhou",
+      "Yuchao Yang",
+      "Yuqi Su"
+    ],
+    "arxivId": "2612.39884",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.39884",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:34.347Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
     "id": "arxiv:2612.41448",
     "kind": "arxiv",
     "title": "Motion World Models for Robot Control",

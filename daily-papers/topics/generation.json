@@ -1,5 +1,346 @@
 [
   {
+    "id": "arxiv:2612.41068",
+    "kind": "arxiv",
+    "title": "Plan Where You Can Predict: Continuous Visual Semantics for Video Generation",
+    "titleZh": "Plan Where You Can Predict: 用于视频生成的连续视觉语义",
+    "line": "Prax用多模态大语言模型自回归预测连续视觉token，直接条件化视频扩散Transformer，并通过通道瓶颈、HAS与TSA提升可预测性和时序一致性。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.41068",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.034965+00:00",
+    "url": "https://arxiv.org/abs/2612.41068",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.41068",
+    "authors": [
+      "Ye Tian",
+      "Chao Tang",
+      "Qingyu Shi",
+      "Wanggui He",
+      "Mushui Liu",
+      "Aixi Zhang",
+      "Jason Li",
+      "Hao Jiang",
+      "Yunhai Tong"
+    ],
+    "arxivId": "2612.41068",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.41068",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:52.928Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "arxiv:2612.41416",
+    "kind": "arxiv",
+    "title": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+    "titleZh": "VideoGEAR：视频生成与编辑模型是否遵循其指令的代数律？",
+    "line": "提出VideoGEAR基准，测试视频生成与编辑模型是否遵循指令代数律，发现10个开源模型均不可靠地遵循这些指令。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.41416",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T10:25:26.628776+00:00",
+    "url": "https://arxiv.org/abs/2612.41416",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.41416",
+    "authors": [
+      "Tafheem Ul Islam Malik",
+      "Iram Naseer",
+      "Tajamul Ashraf",
+      "Janibul Bashir"
+    ],
+    "arxivId": "2612.41416",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.41416",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T11:10:34.986Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "title:f2b73d623aa3b8367e0b202ad5581eb3410c9fd9b04f9652c34daa53c0b55fc8",
+    "kind": "arxiv",
+    "title": "Analyzing and Improving Training-Free Fast Sampling of Text-to-Image Diffusion Models",
+    "titleZh": "分析与改进文本到图像扩散模型的无训练快速采样",
+    "line": "论文系统分析无训练采样加速的设计空间，发现采样时间调度最关键，并基于Frenet-Serret公式提出TORS调度，在Flux.1-Dev和SD 3.5上10步生成高质量图像。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:59.19489+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3672.pdf",
+    "site": "https://mmaihot.com/papers/title%3Af2b73d623aa3b8367e0b202ad5581eb3410c9fd9b04f9652c34daa53c0b55fc8",
+    "authors": [
+      "Zhenyu Zhou",
+      "Defang Chen",
+      "Siwei Lyu",
+      "Chun Chen",
+      "Can Wang"
+    ],
+    "arxivId": "2603.00763",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3672.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.00763",
+        "likes": 6,
+        "views": 136,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T08:10:36.316Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.00763",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3672.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "github": {
+        "stars": 4,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:08:34.498Z",
+        "repository": "zju-pi/TORS"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.00763",
+        "upvotes": 0,
+        "observedAt": "2026-12-27T19:12:27.612Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "title:664477fbe01f522fbedc650b9558c2ae1538e8fba5082b0c591ee1fc1ee04298",
+    "kind": "conference",
+    "title": "Anchor Watermark: Robust Attribution for Diffusion-based Text-to-Audio Model",
+    "titleZh": "Anchor Watermark：面向扩散式文本到音频模型的鲁棒归属",
+    "line": "提出基于锚点反演优化的免训练水印框架，为扩散文本到音频模型实现鲁棒归属。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:28.446677+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40561",
+    "site": "https://mmaihot.com/papers/title%3A664477fbe01f522fbedc650b9558c2ae1538e8fba5082b0c591ee1fc1ee04298",
+    "authors": [
+      "Xianjin Rong",
+      "Donghui Hu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/40561",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-gen",
+        "zh": "音频生成",
+        "en": "Audio Generation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/40561",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "arxiv:2511.11692",
+    "kind": "arxiv",
+    "title": "AnchorDS: Anchoring Dynamic Sources for Semantically Consistent Text-to-3D Generation",
+    "titleZh": "AnchorDS：锚定动态源以实现语义一致的文本到3D生成",
+    "line": "将文本到3D优化重构为动态源到固定目标的映射，提出AnchorDS以图像条件锚定源分布，提升语义一致性与效率。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:08.047926+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38404",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.11692",
+    "authors": [
+      "Jiayin Zhu",
+      "Linlin Yang",
+      "Yicong Li",
+      "Angela Yao"
+    ],
+    "arxivId": "2511.11692",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38404",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.11692",
+        "likes": 5,
+        "views": 72,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-27T07:11:06.220Z"
+      },
+      "paperLinks": {
+        "arxivId": "2511.11692",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38404",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2511.11692",
+        "upvotes": 0,
+        "observedAt": "2026-12-27T10:15:04.455Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
     "id": "arxiv:2612.40984",
     "kind": "arxiv",
     "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",

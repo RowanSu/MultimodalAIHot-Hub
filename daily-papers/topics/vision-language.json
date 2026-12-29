@@ -1,5 +1,339 @@
 [
   {
+    "id": "arxiv:2612.40503",
+    "kind": "arxiv",
+    "title": "PlanePruner: Plane-Guided Visual Token Compression for 3D Spatial Reasoning",
+    "titleZh": "PlanePruner：面向3D空间推理的平面引导视觉Token压缩",
+    "line": "提出PlanePruner，利用平面结构先验压缩多视角视觉token，在VSI-Bench上以512个token达到47.02分。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.40503",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.225956+00:00",
+    "url": "https://arxiv.org/abs/2612.40503",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40503",
+    "authors": [
+      "Yu Zhou",
+      "Yuze He",
+      "Mengfei Xia",
+      "Sheng Ye",
+      "Changsong Lei",
+      "Kairui Wen",
+      "Shaocong Wang",
+      "Yong-Jin Liu"
+    ],
+    "arxivId": "2612.40503",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      },
+      {
+        "id": "multi-image",
+        "zh": "多图理解",
+        "en": "Multi-image"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40503",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:43.769Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "arxiv:2612.40649",
+    "kind": "arxiv",
+    "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+    "titleZh": "QSPrompt：面向视觉语言模型越狱防御的商谱软提示方法",
+    "line": "提出QSPrompt，通过商谱风险估计与自适应软提示生成，在三个VLM骨干上抵御多模态越狱攻击并保持良性效用。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.40649",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.168211+00:00",
+    "url": "https://arxiv.org/abs/2612.40649",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40649",
+    "authors": [
+      "Ziyang Dou",
+      "Ao Liu",
+      "Linjing Li",
+      "Haoran Ou",
+      "Beibei Li"
+    ],
+    "arxivId": "2612.40649",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40649",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:47.370Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "title:d310a96dccaa3e78bea986c768330acc45b1f6cc39f012e3bac52c6855b59f6e",
+    "kind": "conference",
+    "title": "An image is worth a thousand tasks: Verifiable Compositional Reasoning over Images for VLMs",
+    "titleZh": "一图胜千任：面向VLM的可验证图像组合推理",
+    "line": "提出CoVERS引擎，从可组合操作自动生成带逐步可验证真值的视觉推理题，并构建基准发现前沿VLM准确率随推理深度下降。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:44:00.823027+00:00",
+    "url": "https://openreview.net/pdf?id=4tXzMne4ZB",
+    "site": "https://mmaihot.com/papers/title%3Ad310a96dccaa3e78bea986c768330acc45b1f6cc39f012e3bac52c6855b59f6e",
+    "authors": [
+      "Arnas Uselis",
+      "Yujin Jeong",
+      "Yanpeng Zhao",
+      "Alexander Rubinstein",
+      "Seong Joon Oh",
+      "Yonatan Bitton",
+      "Paul Gavrikov"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=4tXzMne4ZB",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "arxiv:2508.04567",
+    "kind": "arxiv",
+    "title": "Analyzing and Mitigating Object Hallucination: A Training Bias Perspective",
+    "titleZh": "分析与缓解对象幻觉：训练偏差视角",
+    "line": "论文构建POPEv2基准揭示LVLM训练偏差导致对象幻觉，并提出仅更新LM head的Obliviate方法有效缓解。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:07.451905+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37594",
+    "site": "https://mmaihot.com/papers/arxiv%3A2508.04567",
+    "authors": [
+      "Yifan Li",
+      "Kun Zhou",
+      "Xin Zhao",
+      "Lei Fang",
+      "Jirong Wen"
+    ],
+    "arxivId": "2508.04567",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37594",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2508.04567",
+        "likes": 29,
+        "views": 216,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-27T07:11:15.931Z"
+      },
+      "paperLinks": {
+        "arxivId": "2508.04567",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37594",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2508.04567",
+        "upvotes": 0,
+        "observedAt": "2026-12-27T10:13:10.999Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "title:03e6e4d2a24eb882abc384fcf2d384267c2a0d9ca21da3c67eab031c9129af1f",
+    "kind": "conference",
+    "title": "Anchor-Final Self-Supervision Drives Hallucination-Aware Optimization in Large Vision-Language Models",
+    "titleZh": "Anchor-Final自监督驱动大视觉语言模型中的幻觉感知优化",
+    "line": "提出AFS框架，利用中间层与最终层预测差异对视觉描述token施加自监督，经GRPO优化减少LVLM幻觉。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:48.909115+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26ff/liu26ff.pdf",
+    "site": "https://mmaihot.com/papers/title%3A03e6e4d2a24eb882abc384fcf2d384267c2a0d9ca21da3c67eab031c9129af1f",
+    "authors": [
+      "Jiaxi Liu",
+      "Yifeng Yang",
+      "Xinbing Wang",
+      "Qinying Gu",
+      "Nanyang Ye"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26ff/liu26ff.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26ff/liu26ff.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 7,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:57:41.227Z",
+        "repository": "guavayew/AFS"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
     "id": "arxiv:2612.40579",
     "kind": "arxiv",
     "title": "MMedVLM-GR: A Task-Aware Group-Relative Optimization Framework for Medical Visual Question Answering and Radiology Report Generation",

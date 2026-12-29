@@ -92,162 +92,168 @@ node scripts/read-papers.mjs \
 <a id="papers"></a>
 
 <!-- spotlight:start -->
-## おすすめ論文 · 2026-12-28
+## おすすめ論文 · 2026-12-29
 
-論文 **30 本** · 8 分野 · 6 リポジトリ
+論文 **30 本** · 9 分野 · 5 リポジトリ
 
-**Motion World Models for Robot Control**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.41448>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.41448>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.41448>) Hot · #14</sub>
+**UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs**<br>
+<sub>[原文](<https://arxiv.org/abs/2612.40750>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40750>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.40750>) 12/28 · #15</sub>
 
-**AlphaGRPO: Unlocking Self-Reflective Multimodal Generation in Unified Multimodal Models via Decompositional Verifiable Reward**<br>
-<sub>[原文](<https://proceedings.mlr.press/v306/huang26bm.html>) · [英語で読む](<https://mmaihot.com/en/papers/title%3Ad44a0a23544bd3b078b944a248a389230c4c6982287e52d111cdb4c4a7601e1e>) · [GitHub](<https://github.com/huangrh99/AlphaGRPO>) ★ 86</sub>
+**RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents**<br>
+<sub>[原文](<https://arxiv.org/abs/2612.41437>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.41437>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.41437>) Hot · #13</sub>
 
-**Almieyar-Oryx- B loom B ench: A Bilingual Multimodal Benchmark for Cognitively Informed Evaluation of Vision-Language Models**<br>
-<sub>[原文](<https://aclanthology.org/2026.findings-acl.1416.pdf>) · [英語で読む](<https://mmaihot.com/en/papers/title%3A10e387d980ed08208382d67ea7b59e40fcc33d4aa54664fb3f15838379e8b2a1>) · [GitHub](<https://github.com/qcri/Almieyar-Oryx-BloomBench>) ★ 7</sub>
+**Anatomy of a Lie: A Multi-Stage Diagnostic Framework for Tracing Hallucinations in Vision-Language Models**<br>
+<sub>[原文](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7626.pdf>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2603.15557>) · [GitHub](<https://github.com/Lexiang-Xiong/CAD>) ★ 27</sub>
 
-[全 30 件](daily-papers/2026/2026-12-28.md) · [BibTeX](daily-papers/2026/2026-12-28.bib) · [JSON](daily-papers/2026/2026-12-28.json)
+[全 30 件](daily-papers/2026/2026-12-29.md) · [BibTeX](daily-papers/2026/2026-12-29.bib) · [JSON](daily-papers/2026/2026-12-29.json)
 <!-- spotlight:end -->
 
 <!-- papers:start -->
 ### 分野別に論文を読む
 
+<a id="picks-foundation"></a>
+
+#### 基礎研究 &nbsp; <sub>6 本 · 2 リポジトリ</sub>
+
+`01` **[UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs](<https://arxiv.org/abs/2612.40750>)**<br>
+<sub>Zihao He, Songhua Liu · arXiv 2612.40750 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40750>)</sub>
+
+`12` **[TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving](<https://arxiv.org/abs/2612.40534>)**<br>
+<sub>Jinyeong Lim et al. · arXiv 2612.40534 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40534>)</sub>
+
+`16` **[An Image Is Worth Ten Thousand Words: Verbose-Text Induction Attacks on VLMs](<https://aclanthology.org/2026.emnlp-main.1496.pdf>)**<br>
+<sub>Zhi Luo et al. · EMNLP 2026 · 2026-08-20 · [英語で読む](<https://mmaihot.com/en/papers/doi%3A10.18653%2F2026.emnlp-main.1496>)</sub>
+
+`17` **[An Inverse-Adversarial and Difficulty-Adaptive Robust Vision-Language Model](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1211.pdf>)**<br>
+<sub>Ruobing Xu et al. · ECCV 2026 · 2026-06-17 · [英語で読む](<https://mmaihot.com/en/papers/title%3Ac62c73eef6572ac7349673223bcdac063c7f4a5d7b0a1c5499a1d7048f8e8a76>)</sub>
+
+`25` **[Anatomy of a Lie: A Multi-Stage Diagnostic Framework for Tracing Hallucinations in Vision-Language Models](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7626.pdf>)**<br>
+<sub>Lexiang Xiong et al. · ECCV 2026 · 2026-06-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2603.15557>) · [GitHub ★&nbsp;27](<https://github.com/Lexiang-Xiong/CAD>)</sub>
+
+`28` **[Anchor-Guided Gradient Alignment for Incomplete Multimodal Learning](<https://openaccess.thecvf.com/content/CVPR2026/papers/Guan_Anchor-Guided_Gradient_Alignment_for_Incomplete_Multimodal_Learning_CVPR_2026_paper.pdf>)**<br>
+<sub>Guan, Zhi-Hao et al. · CVPR 2026 · 2026-02-20 · [英語で読む](<https://mmaihot.com/en/papers/title%3Ab569cda4b01c59db09e4d1e05a998a7522d1f66810731043007d0e42013c44c1>) · [GitHub](<https://github.com/guanzh1997/CVPR26-ANGA>)</sub>
+
+[この分野の論文 ↗](https://mmaihot.com/en/papers?direction=foundation)
+
+<a id="picks-generation"></a>
+
+#### 生成と 3D &nbsp; <sub>5 本 · 1 リポジトリ</sub>
+
+`02` **[Plan Where You Can Predict: Continuous Visual Semantics for Video Generation](<https://arxiv.org/abs/2612.41068>)**<br>
+<sub>Ye Tian et al. · arXiv 2612.41068 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.41068>)</sub>
+
+`14` **[VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?](<https://arxiv.org/abs/2612.41416>)**<br>
+<sub>Tafheem Ul Islam Malik et al. · arXiv 2612.41416 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.41416>)</sub>
+
+`20` **[Analyzing and Improving Training-Free Fast Sampling of Text-to-Image Diffusion Models](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3672.pdf>)**<br>
+<sub>Zhenyu Zhou et al. · ECCV 2026 · 2026-06-17 · [英語で読む](<https://mmaihot.com/en/papers/title%3Af2b73d623aa3b8367e0b202ad5581eb3410c9fd9b04f9652c34daa53c0b55fc8>) · [GitHub ★&nbsp;4](<https://github.com/zju-pi/TORS>)</sub>
+
+`26` **[Anchor Watermark: Robust Attribution for Diffusion-based Text-to-Audio Model](<https://ojs.aaai.org/index.php/AAAI/article/view/40561>)**<br>
+<sub>Xianjin Rong, Donghui Hu · AAAI 2026 · 2025-11-08 · [英語で読む](<https://mmaihot.com/en/papers/title%3A664477fbe01f522fbedc650b9558c2ae1538e8fba5082b0c591ee1fc1ee04298>)</sub>
+
+`29` **[AnchorDS: Anchoring Dynamic Sources for Semantically Consistent Text-to-3D Generation](<https://ojs.aaai.org/index.php/AAAI/article/view/38404>)**<br>
+<sub>Jiayin Zhu et al. · AAAI 2026 · 2025-11-08 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2511.11692>)</sub>
+
+[この分野の論文 ↗](https://mmaihot.com/en/papers?direction=generation)
+
 <a id="picks-vision-language"></a>
 
-#### 画像と言語 &nbsp; <sub>7 本</sub>
+#### 画像と言語 &nbsp; <sub>5 本 · 1 リポジトリ</sub>
 
-`03` **[MMedVLM-GR: A Task-Aware Group-Relative Optimization Framework for Medical Visual Question Answering and Radiology Report Generation](<https://arxiv.org/abs/2612.40579>)**<br>
-<sub>Haichao Du et al. · arXiv 2612.40579 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40579>)</sub>
+`03` **[PlanePruner: Plane-Guided Visual Token Compression for 3D Spatial Reasoning](<https://arxiv.org/abs/2612.40503>)**<br>
+<sub>Yu Zhou et al. · arXiv 2612.40503 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40503>)</sub>
 
-`04` **[Measure, Then Decide: Small Vision-Language Models for Reading Charts](<https://arxiv.org/abs/2612.40490>)**<br>
-<sub>Rishabh Upadhyay · arXiv 2612.40490 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40490>)</sub>
+`05` **[QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models](<https://arxiv.org/abs/2612.40649>)**<br>
+<sub>Ziyang Dou et al. · arXiv 2612.40649 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40649>)</sub>
 
-`05` **[MedScissor: Towards General and Efficient Medical Image Understanding with Vision-Language Models](<https://arxiv.org/abs/2612.40296>)**<br>
-<sub>Junxi Wang et al. · arXiv 2612.40296 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40296>)</sub>
+`18` **[An image is worth a thousand tasks: Verifiable Compositional Reasoning over Images for VLMs](<https://openreview.net/pdf?id=4tXzMne4ZB>)**<br>
+<sub>Arnas Uselis et al. · NeurIPS 2026 · 2026-09-24 · [英語で読む](<https://mmaihot.com/en/papers/title%3Ad310a96dccaa3e78bea986c768330acc45b1f6cc39f012e3bac52c6855b59f6e>)</sub>
 
-`07` **[Mobius: Bridging Mutual Supervision and Compensation between LVLMs and SAMs for Trustworthy Medical Vision-Language Systems](<https://arxiv.org/abs/2612.40858>)**<br>
-<sub>Xiao Song et al. · arXiv 2612.40858 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40858>)</sub>
+`22` **[Analyzing and Mitigating Object Hallucination: A Training Bias Perspective](<https://ojs.aaai.org/index.php/AAAI/article/view/37594>)**<br>
+<sub>Yifan Li et al. · AAAI 2026 · 2025-11-08 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2508.04567>)</sub>
 
-`09` **[MulGeCa: Anchoring Scattered Semantic Representations to Physical Entities](<https://arxiv.org/abs/2612.40363>)**<br>
-<sub>Sicen Guo et al. · arXiv 2612.40363 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40363>)</sub>
-
-`15` **[Physical-Semantic Guided Underwater Image Enhancement via Label-Free Transmission Estimation](<https://arxiv.org/abs/2612.40838>)**<br>
-<sub>Ying Zhang et al. · arXiv 2612.40838 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40838>)</sub>
-
-`27` **[An Empirical Study of VLM Pipelines for Long-Document QA](<https://aclanthology.org/2026.emnlp-industry.141.pdf>)**<br>
-<sub>Kenan E. Ak et al. · EMNLP 2026 · 2026-08-20 · [英語で読む](<https://mmaihot.com/en/papers/doi%3A10.18653%2F2026.emnlp-industry.141>)</sub>
+`27` **[Anchor-Final Self-Supervision Drives Hallucination-Aware Optimization in Large Vision-Language Models](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26ff/liu26ff.pdf>)**<br>
+<sub>Jiaxi Liu et al. · ICML 2026 · 2026-04-30 · [英語で読む](<https://mmaihot.com/en/papers/title%3A03e6e4d2a24eb882abc384fcf2d384267c2a0d9ca21da3c67eab031c9129af1f>) · [GitHub ★&nbsp;7](<https://github.com/guavayew/AFS>)</sub>
 
 [この分野の論文 ↗](https://mmaihot.com/en/papers?direction=vision-language)
 
 <a id="picks-embodied"></a>
 
-#### 空間理解と身体性 &nbsp; <sub>6 本 · 1 リポジトリ</sub>
+#### 空間理解と身体性 &nbsp; <sub>4 本</sub>
 
-`02` **[MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs](<https://arxiv.org/abs/2612.41128>)**<br>
-<sub>Yifan Chang et al. · arXiv 2612.41128 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.41128>)</sub>
+`04` **[Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving](<https://arxiv.org/abs/2612.40282>)**<br>
+<sub>Xin Li, Changmook Kang · arXiv 2612.40282 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40282>)</sub>
 
-`10` **[NetScribe: Learning to Write Robot Policy Networks from Expert Networks](<https://arxiv.org/abs/2612.40615>)**<br>
-<sub>Wenzhen Li et al. · arXiv 2612.40615 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40615>)</sub>
+`06` **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](<https://arxiv.org/abs/2612.41437>)**<br>
+<sub>Zhexuan Xu et al. · arXiv 2612.41437 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.41437>)</sub>
 
-`14` **[PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction](<https://arxiv.org/abs/2612.40650>)**<br>
-<sub>Jing Ou et al. · arXiv 2612.40650 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40650>)</sub>
+`09` **[SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models](<https://arxiv.org/abs/2612.40558>)**<br>
+<sub>Bo Yin et al. · arXiv 2612.40558 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40558>)</sub>
 
-`17` **[All-day Multi-scenes Lifelong Vision-and-Language Navigation with Tucker Adaptation](<https://openreview.net/pdf?id=qSak1Hjfdq>)**<br>
-<sub>Xudong Wang et al. · ICLR 2026 · 2026-01-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2603.14276>)</sub>
-
-`20` **[Allocentric Perceiver: Disentangling Allocentric Reasoning from Egocentric Visual Priors via Frame Instantiation](<https://openreview.net/pdf?id=IchiIZiHVH>)**<br>
-<sub>Hengyi Wang et al. · NeurIPS 2026 · 2026-09-24 · [英語で読む](<https://mmaihot.com/en/papers/title%3A33ea7f124e372b137ba45fb6a30682edb7051c579643489f0792f2acf5a19c20>)</sub>
-
-`25` **[AmbiRefer3D: 3D Visual Grounding with Referential Ambiguity](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhu26y/zhu26y.pdf>)**<br>
-<sub>Rongjiang Zhu et al. · ICML 2026 · 2026-04-30 · [英語で読む](<https://mmaihot.com/en/papers/title%3A295266aa24427243991f840991750f6f3fe36993343d5744b63d47653f590d56>) · [GitHub ★&nbsp;2](<https://github.com/yearnallover/AmbiRefer3D>)</sub>
+`15` **[Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion](<https://arxiv.org/abs/2612.40013>)**<br>
+<sub>Kai Pei et al. · arXiv 2612.40013 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40013>)</sub>
 
 [この分野の論文 ↗](https://mmaihot.com/en/papers?direction=embodied)
 
-<a id="picks-generation"></a>
-
-#### 生成と 3D &nbsp; <sub>6 本 · 3 リポジトリ</sub>
-
-`12` **[OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL](<https://arxiv.org/abs/2612.40984>)**<br>
-<sub>Hongyi Fu et al. · arXiv 2612.40984 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40984>)</sub>
-
-`16` **[Alignment-Guided Score Matching for Text-to-Image Alignment in Diffusion Models](<https://proceedings.mlr.press/v306/lee26k.html>)**<br>
-<sub>Jaa-Yeon Lee et al. · ICML 2026 · 2026-04-30 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2605.30038>) · [GitHub ★&nbsp;36](<https://github.com/jaayeon/AGSM>)</sub>
-
-`18` **[All-in-One Slider for Attribute Manipulation in Diffusion Models](<https://openaccess.thecvf.com/content/CVPR2026/papers/Ye_All-in-One_Slider_for_Attribute_Manipulation_in_Diffusion_Models_CVPR_2026_paper.pdf>)**<br>
-<sub>Weixin Ye et al. · CVPR 2026 · 2026-02-20 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2508.19195>)</sub>
-
-`19` **[Alleviating Sparse Rewards by Modeling Step-Wise and Long-Term Sampling Effects in Flow-Based GRPO](<https://proceedings.mlr.press/v306/tong26h.html>)**<br>
-<sub>Yunze Tong et al. · ICML 2026 · 2026-04-30 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2602.06422>) · [GitHub ★&nbsp;28](<https://github.com/YunzeTong/TurningPoint-GRPO>)</sub>
-
-`22` **[AlphaGRPO: Unlocking Self-Reflective Multimodal Generation in Unified Multimodal Models via Decompositional Verifiable Reward](<https://proceedings.mlr.press/v306/huang26bm.html>)**<br>
-<sub>Runhui Huang et al. · ICML 2026 · 2026-04-30 · [英語で読む](<https://mmaihot.com/en/papers/title%3Ad44a0a23544bd3b078b944a248a389230c4c6982287e52d111cdb4c4a7601e1e>) · [GitHub ★&nbsp;86](<https://github.com/huangrh99/AlphaGRPO>)</sub>
-
-`24` **[Alterbute: Editing Intrinsic Attributes of Objects in Images](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/reiss26a/reiss26a.pdf>)**<br>
-<sub>Tal Reiss et al. · ICML 2026 · 2026-04-30 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2601.10714>)</sub>
-
-[この分野の論文 ↗](https://mmaihot.com/en/papers?direction=generation)
-
-<a id="picks-foundation"></a>
-
-#### 基礎研究 &nbsp; <sub>4 本 · 1 リポジトリ</sub>
-
-`01` **[LiveDraft: Speculative Revision for Streaming Vision-Language Inference](<https://arxiv.org/abs/2612.40183>)**<br>
-<sub>Pengan Chen et al. · arXiv 2612.40183 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40183>)</sub>
-
-`06` **[Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning](<https://arxiv.org/abs/2612.40043>)**<br>
-<sub>Renat Sergazinov et al. · arXiv 2612.40043 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40043>)</sub>
-
-`21` **[Almieyar-Oryx- B loom B ench: A Bilingual Multimodal Benchmark for Cognitively Informed Evaluation of Vision-Language Models](<https://aclanthology.org/2026.findings-acl.1416.pdf>)**<br>
-<sub>Mohammad Mahdi Abootorabi et al. · ACL 2026 · 2026-04-04 · [英語で読む](<https://mmaihot.com/en/papers/title%3A10e387d980ed08208382d67ea7b59e40fcc33d4aa54664fb3f15838379e8b2a1>) · [GitHub ★&nbsp;7](<https://github.com/qcri/Almieyar-Oryx-BloomBench>)</sub>
-
-`30` **[An Image Is Worth Ten Thousand Words: Verbose-Text Induction Attacks on VLM s](<https://aclanthology.org/2026.emnlp-main.1496.pdf>)**<br>
-<sub>Zhi Luo et al. · EMNLP 2026 · 2026-08-20 · [英語で読む](<https://mmaihot.com/en/papers/title%3A2881c613aff3518ed4953a78949fc680e8d0e6d29db99be684aec479f958f156>)</sub>
-
-[この分野の論文 ↗](https://mmaihot.com/en/papers?direction=foundation)
-
-<a id="picks-world-model"></a>
-
-#### 世界モデル &nbsp; <sub>3 本</sub>
-
-`08` **[Motion World Models for Robot Control](<https://arxiv.org/abs/2612.41448>)**<br>
-<sub>Xiang Li et al. · arXiv 2612.41448 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.41448>)</sub>
-
-`11` **[ORIGIN-0: Embracing Action-Centric Physical AI Pretraining](<https://arxiv.org/abs/2612.40796>)**<br>
-<sub>Zikang Zhou et al. · arXiv 2612.40796 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40796>)</sub>
-
-`26` **[AmbiguousWorld: Benchmarking and Resolving Ambiguous Instructions in Video World Models](<https://openreview.net/pdf?id=5ORWSQZFqy>)**<br>
-<sub>Bo Wang et al. · NeurIPS 2026 · 2026-09-24 · [英語で読む](<https://mmaihot.com/en/papers/title%3A7dffb15c30ba8dedd2af4f8a01fd1b126cb6d002b362d441a7ef8b7358912412>)</sub>
-
-[この分野の論文 ↗](https://mmaihot.com/en/papers?direction=world-model)
-
-<a id="picks-video"></a>
-
-#### 動画理解 &nbsp; <sub>2 本 · 1 リポジトリ</sub>
-
-`28` **[An Empirical Study on How Video-LLMs Answer Video Questions](<https://openaccess.thecvf.com/content/CVPR2026/papers/Gou_An_Empirical_Study_on_How_Video-LLMs_Answer_Video_Questions_CVPR_2026_paper.pdf>)**<br>
-<sub>Chenhui Gou et al. · CVPR 2026 · 2026-02-20 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2508.15360>)</sub>
-
-`29` **[An Evidence Framework for Event-Grounded Multimodal Retrieval and Video Question Answering](<https://2026.acmmm.org/site/technical-programme.html#:~:text=An%20Evidence%20Framework%20for%20Event-Grounded%20Multimodal%20Retrieval%20and%20Video%20Question%20Answering>)**<br>
-<sub>Hongkang Yuan et al. · ACM MM 2026 · 2026-07-09 · [英語で読む](<https://mmaihot.com/en/papers/title%3A04c147d9b65dcd646692acc070c29f83a79d447616dea26e95dc7d8b7812e40a>) · [GitHub](<https://github.com/LatitudeLongitude/event-grounded-mr-and-vqa>)</sub>
-
-[この分野の論文 ↗](https://mmaihot.com/en/papers?direction=video)
-
 <a id="picks-agent"></a>
 
-#### エージェント &nbsp; <sub>1 本</sub>
+#### エージェント &nbsp; <sub>3 本</sub>
 
-`13` **[OphENV: Do VLM Agents Selectively Rely on Real, Imperfect Ophthalmic Diagnostic Tools?](<https://arxiv.org/abs/2612.40861>)**<br>
-<sub>Zhuo Deng et al. · arXiv 2612.40861 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40861>)</sub>
+`07` **[Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections](<https://arxiv.org/abs/2612.41273>)**<br>
+<sub>Jiho Choi et al. · arXiv 2612.41273 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.41273>)</sub>
+
+`11` **[Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction](<https://arxiv.org/abs/2612.40543>)**<br>
+<sub>Mengze Hong et al. · arXiv 2612.40543 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40543>)</sub>
+
+`30` **[AnchorGUI: Asymmetric Memory for Dual-Scale Learning in GUI Navigation](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5286.pdf>)**<br>
+<sub>Shengjie Jin et al. · ECCV 2026 · 2026-06-17 · [英語で読む](<https://mmaihot.com/en/papers/title%3A56e7d92cfed5e971f42f6c779e6b83056155d69993df5a3bb0da554864d440f5>)</sub>
 
 [この分野の論文 ↗](https://mmaihot.com/en/papers?direction=agent)
 
 <a id="picks-interdisciplinary"></a>
 
-#### 学際研究 &nbsp; <sub>1 本</sub>
+#### 学際研究 &nbsp; <sub>3 本</sub>
 
-`23` **[AlphaRad: Grounded Zero-Shot Classification in Chest Radiology via α-Corrected Binary Cross Entropy and Factorized Latent Supervision](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1341.pdf>)**<br>
-<sub>Jianzhong You et al. · ECCV 2026 · 2026-06-17 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2609.01757>)</sub>
+`21` **[Analyzing and Mitigating Cross-Lingual Degradation in Multilingual Medical VQA](<https://aclanthology.org/2026.emnlp-main.920.pdf>)**<br>
+<sub>Jingbo Wang et al. · EMNLP 2026 · 2026-08-20 · [英語で読む](<https://mmaihot.com/en/papers/title%3A649d7a2dafc740529ea09cdc94b003d1eea5990477a6d8b085a5acf5e1370e7e>)</sub>
+
+`23` **[Anatomical Knowledge-Guided Semantic Conditioning for Medical Referring Expression Segmentation](<https://2026.acmmm.org/site/technical-programme.html#:~:text=Anatomical%20Knowledge-Guided%20Semantic%20Conditioning%20for%20Medical%20Referring%20Expression%20Segmentation>)**<br>
+<sub>Ruiyang Li et al. · ACM MM 2026 · 2026-07-09 · [英語で読む](<https://mmaihot.com/en/papers/title%3A0f3b7cef618f12140f5e523a37c27ff4809101ad748ee77a94ad74400e0fe851>)</sub>
+
+`24` **[Anatomical Region-Guided Contrastive Decoding: A Plug-and-Play Strategy for Mitigating Hallucinations in Medical VLMs](<https://ojs.aaai.org/index.php/AAAI/article/view/37620>)**<br>
+<sub>Xiao Liang et al. · AAAI 2026 · 2025-11-08 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2512.17189>)</sub>
 
 [この分野の論文 ↗](https://mmaihot.com/en/papers?direction=interdisciplinary)
+
+<a id="picks-world-model"></a>
+
+#### 世界モデル &nbsp; <sub>2 本</sub>
+
+`08` **[SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](<https://arxiv.org/abs/2612.40948>)**<br>
+<sub>Wenzhi He, Yang Li · arXiv 2612.40948 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40948>)</sub>
+
+`10` **[SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining](<https://arxiv.org/abs/2612.39884>)**<br>
+<sub>Jiaming Tan et al. · arXiv 2612.39884 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.39884>)</sub>
+
+[この分野の論文 ↗](https://mmaihot.com/en/papers?direction=world-model)
+
+<a id="picks-video"></a>
+
+#### 動画理解 &nbsp; <sub>1 本</sub>
+
+`13` **[Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding](<https://arxiv.org/abs/2612.41065>)**<br>
+<sub>Ao Li et al. · arXiv 2612.41065 · 2026-12-25 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.41065>)</sub>
+
+[この分野の論文 ↗](https://mmaihot.com/en/papers?direction=video)
+
+<a id="picks-audio"></a>
+
+#### 音声・音響 &nbsp; <sub>1 本 · 1 リポジトリ</sub>
+
+`19` **[Analyzing Reasoning Shifts in Audio Deepfake Detection Under Adversarial Attacks](<https://aclanthology.org/2026.findings-emnlp.739.pdf>)**<br>
+<sub>Binh Nguyen et al. · EMNLP 2026 · 2026-08-20 · [英語で読む](<https://mmaihot.com/en/papers/title%3A7dd35e6d55eb5586076b11c8058d995c11b87ea3abd44ac6d477856417bc455a>) · [GitHub ★&nbsp;1](<https://github.com/nqbinh17/sara_reasoning_shifts>)</sub>
+
+[この分野の論文 ↗](https://mmaihot.com/en/papers?direction=audio)
 
 <sub>同じ原文は一覧の番号を残してまとめています。日付は arXiv の告知日または採択日です。順位とスター数は収録時点の値です。</sub>
 <!-- papers:end -->

@@ -1,5 +1,231 @@
 [
   {
+    "id": "arxiv:2612.41273",
+    "kind": "arxiv",
+    "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+    "titleZh": "通过动作级先验修正实现驾驶VLA的自进化智能体验证",
+    "line": "提出TestDrive自进化验证智能体，利用观测驾驶结果学习动作级先验修正，自适应选择仿真实验并跨会话复用修正，在两个基准上超越最强基线2.6至6.2个百分点。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.41273",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:26.89964+00:00",
+    "url": "https://arxiv.org/abs/2612.41273",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.41273",
+    "authors": [
+      "Jiho Choi",
+      "Vijay Kumar BG",
+      "Sparsh Garg",
+      "Hyunjung Shim",
+      "Manmohan Chandraker",
+      "Abhishek Aich"
+    ],
+    "arxivId": "2612.41273",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      },
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.41273",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T06:10:29.912Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "arxiv:2612.40543",
+    "kind": "arxiv",
+    "title": "Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction",
+    "titleZh": "Tango-Realtime：将基于轮次的模型适配为全双工流式交互",
+    "line": "提出双分支协议与四阶段数据管线，将轮次模型适配为全双工音视频交互模型，在多个基准上超越Qwen与Gemini。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.40543",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.216994+00:00",
+    "url": "https://arxiv.org/abs/2612.40543",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40543",
+    "authors": [
+      "Mengze Hong",
+      "Brian Li",
+      "Hongyu Shan",
+      "Ethan Liu",
+      "Liang Zhu",
+      "Aaron Zecheng Qiu",
+      "Minlong Peng",
+      "Xianjie Wu",
+      "Chengzhi Wang",
+      "Zhanghao Hu",
+      "Jiawei Zhou",
+      "Robin Zhou",
+      "Jessica Zhang",
+      "Yuansong Wang",
+      "Tao Huang",
+      "Yulong Zhang",
+      "Yufei Xu",
+      "Jing Zhang",
+      "Lin Gui",
+      "Di Liang",
+      "Haoran Huang"
+    ],
+    "arxivId": "2612.40543",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "voice-agent",
+        "zh": "语音Agent",
+        "en": "Voice Agents"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40543",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:44.399Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "title:56e7d92cfed5e971f42f6c779e6b83056155d69993df5a3bb0da554864d440f5",
+    "kind": "arxiv",
+    "title": "AnchorGUI: Asymmetric Memory for Dual-Scale Learning in GUI Navigation",
+    "titleZh": "AnchorGUI：面向GUI导航双尺度学习的非对称记忆",
+    "line": "提出认知状态锚点驱动的非对称记忆框架，在GUI导航中实现单次纠错与跨尝试经验蒸馏。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T10:06:30.532051+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5286.pdf",
+    "site": "https://mmaihot.com/papers/title%3A56e7d92cfed5e971f42f6c779e6b83056155d69993df5a3bb0da554864d440f5",
+    "authors": [
+      "Shengjie Jin",
+      "Zelong Sun",
+      "Hengbo Xu",
+      "Yanbiao Ma",
+      "Zhiwu Lu"
+    ],
+    "arxivId": "2609.15457",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5286.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2609.15457",
+        "likes": 21,
+        "views": 179,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-13T21:11:36.949Z"
+      },
+      "paperLinks": {
+        "arxivId": "2609.15457",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5286.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2609.15457",
+        "upvotes": 0,
+        "observedAt": "2026-12-27T22:46:12.537Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
     "id": "arxiv:2612.40861",
     "kind": "arxiv",
     "title": "OphENV: Do VLM Agents Selectively Rely on Real, Imperfect Ophthalmic Diagnostic Tools?",

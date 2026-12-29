@@ -1,5 +1,76 @@
 [
   {
+    "id": "title:7dd35e6d55eb5586076b11c8058d995c11b87ea3abd44ac6d477856417bc455a",
+    "kind": "conference",
+    "title": "Analyzing Reasoning Shifts in Audio Deepfake Detection Under Adversarial Attacks",
+    "titleZh": "分析对抗攻击下音频深度伪造检测中的推理漂移",
+    "line": "提出SARA诊断框架，评估五个音频语言模型在对抗攻击下声学感知与推理-判定一致性，并据此构建检测扰动音频的二级防御。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:32.863693+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.739.pdf",
+    "site": "https://mmaihot.com/papers/title%3A7dd35e6d55eb5586076b11c8058d995c11b87ea3abd44ac6d477856417bc455a",
+    "authors": [
+      "Binh Nguyen",
+      "Charles Fleming",
+      "Thai Le"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.739.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.739.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:03:53.139Z",
+        "repository": "nqbinh17/sara_reasoning_shifts"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
     "id": "arxiv:2612.40611",
     "kind": "arxiv",
     "title": "Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting",

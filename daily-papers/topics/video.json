@@ -1,5 +1,68 @@
 [
   {
+    "id": "arxiv:2612.41065",
+    "kind": "arxiv",
+    "title": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding",
+    "titleZh": "将采样不确定性转化为基于多模态大语言模型的视频时序定位风险保证",
+    "line": "提出免训练框架ConfTG，利用多模态大语言模型多次采样的时间戳分布估计边界偏差，通过保形风险控制为视频时序定位提供有限样本风险保证。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.41065",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.042531+00:00",
+    "url": "https://arxiv.org/abs/2612.41065",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.41065",
+    "authors": [
+      "Ao Li",
+      "Yongxin Ge",
+      "Huijun Liu",
+      "Shuanghong Huang",
+      "Heng Zhao",
+      "Joey Tianyi Zhou"
+    ],
+    "arxivId": "2612.41065",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.41065",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:52.558Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
     "id": "arxiv:2508.15360",
     "kind": "arxiv",
     "title": "An Empirical Study on How Video-LLMs Answer Video Questions",

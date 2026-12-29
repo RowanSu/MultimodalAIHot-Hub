@@ -1,5 +1,420 @@
 [
   {
+    "id": "arxiv:2612.40750",
+    "kind": "arxiv",
+    "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+    "titleZh": "UniLatent：跨异构图像与视频VAE的可扩展潜空间对齐",
+    "line": "提出统一潜空间对齐框架UniLatent，实现跨13种VAE的像素无关互操作，存储缩减3.14倍，视频加速最高4.12倍。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.40750",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.139872+00:00",
+    "url": "https://arxiv.org/abs/2612.40750",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40750",
+    "authors": [
+      "Zihao He",
+      "Songhua Liu"
+    ],
+    "arxivId": "2612.40750",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40750",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:48.677Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-28",
+          "rank": 15,
+          "upvotes": 2,
+          "observedAt": "2026-12-29T00:41:18.663Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.40750",
+        "upvotes": 2,
+        "observedAt": "2026-12-29T00:41:18.663Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "arxiv:2612.40534",
+    "kind": "arxiv",
+    "title": "TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving",
+    "titleZh": "TokenBox：复用视觉token实现快速高效的VLM服务",
+    "line": "提出TokenBox系统，将视觉token与KV cache协同存储与管理，在视频VLM服务中显著降低首token延迟并提升吞吐。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.40534",
+    "date": "2026-12-25",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-25T04:25:27.221751+00:00",
+    "url": "https://arxiv.org/abs/2612.40534",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.40534",
+    "authors": [
+      "Jinyeong Lim",
+      "Yunheon Lee",
+      "Hwijoon Lim",
+      "Sungjae Chung",
+      "Dongsu Han",
+      "Jaehong Kim"
+    ],
+    "arxivId": "2612.40534",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.40534",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T05:10:44.101Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "doi:10.18653/2026.emnlp-main.1496",
+    "kind": "conference",
+    "title": "An Image Is Worth Ten Thousand Words: Verbose-Text Induction Attacks on VLMs",
+    "titleZh": "一图胜万言：针对VLM的冗长文本诱导攻击",
+    "line": "提出灰盒冗长文本诱导攻击VTIA，通过强化学习搜索对抗提示并优化视觉扰动，使VLM生成冗长输出。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:23.546196+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.1496.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2F2026.emnlp-main.1496",
+    "authors": [
+      "Zhi Luo",
+      "Zenghui Yuan",
+      "Daizong Liu",
+      "Wenqi Wei",
+      "Pan Zhou"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.1496.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1496.pdf"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "title:c62c73eef6572ac7349673223bcdac063c7f4a5d7b0a1c5499a1d7048f8e8a76",
+    "kind": "conference",
+    "title": "An Inverse-Adversarial and Difficulty-Adaptive Robust Vision-Language Model",
+    "titleZh": "一种逆对抗与难度自适应的鲁棒视觉语言模型",
+    "line": "提出IADA-RVLM，联合对抗与逆对抗样本并动态融合通用与专用知识，提升少样本分类鲁棒性与泛化性的权衡。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:05.722248+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1211.pdf",
+    "site": "https://mmaihot.com/papers/title%3Ac62c73eef6572ac7349673223bcdac063c7f4a5d7b0a1c5499a1d7048f8e8a76",
+    "authors": [
+      "Ruobing Xu",
+      "Junhao Dong",
+      "Xiaohua Xie"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1211.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1211.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "arxiv:2603.15557",
+    "kind": "arxiv",
+    "title": "Anatomy of a Lie: A Multi-Stage Diagnostic Framework for Tracing Hallucinations in Vision-Language Models",
+    "titleZh": "谎言的解剖：追踪视觉语言模型幻觉的多阶段诊断框架",
+    "line": "提出将VLM幻觉视为认知轨迹病理的多阶段诊断框架，用信息论探针实现几何异常检测，在多个基准上达到最优。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:18.299592+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7626.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.15557",
+    "authors": [
+      "Lexiang Xiong",
+      "Qi Li",
+      "Jingwen Ye",
+      "Xinchao Wang"
+    ],
+    "arxivId": "2603.15557",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7626.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.15557",
+        "likes": 9,
+        "views": 63,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T06:10:47.485Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.15557",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7626.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "github": {
+        "stars": 27,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:58:55.787Z",
+        "repository": "Lexiang-Xiong/CAD"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.15557",
+        "upvotes": 29,
+        "observedAt": "2026-12-27T22:11:05.416Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "title:b569cda4b01c59db09e4d1e05a998a7522d1f66810731043007d0e42013c44c1",
+    "kind": "conference",
+    "title": "Anchor-Guided Gradient Alignment for Incomplete Multimodal Learning",
+    "titleZh": "锚引导梯度对齐用于不完整多模态学习",
+    "line": "提出锚引导梯度对齐框架ANGA，通过检索重建缺失模态并缓解优化不平衡，提升不完整多模态学习性能。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:20.315616+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Guan_Anchor-Guided_Gradient_Alignment_for_Incomplete_Multimodal_Learning_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3Ab569cda4b01c59db09e4d1e05a998a7522d1f66810731043007d0e42013c44c1",
+    "authors": [
+      "Guan, Zhi-Hao",
+      "Huang, Longfei",
+      "Yang, Yang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Guan_Anchor-Guided_Gradient_Alignment_for_Incomplete_Multimodal_Learning_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Guan_Anchor-Guided_Gradient_Alignment_for_Incomplete_Multimodal_Learning_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:39:23.224Z",
+        "repository": "guanzh1997/CVPR26-ANGA"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
     "id": "arxiv:2612.40183",
     "kind": "arxiv",
     "title": "LiveDraft: Speculative Revision for Streaming Vision-Language Inference",

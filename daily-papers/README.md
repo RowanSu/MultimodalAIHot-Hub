@@ -1,6 +1,6 @@
 # Multimodal AI HOT · 每日论文
 
-**28 期 · 804 条推荐**　[本期速读](../README.zh.md#papers) · [按推荐日下载](#dates) · [arXiv 公告日归档](../papers/README.md)
+**29 期 · 834 条推荐**　[本期速读](../README.zh.md#papers) · [按推荐日下载](#dates) · [arXiv 公告日归档](../papers/README.md)
 
 <a id="topics"></a>
 
@@ -8,79 +8,79 @@
 
 各方向列出最近推荐的 3 篇不同原文。点击标题读论文，点击 JSON 获取该方向的全部记录。
 
-[通用研究](#topic-foundation) · [空间具身](#topic-embodied) · [图文理解](#topic-vision-language) · [世界模型](#topic-world-model) · [生成与 3D 建模](#topic-generation) · [Agent](#topic-agent) · [交叉学科](#topic-interdisciplinary) · [视频理解](#topic-video) · [音频语音](#topic-audio)
+[通用研究](#topic-foundation) · [生成与 3D 建模](#topic-generation) · [图文理解](#topic-vision-language) · [空间具身](#topic-embodied) · [Agent](#topic-agent) · [世界模型](#topic-world-model) · [视频理解](#topic-video) · [音频语音](#topic-audio) · [交叉学科](#topic-interdisciplinary)
 
 <a id="topic-foundation"></a>
 
-### 通用研究　<sub>[129 条 · JSON](topics/foundation.json)</sub>
+### 通用研究　<sub>[135 条 · JSON](topics/foundation.json)</sub>
 
-- 2026-12-28 · [LiveDraft：面向流式视觉语言推理的推测式修订](<https://arxiv.org/abs/2612.40183>)
-- 2026-12-28 · [Mixing Beats Cross-Fitting: 多视图集成用于多模态表格学习](<https://arxiv.org/abs/2612.40043>)
-- 2026-12-28 · [Almieyar-Oryx-BloomBench：面向视觉语言模型认知评估的双语多模态基准](<https://aclanthology.org/2026.findings-acl.1416.pdf>) · [GitHub ★&nbsp;7](<https://github.com/qcri/Almieyar-Oryx-BloomBench>)
-
-<a id="topic-embodied"></a>
-
-### 空间具身　<sub>[193 条 · JSON](topics/embodied.json)</sub>
-
-- 2026-12-28 · [MF-OPD：面向多任务 Flow VLA 的 On-Policy Distillation](<https://arxiv.org/abs/2612.41128>)
-- 2026-12-28 · [NetScribe：从专家网络学习编写机器人策略网络](<https://arxiv.org/abs/2612.40615>)
-- 2026-12-28 · [PanoDPG：面向高分辨率全景三维重建的解耦位姿与几何估计](<https://arxiv.org/abs/2612.40650>)
-
-<a id="topic-vision-language"></a>
-
-### 图文理解　<sub>[85 条 · JSON](topics/vision-language.json)</sub>
-
-- 2026-12-28 · [MMedVLM-GR：面向医学视觉问答与放射学报告生成的任务感知组相对优化框架](<https://arxiv.org/abs/2612.40579>)
-- 2026-12-28 · [先测量再决策：面向图表阅读的小规模视觉语言模型](<https://arxiv.org/abs/2612.40490>)
-- 2026-12-28 · [MedScissor：面向医学视觉语言模型的通用高效医学图像理解](<https://arxiv.org/abs/2612.40296>)
-
-<a id="topic-world-model"></a>
-
-### 世界模型　<sub>[30 条 · JSON](topics/world-model.json)</sub>
-
-- 2026-12-28 · [面向机器人控制的运动世界模型](<https://arxiv.org/abs/2612.41448>)
-- 2026-12-28 · [ORIGIN-0：拥抱以动作为中心的物理 AI 预训练](<https://arxiv.org/abs/2612.40796>)
-- 2026-12-28 · [AmbiguousWorld：视频世界模型中模糊指令的基准测试与消解](<https://openreview.net/pdf?id=5ORWSQZFqy>)
+- 2026-12-29 · [UniLatent：跨异构图像与视频 VAE 的可扩展潜空间对齐](<https://arxiv.org/abs/2612.40750>)
+- 2026-12-29 · [TokenBox：复用视觉 token 实现快速高效的 VLM 服务](<https://arxiv.org/abs/2612.40534>)
+- 2026-12-29 · [一图胜万言：针对 VLM 的冗长文本诱导攻击](<https://aclanthology.org/2026.emnlp-main.1496.pdf>)
 
 <a id="topic-generation"></a>
 
-### 生成与 3D 建模　<sub>[170 条 · JSON](topics/generation.json)</sub>
+### 生成与 3D 建模　<sub>[175 条 · JSON](topics/generation.json)</sub>
 
-- 2026-12-28 · [OneCritic：基于自进化 Harness 与可验证强化学习的统一视频生成评测](<https://arxiv.org/abs/2612.40984>)
-- 2026-12-28 · [对齐引导的分数匹配：扩散模型中文本到图像的对齐](<https://proceedings.mlr.press/v306/lee26k.html>) · [GitHub ★&nbsp;36](<https://github.com/jaayeon/AGSM>)
-- 2026-12-28 · [All-in-One Slider：扩散模型中属性操控的统一滑块](<https://openaccess.thecvf.com/content/CVPR2026/papers/Ye_All-in-One_Slider_for_Attribute_Manipulation_in_Diffusion_Models_CVPR_2026_paper.pdf>)
+- 2026-12-29 · [Plan Where You Can Predict: 用于视频生成的连续视觉语义](<https://arxiv.org/abs/2612.41068>)
+- 2026-12-29 · [VideoGEAR：视频生成与编辑模型是否遵循其指令的代数律？](<https://arxiv.org/abs/2612.41416>)
+- 2026-12-29 · [分析与改进文本到图像扩散模型的无训练快速采样](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3672.pdf>) · [GitHub ★&nbsp;4](<https://github.com/zju-pi/TORS>)
+
+<a id="topic-vision-language"></a>
+
+### 图文理解　<sub>[90 条 · JSON](topics/vision-language.json)</sub>
+
+- 2026-12-29 · [PlanePruner：面向 3D 空间推理的平面引导视觉 Token 压缩](<https://arxiv.org/abs/2612.40503>)
+- 2026-12-29 · [QSPrompt：面向视觉语言模型越狱防御的商谱软提示方法](<https://arxiv.org/abs/2612.40649>)
+- 2026-12-29 · [一图胜千任：面向 VLM 的可验证图像组合推理](<https://openreview.net/pdf?id=4tXzMne4ZB>)
+
+<a id="topic-embodied"></a>
+
+### 空间具身　<sub>[197 条 · JSON](topics/embodied.json)</sub>
+
+- 2026-12-29 · [面向 VLA 自动驾驶的极性感知交互路由](<https://arxiv.org/abs/2612.40282>)
+- 2026-12-29 · [RUA-R1：跨异构仿真器扩展强化学习以训练机器人操作智能体](<https://arxiv.org/abs/2612.41437>)
+- 2026-12-29 · [SuTaR：面向视觉-语言-动作模型的代理引导触觉残差学习](<https://arxiv.org/abs/2612.40558>)
 
 <a id="topic-agent"></a>
 
-### Agent　<sub>[64 条 · JSON](topics/agent.json)</sub>
+### Agent　<sub>[67 条 · JSON](topics/agent.json)</sub>
 
-- 2026-12-28 · [OphENV：VLM 智能体会选择性依赖真实但不完美的眼科诊断工具吗？](<https://arxiv.org/abs/2612.40861>)
-- 2026-12-27 · [对齐但不具伙伴特异性：多模态 LLM 智能体如何在指称游戏中不形成概念契约而成功](<https://aclanthology.org/2026.emnlp-main.1978.pdf>)
-- 2026-12-26 · [Multivac-RSI：统一循环与门控实现通用递归自我改进](<https://arxiv.org/abs/2612.39353>)
+- 2026-12-29 · [通过动作级先验修正实现驾驶 VLA 的自进化智能体验证](<https://arxiv.org/abs/2612.41273>)
+- 2026-12-29 · [Tango-Realtime：将基于轮次的模型适配为全双工流式交互](<https://arxiv.org/abs/2612.40543>)
+- 2026-12-29 · [AnchorGUI：面向 GUI 导航双尺度学习的非对称记忆](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5286.pdf>)
 
-<a id="topic-interdisciplinary"></a>
+<a id="topic-world-model"></a>
 
-### 交叉学科　<sub>[28 条 · JSON](topics/interdisciplinary.json)</sub>
+### 世界模型　<sub>[32 条 · JSON](topics/world-model.json)</sub>
 
-- 2026-12-28 · [AlphaRad：基于α校正二元交叉熵与因子化潜在监督的胸部放射学 grounded 零样本分类](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1341.pdf>)
-- 2026-12-27 · [Disease Foundation：基于放射学报告的医学基础模型](<https://arxiv.org/abs/2612.41372>)
-- 2026-12-26 · [AgroOmni：面向跨尺度多模态推理的大规模多视角农业数据集](<https://openreview.net/pdf?id=SGObw0CXzN>) · [GitHub ★&nbsp;1](<https://github.com/Jrookie2005/AgroOmni>)
+- 2026-12-29 · [SplatWorlds：基于 3D Gaussian Splatting 世界模型扩展视觉环境多样性以实现可泛化机器人操作](<https://arxiv.org/abs/2612.40948>)
+- 2026-12-29 · [SwiftRTC：无需重训练加速世界动作模型中的实时分块](<https://arxiv.org/abs/2612.39884>)
+- 2026-12-28 · [面向机器人控制的运动世界模型](<https://arxiv.org/abs/2612.41448>)
 
 <a id="topic-video"></a>
 
-### 视频理解　<sub>[53 条 · JSON](topics/video.json)</sub>
+### 视频理解　<sub>[54 条 · JSON](topics/video.json)</sub>
 
+- 2026-12-29 · [将采样不确定性转化为基于多模态大语言模型的视频时序定位风险保证](<https://arxiv.org/abs/2612.41065>)
 - 2026-12-28 · [Video-LLM 如何回答视频问题的实证研究](<https://openaccess.thecvf.com/content/CVPR2026/papers/Gou_An_Empirical_Study_on_How_Video-LLMs_Answer_Video_Questions_CVPR_2026_paper.pdf>)
 - 2026-12-28 · [面向事件锚定多模态检索与视频问答的证据框架](<https://2026.acmmm.org/site/technical-programme.html#:~:text=An%20Evidence%20Framework%20for%20Event-Grounded%20Multimodal%20Retrieval%20and%20Video%20Question%20Answering>) · [GitHub](<https://github.com/LatitudeLongitude/event-grounded-mr-and-vqa>)
-- 2026-12-27 · [视频语言模型中 RL 后训练导致的置信度膨胀](<https://arxiv.org/abs/2612.40101>)
 
 <a id="topic-audio"></a>
 
-### 音频语音　<sub>[52 条 · JSON](topics/audio.json)</sub>
+### 音频语音　<sub>[53 条 · JSON](topics/audio.json)</sub>
 
+- 2026-12-29 · [分析对抗攻击下音频深度伪造检测中的推理漂移](<https://aclanthology.org/2026.findings-emnlp.739.pdf>) · [GitHub ★&nbsp;1](<https://github.com/nqbinh17/sara_reasoning_shifts>)
 - 2026-12-27 · [利用 Whisper 从语音检测阿尔茨海默病：双重声-语言分析与全转录提示](<https://arxiv.org/abs/2612.40611>)
 - 2026-12-27 · [AlignSep：基于 Flow Matching 的时序对齐视频查询声音分离](<https://openreview.net/pdf?id=DVDkFcxU1D>)
-- 2026-12-25 · [Afrispeech Semantics：跨领域与口音的语音语言模型音频语义推理评测](<https://aclanthology.org/2026.findings-acl.343.pdf>)
+
+<a id="topic-interdisciplinary"></a>
+
+### 交叉学科　<sub>[31 条 · JSON](topics/interdisciplinary.json)</sub>
+
+- 2026-12-29 · [分析与缓解多语言医疗 VQA 中的跨语言退化](<https://aclanthology.org/2026.emnlp-main.920.pdf>)
+- 2026-12-29 · [解剖知识引导的医学指代表达分割语义条件化方法](<https://2026.acmmm.org/site/technical-programme.html#:~:text=Anatomical%20Knowledge-Guided%20Semantic%20Conditioning%20for%20Medical%20Referring%20Expression%20Segmentation>)
+- 2026-12-29 · [解剖区域引导的对比解码：缓解医疗 VLM 幻觉的即插即用策略](<https://ojs.aaai.org/index.php/AAAI/article/view/37620>)
 
 <a id="dates"></a>
 
@@ -90,6 +90,7 @@
 
 | 推荐日 | 推荐数 | 本期文件 |
 | :--- | ---: | :--- |
+| [2026-12-29](./2026/2026-12-29.md) | 30 | [BibTeX](./2026/2026-12-29.bib) · [JSON](./2026/2026-12-29.json) |
 | [2026-12-28](./2026/2026-12-28.md) | 30 | [BibTeX](./2026/2026-12-28.bib) · [JSON](./2026/2026-12-28.json) |
 | [2026-12-27](./2026/2026-12-27.md) | 30 | [BibTeX](./2026/2026-12-27.bib) · [JSON](./2026/2026-12-27.json) |
 | [2026-12-26](./2026/2026-12-26.md) | 30 | [BibTeX](./2026/2026-12-26.bib) · [JSON](./2026/2026-12-26.json) |

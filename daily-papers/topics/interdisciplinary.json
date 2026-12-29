@@ -1,5 +1,228 @@
 [
   {
+    "id": "title:649d7a2dafc740529ea09cdc94b003d1eea5990477a6d8b085a5acf5e1370e7e",
+    "kind": "arxiv",
+    "title": "Analyzing and Mitigating Cross-Lingual Degradation in Multilingual Medical VQA",
+    "titleZh": "分析与缓解多语言医疗VQA中的跨语言退化",
+    "line": "构建八语言医疗VQA基准揭示跨语言退化随场景而异，并提出免训练表征工程方法缓解退化。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:26.551397+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.920.pdf",
+    "site": "https://mmaihot.com/papers/title%3A649d7a2dafc740529ea09cdc94b003d1eea5990477a6d8b085a5acf5e1370e7e",
+    "authors": [
+      "Jingbo Wang",
+      "Sendong Zhao",
+      "Haochun Wang",
+      "Bing Qin",
+      "Ting Liu"
+    ],
+    "arxivId": "2608.22363",
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.920.pdf",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2608.22363",
+        "likes": 1,
+        "views": 26,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T07:10:29.946Z"
+      },
+      "paperLinks": {
+        "arxivId": "2608.22363",
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.920.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "title:0f3b7cef618f12140f5e523a37c27ff4809101ad748ee77a94ad74400e0fe851",
+    "kind": "conference",
+    "title": "Anatomical Knowledge-Guided Semantic Conditioning for Medical Referring Expression Segmentation",
+    "titleZh": "解剖知识引导的医学指代表达分割语义条件化方法",
+    "line": "提出解剖知识引导框架MRESeg，将文本解耦为语义触发与知识注入，提升医学指代分割定位精度。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:34:01.002075+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Anatomical%20Knowledge-Guided%20Semantic%20Conditioning%20for%20Medical%20Referring%20Expression%20Segmentation",
+    "site": "https://mmaihot.com/papers/title%3A0f3b7cef618f12140f5e523a37c27ff4809101ad748ee77a94ad74400e0fe851",
+    "authors": [
+      "Ruiyang Li",
+      "Fang Liu",
+      "Licheng Jiao",
+      "Jiayao Hao",
+      "Xu Liu",
+      "Lingling Li",
+      "Puhua Chen",
+      "Wenping Ma"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Anatomical%20Knowledge-Guided%20Semantic%20Conditioning%20for%20Medical%20Referring%20Expression%20Segmentation",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Anatomical%20Knowledge-Guided%20Semantic%20Conditioning%20for%20Medical%20Referring%20Expression%20Segmentation"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
+    "id": "arxiv:2512.17189",
+    "kind": "arxiv",
+    "title": "Anatomical Region-Guided Contrastive Decoding: A Plug-and-Play Strategy for Mitigating Hallucinations in Medical VLMs",
+    "titleZh": "解剖区域引导的对比解码：缓解医疗VLM幻觉的即插即用策略",
+    "line": "提出解剖区域引导的对比解码ARCD，在token、注意力与logits三层动态重加权，无需训练即可减少医疗VLM幻觉并提升诊断准确率。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:20.815189+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37620",
+    "site": "https://mmaihot.com/papers/arxiv%3A2512.17189",
+    "authors": [
+      "Xiao Liang",
+      "Chenxi Liu",
+      "Zhi Ma",
+      "Di Wang",
+      "Bin Jing",
+      "Quan Wang",
+      "Yuanyuan Shi"
+    ],
+    "arxivId": "2512.17189",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37620",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2512.17189",
+        "likes": 2,
+        "views": 99,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-27T02:11:00.189Z"
+      },
+      "paperLinks": {
+        "arxivId": "2512.17189",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37620",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-29"
+  },
+  {
     "id": "arxiv:2609.01757",
     "kind": "arxiv",
     "title": "AlphaRad: Grounded Zero-Shot Classification in Chest Radiology via α-Corrected Binary Cross Entropy and Factorized Latent Supervision",
