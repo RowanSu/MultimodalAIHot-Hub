@@ -1,5 +1,696 @@
 [
   {
+    "id": "arxiv:2612.42213",
+    "kind": "arxiv",
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+    "titleZh": "TerraWeld：从不完美生成视图构建持久3D世界",
+    "line": "提出TerraWeld，通过几何骨架构建与逐位置场景焊接，从稀疏生成全景图重建持久3D高斯场景。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.42213",
+    "date": "2026-12-29",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-29T03:31:19.400648+00:00",
+    "url": "https://arxiv.org/abs/2612.42213",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.42213",
+    "authors": [
+      "Yuning Gong",
+      "Chenjie Cao",
+      "Tengfei Wang",
+      "Yisu Zhang",
+      "Xuhui Zuo",
+      "Junta Wu",
+      "Zhenwei Wang",
+      "Yuanyuan Gao",
+      "Yangfu Li",
+      "Hao Yu",
+      "Yanci Zhang",
+      "Chunchao Guo"
+    ],
+    "arxivId": "2612.42213",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.42213",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-29T04:10:34.401Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-29",
+          "rank": 3,
+          "upvotes": 25,
+          "observedAt": "2026-12-29T22:10:29.271Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.42213",
+        "upvotes": 25,
+        "observedAt": "2026-12-29T22:10:29.271Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2607.26647",
+    "kind": "arxiv",
+    "title": "Anchoring and Steering Diffusion: Enhancing the Faithfulness of Text-to-Image Generation at Inference Time",
+    "titleZh": "锚定与引导扩散：在推理阶段增强文本到图像生成的真实性",
+    "line": "提出免训练框架AnchorSteer，从初始噪声与去噪轨迹两方面提升文本到图像生成的提示对齐。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:17.532939+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10390.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2607.26647",
+    "authors": [
+      "Xinyi Wang",
+      "Yuyang Huang",
+      "Yalin Su",
+      "Pengcheng Luan",
+      "Tao Zhang",
+      "Feiming Wei",
+      "Wenxian Yu"
+    ],
+    "arxivId": "2607.26647",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10390.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2607.26647",
+        "likes": 14,
+        "views": 162,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T06:10:51.525Z"
+      },
+      "paperLinks": {
+        "arxivId": "2607.26647",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10390.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2505.20255",
+    "kind": "arxiv",
+    "title": "AniCrafter: Customizing Realistic Human-Centric Animation via Avatar-Background Conditioning in Video Diffusion Models",
+    "titleZh": "AniCrafter：通过视频扩散模型中的化身-背景条件定制逼真的人本动画",
+    "line": "AniCrafter将开放域人体动画重构为修复问题，用化身-背景条件机制在动态背景中生成遮挡感知的角色动画。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:01.950404+00:00",
+    "url": "https://arxiv.org/pdf/2505.20255",
+    "site": "https://mmaihot.com/papers/arxiv%3A2505.20255",
+    "authors": [
+      "Muyao Niu (The University of Tokyo)",
+      "Mingdeng Cao (The University of Tokyo)",
+      "Yifan Zhan (The University of Tokyo)",
+      "Qingtian Zhu (The University of Tokyo)",
+      "Weihang Ran (The University of Tokyo)",
+      "Yanhong Zeng (Ant Group)",
+      "Xiao Sun (Shanghai Artificial Intelligence Laboratory)",
+      "Zhihang Zhong (Shanghai Jiao Tong University)",
+      "Yinqiang Zheng (The University of Tokyo)"
+    ],
+    "arxivId": "2505.20255",
+    "conferenceUrl": "https://arxiv.org/pdf/2505.20255",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2505.20255",
+        "likes": 27,
+        "views": 446,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T23:10:55.039Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ACMMM2026"
+      },
+      "github": {
+        "stars": 145,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:51:22.278Z",
+        "repository": "MyNiuuu/AniCrafter"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2505.20255",
+        "upvotes": 1,
+        "observedAt": "2026-12-27T15:11:01.410Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "doi:10.1609/aaai.v40i48.42181",
+    "kind": "conference",
+    "title": "AniTales: End-to-End Multimodal Story Generation Through Natural Language Prompting (Student Abstract)",
+    "titleZh": "AniTales：通过自然语言提示的端到端多模态故事生成（学生摘要）",
+    "line": "AniTales整合大语言模型、扩散模型与语音合成，从自然语言提示端到端生成多模态视觉小说，试点用户研究显示可用性较高。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:32:03.349261+00:00",
+    "url": "https://doi.org/10.1609/aaai.v40i48.42181",
+    "site": "https://mmaihot.com/papers/doi%3A10.1609%2Faaai.v40i48.42181",
+    "authors": [
+      "Mrigendra Agrawal",
+      "Yunze Xiao"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://doi.org/10.1609/aaai.v40i48.42181",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "audio-gen",
+        "zh": "音频生成",
+        "en": "Audio Generation"
+      },
+      {
+        "id": "interleaved",
+        "zh": "交错生成",
+        "en": "Interleaved"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://doi.org/10.1609/aaai.v40i48.42181"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2503.15996",
+    "kind": "arxiv",
+    "title": "Animating the Uncaptured: Humanoid Mesh Animation with Video Diffusion Models",
+    "titleZh": "动画化未捕捉对象：基于视频扩散模型的人形网格动画",
+    "line": "提出利用视频扩散模型的运动先验，从静态3D人形网格和文本提示生成4D动画序列。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:10.173663+00:00",
+    "url": "https://openreview.net/pdf?id=DIPeQTxpe7",
+    "site": "https://mmaihot.com/papers/arxiv%3A2503.15996",
+    "authors": [
+      "Marc Benedí San Millán",
+      "Angela Dai",
+      "Matthias Nießner"
+    ],
+    "arxivId": "2503.15996",
+    "conferenceUrl": "https://openreview.net/pdf?id=DIPeQTxpe7",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2503.15996",
+        "likes": 27,
+        "views": 210,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T21:10:39.031Z"
+      },
+      "paperLinks": {
+        "arxivId": "2503.15996",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=DIPeQTxpe7",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2503.15996",
+        "upvotes": 1,
+        "observedAt": "2026-12-27T09:13:49.257Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2511.10020",
+    "kind": "arxiv",
+    "title": "Anomagic: Crossmodal Prompt-driven Zero-shot Anomaly Generation",
+    "titleZh": "Anomagic：跨模态提示驱动的零样本异常生成",
+    "line": "提出跨模态提示编码与对比精炼的零样本异常生成方法，并构建AnomVerse数据集提升下游异常检测。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:00.669031+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37466",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.10020",
+    "authors": [
+      "Yuxin Jiang",
+      "Wei Luo",
+      "Hui Zhang",
+      "Qiyu Chen",
+      "Haiming Yao",
+      "Weiming Shen",
+      "Yunkang Cao"
+    ],
+    "arxivId": "2511.10020",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37466",
+    "domains": [
+      "industry"
+    ],
+    "scenarios": [
+      {
+        "id": "app-inspection",
+        "zh": "工业质检",
+        "en": "Industrial Inspection"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.10020",
+        "likes": 18,
+        "views": 305,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-27T09:10:59.401Z"
+      },
+      "paperLinks": {
+        "arxivId": "2511.10020",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37466",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "title:0ec42c1589d3bb9123451eaeb4c989c08175cb7d1c2de27eda675c8b69e1e34d",
+    "kind": "conference",
+    "title": "AnomalyBrush: Highly-Aligned Anomaly Image Generation with a Dual-Branch Diffusion Model",
+    "titleZh": "AnomalyBrush：基于双分支扩散模型的高对齐异常图像生成",
+    "line": "提出双分支扩散框架AnomalyBrush，用先验分支提取缺陷线索、合成分支生成掩码对齐的异常图像，提升工业异常检测。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:34:00.448335+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=AnomalyBrush%3A%20Highly-Aligned%20Anomaly%20Image%20Generation%20with%20a%20Dual-Branch%20Diffusion%20Model",
+    "site": "https://mmaihot.com/papers/title%3A0ec42c1589d3bb9123451eaeb4c989c08175cb7d1c2de27eda675c8b69e1e34d",
+    "authors": [
+      "Gaoxiang Li",
+      "Min Ren",
+      "Ying Zhang",
+      "Linxin Zhang",
+      "Yongzhen Huang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=AnomalyBrush%3A%20Highly-Aligned%20Anomaly%20Image%20Generation%20with%20a%20Dual-Branch%20Diffusion%20Model",
+    "domains": [
+      "industry"
+    ],
+    "scenarios": [
+      {
+        "id": "app-inspection",
+        "zh": "工业质检",
+        "en": "Industrial Inspection"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=AnomalyBrush%3A%20Highly-Aligned%20Anomaly%20Image%20Generation%20with%20a%20Dual-Branch%20Diffusion%20Model"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2503.07253",
+    "kind": "arxiv",
+    "title": "AnomalyPainter: Vision-Language-Diffusion Synergy for Realistic and Diverse Unseen Industrial Anomaly Synthesis",
+    "titleZh": "AnomalyPainter：视觉-语言-扩散协同实现逼真多样的未见工业异常合成",
+    "line": "提出零样本框架AnomalyPainter，协同VLLM、LDM与纹理库Tex-9K合成逼真多样的工业异常图像。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:15.026016+00:00",
+    "url": "https://hongsong-wang.github.io/AAAI2026_Abstract/",
+    "site": "https://mmaihot.com/papers/arxiv%3A2503.07253",
+    "authors": [
+      "Zhangyu Lai",
+      "Yilin Lu",
+      "Xinyang Li",
+      "Jianghang Lin",
+      "Yansong Qu",
+      "Liujuan Cao",
+      "Ming Li",
+      "Rongrong Ji"
+    ],
+    "arxivId": "2503.07253",
+    "conferenceUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/",
+    "domains": [
+      "industry"
+    ],
+    "scenarios": [
+      {
+        "id": "app-inspection",
+        "zh": "工业质检",
+        "en": "Industrial Inspection"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2503.07253",
+        "likes": 13,
+        "views": 190,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-27T06:10:53.950Z"
+      },
+      "paperLinks": {
+        "arxivId": "2503.07253",
+        "matched": true,
+        "pdfUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2607.01499",
+    "kind": "arxiv",
+    "title": "Anti-Prompt: Image Protection against Text-Guided Image-to-Video Generation",
+    "titleZh": "Anti-Prompt：抵御文本引导图生视频生成的图像保护",
+    "line": "提出Anti-Prompt，向图像注入不可感知扰动以削弱I2V模型的文本引导，使生成视频出现明显不一致与结构失败。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:05.833782+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/869.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2607.01499",
+    "authors": [
+      "Yeonghwan Song",
+      "Chanhui Lee",
+      "Jinsoo Park",
+      "Jeany Son"
+    ],
+    "arxivId": "2607.01499",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/869.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2607.01499",
+        "likes": 5,
+        "views": 178,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T10:10:48.856Z"
+      },
+      "paperLinks": {
+        "arxivId": "2607.01499",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/869.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
     "id": "arxiv:2612.41068",
     "kind": "arxiv",
     "title": "Plan Where You Can Predict: Continuous Visual Semantics for Video Generation",

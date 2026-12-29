@@ -1,5 +1,227 @@
 [
   {
+    "id": "title:e7e1c1ec977de433bc4a51d78cbbc1d0f785c6b204e332038ce7e23b24f59272",
+    "kind": "arxiv",
+    "title": "Simmer: A Scalable Pretraining Recipe for Video-Text Encoders",
+    "titleZh": "Simmer：面向视频-文本编码器的可扩展预训练方案",
+    "line": "提出Simmer预训练方案，用多样化合成描述与多向量对比损失提升视频-文本编码器性能。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-12-29",
+    "dateType": "arxiv-announced",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:43:10.824828+00:00",
+    "url": "https://openreview.net/pdf?id=EYFTk3vtZR",
+    "site": "https://mmaihot.com/papers/title%3Ae7e1c1ec977de433bc4a51d78cbbc1d0f785c6b204e332038ce7e23b24f59272",
+    "authors": [
+      "Bingliang Zhang",
+      "Wenda Chu",
+      "Albert Li",
+      "Yuan Sui",
+      "Hongkai Zheng",
+      "Sophia Stiles",
+      "Kailen Hargenrader",
+      "Yisong Yue",
+      "Sabera Talukder"
+    ],
+    "arxivId": "2612.44040",
+    "conferenceUrl": "https://openreview.net/pdf?id=EYFTk3vtZR",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.44040",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-29T12:10:42.395Z"
+      },
+      "paperLinks": {
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2607.07033",
+    "kind": "arxiv",
+    "title": "AnchorPrune: Relevance-Anchored Contextual Expansion for Visual Token Pruning",
+    "titleZh": "AnchorPrune：面向视觉token剪枝的相关性锚定上下文扩展",
+    "line": "提出免训练视觉token剪枝框架AnchorPrune，先保留查询关键证据再扩展互补上下文，在图像与视频VLM上提升精度效率权衡。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:54.615583+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4783.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2607.07033",
+    "authors": [
+      "Kyuan Oh",
+      "Bumsoo Kim"
+    ],
+    "arxivId": "2607.07033",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4783.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2607.07033",
+        "likes": 20,
+        "views": 537,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T15:10:43.963Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:56:45.311Z",
+        "repository": "MULTI-cau/AnchorPrune"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2607.07033",
+        "upvotes": 0,
+        "observedAt": "2026-12-27T23:10:37.973Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "title:3e50965cf1eea670ee8c93d820513fe53b66fd551267563e5d19a4072d368a62",
+    "kind": "conference",
+    "title": "Angular Networks: Low-Bit Learning from Randomized Similarity Estimators",
+    "titleZh": "角度网络：基于随机相似度估计器的低比特学习",
+    "line": "提出角度层与G-Gradient，用低比特随机特征估计余弦相似度，实现无需直通估计器的低精度网络训练。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=ArO2Yj6xnL",
+    "site": "https://mmaihot.com/papers/title%3A3e50965cf1eea670ee8c93d820513fe53b66fd551267563e5d19a4072d368a62",
+    "authors": [
+      "Ali Ahmed",
+      "Saeid Pourmand",
+      "Muhammad Awais",
+      "Rehan Farooq",
+      "Alireza Aghasi"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=ArO2Yj6xnL",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
     "id": "arxiv:2612.40750",
     "kind": "arxiv",
     "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",

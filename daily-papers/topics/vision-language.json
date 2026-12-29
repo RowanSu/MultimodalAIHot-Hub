@@ -1,5 +1,307 @@
 [
   {
+    "id": "arxiv:2612.41543",
+    "kind": "arxiv",
+    "title": "AGE: Aggregating Generations as Evidence for Composed Image Retrieval",
+    "titleZh": "AGE：将生成聚合为证据用于组合图像检索",
+    "line": "提出AGE训练-free方法，聚合MLLM生成描述作为证据，结合CLIP相似度实现零样本组合图像检索。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.41543",
+    "date": "2026-12-29",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-29T04:25:25.905776+00:00",
+    "url": "https://arxiv.org/abs/2612.41543",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.41543",
+    "authors": [
+      "Yizheng Huang",
+      "Yueting Chen",
+      "Jimmy X. Huang"
+    ],
+    "arxivId": "2612.41543",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.41543",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-29T05:10:36.468Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "doi:10.18653/v1/2026.acl-long.938",
+    "kind": "conference",
+    "title": "AnchorSeg: Language Grounded Query Banks for Reasoning Segmentation",
+    "titleZh": "AnchorSeg：基于语言锚定查询库的推理分割",
+    "line": "AnchorSeg将推理分割重构为基于语言锚定查询库的结构化条件生成，解耦语义推理与空间定位，在ReasonSeg上取得最优结果。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:30:36.729965+00:00",
+    "url": "https://aclanthology.org/2026.acl-long.938.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2Fv1%2F2026.acl-long.938",
+    "authors": [
+      "Rui Qian",
+      "Chuanhang Deng",
+      "Qiang Huang",
+      "Jian Xiong",
+      "Mingxuan Li",
+      "Yingbo Zhou",
+      "Wei Zhai",
+      "Jintao Chen",
+      "Dejing Dou"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.acl-long.938.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.acl-long.938.pdf"
+      },
+      "github": {
+        "stars": 20,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:08:39.520Z",
+        "repository": "rui-qian/AnchorSeg"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "title:b540b808480d6786a5eb21c08341ca6ccf74227ffdcfc837e6729f0e6cb04977",
+    "kind": "conference",
+    "title": "Anchored by an Afterthought: Cross-Modal Numerical Anchoring in VLM s",
+    "titleZh": "事后锚定：VLM中的跨模态数值锚定",
+    "line": "发现无关数字图像会使VLM数值答案向该数字偏移，并利用掩码对比估计低秩子空间在推理时投影以缓解锚定。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T09:09:55.440993+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1999.pdf",
+    "site": "https://mmaihot.com/papers/title%3Ab540b808480d6786a5eb21c08341ca6ccf74227ffdcfc837e6729f0e6cb04977",
+    "authors": [
+      "Taehyeon Park",
+      "Jeonghun Park",
+      "Youngjae Yu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.1999.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "multi-image",
+        "zh": "多图理解",
+        "en": "Multi-image"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1999.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T10:13:57.142Z",
+        "repository": "SNU-PI/vlm-anchoring"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "title:9b52c4920ffa84ab1af8532f3389ac4ce7e59f2bee827c8bce5d34b37703df2b",
+    "kind": "conference",
+    "title": "Anchored, Not Graded: How Vision-Language Models Fail at Slant-from-Texture Perception",
+    "titleZh": "锚定而非分级：视觉语言模型如何从纹理感知倾斜中失败",
+    "line": "多类VLM在纹理倾斜感知中零样本与上下文提示均只输出少数锚定角度，监督微调仅部分缓解。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:13.526142+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6465.pdf",
+    "site": "https://mmaihot.com/papers/title%3A9b52c4920ffa84ab1af8532f3389ac4ce7e59f2bee827c8bce5d34b37703df2b",
+    "authors": [
+      "Qian Zhang",
+      "Michal Golovanevsky",
+      "Fulvio Domini",
+      "James Tompkin"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6465.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6465.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "doi:10.1007/978-3-032-37393-9_18",
+    "kind": "conference",
+    "title": "Anchored, Not Graded: Vision-Language Models Fail at Slant-from-Texture Perception",
+    "titleZh": null,
+    "line": null,
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:33:08.764467+00:00",
+    "url": "https://doi.org/10.1007/978-3-032-37393-9_18",
+    "site": "https://mmaihot.com/papers/doi%3A10.1007%2F978-3-032-37393-9_18",
+    "authors": [
+      "Qian Zhang",
+      "Michal Golovanevsky",
+      "Fulvio Domini",
+      "James Tompkin"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://doi.org/10.1007/978-3-032-37393-9_18",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://doi.org/10.1007/978-3-032-37393-9_18"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
     "id": "arxiv:2612.40503",
     "kind": "arxiv",
     "title": "PlanePruner: Plane-Guided Visual Token Compression for 3D Spatial Reasoning",

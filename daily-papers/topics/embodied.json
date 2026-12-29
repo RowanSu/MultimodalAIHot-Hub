@@ -1,5 +1,259 @@
 [
   {
+    "id": "arxiv:2612.27445",
+    "kind": "arxiv",
+    "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+    "titleZh": "通过测试时对比流改进通用机器人策略",
+    "line": "提出无需训练的测试时方法ContrastFlow，利用文本到视觉注意力定位的动作相关区域掩码负参考并放大流积分中的速度预测对比，提升多个VLA和世界动作模型在分布外操作任务中的表现。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.27445",
+    "date": "2026-12-18",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-18T04:25:29.369318+00:00",
+    "url": "https://arxiv.org/abs/2612.27445",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.27445",
+    "authors": [
+      "Dwip Dalal",
+      "Chahit Jain",
+      "Aditya Potnis",
+      "Paul Pamichev",
+      "Yanlin Chen",
+      "Svetlana Lazebnik",
+      "Unnat Jain"
+    ],
+    "arxivId": "2612.27445",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.27445",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T05:10:30.974Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-29",
+          "rank": 12,
+          "upvotes": 9,
+          "observedAt": "2026-12-29T22:10:29.271Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.27445",
+        "upvotes": 9,
+        "observedAt": "2026-12-29T22:10:29.271Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.45318",
+    "kind": "arxiv",
+    "title": "ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation",
+    "titleZh": "ABot-Sim 0：从仿真就绪3D资产到真实世界机器人操作",
+    "line": "提出统一机器人操作仿真平台，通过组件化3D资产、VR遥操作与agent任务程序自动生成演示，实现仿真到真实操作策略迁移。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.45318",
+    "date": "2026-12-29",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-29T10:25:31.183915+00:00",
+    "url": "https://arxiv.org/abs/2612.45318",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.45318",
+    "authors": [
+      "Yumin Liu",
+      "Zeyu Shen",
+      "Zhiming Sun",
+      "Luyang Tang",
+      "Zijian Wang",
+      "Xu Yan",
+      "Xinran Zhang",
+      "Zheng Zhang",
+      "Jiawei Zhang",
+      "Zhongxu Sun",
+      "Yongchang Zhang",
+      "Wenjie Chang",
+      "Zhan Li",
+      "Yunwei Zhang",
+      "Yu Liu",
+      "Jiaqi Chen",
+      "Yilun Chen",
+      "Haozhe Shi",
+      "Kai Tao",
+      "Zheng Wu",
+      "Kangning Liu",
+      "Zengye Ge",
+      "Junnan Lai",
+      "Yue Zheng",
+      "Jianwei He",
+      "Yue Chen",
+      "Zeqian Ye",
+      "Lili Yang",
+      "Xiaolong Xu",
+      "Mingchao Sun",
+      "Hongyu Pan",
+      "Mu Xu",
+      "Jian Zhang",
+      "Baoquan Chen",
+      "Ning Guo"
+    ],
+    "arxivId": "2612.45318",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "alphaxivHot": {
+        "likes": 1,
+        "views": 31,
+        "position": 10,
+        "observedAt": "2026-12-29T22:10:36.143Z"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.45318",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-29T12:10:41.127Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
+    "id": "arxiv:2612.44403",
+    "kind": "arxiv",
+    "title": "ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference",
+    "titleZh": "ACA：面向高效VLA异步推理的自适应动作分块",
+    "line": "提出免训练框架ACA，通过动作级尾部活动提取与异步推理时间调度提升VLA实时执行效率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.44403",
+    "date": "2026-12-29",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-29T10:25:31.407442+00:00",
+    "url": "https://arxiv.org/abs/2612.44403",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.44403",
+    "authors": [
+      "Sifan Zhou",
+      "Ao Li",
+      "Hongbo Gao",
+      "Yicheng Tang",
+      "Yumeng Ji",
+      "Zefan Feng",
+      "Jianing Yang",
+      "Chenyang Ma",
+      "Hanbin Zhao",
+      "Zhi Tao",
+      "Fengyu Yang"
+    ],
+    "arxivId": "2612.44403",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.44403",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-29T12:10:27.322Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
     "id": "arxiv:2612.40282",
     "kind": "arxiv",
     "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",

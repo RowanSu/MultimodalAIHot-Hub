@@ -1,5 +1,80 @@
 [
   {
+    "id": "title:13cd04224738bee03c56ad0814eee7cd56038dcf50bc9d8e070c16e6bd68c4fb",
+    "kind": "arxiv",
+    "title": "Animation2Code: Evaluating Temporal Visual Reasoning in Video-to-Code Generation",
+    "titleZh": "Animation2Code：评估视频到代码生成中的时序视觉推理",
+    "line": "提出Animation2Code基准，用1069个网页动画视频评测VLM从视频重建可执行动画代码的时序推理能力。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=veADXfstkO",
+    "site": "https://mmaihot.com/papers/title%3A13cd04224738bee03c56ad0814eee7cd56038dcf50bc9d8e070c16e6bd68c4fb",
+    "authors": [
+      "Anya Ji",
+      "Abhijith Varma Mudunuri",
+      "David Chan",
+      "Alane Suhr"
+    ],
+    "arxivId": "2606.28593",
+    "conferenceUrl": "https://openreview.net/pdf?id=veADXfstkO",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.28593",
+        "likes": 4,
+        "views": 217,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-15T14:11:22.729Z"
+      },
+      "paperLinks": {
+        "arxivId": "2606.28593",
+        "matched": true,
+        "projectUrl": "https://anya-ji.github.io/animation2code-website/"
+      },
+      "conferenceAuthority": "official",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2606.28593",
+        "upvotes": 0,
+        "observedAt": "2026-12-28T00:10:19.030Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-30"
+  },
+  {
     "id": "arxiv:2612.41065",
     "kind": "arxiv",
     "title": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding",
