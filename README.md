@@ -44,7 +44,7 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-29
 
-1. [Anthropic Disables Hidden Device Detection Module Umber Finch in Claude Desktop](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>50 sources · 62 reports</sub>
+1. [Anthropic Disables Hidden Device Detection Module Umber Finch in Claude Desktop](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>52 sources · 63 reports</sub>
 2. [Trump Refuses to Sign the Export Control Modernization Act of 2026, Which Will Take Effect Automatically on January 1](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>56 sources · 392 reports</sub>
 3. [Singapore charges Megaspeed: accused of conspiring to transfer 576 Nvidia servers](<https://mmaihot.com/en/story/9c015fc6-4d71-412b-a564-ec42bb96a8d5>)　<sub>27 sources · 48 reports</sub>
 4. [SK hynix begins mass production of 8-layer 32GB HBM4E ahead of schedule](<https://mmaihot.com/en/story/37e6ded5-115a-4742-9208-8f7ac9eca49c>)　<sub>25 sources · 34 reports</sub>

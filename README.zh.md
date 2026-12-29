@@ -44,7 +44,7 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-29
 
-1. [Anthropic 停用 Claude Desktop 隐藏设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>50 个来源 · 62 篇报道</sub>
+1. [Anthropic 停用 Claude Desktop 隐藏设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>52 个来源 · 63 篇报道</sub>
 2. [特朗普拒签《2026 年出口管制现代化法案》，法案将于 1 月 1 日自动生效](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>56 个来源 · 392 篇报道</sub>
 3. [新加坡起诉 Megaspeed：被控合谋转移 576 台 Nvidia 服务器](<https://mmaihot.com/zh/story/9c015fc6-4d71-412b-a564-ec42bb96a8d5>)　<sub>27 个来源 · 48 篇报道</sub>
 4. [SK 海力士提前量产 HBM4E 8 层 32GB 产品](<https://mmaihot.com/zh/story/37e6ded5-115a-4742-9208-8f7ac9eca49c>)　<sub>25 个来源 · 34 篇报道</sub>
