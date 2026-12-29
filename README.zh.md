@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-29
 
-1. [Anthropic 停用 Claude Desktop 隐藏设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>52 个来源 · 63 篇报道</sub>
-2. [特朗普拒签《2026 年出口管制现代化法案》，法案将于 1 月 1 日自动生效](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>56 个来源 · 392 篇报道</sub>
-3. [新加坡起诉 Megaspeed：被控合谋转移 576 台 Nvidia 服务器](<https://mmaihot.com/zh/story/9c015fc6-4d71-412b-a564-ec42bb96a8d5>)　<sub>27 个来源 · 48 篇报道</sub>
-4. [SK 海力士提前量产 HBM4E 8 层 32GB 产品](<https://mmaihot.com/zh/story/37e6ded5-115a-4742-9208-8f7ac9eca49c>)　<sub>25 个来源 · 34 篇报道</sub>
-5. [Science 研究：医疗 AI 在患者反驳下放弃安全建议](<https://mmaihot.com/zh/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>18 个来源 · 40 篇报道</sub>
+1. [Anthropic 停用并移除 Claude Desktop 设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>63 个来源 · 86 篇报道</sub>
+2. [特朗普拒签对华芯片管制法案，法案将自动生效](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>61 个来源 · 401 篇报道</sub>
+3. [OpenAI Codex Cloud 上线 iPhone/iPad 应用浏览器实时预览](<https://mmaihot.com/zh/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>23 个来源 · 30 篇报道</sub>
+4. [新加坡起诉 Megaspeed：被控合谋转移 576 台 Nvidia 服务器](<https://mmaihot.com/zh/story/9c015fc6-4d71-412b-a564-ec42bb96a8d5>)　<sub>27 个来源 · 49 篇报道</sub>
+5. [美国防部将长鑫存储移出 1260H 涉军清单](<https://mmaihot.com/zh/story/4d243db0-1af0-4b72-9dea-8a7bc20d97d9>)　<sub>17 个来源 · 18 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,10 +118,6 @@ node scripts/read-papers.mjs \
 
 本期收录 **30 篇论文**，覆盖 9 个方向，附 5 个代码仓库。
 
-**UniLatent：跨异构图像与视频 VAE 的可扩展潜空间对齐**<br>
-提出统一潜空间对齐框架 UniLatent，实现跨 13 种 VAE 的像素无关互操作，存储缩减 3.14 倍，视频加速最高 4.12 倍。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.40750>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.40750>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.40750>) 12/28 · #15</sub>
-
 **RUA-R1：跨异构仿真器扩展强化学习以训练机器人操作智能体**<br>
 提出 RUA-R1，仅用在线强化学习跨 13,890 个场景、七种仿真器训练机器人操作智能体，显著提升泛化与样本效率。<br>
 <sub>[原文](<https://arxiv.org/abs/2612.41437>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.41437>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.41437>) Hot · #13</sub>
@@ -129,6 +125,10 @@ node scripts/read-papers.mjs \
 **谎言的解剖：追踪视觉语言模型幻觉的多阶段诊断框架**<br>
 提出将 VLM 幻觉视为认知轨迹病理的多阶段诊断框架，用信息论探针实现几何异常检测，在多个基准上达到最优。<br>
 <sub>[原文](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7626.pdf>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2603.15557>) · [GitHub](<https://github.com/Lexiang-Xiong/CAD>) ★ 27</sub>
+
+**Anchor-Final 自监督驱动大视觉语言模型中的幻觉感知优化**<br>
+提出 AFS 框架，利用中间层与最终层预测差异对视觉描述 token 施加自监督，经 GRPO 优化减少 LVLM 幻觉。<br>
+<sub>[原文](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26ff/liu26ff.pdf>) · [速读](<https://mmaihot.com/zh/papers/title%3A03e6e4d2a24eb882abc384fcf2d384267c2a0d9ca21da3c67eab031c9129af1f>) · [GitHub](<https://github.com/guavayew/AFS>) ★ 7</sub>
 
 [完整清单与作者](daily-papers/2026/2026-12-29.md) · [BibTeX](daily-papers/2026/2026-12-29.bib) · [JSON](daily-papers/2026/2026-12-29.json)
 <!-- spotlight:end -->

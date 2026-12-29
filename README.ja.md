@@ -96,14 +96,14 @@ node scripts/read-papers.mjs \
 
 論文 **30 本** · 9 分野 · 5 リポジトリ
 
-**UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.40750>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.40750>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.40750>) 12/28 · #15</sub>
-
 **RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents**<br>
 <sub>[原文](<https://arxiv.org/abs/2612.41437>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.41437>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.41437>) Hot · #13</sub>
 
 **Anatomy of a Lie: A Multi-Stage Diagnostic Framework for Tracing Hallucinations in Vision-Language Models**<br>
 <sub>[原文](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7626.pdf>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2603.15557>) · [GitHub](<https://github.com/Lexiang-Xiong/CAD>) ★ 27</sub>
+
+**Anchor-Final Self-Supervision Drives Hallucination-Aware Optimization in Large Vision-Language Models**<br>
+<sub>[原文](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26ff/liu26ff.pdf>) · [英語で読む](<https://mmaihot.com/en/papers/title%3A03e6e4d2a24eb882abc384fcf2d384267c2a0d9ca21da3c67eab031c9129af1f>) · [GitHub](<https://github.com/guavayew/AFS>) ★ 7</sub>
 
 [全 30 件](daily-papers/2026/2026-12-29.md) · [BibTeX](daily-papers/2026/2026-12-29.bib) · [JSON](daily-papers/2026/2026-12-29.json)
 <!-- spotlight:end -->

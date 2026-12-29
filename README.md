@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-29
 
-1. [Anthropic Disables Hidden Device Detection Module Umber Finch in Claude Desktop](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>52 sources · 63 reports</sub>
-2. [Trump Refuses to Sign the Export Control Modernization Act of 2026, Which Will Take Effect Automatically on January 1](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>56 sources · 392 reports</sub>
-3. [Singapore charges Megaspeed: accused of conspiring to transfer 576 Nvidia servers](<https://mmaihot.com/en/story/9c015fc6-4d71-412b-a564-ec42bb96a8d5>)　<sub>27 sources · 48 reports</sub>
-4. [SK hynix begins mass production of 8-layer 32GB HBM4E ahead of schedule](<https://mmaihot.com/en/story/37e6ded5-115a-4742-9208-8f7ac9eca49c>)　<sub>25 sources · 34 reports</sub>
-5. [Science study: Medical AI abandons safety advice when patients push back](<https://mmaihot.com/en/story/81987c07-14d2-46dc-8e2f-2f259f3ad5d5>)　<sub>18 sources · 40 reports</sub>
+1. [Anthropic Disables and Removes Claude Desktop Device Detection Module Umber Finch](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>63 sources · 86 reports</sub>
+2. [Trump refuses to sign the China chip-control bill, which will take effect automatically.](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>61 sources · 401 reports</sub>
+3. [OpenAI Codex Cloud launches real-time browser previews of iPhone/iPad apps.](<https://mmaihot.com/en/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>23 sources · 30 reports</sub>
+4. [Singapore charges Megaspeed: accused of conspiring to transfer 576 Nvidia servers](<https://mmaihot.com/en/story/9c015fc6-4d71-412b-a564-ec42bb96a8d5>)　<sub>27 sources · 49 reports</sub>
+5. [U.S. Defense Department removes ChangXin Memory from 1260H military-linked list](<https://mmaihot.com/en/story/4d243db0-1af0-4b72-9dea-8a7bc20d97d9>)　<sub>17 sources · 18 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,14 +118,14 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 **30 papers** · 9 topics · 5 repositories
 
-**UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.40750>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.40750>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.40750>) 12/28 · #15</sub>
-
 **RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents**<br>
 <sub>[Paper](<https://arxiv.org/abs/2612.41437>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.41437>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.41437>) Hot · #13</sub>
 
 **Anatomy of a Lie: A Multi-Stage Diagnostic Framework for Tracing Hallucinations in Vision-Language Models**<br>
 <sub>[Paper](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7626.pdf>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2603.15557>) · [GitHub](<https://github.com/Lexiang-Xiong/CAD>) ★ 27</sub>
+
+**Anchor-Final Self-Supervision Drives Hallucination-Aware Optimization in Large Vision-Language Models**<br>
+<sub>[Paper](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26ff/liu26ff.pdf>) · [Overview](<https://mmaihot.com/en/papers/title%3A03e6e4d2a24eb882abc384fcf2d384267c2a0d9ca21da3c67eab031c9129af1f>) · [GitHub](<https://github.com/guavayew/AFS>) ★ 7</sub>
 
 [All 30 picks](daily-papers/2026/2026-12-29.md) · [BibTeX](daily-papers/2026/2026-12-29.bib) · [JSON](daily-papers/2026/2026-12-29.json)
 <!-- spotlight:end -->
