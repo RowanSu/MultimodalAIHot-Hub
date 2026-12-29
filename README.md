@@ -44,10 +44,10 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-30
 
-1. [Anthropic Disables Hidden Device Detection Module Umber Finch in Claude Desktop](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>85 sources · 139 reports</sub>
-2. [Google disclosed that Gemini 4 Hydrogen and Carbon code was stolen, and the FBI has become involved in the investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>56 sources · 68 reports</sub>
-3. [Trump refuses to sign the China chip-control bill, which will take effect automatically.](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>58 sources · 411 reports</sub>
-4. [OpenAI Codex Cloud launches real-time browser previews of iPhone/iPad apps.](<https://mmaihot.com/en/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>34 sources · 43 reports</sub>
+1. [Anthropic Disables Hidden Device Detection Module Umber Finch in Claude Desktop](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>86 sources · 141 reports</sub>
+2. [Google disclosed that Gemini 4 Hydrogen and Carbon code was stolen, and the FBI has become involved in the investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>57 sources · 71 reports</sub>
+3. [Trump refuses to sign the China chip-control bill, which will take effect automatically.](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>56 sources · 411 reports</sub>
+4. [OpenAI Codex Cloud launches real-time browser previews of iPhone/iPad apps.](<https://mmaihot.com/en/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>35 sources · 45 reports</sub>
 5. [U.S. Defense Department removes ChangXin Memory from 1260H military-linked list](<https://mmaihot.com/en/story/4d243db0-1af0-4b72-9dea-8a7bc20d97d9>)　<sub>21 sources · 23 reports</sub>
 <!-- trending:end -->
 
