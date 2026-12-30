@@ -42,13 +42,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="trending"></a>
 
 <!-- trending:start -->
-### Top stories in the past 48 hours · 2026-12-30
+### Top stories in the past 48 hours · 2026-12-31
 
-1. [Google Confirms Gemini 4 Hydrogen and Carbon Code Were Stolen; FBI Joins Investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>114 sources · 166 reports</sub>
-2. [Anthropic Disables Claude Hidden Device-Detection Module Umber Finch](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>80 sources · 160 reports</sub>
-3. [OpenAI Codex Cloud launches real-time browser previews of iPhone/iPad apps.](<https://mmaihot.com/en/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>36 sources · 46 reports</sub>
-4. [Trump refuses to sign the China chip-control bill, which will take effect automatically on January 1](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>31 sources · 416 reports</sub>
-5. [Oracle reportedly arranges a \$15.7 billion loan from Broadcom to purchase OpenAI chips, the Jalapeño](<https://mmaihot.com/en/story/7452e395-1862-4f95-96da-36ed35efa0e3>)　<sub>13 sources · 13 reports</sub>
+1. [Google Confirms Gemini 4 Hydrogen and Carbon Code Were Stolen; FBI Joins Investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>125 sources · 191 reports</sub>
+2. [Anthropic disables hidden device-detection module Umber Finch in Claude](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>72 sources · 170 reports</sub>
+3. [CEOs of five AI companies confirm their attendance at a congressional AI safety hearing.](<https://mmaihot.com/en/story/55f9e389-acbb-40e8-8af9-e4a40df43097>)　<sub>40 sources · 41 reports</sub>
+4. [SpaceX reportedly used Claude to train Grok; Anthropic cuts off access](<https://mmaihot.com/en/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>15 sources · 15 reports</sub>
+5. [Qwen-Image-3.5 Release: Image Generation and Editing Models Enter the Arena Leaderboard](<https://mmaihot.com/en/story/0b00a352-a201-487d-ad7b-e250723132b6>)　<sub>17 sources · 21 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -114,162 +114,168 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 <a id="papers"></a>
 
 <!-- spotlight:start -->
-## Paper picks · 2026-12-30
+## Paper picks · 2026-12-31
 
-**30 papers** · 8 topics · 9 repositories
+**30 papers** · 9 topics · 9 repositories
 
-**Gamma-Zero (\$γ\_0\$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.44265>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.44265>) · [Code](<https://github.com/Gamma-Robot/Gamma-Zero>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.44265>) Hot · #9</sub>
+**HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors**<br>
+<sub>[Paper](<https://arxiv.org/abs/2612.45443>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.45443>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.45443>) 12/30 · #4</sub>
 
-**AniCrafter: Customizing Realistic Human-Centric Animation via Avatar-Background Conditioning in Video Diffusion Models**<br>
-<sub>[Paper](<https://arxiv.org/pdf/2505.20255>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2505.20255>) · [GitHub](<https://github.com/MyNiuuu/AniCrafter>) ★ 145</sub>
+**Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation**<br>
+<sub>[Paper](<https://arxiv.org/abs/2612.46308>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.46308>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.46308>) Hot · #4</sub>
 
-**AnchorSeg: Language Grounded Query Banks for Reasoning Segmentation**<br>
-<sub>[Paper](<https://aclanthology.org/2026.acl-long.938.pdf>) · [Overview](<https://mmaihot.com/en/papers/doi%3A10.18653%2Fv1%2F2026.acl-long.938>) · [GitHub](<https://github.com/rui-qian/AnchorSeg>) ★ 20</sub>
+**AnyTrack: Unifying Visual Object Tracking with Any Modalities**<br>
+<sub>[Paper](<https://arxiv.org/pdf/2608.06773>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2608.06773>) · [GitHub](<https://github.com/IdolLab/AnyTrack>) ★ 80</sub>
 
-[All 30 picks](daily-papers/2026/2026-12-30.md) · [BibTeX](daily-papers/2026/2026-12-30.bib) · [JSON](daily-papers/2026/2026-12-30.json)
+[All 30 picks](daily-papers/2026/2026-12-31.md) · [BibTeX](daily-papers/2026/2026-12-31.bib) · [JSON](daily-papers/2026/2026-12-31.json)
 <!-- spotlight:end -->
 
 <!-- papers:start -->
 ### Browse by topic
 
+<a id="picks-embodied"></a>
+
+#### Spatial &amp; Embodied AI &nbsp; <sub>8 papers · 2 repositories</sub>
+
+`02` **[HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors](<https://arxiv.org/abs/2612.45443>)**<br>
+<sub>Zimu Zhang et al. · arXiv 2612.45443 · 2026-12-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.45443>)</sub>
+
+`05` **[Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](<https://arxiv.org/abs/2612.46308>)**<br>
+<sub>Peiran Wu et al. · arXiv 2612.46308 · 2026-12-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.46308>)</sub>
+
+`06` **[PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](<https://arxiv.org/abs/2612.45377>)**<br>
+<sub>Chongyu Fan et al. · arXiv 2612.45377 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.45377>)</sub>
+
+`07` **[PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps](<https://arxiv.org/abs/2612.43639>)**<br>
+<sub>Dongyoon Hwang et al. · arXiv 2612.43639 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.43639>) · [GitHub ★&nbsp;5](<https://github.com/DAVIAN-Robotics/PointmapVLA>)</sub>
+
+`08` **[3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery](<https://arxiv.org/abs/2612.45884>)**<br>
+<sub>Tendai Chimuka et al. · arXiv 2612.45884 · 2026-12-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.45884>)</sub>
+
+`10` **[AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving](<https://arxiv.org/abs/2612.46243>)**<br>
+<sub>Yihuan Wang et al. · arXiv 2612.46243 · 2026-12-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.46243>)</sub>
+
+`18` **[Any3D-VLA: Enhancing VLA Robustness via Diverse Point Clouds](<https://proceedings.mlr.press/v306/fan26b.html>)**<br>
+<sub>Xianzhe Fan et al. · ICML 2026 · 2026-04-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2602.00807>) · [GitHub ★&nbsp;69](<https://github.com/XianzheFan/Any3D-VLA>)</sub>
+
+`22` **[AnyGround3D: Towards Grounding Any 3D Object in the Wild via 2D-to-3D Lifting](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/155.pdf>)**<br>
+<sub>Yingping Liang, Wenxuan Guo · ECCV 2026 · 2026-06-17 · [Overview](<https://mmaihot.com/en/papers/title%3A29b6bf7cbb0267a18fb1b93ea020f0ebb9c4f81cfec7762bd7cb5401e9380b82>)</sub>
+
+[More papers ↗](https://mmaihot.com/en/papers?direction=embodied)
+
 <a id="picks-generation"></a>
 
-#### Generation &amp; 3D &nbsp; <sub>9 papers · 1 repository</sub>
+#### Generation &amp; 3D &nbsp; <sub>8 papers · 2 repositories</sub>
 
-`04` **[TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](<https://arxiv.org/abs/2612.42213>)**<br>
-<sub>Yuning Gong et al. · arXiv 2612.42213 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.42213>)</sub>
+`04` **[PixelWorld: Physically Consistent Video Generation with Pixel Programming](<https://arxiv.org/abs/2612.47147>)**<br>
+<sub>Siyuan Ma et al. · arXiv 2612.47147 · 2026-12-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.47147>) · [GitHub ★&nbsp;32](<https://github.com/Sphere-AI-Lab/PixelWorld>)</sub>
 
-`21` **[Anchoring and Steering Diffusion: Enhancing the Faithfulness of Text-to-Image Generation at Inference Time](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10390.pdf>)**<br>
-<sub>Xinyi Wang et al. · ECCV 2026 · 2026-06-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2607.26647>)</sub>
+`11` **[Baram Technical Report: Real-Time Audio-Driven Talking-Avatar Video Generation](<https://arxiv.org/abs/2612.46015>)**<br>
+<sub>Geonsu Lee et al. · arXiv 2612.46015 · 2026-12-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.46015>)</sub>
 
-`23` **[AniCrafter: Customizing Realistic Human-Centric Animation via Avatar-Background Conditioning in Video Diffusion Models](<https://arxiv.org/pdf/2505.20255>)**<br>
-<sub>Muyao Niu (The University of Tokyo) et al. · ACM MM 2026 · 2026-07-09 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2505.20255>) · [GitHub ★&nbsp;145](<https://github.com/MyNiuuu/AniCrafter>)</sub>
+`15` **[Classifying Heads by Stability over Long Rollouts: Training-Free Sparse Attention for Autoregressive Video Diffusion](<https://arxiv.org/abs/2612.46189>)**<br>
+<sub>Yihan Guo et al. · arXiv 2612.46189 · 2026-12-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.46189>)</sub>
 
-`24` **[AniTales: End-to-End Multimodal Story Generation Through Natural Language Prompting (Student Abstract)](<https://doi.org/10.1609/aaai.v40i48.42181>)**<br>
-<sub>Mrigendra Agrawal, Yunze Xiao · AAAI 2026 · 2025-11-08 · [Overview](<https://mmaihot.com/en/papers/doi%3A10.1609%2Faaai.v40i48.42181>)</sub>
+`16` **[Any 3D Scene is Worth 1K Tokens: 3D-Grounded Representation for Scene Generation at Scale](<https://openreview.net/pdf?id=z0550PJPjK>)**<br>
+<sub>Dongxu Wei et al. · NeurIPS 2026 · 2026-09-24 · [Overview](<https://mmaihot.com/en/papers/title%3A5af30f539a0bdcb1bd56a2e672254158c3f06d6fd6ed7d044683fd41075b0b38>) · [GitHub ★&nbsp;79](<https://github.com/WU-CVGL/3DRAE>)</sub>
 
-`25` **[Animating the Uncaptured: Humanoid Mesh Animation with Video Diffusion Models](<https://openreview.net/pdf?id=DIPeQTxpe7>)**<br>
-<sub>Marc Benedí San Millán et al. · ICLR 2026 · 2026-01-25 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2503.15996>)</sub>
+`17` **[Any2RSI: Controllable Remote Sensing Text-to-Image Generation via Any Control and Enriched Description](<https://ojs.aaai.org/index.php/AAAI/article/view/38283>)**<br>
+<sub>Xu Zhang et al. · AAAI 2026 · 2025-11-08 · [Overview](<https://mmaihot.com/en/papers/title%3A3178717e8e6881a6455c43451677456cd674af0177041be9463c54046c2b8900>)</sub>
 
-`27` **[Anomagic: Crossmodal Prompt-driven Zero-shot Anomaly Generation](<https://ojs.aaai.org/index.php/AAAI/article/view/37466>)**<br>
-<sub>Yuxin Jiang et al. · AAAI 2026 · 2025-11-08 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2511.10020>)</sub>
+`20` **[AnyCanvas: Potential Field Guidance for Training-Free Spatial Control in Text-to-Image Diffusion](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/xie26ab/xie26ab.pdf>)**<br>
+<sub>Tianyi Xie et al. · ICML 2026 · 2026-04-30 · [Overview](<https://mmaihot.com/en/papers/title%3A8471788bada9962b7315f6981d7e99fb30d8a29694faaecdfd46788289db6b21>)</sub>
 
-`28` **[AnomalyBrush: Highly-Aligned Anomaly Image Generation with a Dual-Branch Diffusion Model](<https://2026.acmmm.org/site/technical-programme.html#:~:text=AnomalyBrush%3A%20Highly-Aligned%20Anomaly%20Image%20Generation%20with%20a%20Dual-Branch%20Diffusion%20Model>)**<br>
-<sub>Gaoxiang Li et al. · ACM MM 2026 · 2026-07-09 · [Overview](<https://mmaihot.com/en/papers/title%3A0ec42c1589d3bb9123451eaeb4c989c08175cb7d1c2de27eda675c8b69e1e34d>)</sub>
+`21` **[AnyEdit: A Unified Framework for Speech and Singing Voice Editing with Real-World Environmental Consistency](<https://openreview.net/pdf?id=PHYLBNJrV1>)**<br>
+<sub>Yunjia Zhang et al. · NeurIPS 2026 · 2026-09-24 · [Overview](<https://mmaihot.com/en/papers/title%3Aa87a0efe2d90798781c229dede41e5f41aa0223092f6c20f228444ac6212d485>)</sub>
 
-`29` **[AnomalyPainter: Vision-Language-Diffusion Synergy for Realistic and Diverse Unseen Industrial Anomaly Synthesis](<https://hongsong-wang.github.io/AAAI2026_Abstract/>)**<br>
-<sub>Zhangyu Lai et al. · AAAI 2026 · 2025-11-08 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2503.07253>)</sub>
-
-`30` **[Anti-Prompt: Image Protection against Text-Guided Image-to-Video Generation](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/869.pdf>)**<br>
-<sub>Yeonghwan Song et al. · ECCV 2026 · 2026-06-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2607.01499>)</sub>
+`29` **[Are Image-to-Video Models Good Zero-Shot Image Editors?](<https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Are_Image-to-Video_Models_Good_Zero-Shot_Image_Editors_CVPR_2026_paper.pdf>)**<br>
+<sub>Zechuan Zhang et al. · CVPR 2026 · 2026-02-20 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2511.19435>)</sub>
 
 [More papers ↗](https://mmaihot.com/en/papers?direction=generation)
 
 <a id="picks-vision-language"></a>
 
-#### Vision &amp; Language &nbsp; <sub>5 papers · 2 repositories</sub>
+#### Vision &amp; Language &nbsp; <sub>4 papers · 1 repository</sub>
 
-`10` **[AGE: Aggregating Generations as Evidence for Composed Image Retrieval](<https://arxiv.org/abs/2612.41543>)**<br>
-<sub>Yizheng Huang et al. · arXiv 2612.41543 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.41543>)</sub>
+`03` **[Hidden in the Picture: Can Agents Secretly Communicate Through Images?](<https://arxiv.org/abs/2612.46990>)**<br>
+<sub>Rohit Saxena, Pasquale Minervini · arXiv 2612.46990 · 2026-12-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.46990>) · [GitHub](<https://github.com/saxenarohit/hidden-in-the-picture>)</sub>
 
-`17` **[AnchorSeg: Language Grounded Query Banks for Reasoning Segmentation](<https://aclanthology.org/2026.acl-long.938.pdf>)**<br>
-<sub>Rui Qian et al. · ACL 2026 · 2026-04-04 · [Overview](<https://mmaihot.com/en/papers/doi%3A10.18653%2Fv1%2F2026.acl-long.938>) · [GitHub ★&nbsp;20](<https://github.com/rui-qian/AnchorSeg>)</sub>
+`12` **[Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution](<https://arxiv.org/abs/2612.47016>)**<br>
+<sub>Haomin Luo, Ersha Li · arXiv 2612.47016 · 2026-12-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.47016>)</sub>
 
-`18` **[Anchored by an Afterthought: Cross-Modal Numerical Anchoring in VLM s](<https://aclanthology.org/2026.findings-emnlp.1999.pdf>)**<br>
-<sub>Taehyeon Park et al. · EMNLP 2026 · 2026-08-20 · [Overview](<https://mmaihot.com/en/papers/title%3Ab540b808480d6786a5eb21c08341ca6ccf74227ffdcfc837e6729f0e6cb04977>) · [GitHub](<https://github.com/SNU-PI/vlm-anchoring>)</sub>
+`13` **[CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection](<https://arxiv.org/abs/2612.46006>)**<br>
+<sub>Weikai Lu et al. · arXiv 2612.46006 · 2026-12-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.46006>)</sub>
 
-`19` **[Anchored, Not Graded: How Vision-Language Models Fail at Slant-from-Texture Perception](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6465.pdf>)**<br>
-<sub>Qian Zhang et al. · ECCV 2026 · 2026-06-17 · [Overview](<https://mmaihot.com/en/papers/title%3A9b52c4920ffa84ab1af8532f3389ac4ce7e59f2bee827c8bce5d34b37703df2b>)</sub>
-
-`20` **[Anchored, Not Graded: Vision-Language Models Fail at Slant-from-Texture Perception](<https://doi.org/10.1007/978-3-032-37393-9_18>)**<br>
-<sub>Qian Zhang et al. · ECCV 2026 · 2026-06-17 · [Overview](<https://mmaihot.com/en/papers/doi%3A10.1007%2F978-3-032-37393-9_18>)</sub>
+`25` **[Appearance Discrepancy-guided Sequence Hybrid Masking for Robust Scene Text Recognition](<https://ojs.aaai.org/index.php/AAAI/article/view/38419>)**<br>
+<sub>Shihao Zou et al. · AAAI 2026 · 2025-11-08 · [Overview](<https://mmaihot.com/en/papers/title%3A2430621f6522376f9852cd733df62d50418331842fb5a9b5faede17e45cd957d>)</sub>
 
 [More papers ↗](https://mmaihot.com/en/papers?direction=vision-language)
 
-<a id="picks-agent"></a>
-
-#### Agents &nbsp; <sub>4 papers · 2 repositories</sub>
-
-`01` **[Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents](<https://arxiv.org/abs/2612.41890>)**<br>
-<sub>Yangzhuo Li et al. · arXiv 2612.41890 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.41890>) · [GitHub ★&nbsp;16](<https://github.com/NARUTO-2024/Chronicle>)</sub>
-
-`05` **[Learning Transferable Interaction Capabilities in Omni-modal LLMs](<https://arxiv.org/abs/2612.31986>)**<br>
-<sub>Xingrui Wang et al. · arXiv 2612.31986 · 2026-12-22 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.31986>) · [GitHub ★&nbsp;7](<https://github.com/facebookresearch/Omnistream>)</sub>
-
-`12` **[ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation](<https://arxiv.org/abs/2612.44558>)**<br>
-<sub>Honggang Jiang et al. · arXiv 2612.44558 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.44558>)</sub>
-
-`13` **[AdMuse Playable: An Agent for Automated Interactive Ad Production](<https://arxiv.org/abs/2612.42888>)**<br>
-<sub>Tianyu Chang et al. · arXiv 2612.42888 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.42888>)</sub>
-
-[More papers ↗](https://mmaihot.com/en/papers?direction=agent)
-
 <a id="picks-world-model"></a>
 
-#### World Models &nbsp; <sub>4 papers · 2 repositories</sub>
+#### World Models &nbsp; <sub>2 papers · 1 repository</sub>
 
-`02` **[Code2World2Action: Code-Guided World Action Models](<https://arxiv.org/abs/2612.42338>)**<br>
-<sub>Wenrui Bao et al. · arXiv 2612.42338 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.42338>) · [GitHub ★&nbsp;4](<https://github.com/BWR-hhh/Coding-WAM>)</sub>
+`01` **[GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction](<https://arxiv.org/abs/2612.45408>)**<br>
+<sub>Dianyi Wang et al. · arXiv 2612.45408 · 2026-12-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.45408>) · [GitHub ★&nbsp;72](<https://github.com/OpenGWM/GWM-Elysium>)</sub>
 
-`03` **[Gamma-Zero (\$γ\_0\$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation](<https://arxiv.org/abs/2612.44265>)**<br>
-<sub>Jiakun Zheng et al. · arXiv 2612.44265 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.44265>) · [GitHub ★&nbsp;5](<https://github.com/Gamma-Robot/Gamma-Zero>)</sub>
-
-`14` **[AerialWAM: Reconstructive Aerial World Action Model for Open-world Semantic-level Object-goal Search](<https://arxiv.org/abs/2612.42894>)**<br>
-<sub>Tongtong Feng et al. · arXiv 2612.42894 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.42894>)</sub>
-
-`15` **[AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search](<https://arxiv.org/abs/2612.44292>)**<br>
-<sub>Tianyi Gao et al. · arXiv 2612.44292 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.44292>)</sub>
+`09` **[Accelerating World Action Models at Test Time via Parallel Sampling](<https://arxiv.org/abs/2612.46000>)**<br>
+<sub>Yuanzhe Liu et al. · arXiv 2612.46000 · 2026-12-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.46000>)</sub>
 
 [More papers ↗](https://mmaihot.com/en/papers?direction=world-model)
 
-<a id="picks-embodied"></a>
-
-#### Spatial &amp; Embodied AI &nbsp; <sub>3 papers · 1 repository</sub>
-
-`06` **[Improving Generalist Policies via Contrastive Flow at Test-Time](<https://arxiv.org/abs/2612.27445>)**<br>
-<sub>Dwip Dalal et al. · arXiv 2612.27445 · 2026-12-18 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27445>) · [GitHub ★&nbsp;12](<https://github.com/dwipddalal/ContrastFlow>)</sub>
-
-`08` **[ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation](<https://arxiv.org/abs/2612.45318>)**<br>
-<sub>Yumin Liu et al. · arXiv 2612.45318 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.45318>)</sub>
-
-`09` **[ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference](<https://arxiv.org/abs/2612.44403>)**<br>
-<sub>Sifan Zhou et al. · arXiv 2612.44403 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.44403>)</sub>
-
-[More papers ↗](https://mmaihot.com/en/papers?direction=embodied)
-
-<a id="picks-foundation"></a>
-
-#### General Research &nbsp; <sub>3 papers · 1 repository</sub>
-
-`07` **[Simmer: A Scalable Pretraining Recipe for Video-Text Encoders](<https://openreview.net/pdf?id=EYFTk3vtZR>)**<br>
-<sub>Bingliang Zhang et al. · NeurIPS 2026 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/title%3Ae7e1c1ec977de433bc4a51d78cbbc1d0f785c6b204e332038ce7e23b24f59272>)</sub>
-
-`16` **[AnchorPrune: Relevance-Anchored Contextual Expansion for Visual Token Pruning](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4783.pdf>)**<br>
-<sub>Kyuan Oh, Bumsoo Kim · ECCV 2026 · 2026-06-17 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2607.07033>) · [GitHub ★&nbsp;3](<https://github.com/MULTI-cau/AnchorPrune>)</sub>
-
-`22` **[Angular Networks: Low-Bit Learning from Randomized Similarity Estimators](<https://openreview.net/pdf?id=ArO2Yj6xnL>)**<br>
-<sub>Ali Ahmed et al. · NeurIPS 2026 · 2026-09-24 · [Overview](<https://mmaihot.com/en/papers/title%3A3e50965cf1eea670ee8c93d820513fe53b66fd551267563e5d19a4072d368a62>)</sub>
-
-[More papers ↗](https://mmaihot.com/en/papers?direction=foundation)
-
 <a id="picks-audio"></a>
 
-#### Audio &amp; Speech &nbsp; <sub>1 paper</sub>
+#### Audio &amp; Speech &nbsp; <sub>2 papers · 1 repository</sub>
 
-`11` **[Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers](<https://arxiv.org/abs/2612.41478>)**<br>
-<sub>Hasini Jasthi et al. · arXiv 2612.41478 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.41478>)</sub>
+`19` **[AnyAudio-Judge: A Dynamic Rubric-Based Benchmark and Evaluator for Audio Instruction Following](<https://aclanthology.org/2026.emnlp-main.1249.pdf>)**<br>
+<sub>Haitao Li et al. · EMNLP 2026 · 2026-08-20 · [Overview](<https://mmaihot.com/en/papers/doi%3A10.18653%2F2026.emnlp-main.1249>) · [GitHub ★&nbsp;51](<https://github.com/CuCl-2/AnyAudio-Judge>)</sub>
+
+`27` **[Arab Voices: Mapping Standard and Dialectal Arabic Speech Technology](<https://aclanthology.org/2026.findings-acl.575.pdf>)**<br>
+<sub>Peter Sullivan et al. · ACL 2026 · 2026-04-04 · [Overview](<https://mmaihot.com/en/papers/doi%3A10.18653%2Fv1%2F2026.findings-acl.575>)</sub>
 
 [More papers ↗](https://mmaihot.com/en/papers?direction=audio)
 
 <a id="picks-video"></a>
 
-#### Video Understanding &nbsp; <sub>1 paper</sub>
+#### Video Understanding &nbsp; <sub>2 papers · 1 repository</sub>
 
-`26` **[Animation2Code: Evaluating Temporal Visual Reasoning in Video-to-Code Generation](<https://openreview.net/pdf?id=veADXfstkO>)**<br>
-<sub>Anya Ji et al. · NeurIPS 2026 · 2026-09-24 · [Overview](<https://mmaihot.com/en/papers/title%3A13cd04224738bee03c56ad0814eee7cd56038dcf50bc9d8e070c16e6bd68c4fb>)</sub>
+`23` **[AnyTrack: Unifying Visual Object Tracking with Any Modalities](<https://arxiv.org/pdf/2608.06773>)**<br>
+<sub>Hao Li (Army Engineering University of PLA) et al. · ACM MM 2026 · 2026-07-09 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2608.06773>) · [GitHub ★&nbsp;80](<https://github.com/IdolLab/AnyTrack>)</sub>
+
+`26` **[Appearance-Motion Decomposed Alignment for Text-Video Retrieval](<https://ojs.aaai.org/index.php/AAAI/article/view/37745>)**<br>
+<sub>Meng Meng et al. · AAAI 2026 · 2025-11-08 · [Overview](<https://mmaihot.com/en/papers/title%3Aaf9970709c0b83180148d07107f1d46d421b0a244377d3dd03072f252ee5fea3>)</sub>
 
 [More papers ↗](https://mmaihot.com/en/papers?direction=video)
+
+<a id="picks-foundation"></a>
+
+#### General Research &nbsp; <sub>2 papers · 1 repository</sub>
+
+`24` **[ApET: Approximation-Error Guided Token Compression for Efficient VLMs](<https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_ApET_Approximation-Error_Guided_Token_Compression_for_Efficient_VLMs_CVPR_2026_paper.pdf>)**<br>
+<sub>Qiankun Ma et al. · CVPR 2026 · 2026-02-20 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2602.19870>) · [GitHub ★&nbsp;56](<https://github.com/Maqkccx/ApET>)</sub>
+
+`30` **[Are Object-Centric Representations Better at Compositional Generalization?](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/kapl26b/kapl26b.pdf>)**<br>
+<sub>Ferdinand Kapl et al. · ICML 2026 · 2026-04-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2602.16689>)</sub>
+
+[More papers ↗](https://mmaihot.com/en/papers?direction=foundation)
+
+<a id="picks-agent"></a>
+
+#### Agents &nbsp; <sub>1 paper</sub>
+
+`14` **[Clarify Before You Edit: Resolving Ambiguity in Intent-Aligned Image Editing](<https://arxiv.org/abs/2612.46362>)**<br>
+<sub>Anya Ji et al. · arXiv 2612.46362 · 2026-12-30 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.46362>)</sub>
+
+[More papers ↗](https://mmaihot.com/en/papers?direction=agent)
+
+<a id="picks-interdisciplinary"></a>
+
+#### Interdisciplinary &nbsp; <sub>1 paper</sub>
+
+`28` **[ArchSym: Detecting 3D-Grounded Architectural Symmetries in the Wild](<https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_ArchSym_Detecting_3D-Grounded_Architectural_Symmetries_in_the_Wild_CVPR_2026_paper.pdf>)**<br>
+<sub>Hanyu Chen et al. · CVPR 2026 · 2026-02-20 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2604.22202>)</sub>
+
+[More papers ↗](https://mmaihot.com/en/papers?direction=interdisciplinary)
 
 <sub>Numbers match the full list. Dates refer to arXiv announcements or conference acceptance. Ranks and stars reflect the time of indexing.</sub>
 <!-- papers:end -->

@@ -1,5 +1,82 @@
 [
   {
+    "id": "arxiv:2604.22202",
+    "kind": "arxiv",
+    "title": "ArchSym: Detecting 3D-Grounded Architectural Symmetries in the Wild",
+    "titleZh": "ArchSym：在真实场景中检测基于3D的建筑对称性",
+    "line": "提出从单张真实图像检测建筑3D反射对称性的框架，构建ArchSym数据集并设计单视图检测器。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:18.384246+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_ArchSym_Detecting_3D-Grounded_Architectural_Symmetries_in_the_Wild_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2604.22202",
+    "authors": [
+      "Hanyu Chen",
+      "Ruojin Cai",
+      "Steve Marschner",
+      "Noah Snavely"
+    ],
+    "arxivId": "2604.22202",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_ArchSym_Detecting_3D-Grounded_Architectural_Symmetries_in_the_Wild_CVPR_2026_paper.pdf",
+    "domains": [
+      "humanities"
+    ],
+    "scenarios": [
+      {
+        "id": "app-heritage",
+        "zh": "文保修复",
+        "en": "Heritage Conservation"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "humanities",
+        "zh": "人文艺术",
+        "en": "Humanities & Arts"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2604.22202",
+        "likes": 1,
+        "views": 43,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T10:10:39.867Z"
+      },
+      "paperLinks": {
+        "arxivId": "2604.22202",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_ArchSym_Detecting_3D-Grounded_Architectural_Symmetries_in_the_Wild_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
     "id": "title:649d7a2dafc740529ea09cdc94b003d1eea5990477a6d8b085a5acf5e1370e7e",
     "kind": "arxiv",
     "title": "Analyzing and Mitigating Cross-Lingual Degradation in Multilingual Medical VQA",

@@ -1,5 +1,257 @@
 [
   {
+    "id": "arxiv:2612.46990",
+    "kind": "arxiv",
+    "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+    "titleZh": "Hidden in the Picture：智能体能通过图像秘密通信吗？",
+    "line": "研究基于VLM的智能体能否通过SVG图像秘密通信，测试发送方隐藏消息与接收方视觉解码能力。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.46990",
+    "date": "2026-12-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-30T09:21:40.913975+00:00",
+    "url": "https://arxiv.org/abs/2612.46990",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.46990",
+    "authors": [
+      "Rohit Saxena",
+      "Pasquale Minervini"
+    ],
+    "arxivId": "2612.46990",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "multi-image",
+        "zh": "多图理解",
+        "en": "Multi-image"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.46990",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T10:10:47.567Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-30",
+          "rank": 17,
+          "upvotes": 8,
+          "observedAt": "2026-12-30T19:10:38.602Z"
+        }
+      },
+      "github": {
+        "stars": 0,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-30T14:10:42.569Z",
+        "repository": "saxenarohit/hidden-in-the-picture"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.46990",
+        "upvotes": 8,
+        "observedAt": "2026-12-30T19:10:38.602Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.47016",
+    "kind": "arxiv",
+    "title": "Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution",
+    "titleZh": "面向流式VLM的有界视觉token记忆：结构先验、粒度与读出稀释",
+    "line": "提出SEU-Mem在双预算约束下管理流式VLM视觉token记忆，通过事件证据库与读出稀释分析提升视频问答性能。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.47016",
+    "date": "2026-12-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-30T10:25:30.038603+00:00",
+    "url": "https://arxiv.org/abs/2612.47016",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.47016",
+    "authors": [
+      "Haomin Luo",
+      "Ersha Li"
+    ],
+    "arxivId": "2612.47016",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.47016",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T12:10:55.683Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.46006",
+    "kind": "arxiv",
+    "title": "CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection",
+    "titleZh": "CanaryIPI：将模型易感性转化为针对视觉间接提示注入的防御",
+    "line": "提出CanaryIPI，利用易感辅助VLM检测视觉间接提示注入攻击并定位关键图像区域，实现低成本防御。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.46006",
+    "date": "2026-12-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-30T10:25:30.340841+00:00",
+    "url": "https://arxiv.org/abs/2612.46006",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.46006",
+    "authors": [
+      "Weikai Lu",
+      "Ziqian Zeng",
+      "Jiatai Zhou",
+      "Huiping Zhuang",
+      "Cen Chen"
+    ],
+    "arxivId": "2612.46006",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.46006",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T11:10:54.830Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "title:2430621f6522376f9852cd733df62d50418331842fb5a9b5faede17e45cd957d",
+    "kind": "conference",
+    "title": "Appearance Discrepancy-guided Sequence Hybrid Masking for Robust Scene Text Recognition",
+    "titleZh": "外观差异引导的序列混合掩码用于鲁棒场景文本识别",
+    "line": "提出外观差异度量与序列混合掩码预训练框架，提升遮挡畸变下场景文本识别的鲁棒表征。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:32.09329+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38419",
+    "site": "https://mmaihot.com/papers/title%3A2430621f6522376f9852cd733df62d50418331842fb5a9b5faede17e45cd957d",
+    "authors": [
+      "Shihao Zou",
+      "Wei Wei",
+      "Leyang Xu",
+      "Kaihe Xu",
+      "Wenfeng Xie"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38419",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38419",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
     "id": "arxiv:2612.41543",
     "kind": "arxiv",
     "title": "AGE: Aggregating Generations as Evidence for Composed Image Retrieval",

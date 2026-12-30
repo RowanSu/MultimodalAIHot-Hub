@@ -1,5 +1,600 @@
 [
   {
+    "id": "arxiv:2612.47147",
+    "kind": "arxiv",
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+    "titleZh": "PixelWorld：基于像素编程的物理一致视频生成",
+    "line": "提出免训练像素编程框架，让LLM编写执行Python代码直接输出RGB帧，在9个基准上超越扩散与混合基线。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.47147",
+    "date": "2026-12-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-30T05:41:32.415766+00:00",
+    "url": "https://arxiv.org/abs/2612.47147",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.47147",
+    "authors": [
+      "Siyuan Ma",
+      "Ruotian Peng",
+      "Yuntian Wang",
+      "YuAn Wang",
+      "Yu Qi",
+      "Wenqian Zhang",
+      "Feiyang Liu",
+      "Cheng Ye",
+      "Yixuan Ye",
+      "Yatian Pang",
+      "Siyuan Wang",
+      "Zhen Liu",
+      "Yandong Wen",
+      "Weiyang Liu"
+    ],
+    "arxivId": "2612.47147",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxivHot": {
+        "likes": 1,
+        "views": 19,
+        "position": 14,
+        "observedAt": "2026-12-30T19:10:45.531Z"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.47147",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T06:10:43.563Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-30",
+          "rank": 7,
+          "upvotes": 20,
+          "observedAt": "2026-12-30T19:10:38.602Z"
+        }
+      },
+      "github": {
+        "stars": 32,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-30T15:10:51.170Z",
+        "repository": "Sphere-AI-Lab/PixelWorld"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.47147",
+        "upvotes": 20,
+        "observedAt": "2026-12-30T19:10:38.602Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.46015",
+    "kind": "arxiv",
+    "title": "Baram Technical Report: Real-Time Audio-Driven Talking-Avatar Video Generation",
+    "titleZh": "Baram技术报告：实时音频驱动说话头像视频生成",
+    "line": "提出Baram实时音频驱动说话头像视频生成模型，通过自强制蒸馏实现流式生成并提升身份一致性与稳定性。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.46015",
+    "date": "2026-12-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-30T10:25:30.336704+00:00",
+    "url": "https://arxiv.org/abs/2612.46015",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.46015",
+    "authors": [
+      "Geonsu Lee",
+      "Hyuk-Gi Lee",
+      "Junseo Park",
+      "Seongtae Kim",
+      "Taewoo Kim",
+      "Younggun Lee"
+    ],
+    "arxivId": "2612.46015",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.46015",
+        "likes": 0,
+        "views": 3,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T11:10:55.060Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.46189",
+    "kind": "arxiv",
+    "title": "Classifying Heads by Stability over Long Rollouts: Training-Free Sparse Attention for Autoregressive Video Diffusion",
+    "titleZh": "基于长rollout稳定性的注意力头分类：面向自回归视频扩散的免训练稀疏注意力",
+    "line": "提出免训练稀疏注意力方法，通过分析注意力头在长rollout中的稳定性复用离线KV tile选择，在LongLive 30秒视频上实现1.74倍加速且保真度最优。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.46189",
+    "date": "2026-12-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-30T10:25:30.283721+00:00",
+    "url": "https://arxiv.org/abs/2612.46189",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.46189",
+    "authors": [
+      "Yihan Guo",
+      "Xin Liu",
+      "Yanqing Zhu",
+      "Mu Xu"
+    ],
+    "arxivId": "2612.46189",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.46189",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T11:10:58.280Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "title:5af30f539a0bdcb1bd56a2e672254158c3f06d6fd6ed7d044683fd41075b0b38",
+    "kind": "arxiv",
+    "title": "Any 3D Scene is Worth 1K Tokens: 3D-Grounded Representation for Scene Generation at Scale",
+    "titleZh": "Any 3D Scene is Worth 1K Tokens：基于3D接地的场景大规模生成表示",
+    "line": "提出在3D隐式潜在空间中直接进行场景生成，利用扩散Transformer实现3D接地的场景生成，提升效率与空间一致性。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-20T19:46:06.904627+00:00",
+    "url": "https://openreview.net/pdf?id=z0550PJPjK",
+    "site": "https://mmaihot.com/papers/title%3A5af30f539a0bdcb1bd56a2e672254158c3f06d6fd6ed7d044683fd41075b0b38",
+    "authors": [
+      "Dongxu Wei",
+      "QiXu",
+      "Zhiqi Li",
+      "Hangning Zhou",
+      "Cong Qiu",
+      "Hailong Qin",
+      "Mu Yang",
+      "Zhaopeng Cui",
+      "Peidong Liu"
+    ],
+    "arxivId": "2604.11331",
+    "conferenceUrl": "https://openreview.net/pdf?id=z0550PJPjK",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2604.11331",
+        "likes": 19,
+        "views": 667,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-20T22:10:58.314Z"
+      },
+      "paperLinks": {
+        "matched": true,
+        "projectUrl": "https://wswdx.github.io/3DRAE/"
+      },
+      "conferenceAuthority": "official",
+      "github": {
+        "stars": 79,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-20T21:11:13.149Z",
+        "repository": "WU-CVGL/3DRAE"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2604.11331",
+        "upvotes": 4,
+        "observedAt": "2026-12-27T21:10:48.097Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "title:3178717e8e6881a6455c43451677456cd674af0177041be9463c54046c2b8900",
+    "kind": "conference",
+    "title": "Any2RSI: Controllable Remote Sensing Text-to-Image Generation via Any Control and Enriched Description",
+    "titleZh": "Any2RSI：基于任意控制与丰富描述的可控遥感文本到图像生成",
+    "line": "提出Any2RSI框架，通过跨模态多控制适配器与VLM丰富描述模块实现可控遥感图像生成，并构建RST2I-110K数据集。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:36.982164+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38283",
+    "site": "https://mmaihot.com/papers/title%3A3178717e8e6881a6455c43451677456cd674af0177041be9463c54046c2b8900",
+    "authors": [
+      "Xu Zhang",
+      "Jianzhong Huang",
+      "Lefei Zhang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38283",
+    "domains": [
+      "remote-sensing"
+    ],
+    "scenarios": [
+      {
+        "id": "app-environment",
+        "zh": "环境监测",
+        "en": "Environmental Monitoring"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/38283",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "title:8471788bada9962b7315f6981d7e99fb30d8a29694faaecdfd46788289db6b21",
+    "kind": "conference",
+    "title": "AnyCanvas: Potential Field Guidance for Training-Free Spatial Control in Text-to-Image Diffusion",
+    "titleZh": "AnyCanvas：面向文本到图像扩散模型免训练空间控制的势场引导",
+    "line": "AnyCanvas将二值掩码转为可微势场，免训练引导扩散模型在任意形状画布内生成语义完整的图像。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:50.054595+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xie26ab/xie26ab.pdf",
+    "site": "https://mmaihot.com/papers/title%3A8471788bada9962b7315f6981d7e99fb30d8a29694faaecdfd46788289db6b21",
+    "authors": [
+      "Tianyi Xie",
+      "Zhiyuan Yu",
+      "kaihong huang",
+      "Beilun Wang",
+      "Zhaoyang Wang",
+      "Dian Shen"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xie26ab/xie26ab.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xie26ab/xie26ab.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "title:a87a0efe2d90798781c229dede41e5f41aa0223092f6c20f228444ac6212d485",
+    "kind": "arxiv",
+    "title": "AnyEdit: A Unified Framework for Speech and Singing Voice Editing with Real-World Environmental Consistency",
+    "titleZh": "AnyEdit：保持真实环境一致性的语音与歌声编辑统一框架",
+    "line": "AnyEdit采用两阶段设计，先由指令引导的自回归编辑器预测干净韵律与内容风格token，再用流匹配声学模型渲染环境，实现保留噪声与混响的语音和歌声编辑。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:44:04.266564+00:00",
+    "url": "https://openreview.net/pdf?id=PHYLBNJrV1",
+    "site": "https://mmaihot.com/papers/title%3Aa87a0efe2d90798781c229dede41e5f41aa0223092f6c20f228444ac6212d485",
+    "authors": [
+      "Yunjia Zhang",
+      "Junan Zhang",
+      "Jing Yang",
+      "Xueyao Zhang",
+      "Fan Fan",
+      "Zhizheng Wu"
+    ],
+    "arxivId": "2610.15665",
+    "conferenceUrl": "https://openreview.net/pdf?id=PHYLBNJrV1",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      },
+      {
+        "id": "audio-gen",
+        "zh": "音频生成",
+        "en": "Audio Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2610.15665",
+        "likes": 12,
+        "views": 133,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T16:10:44.245Z"
+      },
+      "paperLinks": {
+        "arxivId": "2610.15665",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "projectUrl": "https://any-edit.github.io/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2511.19435",
+    "kind": "arxiv",
+    "title": "Are Image-to-Video Models Good Zero-Shot Image Editors?",
+    "titleZh": "图生视频模型是优秀的零样本图像编辑器吗？",
+    "line": "提出免调优框架IF-Edit，将预训练图生视频扩散模型改造为指令驱动图像编辑器，在推理类编辑任务上表现突出。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:23.336483+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Are_Image-to-Video_Models_Good_Zero-Shot_Image_Editors_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.19435",
+    "authors": [
+      "Zechuan Zhang",
+      "Zhenyuan Chen",
+      "Zongxin Yang",
+      "Yi Yang"
+    ],
+    "arxivId": "2511.19435",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Are_Image-to-Video_Models_Good_Zero-Shot_Image_Editors_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.19435",
+        "likes": 20,
+        "views": 494,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T19:10:47.961Z"
+      },
+      "paperLinks": {
+        "arxivId": "2511.19435",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Are_Image-to-Video_Models_Good_Zero-Shot_Image_Editors_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2511.19435",
+        "upvotes": 0,
+        "observedAt": "2026-12-27T18:12:54.510Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
     "id": "arxiv:2612.42213",
     "kind": "arxiv",
     "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",

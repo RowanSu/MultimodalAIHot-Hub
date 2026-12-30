@@ -1,5 +1,636 @@
 [
   {
+    "id": "arxiv:2612.45443",
+    "kind": "arxiv",
+    "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+    "titleZh": "HandCrafter：基于多视角视频扩散先验的单目3D手部运动重建",
+    "line": "提出HandCrafter，利用视频扩散模型合成互补视角，从单目视频重建3D手部运动，在严重遮挡下表现优越。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.45443",
+    "date": "2026-12-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-30T03:10:33.078586+00:00",
+    "url": "https://arxiv.org/abs/2612.45443",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.45443",
+    "authors": [
+      "Zimu Zhang",
+      "Chenghong Li",
+      "Ziming Quan",
+      "Lingwei Dang",
+      "Wei Min",
+      "Yebin Liu"
+    ],
+    "arxivId": "2612.45443",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.45443",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T03:10:38.525Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-30",
+          "rank": 4,
+          "upvotes": 33,
+          "observedAt": "2026-12-30T19:10:38.602Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.45443",
+        "upvotes": 33,
+        "observedAt": "2026-12-30T19:10:38.602Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.46308",
+    "kind": "arxiv",
+    "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+    "titleZh": "Robota-PD：通过特权蒸馏压缩机器人智能体推理并加速训练",
+    "line": "提出特权蒸馏方法，在纯RL中同时缩短机器人智能体推理链并降低训练成本，在LIBERO和RoboDojo上验证有效。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.46308",
+    "date": "2026-12-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-30T05:21:38.651823+00:00",
+    "url": "https://arxiv.org/abs/2612.46308",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.46308",
+    "authors": [
+      "Peiran Wu",
+      "Yunze Liu",
+      "Jing Wang",
+      "Haonan Ge",
+      "Yuchao Gu",
+      "Jin Cao",
+      "Yunong Liu",
+      "Zhuoyang Zhang",
+      "Wenkun He",
+      "Yecheng Wu",
+      "Dantong Niu",
+      "Zhen Dong",
+      "Yuke Zhu",
+      "Linxi Fan",
+      "Song Han",
+      "Han Cai"
+    ],
+    "arxivId": "2612.46308",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxivHot": {
+        "likes": 10,
+        "views": 101,
+        "position": 4,
+        "observedAt": "2026-12-30T19:10:45.531Z"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.46308",
+        "likes": 2,
+        "views": 2,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T06:10:43.939Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-30",
+          "rank": 25,
+          "upvotes": 3,
+          "observedAt": "2026-12-30T19:10:38.602Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.46308",
+        "upvotes": 3,
+        "observedAt": "2026-12-30T19:10:38.602Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.45377",
+    "kind": "arxiv",
+    "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+    "titleZh": "PodeRUA：用指向与编码让小型VLM成为机器人使用智能体",
+    "line": "PodeRUA用2B VLM以代码预测2D位置与3D偏移并调用控制原语，在机器人操作任务上取得高成功率，并将单轮推理延迟从1.17秒降至0.22秒。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.45377",
+    "date": "2026-12-29",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-29T10:25:31.106323+00:00",
+    "url": "https://arxiv.org/abs/2612.45377",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.45377",
+    "authors": [
+      "Chongyu Fan",
+      "Gaowen Liu",
+      "Ramana Rao Kompella",
+      "Sijia Liu"
+    ],
+    "arxivId": "2612.45377",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.45377",
+        "likes": 0,
+        "views": 42,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T12:10:54.699Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-30",
+          "rank": 24,
+          "upvotes": 4,
+          "observedAt": "2026-12-30T19:10:38.602Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.45377",
+        "upvotes": 4,
+        "observedAt": "2026-12-30T19:10:38.602Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.43639",
+    "kind": "arxiv",
+    "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+    "titleZh": "PointmapVLA：基于机器人中心点云图扩展机器人学习",
+    "line": "PointmapVLA联合预训练机器人中心点云图、3D空间VQA与动作预测，提升机器人精确操作能力。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.43639",
+    "date": "2026-12-29",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-29T10:25:31.568909+00:00",
+    "url": "https://arxiv.org/abs/2612.43639",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.43639",
+    "authors": [
+      "Dongyoon Hwang",
+      "Dongjin Kim",
+      "Byungkun Lee",
+      "Kyungmin Lee",
+      "Dohyun Lee",
+      "Hojoon Lee",
+      "Minho Park",
+      "Jaegul Choo"
+    ],
+    "arxivId": "2612.43639",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.43639",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-29T11:10:46.953Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2026-12-30",
+          "rank": 31,
+          "upvotes": 1,
+          "observedAt": "2026-12-30T19:10:38.602Z"
+        }
+      },
+      "github": {
+        "stars": 5,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-30T10:10:49.170Z",
+        "repository": "DAVIAN-Robotics/PointmapVLA"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.43639",
+        "upvotes": 1,
+        "observedAt": "2026-12-30T19:10:38.602Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.45884",
+    "kind": "arxiv",
+    "title": "3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery",
+    "titleZh": "基于立体图像的室内无人机飞行空间尺寸估计",
+    "line": "利用双目图像为室内无人机飞行规划提供三维空间尺寸估计，评估消费级摄像头在室内局部感知中的可用性。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.45884",
+    "date": "2026-12-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-30T10:25:30.367086+00:00",
+    "url": "https://arxiv.org/abs/2612.45884",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.45884",
+    "authors": [
+      "Tendai Chimuka",
+      "Yihan Xu",
+      "Ziqian Dong",
+      "Roberto Rojas-Cessa"
+    ],
+    "arxivId": "2612.45884",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.45884",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T11:10:53.129Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.46243",
+    "kind": "arxiv",
+    "title": "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
+    "titleZh": "AlterVLA：基于潜在时序变化预测的自动驾驶视觉-语言-动作模型",
+    "line": "提出AlterVLA，用紧凑变化token预测场景演化并生成轨迹，在NAVSIM上取得90.94 PDMS。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.46243",
+    "date": "2026-12-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-30T10:25:30.266721+00:00",
+    "url": "https://arxiv.org/abs/2612.46243",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.46243",
+    "authors": [
+      "Yihuan Wang",
+      "Zhiqi Xia",
+      "Zihe Wang",
+      "Yuqi Fan",
+      "Junjie Yao",
+      "Congliang Li",
+      "Chao Lu",
+      "Huanran Wang",
+      "Haiyang Yu",
+      "Zhiyong Cui"
+    ],
+    "arxivId": "2612.46243",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.46243",
+        "likes": 0,
+        "views": 3,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T11:10:59.226Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2602.00807",
+    "kind": "arxiv",
+    "title": "Any3D-VLA: Enhancing VLA Robustness via Diverse Point Clouds",
+    "titleZh": "Any3D-VLA：通过多样化点云增强VLA鲁棒性",
+    "line": "提出Any3D-VLA，将仿真、传感器与模型估计点云统一训练，融合2D与3D表征提升VLA鲁棒性。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:20:43.660921+00:00",
+    "url": "https://proceedings.mlr.press/v306/fan26b.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2602.00807",
+    "authors": [
+      "Xianzhe Fan",
+      "Shengliang Deng",
+      "Xiaoyang Wu",
+      "Yuxiang Lu",
+      "Zhuoling Li",
+      "Mi Yan",
+      "Yujia Zhang",
+      "Zhizheng Zhang",
+      "He Wang",
+      "Hengshuang Zhao"
+    ],
+    "arxivId": "2602.00807",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/fan26b.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.00807",
+        "likes": 17,
+        "views": 625,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T03:10:42.715Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 69,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:56:45.844Z",
+        "repository": "XianzheFan/Any3D-VLA"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2602.00807",
+        "upvotes": 0,
+        "observedAt": "2026-12-27T18:10:57.290Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "title:29b6bf7cbb0267a18fb1b93ea020f0ebb9c4f81cfec7762bd7cb5401e9380b82",
+    "kind": "conference",
+    "title": "AnyGround3D: Towards Grounding Any 3D Object in the Wild via 2D-to-3D Lifting",
+    "titleZh": "AnyGround3D：通过2D到3D提升在野外定位任意3D物体",
+    "line": "提出AnyGround3D框架，通过多级2D到3D提升从互联网图像构建3D定位监督，实现野外任意3D物体定位。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T10:06:31.332225+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/155.pdf",
+    "site": "https://mmaihot.com/papers/title%3A29b6bf7cbb0267a18fb1b93ea020f0ebb9c4f81cfec7762bd7cb5401e9380b82",
+    "authors": [
+      "Yingping Liang",
+      "Wenxuan Guo"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/155.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/155.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
     "id": "arxiv:2612.27445",
     "kind": "arxiv",
     "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",

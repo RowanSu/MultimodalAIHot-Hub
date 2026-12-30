@@ -1,5 +1,148 @@
 [
   {
+    "id": "arxiv:2608.06773",
+    "kind": "arxiv",
+    "title": "AnyTrack: Unifying Visual Object Tracking with Any Modalities",
+    "titleZh": "AnyTrack：用任意模态统一视觉目标跟踪",
+    "line": "提出AnyTrack统一框架，通过模态感知交互与上下文理解模块，实现任意模态组合下的视觉目标跟踪。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:58.085392+00:00",
+    "url": "https://arxiv.org/pdf/2608.06773",
+    "site": "https://mmaihot.com/papers/arxiv%3A2608.06773",
+    "authors": [
+      "Hao Li (Army Engineering University of PLA)",
+      "Yunzhi Zhuge (Dalian University of Technology)",
+      "Wenning Hao (Army Engineering University of PLA)",
+      "Pingping Zhang (Dalian University of Technology)",
+      "Xiaoxiong Zhang (National University of Defense Technology)",
+      "Dong Wang (Dalian University of Technology)",
+      "Huchuan Lu (Dalian University of Technology)"
+    ],
+    "arxivId": "2608.06773",
+    "conferenceUrl": "https://arxiv.org/pdf/2608.06773",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tracking",
+        "zh": "定位跟踪",
+        "en": "Tracking"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2608.06773",
+        "likes": 5,
+        "views": 136,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-27T01:11:03.898Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ACMMM2026"
+      },
+      "github": {
+        "stars": 80,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:57:07.580Z",
+        "repository": "IdolLab/AnyTrack"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2608.06773",
+        "upvotes": 0,
+        "observedAt": "2026-12-27T15:11:27.123Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "title:af9970709c0b83180148d07107f1d46d421b0a244377d3dd03072f252ee5fea3",
+    "kind": "conference",
+    "title": "Appearance-Motion Decomposed Alignment for Text-Video Retrieval",
+    "titleZh": "面向文本-视频检索的外观-运动解耦对齐",
+    "line": "提出AMD-Net解耦视频外观与运动线索，用SVD原型初始化和多尺度运动学习提升文本-视频检索性能。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:24.986719+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37745",
+    "site": "https://mmaihot.com/papers/title%3Aaf9970709c0b83180148d07107f1d46d421b0a244377d3dd03072f252ee5fea3",
+    "authors": [
+      "Meng Meng",
+      "Zichang Tan",
+      "Yong Zhang",
+      "Xu Zhou"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37745",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/37745",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
     "id": "title:13cd04224738bee03c56ad0814eee7cd56038dcf50bc9d8e070c16e6bd68c4fb",
     "kind": "arxiv",
     "title": "Animation2Code: Evaluating Temporal Visual Reasoning in Video-to-Code Generation",

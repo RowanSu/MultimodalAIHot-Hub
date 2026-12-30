@@ -1,5 +1,169 @@
 [
   {
+    "id": "arxiv:2612.45408",
+    "kind": "arxiv",
+    "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "titleZh": "GWM-Elysium-v1：面向实时全模态流式交互的智能体驱动世界模型",
+    "line": "GWM-Elysium-v1统一智能体规划与实时音视频流式生成，通过状态化参考序列和流式渲染器实现多轮交互式世界建模。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.45408",
+    "date": "2026-12-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-30T02:31:26.335012+00:00",
+    "url": "https://arxiv.org/abs/2612.45408",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.45408",
+    "authors": [
+      "Dianyi Wang",
+      "Leheyi De",
+      "Shu Yao",
+      "Wenhan Wang",
+      "Wenhao Fan",
+      "Xiangzhao Hao",
+      "Xiaotian Yang",
+      "Zhiyue Zhao",
+      "Zhongyao Wang",
+      "Zongbao Zhang",
+      "Bo Peng",
+      "Chaofan Ma",
+      "Gengxiong Zhuang",
+      "Ji Zhao",
+      "Junshu Pan",
+      "Qian Yu",
+      "Xianghao Yu",
+      "Xuehai Bai",
+      "Yan Hu",
+      "Yuanyang Yin",
+      "Yuhan Zhang",
+      "Ziyang Chu",
+      "Zongyang Qiu",
+      "Huipeng Deng",
+      "Bin Fu",
+      "Qiaosheng Zhang",
+      "Kaipeng Zhang",
+      "Tong Wu",
+      "Yu Qiao"
+    ],
+    "arxivId": "2612.45408",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxivHot": {
+        "likes": 4,
+        "views": 58,
+        "position": 12,
+        "observedAt": "2026-12-30T19:10:45.531Z"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.45408",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T03:10:39.086Z"
+      },
+      "huggingfaceLists": {
+        "monthly": {
+          "key": "2026-12",
+          "rank": 39,
+          "upvotes": 95,
+          "observedAt": "2026-12-30T19:10:38.602Z"
+        }
+      },
+      "github": {
+        "stars": 72,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-30T11:10:51.838Z",
+        "repository": "OpenGWM/GWM-Elysium"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.45408",
+        "upvotes": 95,
+        "observedAt": "2026-12-30T19:10:38.602Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "arxiv:2612.46000",
+    "kind": "arxiv",
+    "title": "Accelerating World Action Models at Test Time via Parallel Sampling",
+    "titleZh": "通过并行采样加速测试时的世界动作模型",
+    "line": "提出免训练框架DASH，利用动作感知接受准则并行细化轨迹，加速预训练世界动作模型推理，在保持任务性能的同时实现1.89-2.66倍加速。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.46000",
+    "date": "2026-12-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-30T10:25:30.344925+00:00",
+    "url": "https://arxiv.org/abs/2612.46000",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.46000",
+    "authors": [
+      "Yuanzhe Liu",
+      "Dongxing Mao",
+      "Weicheng Yu",
+      "Gen Li",
+      "Jianchong Chen",
+      "Jingyuan Zhu",
+      "Tianjiao Yu",
+      "Yanbang Li",
+      "Yuejiang Liu",
+      "Ismini Lourentzou",
+      "Mengdi Xu"
+    ],
+    "arxivId": "2612.46000",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.46000",
+        "likes": 0,
+        "views": 5,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T11:10:54.595Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
     "id": "arxiv:2612.42338",
     "kind": "arxiv",
     "title": "Code2World2Action: Code-Guided World Action Models",

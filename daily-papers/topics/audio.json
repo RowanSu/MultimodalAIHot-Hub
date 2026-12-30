@@ -1,5 +1,133 @@
 [
   {
+    "id": "doi:10.18653/2026.emnlp-main.1249",
+    "kind": "conference",
+    "title": "AnyAudio-Judge: A Dynamic Rubric-Based Benchmark and Evaluator for Audio Instruction Following",
+    "titleZh": "AnyAudio-Judge：基于动态评分标准的音频指令遵循基准与评估器",
+    "line": "提出动态评分标准评测范式与双语基准，训练专用评估器提升音频指令遵循对齐检测与可解释性。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:21.657875+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.1249.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2F2026.emnlp-main.1249",
+    "authors": [
+      "Haitao Li",
+      "Tian Tan",
+      "Yang Yuguang",
+      "Shan Yang",
+      "Xie Chen"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.1249.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "audio-dialogue",
+        "zh": "语音交互",
+        "en": "Speech Interaction"
+      },
+      {
+        "id": "sound",
+        "zh": "声音理解",
+        "en": "Sound Understanding"
+      },
+      {
+        "id": "music",
+        "zh": "音乐理解",
+        "en": "Music Understanding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.1249.pdf"
+      },
+      "github": {
+        "stars": 51,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:05:30.763Z",
+        "repository": "CuCl-2/AnyAudio-Judge"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
+    "id": "doi:10.18653/v1/2026.findings-acl.575",
+    "kind": "conference",
+    "title": "Arab Voices: Mapping Standard and Dialectal Arabic Speech Technology",
+    "titleZh": "Arab Voices：标准阿拉伯语与方言语音技术全景测绘",
+    "line": "本文分析方言阿拉伯语数据集的方言度与音频质量，并构建覆盖31个数据集、14种方言的标准化ASR评测框架。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:30:39.013163+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.575.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2Fv1%2F2026.findings-acl.575",
+    "authors": [
+      "Peter Sullivan",
+      "AbdelRahim Elmadany",
+      "Alcides Alcoba Inciarte",
+      "Muhammad Abdul-Mageed"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.575.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.575.pdf"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2026-12-31"
+  },
+  {
     "id": "arxiv:2612.41478",
     "kind": "arxiv",
     "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
