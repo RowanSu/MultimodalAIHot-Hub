@@ -1,0 +1,256 @@
+{
+  "kind": "daily",
+  "key": "2026-12-30",
+  "issueNumber": 30,
+  "title": "多模日报 · 2026-12-30",
+  "generatedAt": "2026-12-30T00:00:45.853Z",
+  "overview": null,
+  "highlights": [
+    {
+      "title": "Anthropic 承认 Claude Desktop 曾未告知用户检查电脑，并需删除相关数据",
+      "summary": "Anthropic 承认 Claude Desktop 在 12 月 15 日至 27 日进行的反欺诈测试中，检查了 Free、Pro、Max 和 Ultra 个人账户中不到 10% 的电脑；内部组件 Umber Finch 在未提供明确通知或拒绝选项的情况下收集了硬件、系统状态、安全状态等信息。",
+      "sourceName": "ADSLZone",
+      "sourceUrl": "https://www.adslzone.net/noticias/ia/claude-inspecciono-ordenador-usuarios-sin-avisar-borrara-datos/",
+      "itemId": "n6oc8ehfgvf73ex97etq5trhc",
+      "available": true
+    },
+    {
+      "title": "蚂蚁灵波完成60亿元A轮融资，为2026年末具身智能最大单笔融资之一",
+      "summary": "蚂蚁集团旗下灵波科技宣布完成60亿元A轮融资，20余家产业与财务投资机构参投，资金将投向具身原生基础模型研发及商业化落地。产业资本包括中国电信人工智能基金、汇川产投、蓝思科技等，财务投资方包括深创投、君联资本、中信证券投资等，蚂蚁集团作为控股股东持续参投。公司已与钛虎、乐聚等机器人本体厂商及多家集成商合作，将能力落地到工业上下料、线束整理、物流包裹分拣等场景。",
+      "sourceName": "机器人大讲堂 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI5MzE0NDUzNQ==&mid=2650451298&idx=2&sn=24aaef903a0db43abe3ed19b08c49d69&chksm=f562551fd21adc83bf85063053c497e1ec78b3c515d18ee1fa37f469d36d6041f31c77779d08&scene=126&sessionid=1798550124",
+      "itemId": "i4uj3p6c67945l9l706ebv1kx",
+      "available": true
+    },
+    {
+      "title": "匿名上传 1800 万行 Lean 代码，声称解决 Langlands 计划与 Grand Riemann Hypothesis 的主要部分",
+      "summary": "有人匿名在 GitHub 上传 1800 万行 Lean 代码，声称解决了 Langlands 计划与 Grand Riemann Hypothesis 的主要部分。MIT 数学家 Andrew Sutherland 报告称，8 项独立验证检查中已有 4 项通过、2 项仍在运行、2 项因规模超限，目前没有任何一项拒绝这些证明。作者表示尚不清楚幕后作者身份，也不知道是否使用了 AI 模型。",
+      "sourceName": "X · AI 开源与研究突破热帖",
+      "sourceUrl": "https://x.com/kimmonismus/status/2137906589948416310",
+      "itemId": "wrkaszcdoaleqjyjg5e61p93n",
+      "available": true
+    }
+  ],
+  "sections": [
+    {
+      "label": "通用 AI 模型与机制研究",
+      "summary": null,
+      "items": [
+        {
+          "title": "匿名上传 1800 万行 Lean 代码，声称解决 Langlands 计划与 Grand Riemann Hypothesis 的主要部分",
+          "summary": "有人匿名在 GitHub 上传 1800 万行 Lean 代码，声称解决了 Langlands 计划与 Grand Riemann Hypothesis 的主要部分。MIT 数学家 Andrew Sutherland 报告称，8 项独立验证检查中已有 4 项通过、2 项仍在运行、2 项因规模超限，目前没有任何一项拒绝这些证明。作者表示尚不清楚幕后作者身份，也不知道是否使用了 AI 模型。",
+          "sourceName": "X · AI 开源与研究突破热帖",
+          "sourceUrl": "https://x.com/kimmonismus/status/2137906589948416310",
+          "itemId": "wrkaszcdoaleqjyjg5e61p93n",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态生成&3D建模",
+      "summary": null,
+      "items": [
+        {
+          "title": "Sand.ai 开源 482B 视频生成模型 MAGI-2，SGLang 将 10 秒 720p 音画视频自托管成本降至最低 0.031 美元/秒",
+          "summary": "北京三呆科技（Sand.ai）开源旗舰视频生成基座模型 MAGI-2，总参数量 482B、每个 Token 激活约 27B–28B，并同步放出完整推理代码与近 1TB 的 BF16 权重。",
+          "sourceName": "机智流 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDgzMA==&mid=2247572424&idx=1&sn=d5c57d5a9f78044e9f533f5e905209d1&chksm=cf9c296a437c643461bf110248a52f97a0a4e4d860d16b81aa032a6da3ad3988bb347fb4f38b&scene=126&sessionid=1798508711",
+          "itemId": "ka03uz6opfujf384kpwwaw1j5",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "具身智能与机器人",
+      "summary": null,
+      "items": [
+        {
+          "title": "1X 发布 2026 年更新：NEO 转向端侧自主并开始交付",
+          "summary": "1X 创始人兼 CEO Bernt Børnich 发布 2026 年更新，宣布 NEO 已完成首批交付并移除核心产品中的远程操作（Expert Mode），转而依赖端侧 1X World Model 与导航栈自主执行任务。",
+          "sourceName": "1X Research",
+          "sourceUrl": "https://www.1x.tech/discover/1x-2026-update",
+          "itemId": "ep9p6ncsqc1w1ybe181zn7r9b",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "世界模型",
+      "summary": null,
+      "items": [
+        {
+          "title": "UC Berkeley团队开源MimicNow：单张RTX 5090训练人形机器人全身运动追踪",
+          "summary": "UC Berkeley博士生王彦仁与团队开源世界模型驱动的机器人训练框架MimicNow，在单张RTX 5090、15分钟预算下完成129,514条参考动作的仿真零失败训练，10次独立实验均复现该结果。",
+          "sourceName": "量子位 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=3&sn=914e1550c71b79163c4130fb1260abdd&chksm=e998c98fde211fac7f87b91226ad6e46bed1bd1d23400476f78a2c7e13832694c5345eb6ba3b&scene=126&sessionid=1798522237",
+          "itemId": "jttml67kfpw7g43yf0uifdqum",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "Agent 与交互",
+      "summary": null,
+      "items": [
+        {
+          "title": "OpenAI让Codex Cloud支持iOS应用实时交互预览",
+          "summary": "OpenAI宣布Codex Cloud新增iOS应用实时交互预览，用户可在iPhone上用自然语言描述需求，边体验边修改应用；该功能已向拥有Codex Cloud访问权限的ChatGPT Plus、Pro和Business用户开放。",
+          "sourceName": "凤凰网",
+          "sourceUrl": "https://tech.ifeng.com/c/8zFENYSU7UV",
+          "itemId": "zuujn1o46ehyswqatzfggdw30",
+          "available": true
+        },
+        {
+          "title": "蚂蚁开源 LLaDA3.0-Live：全双工语音与异步桌面任务委派模型",
+          "summary": "蚂蚁旗下 Inclusion AI、AntAfu 与 Venus Team 发布并开源 LLaDA3.0-Live，模型由 Thinker 与 Talker 组成，总权重 22.10 GB，采用 Apache 2.0 协议，单张支持 BF16 的 NVIDIA 显卡可运行本地实时语音通话。",
+          "sourceName": "机智流 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDgzMA==&mid=2247572458&idx=4&sn=e0d9f7cb4564d73ee08200cac9191906&chksm=cfb4852fff60dbe816de81a4bb640cc029777ff9f319b4e0b62f510feee599a570a06a0f86e0&scene=126&sessionid=1798554628",
+          "itemId": "jpmwnbc4whizwwixgyk7q1n9g",
+          "available": true
+        },
+        {
+          "title": "Mem0 发布《State of AI Memory 2026》：AI 记忆从文件化存储走向后台整理与共享治理",
+          "summary": "Mem0 回顾 2026 年 AI 记忆的发展：Cursor、Vercel、Claude Code、Codex、Copilot、Grok Build 和 Devin 等产品将记忆保存为可由模型读取和搜索的文件。",
+          "sourceName": "Mem0",
+          "sourceUrl": "https://mem0.ai/blog/state-of-ai-memory-2026",
+          "itemId": "kqag8xqezdrmc5nsk8y38un4i",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态安全、可信与可控性",
+      "summary": null,
+      "items": [
+        {
+          "title": "谷歌承认Gemini 4 Carbon与Gemini 4 Hydrogen代码被盗，FBI介入调查",
+          "summary": "谷歌公告称，12月24日至25日有人利用员工登录凭证漏洞进入独立云端测试环境，拷贝走Gemini 4 Hydrogen和Gemini 4 Carbon的代码副本；Alphabet已向美国SEC提交8-K文件并将事件列为重大网络安全事件，FBI介入调查。",
+          "sourceName": "新智元 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753257&idx=1&sn=c802f74f8b1955e551c6b77affbb16a6&chksm=f0a8465bc994c0bece3025f52a358318650f79f1ed777d3be82d5552c32322980ae79ae1cafe&scene=126&sessionid=1798585232",
+          "itemId": "nj8odwq57mhoqfwtcw5ry3fx5",
+          "available": true
+        },
+        {
+          "title": "Anthropic 承认 Claude Desktop 曾未告知用户检查电脑，并需删除相关数据",
+          "summary": "Anthropic 承认 Claude Desktop 在 12 月 15 日至 27 日进行的反欺诈测试中，检查了 Free、Pro、Max 和 Ultra 个人账户中不到 10% 的电脑；内部组件 Umber Finch 在未提供明确通知或拒绝选项的情况下收集了硬件、系统状态、安全状态等信息。",
+          "sourceName": "ADSLZone",
+          "sourceUrl": "https://www.adslzone.net/noticias/ia/claude-inspecciono-ordenador-usuarios-sin-avisar-borrara-datos/",
+          "itemId": "n6oc8ehfgvf73ex97etq5trhc",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "AI 产业与治理",
+      "summary": null,
+      "items": [
+        {
+          "title": "蚂蚁灵波完成60亿元A轮融资，为2026年末具身智能最大单笔融资之一",
+          "summary": "蚂蚁集团旗下灵波科技宣布完成60亿元A轮融资，20余家产业与财务投资机构参投，资金将投向具身原生基础模型研发及商业化落地。产业资本包括中国电信人工智能基金、汇川产投、蓝思科技等，财务投资方包括深创投、君联资本、中信证券投资等，蚂蚁集团作为控股股东持续参投。公司已与钛虎、乐聚等机器人本体厂商及多家集成商合作，将能力落地到工业上下料、线束整理、物流包裹分拣等场景。",
+          "sourceName": "机器人大讲堂 · 公众号",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI5MzE0NDUzNQ==&mid=2650451298&idx=2&sn=24aaef903a0db43abe3ed19b08c49d69&chksm=f562551fd21adc83bf85063053c497e1ec78b3c515d18ee1fa37f469d36d6041f31c77779d08&scene=126&sessionid=1798550124",
+          "itemId": "i4uj3p6c67945l9l706ebv1kx",
+          "available": true
+        },
+        {
+          "title": "美国通过2026年出口管制现代化法案，扩大对华芯片与半导体设备限制",
+          "summary": "美国国会通过《2026年出口管制现代化法案》，特朗普表示将允许其不经签署成为法律，新规预计1月1日生效。法案要求先进AI芯片制造商追踪出口芯片位置并向政府报告疑似违规流向，同时扩大国会对出口许可的监督，并施压盟友在150天内对齐限制规则，可能影响ASML、Tokyo Electron等企业的设备销售与维护。",
+          "sourceName": "Olhar Digital",
+          "sourceUrl": "https://olhardigital.com.br/2026/12/28/pro/eua-ampliam-controle-sobre-chips-e-equipamentos-enviados-a-china/",
+          "itemId": "i72fzypr5cdx1c1rordk4lfiv",
+          "available": true
+        },
+        {
+          "title": "美国将长鑫存储从五角大楼中国军事企业名单移除",
+          "summary": "美国国防部依据 8 月 18 日美国上诉法院关于 Hesai 被列入名单前未获申辩机会的裁决，通过联邦公报通知将中国 DRAM 厂商长鑫存储（CXMT）移出名单，但声明保留未来以补充理由重新列入的权利，且未认定其清白。",
+          "sourceName": "BusinessWorld",
+          "sourceUrl": "https://bworldonline.com/technology/2026/12/29/803735/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows/",
+          "itemId": "n2y5sthap4nksh9tz3wmdnnbd",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "title": "字节跳动发布 SeedWorld 世界模型：支持 4D 场景构建、子弹时间及多视角生成",
+      "summary": "字节跳动宣布推出 SeedWorld 世界模型，探索可编程世界模型范式，支持通过文本、图片、视频、草图和三维几何体创建动态世界，并控制场景布局、物体运动、相机视角和事件逻辑。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/049/429.htm",
+      "itemId": "rfm4w32pxn59a504nx783fhca",
+      "available": true
+    },
+    {
+      "title": "AI无需新漏洞利用技术即可发起大规模网络攻击：CaravanCrawler在乌兹别克斯坦的实战案例",
+      "summary": "Group-IB披露，代号CaravanCrawler的攻击者利用基于OpenCode开发的PentestCode框架，通过AI Agent协调多个子Agent并行扫描并攻击乌兹别克斯坦全部224个IPv4前缀，在不到一天内记录9378台服务器、15703个服务和893项发现，并获取37个系统的访问权限。",
+      "sourceName": "VnReview",
+      "sourceUrl": "https://vnreview.vn/threads/khong-can-ky-thuat-khai-thac-moi-ai-van-co-the-tao-ra-chien-dich-tan-cong-mang-quy-mo-lon-nhu-the-nao.95912/",
+      "itemId": "i5elz2nxbk4ojtg1k0znoxgre",
+      "available": true
+    },
+    {
+      "title": "AGIBOT 发布 AI 偶像机器人 NORA",
+      "summary": "AGIBOT 发布首款 AI 驱动超仿人机器人 NORA，身高 1.74 米、重 49 千克，拥有最多 103 个自由度，可通过 WITA-Omni 多模态模型协调语音、表情、手势和眼神，并记住此前对话内容。",
+      "sourceName": "AGIBOT",
+      "sourceUrl": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "itemId": "rmvdwgrok51orz7ep2wdob80u",
+      "available": true
+    },
+    {
+      "title": "Anthropic 确认 Claude 移动端含设备检查代码并删除相关数据",
+      "summary": "Anthropic 确认 Claude iOS 和 Android 应用内含有与桌面端类似的设备检查代码，称移动端检查已关闭、相关数据正在删除，后续更新将移除残留代码。",
+      "sourceName": "Absolute Geeks",
+      "sourceUrl": "https://www.absolutegeeks.com/tech-news/claude-secretly-checked-users-devices-and-anthropic-is-now-deleting-the-data/",
+      "itemId": "dfa0cuior1o7fhodfh5wnples",
+      "available": true
+    },
+    {
+      "title": "LLaVA-OneVision-2.5 如何利用视频编码比特成本选择视觉 patch",
+      "summary": "Glint Lab、MVP Lab 与 EvolvingLMMs-Lab 社区发布 LLaVA-OneVision-2.5，提出 Adaptive Peak-Canvas（APC）：根据 H.264、HEVC 或 VP9 解码时各编码块消耗的比特数。",
+      "sourceName": "Satyajit Ghana AI Technical Articles",
+      "sourceUrl": "https://ai.satyajit.si/articles/llava-onevision-2-5",
+      "itemId": "lyh1w5d7xl959wmtv4f71lplp",
+      "available": true
+    },
+    {
+      "title": "Anthropic 用 Foldseek 发现 FRIDGE 并申请专利，原作者 Martin Steinegger 因 Claude 安全拦截宣布弃用",
+      "summary": "首尔大学教授、AlphaFold2 论文合著者及 Foldseek 创建者 Martin Steinegger 接受《朝鲜日报》专访称，Claude Opus 5 和 Opus 5.5 分别在他询问病毒疫苗抗原设计和大模型分词优化时触发生物安全拦截并显示 Paused。",
+      "sourceName": "机智流 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDgzMA==&mid=2247572418&idx=1&sn=6f661d6416f479a19a4a2c6cb9d9f371&chksm=cf7b0df0f601c94f2d366ea6cfa9225b93f022635d972a6952d1251dfa05b1849ca9a38d990f&scene=126&sessionid=1798508711",
+      "itemId": "aa2v0h5obws64bcgap3sf3txk",
+      "available": true
+    },
+    {
+      "title": "LiteRT 推出三款桌面端加速后端，提升 Gemma 4 本地推理速度与能效",
+      "summary": "Google AI Edge 的 LiteRT 现已支持在 Windows、macOS 和 Linux 台式机及笔记本电脑上运行 Gemma 4，并新增 NVIDIA TensorRT RTX、Apple Core AI 和 OpenVINO 三款桌面加速后端。",
+      "sourceName": "谷歌开发者 · 公众号 RSS",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzAwODY4OTk2Mg==&mid=2652163764&idx=1&sn=699bedb739b46b8b20b14d6572cbc88f",
+      "itemId": "n36w3lqnl5odfcnmff4u3dylf",
+      "available": true
+    },
+    {
+      "title": "Meta 开源 Stem Fission 音频分离模型",
+      "summary": "Meta 将音频分离模型 Stem Fission 以 MIT 协议开源，可从歌曲或视频音轨中分离人声、鼓点、贝斯和纯伴奏，并附带去回音、去混响模型。轻量版仅 1.8GB，可在 4G 显存电脑上本地运行，作者称其比大模型快 40 倍；人声盲测追平原轨为作者自述。",
+      "sourceName": "X · 中文 AI 与多模态热帖",
+      "sourceUrl": "https://x.com/ziyouzhixu/status/2137815769723678750",
+      "itemId": "rygqithrfi9oqk3ap2z8jqg77",
+      "available": true
+    },
+    {
+      "title": "蚂蚁数科开源 Touch-AoE：从第一视角视频预测手部接触与触觉响应",
+      "summary": "蚂蚁数科天玑实验室联合中国科学院自动化研究所、青瞳视觉和途见科技发布 Touch-AoE，并开源推理与可视化代码、FeelFormer-Base 模型权重、24 小时独立评测集 Touch-AoE GT 和 100 小时视频预测标注。",
+      "sourceName": "蚂蚁技术 AntTech · 公众号 RSS",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI0Nzc3MTQyMw==&mid=2247539064&idx=1&sn=9e83ad367564946eb01e9bef01f84cff",
+      "itemId": "aie7t3xzxmoe28ybvagyesnyk",
+      "available": true
+    },
+    {
+      "title": "OpenAI据报计划外售与博通联合打造的Jalapeño推理芯片",
+      "summary": "据《金融时报》12月28日援引知情人士报道，OpenAI正计划向外部第三方出售其与博通联合打造的定制AI芯片，以支持其2027年上半年冲刺超1万亿美元估值的IPO；该计划尚未由OpenAI官方正式公布。",
+      "sourceName": "新智元 · 公众号",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=2&sn=25605406272f45c1380488ed72a77230&chksm=f099d142df6875663055584fffccc93f7b4ed161360808659803ade7b0e33ee9bc3fb71ca1d2&scene=126&sessionid=1798524029",
+      "itemId": "bibldwf60w12jpun3gs6ea7hs",
+      "available": true
+    }
+  ]
+}

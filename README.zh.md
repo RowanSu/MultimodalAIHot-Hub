@@ -30,13 +30,13 @@
 <a id="news"></a>
 
 <!-- today:start -->
-## 多模日报 · 2026-12-29
+## 多模日报 · 2026-12-30
 
-- 研究显示 AI 代理正影响科研统计方法选择，并可能形成作者与评审的反馈环　<sub>The Decoder</sub>
-- 腾讯混元发布 Hypa：复用 Coding Agent 构建物理世界智能体　<sub>腾讯混元</sub>
-- 上交大等提出 M-WAM：机器人预演三维轨迹，单张 4090 上 81 毫秒生成动作　<sub>机器之心</sub>
+- 匿名上传 1800 万行 Lean 代码，声称解决 Langlands 计划与 Grand Riemann Hypothesis 的主要部分　<sub>X</sub>
+- Sand.ai 开源 482B 视频生成模型 MAGI-2，SGLang 将 10 秒 720p 音画视频自托管成本降至最低 0.031 美元/秒　<sub>机智流</sub>
+- 1X 发布 2026 年更新：NEO 转向端侧自主并开始交付　<sub>1X Research</sub>
 
-[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-29)
+[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-30)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,10 +44,10 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-30
 
-1. [Anthropic 停用 Claude Desktop 隐藏设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>86 个来源 · 141 篇报道</sub>
-2. [Google 披露 Gemini 4 Hydrogen 与 Carbon 代码遭窃，FBI 介入调查](<https://mmaihot.com/zh/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>57 个来源 · 71 篇报道</sub>
-3. [特朗普拒签对华芯片管制法案，法案将自动生效](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>56 个来源 · 411 篇报道</sub>
-4. [OpenAI Codex Cloud 上线 iPhone/iPad 应用浏览器实时预览](<https://mmaihot.com/zh/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>35 个来源 · 45 篇报道</sub>
+1. [Google 确认 Gemini 4 Hydrogen 与 Carbon 代码遭窃，FBI 介入调查](<https://mmaihot.com/zh/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>76 个来源 · 106 篇报道</sub>
+2. [Anthropic 停用 Claude Desktop 隐藏设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>89 个来源 · 150 篇报道</sub>
+3. [OpenAI Codex Cloud 上线 iPhone/iPad 应用浏览器实时预览](<https://mmaihot.com/zh/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>35 个来源 · 45 篇报道</sub>
+4. [特朗普拒签对华芯片管制法案，法案将自动生效](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>44 个来源 · 412 篇报道</sub>
 5. [美国防部将长鑫存储移出 1260H 涉军清单](<https://mmaihot.com/zh/story/4d243db0-1af0-4b72-9dea-8a7bc20d97d9>)　<sub>21 个来源 · 23 篇报道</sub>
 <!-- trending:end -->
 
@@ -116,19 +116,19 @@ node scripts/read-papers.mjs \
 <!-- spotlight:start -->
 ## 每日论文推荐 · 2026-12-30
 
-本期收录 **30 篇论文**，覆盖 8 个方向，附 4 个代码仓库。
+本期收录 **30 篇论文**，覆盖 8 个方向，附 9 个代码仓库。
 
-**TerraWeld：从不完美生成视图构建持久 3D 世界**<br>
-提出 TerraWeld，通过几何骨架构建与逐位置场景焊接，从稀疏生成全景图重建持久 3D 高斯场景。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.42213>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.42213>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.42213>) 12/29 · #3</sub>
-
-**Gamma-Zero（\$\\gamma\_0\$）：面向人形机器人全身移动操作的粗到细世界-动作模型**<br>
-提出γ0 世界-动作模型，从大规模自我中心演示学习交互先验，分层预测视频意图并生成全身运动，在真实机器人上优于所有基线。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.44265>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.44265>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.44265>) Hot · #9</sub>
+**ABot-Sim 0：从仿真就绪 3D 资产到真实世界机器人操作**<br>
+提出统一机器人操作仿真平台，通过组件化 3D 资产、VR 遥操作与 agent 任务程序自动生成演示，实现仿真到真实操作策略迁移。<br>
+<sub>[原文](<https://arxiv.org/abs/2612.45318>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.45318>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.45318>) Hot · #10</sub>
 
 **AniCrafter：通过视频扩散模型中的化身-背景条件定制逼真的人本动画**<br>
 AniCrafter 将开放域人体动画重构为修复问题，用化身-背景条件机制在动态背景中生成遮挡感知的角色动画。<br>
 <sub>[原文](<https://arxiv.org/pdf/2505.20255>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2505.20255>) · [GitHub](<https://github.com/MyNiuuu/AniCrafter>) ★ 145</sub>
+
+**AnchorSeg：基于语言锚定查询库的推理分割**<br>
+AnchorSeg 将推理分割重构为基于语言锚定查询库的结构化条件生成，解耦语义推理与空间定位，在 ReasonSeg 上取得最优结果。<br>
+<sub>[原文](<https://aclanthology.org/2026.acl-long.938.pdf>) · [速读](<https://mmaihot.com/zh/papers/doi%3A10.18653%2Fv1%2F2026.acl-long.938>) · [GitHub](<https://github.com/rui-qian/AnchorSeg>) ★ 20</sub>
 
 [完整清单与作者](daily-papers/2026/2026-12-30.md) · [BibTeX](daily-papers/2026/2026-12-30.bib) · [JSON](daily-papers/2026/2026-12-30.json)
 <!-- spotlight:end -->
@@ -205,15 +205,15 @@ AnchorSeg 将推理分割重构为基于语言锚定查询库的结构化条件�
 
 <a id="picks-agent"></a>
 
-#### Agent &nbsp; <sub>4 篇</sub>
+#### Agent &nbsp; <sub>4 篇 · 2 个代码仓库</sub>
 
 `01` **[Chronicle：面向实时双脑语音智能体的统一数据、后训练与评测框架](<https://arxiv.org/abs/2612.41890>)**<br>
 Chronicle 与 WavAgentBench 构建实时全双工语音智能体的数据合成、后训练与评测框架，后训练模型在基准上匹配前沿闭源实时语音模型。<br>
-<sub>Yangzhuo Li et al. · arXiv 2612.41890 · 2026-12-29 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.41890>)</sub>
+<sub>Yangzhuo Li et al. · arXiv 2612.41890 · 2026-12-29 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.41890>) · [GitHub ★&nbsp;16](<https://github.com/NARUTO-2024/Chronicle>)</sub>
 
 `05` **[Omni-modal LLM 中可迁移交互能力的学习](<https://arxiv.org/abs/2612.31986>)**<br>
 提出 OmniStream 框架，通过数据合成管线与验证采样微调，使 Omni-LLM 具备多轮语音多模态交互能力。<br>
-<sub>Xingrui Wang et al. · arXiv 2612.31986 · 2026-12-22 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.31986>)</sub>
+<sub>Xingrui Wang et al. · arXiv 2612.31986 · 2026-12-22 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.31986>) · [GitHub ★&nbsp;7](<https://github.com/facebookresearch/Omnistream>)</sub>
 
 `12` **[ActBridge Agent：面向双臂操作的任务无关 Code-as-Action 智能体](<https://arxiv.org/abs/2612.44558>)**<br>
 提出任务无关的 code-as-action 智能体 ActBridge，仅凭任务描述通过 Python 调用机器人 API 完成双臂操作，在 RoboDojo 基准上位列合规条目第三。<br>
@@ -227,15 +227,15 @@ Chronicle 与 WavAgentBench 构建实时全双工语音智能体的数据合成�
 
 <a id="picks-world-model"></a>
 
-#### 世界模型 &nbsp; <sub>4 篇</sub>
+#### 世界模型 &nbsp; <sub>4 篇 · 2 个代码仓库</sub>
 
 `02` **[Code2World2Action：基于代码引导的世界动作模型](<https://arxiv.org/abs/2612.42338>)**<br>
 提出 Coding-WAM，让编码智能体在仿真物理孪生中求解任务并生成机器人视角视频，再由世界动作模型闭环控制机器人。<br>
-<sub>Wenrui Bao et al. · arXiv 2612.42338 · 2026-12-29 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.42338>)</sub>
+<sub>Wenrui Bao et al. · arXiv 2612.42338 · 2026-12-29 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.42338>) · [GitHub ★&nbsp;4](<https://github.com/BWR-hhh/Coding-WAM>)</sub>
 
 `03` **[Gamma-Zero（\$\\gamma\_0\$）：面向人形机器人全身移动操作的粗到细世界-动作模型](<https://arxiv.org/abs/2612.44265>)**<br>
 提出γ0 世界-动作模型，从大规模自我中心演示学习交互先验，分层预测视频意图并生成全身运动，在真实机器人上优于所有基线。<br>
-<sub>Jiakun Zheng et al. · arXiv 2612.44265 · 2026-12-29 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.44265>)</sub>
+<sub>Jiakun Zheng et al. · arXiv 2612.44265 · 2026-12-29 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.44265>) · [GitHub ★&nbsp;5](<https://github.com/Gamma-Robot/Gamma-Zero>)</sub>
 
 `14` **[AerialWAM：面向开放世界语义级目标搜索的重建式空中世界动作模型](<https://arxiv.org/abs/2612.42894>)**<br>
 提出 AerialWAM，通过闭环语义-对象重建器与长程预测执行，实现无人机开放世界语义级目标搜索。<br>
@@ -249,11 +249,11 @@ AeroEVA 利用动作转移预测同时提供训练信号和动作前证据，在
 
 <a id="picks-embodied"></a>
 
-#### 空间具身 &nbsp; <sub>3 篇</sub>
+#### 空间具身 &nbsp; <sub>3 篇 · 1 个代码仓库</sub>
 
 `06` **[通过测试时对比流改进通用机器人策略](<https://arxiv.org/abs/2612.27445>)**<br>
 提出无需训练的测试时方法 ContrastFlow，利用文本到视觉注意力定位的动作相关区域掩码负参考并放大流积分中的速度预测对比，提升多个 VLA 和世界动作模型在分布外操作任务中的表现。<br>
-<sub>Dwip Dalal et al. · arXiv 2612.27445 · 2026-12-18 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.27445>)</sub>
+<sub>Dwip Dalal et al. · arXiv 2612.27445 · 2026-12-18 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.27445>) · [GitHub ★&nbsp;12](<https://github.com/dwipddalal/ContrastFlow>)</sub>
 
 `08` **[ABot-Sim 0：从仿真就绪 3D 资产到真实世界机器人操作](<https://arxiv.org/abs/2612.45318>)**<br>
 提出统一机器人操作仿真平台，通过组件化 3D 资产、VR 遥操作与 agent 任务程序自动生成演示，实现仿真到真实操作策略迁移。<br>

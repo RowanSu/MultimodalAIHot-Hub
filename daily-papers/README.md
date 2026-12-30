@@ -14,16 +14,16 @@
 
 ### Agent　<sub>[71 条 · JSON](topics/agent.json)</sub>
 
-- 2026-12-30 · [Chronicle：面向实时双脑语音智能体的统一数据、后训练与评测框架](<https://arxiv.org/abs/2612.41890>)
-- 2026-12-30 · [Omni-modal LLM 中可迁移交互能力的学习](<https://arxiv.org/abs/2612.31986>)
+- 2026-12-30 · [Chronicle：面向实时双脑语音智能体的统一数据、后训练与评测框架](<https://arxiv.org/abs/2612.41890>) · [GitHub ★&nbsp;16](<https://github.com/NARUTO-2024/Chronicle>)
+- 2026-12-30 · [Omni-modal LLM 中可迁移交互能力的学习](<https://arxiv.org/abs/2612.31986>) · [GitHub ★&nbsp;7](<https://github.com/facebookresearch/Omnistream>)
 - 2026-12-30 · [ActBridge Agent：面向双臂操作的任务无关 Code-as-Action 智能体](<https://arxiv.org/abs/2612.44558>)
 
 <a id="topic-world-model"></a>
 
 ### 世界模型　<sub>[36 条 · JSON](topics/world-model.json)</sub>
 
-- 2026-12-30 · [Code2World2Action：基于代码引导的世界动作模型](<https://arxiv.org/abs/2612.42338>)
-- 2026-12-30 · [Gamma-Zero（\$\\gamma\_0\$）：面向人形机器人全身移动操作的粗到细世界-动作模型](<https://arxiv.org/abs/2612.44265>)
+- 2026-12-30 · [Code2World2Action：基于代码引导的世界动作模型](<https://arxiv.org/abs/2612.42338>) · [GitHub ★&nbsp;4](<https://github.com/BWR-hhh/Coding-WAM>)
+- 2026-12-30 · [Gamma-Zero（\$\\gamma\_0\$）：面向人形机器人全身移动操作的粗到细世界-动作模型](<https://arxiv.org/abs/2612.44265>) · [GitHub ★&nbsp;5](<https://github.com/Gamma-Robot/Gamma-Zero>)
 - 2026-12-30 · [AerialWAM：面向开放世界语义级目标搜索的重建式空中世界动作模型](<https://arxiv.org/abs/2612.42894>)
 
 <a id="topic-generation"></a>
@@ -38,7 +38,7 @@
 
 ### 空间具身　<sub>[200 条 · JSON](topics/embodied.json)</sub>
 
-- 2026-12-30 · [通过测试时对比流改进通用机器人策略](<https://arxiv.org/abs/2612.27445>)
+- 2026-12-30 · [通过测试时对比流改进通用机器人策略](<https://arxiv.org/abs/2612.27445>) · [GitHub ★&nbsp;12](<https://github.com/dwipddalal/ContrastFlow>)
 - 2026-12-30 · [ABot-Sim 0：从仿真就绪 3D 资产到真实世界机器人操作](<https://arxiv.org/abs/2612.45318>)
 - 2026-12-30 · [ACA：面向高效 VLA 异步推理的自适应动作分块](<https://arxiv.org/abs/2612.44403>)
 

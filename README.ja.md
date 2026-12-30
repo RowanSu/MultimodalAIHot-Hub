@@ -94,16 +94,16 @@ node scripts/read-papers.mjs \
 <!-- spotlight:start -->
 ## おすすめ論文 · 2026-12-30
 
-論文 **30 本** · 8 分野 · 4 リポジトリ
+論文 **30 本** · 8 分野 · 9 リポジトリ
 
-**TerraWeld: Persistent 3D Worlds from Imperfect Generated Views**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.42213>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.42213>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.42213>) 12/29 · #3</sub>
-
-**Gamma-Zero (\$γ\_0\$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.44265>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.44265>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.44265>) Hot · #9</sub>
+**ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation**<br>
+<sub>[原文](<https://arxiv.org/abs/2612.45318>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.45318>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.45318>) Hot · #10</sub>
 
 **AniCrafter: Customizing Realistic Human-Centric Animation via Avatar-Background Conditioning in Video Diffusion Models**<br>
 <sub>[原文](<https://arxiv.org/pdf/2505.20255>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2505.20255>) · [GitHub](<https://github.com/MyNiuuu/AniCrafter>) ★ 145</sub>
+
+**AnchorSeg: Language Grounded Query Banks for Reasoning Segmentation**<br>
+<sub>[原文](<https://aclanthology.org/2026.acl-long.938.pdf>) · [英語で読む](<https://mmaihot.com/en/papers/doi%3A10.18653%2Fv1%2F2026.acl-long.938>) · [GitHub](<https://github.com/rui-qian/AnchorSeg>) ★ 20</sub>
 
 [全 30 件](daily-papers/2026/2026-12-30.md) · [BibTeX](daily-papers/2026/2026-12-30.bib) · [JSON](daily-papers/2026/2026-12-30.json)
 <!-- spotlight:end -->
@@ -167,13 +167,13 @@ node scripts/read-papers.mjs \
 
 <a id="picks-agent"></a>
 
-#### エージェント &nbsp; <sub>4 本</sub>
+#### エージェント &nbsp; <sub>4 本 · 2 リポジトリ</sub>
 
 `01` **[Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents](<https://arxiv.org/abs/2612.41890>)**<br>
-<sub>Yangzhuo Li et al. · arXiv 2612.41890 · 2026-12-29 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.41890>)</sub>
+<sub>Yangzhuo Li et al. · arXiv 2612.41890 · 2026-12-29 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.41890>) · [GitHub ★&nbsp;16](<https://github.com/NARUTO-2024/Chronicle>)</sub>
 
 `05` **[Learning Transferable Interaction Capabilities in Omni-modal LLMs](<https://arxiv.org/abs/2612.31986>)**<br>
-<sub>Xingrui Wang et al. · arXiv 2612.31986 · 2026-12-22 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.31986>)</sub>
+<sub>Xingrui Wang et al. · arXiv 2612.31986 · 2026-12-22 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.31986>) · [GitHub ★&nbsp;7](<https://github.com/facebookresearch/Omnistream>)</sub>
 
 `12` **[ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation](<https://arxiv.org/abs/2612.44558>)**<br>
 <sub>Honggang Jiang et al. · arXiv 2612.44558 · 2026-12-29 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.44558>)</sub>
@@ -185,13 +185,13 @@ node scripts/read-papers.mjs \
 
 <a id="picks-world-model"></a>
 
-#### 世界モデル &nbsp; <sub>4 本</sub>
+#### 世界モデル &nbsp; <sub>4 本 · 2 リポジトリ</sub>
 
 `02` **[Code2World2Action: Code-Guided World Action Models](<https://arxiv.org/abs/2612.42338>)**<br>
-<sub>Wenrui Bao et al. · arXiv 2612.42338 · 2026-12-29 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.42338>)</sub>
+<sub>Wenrui Bao et al. · arXiv 2612.42338 · 2026-12-29 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.42338>) · [GitHub ★&nbsp;4](<https://github.com/BWR-hhh/Coding-WAM>)</sub>
 
 `03` **[Gamma-Zero (\$γ\_0\$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation](<https://arxiv.org/abs/2612.44265>)**<br>
-<sub>Jiakun Zheng et al. · arXiv 2612.44265 · 2026-12-29 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.44265>)</sub>
+<sub>Jiakun Zheng et al. · arXiv 2612.44265 · 2026-12-29 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.44265>) · [GitHub ★&nbsp;5](<https://github.com/Gamma-Robot/Gamma-Zero>)</sub>
 
 `14` **[AerialWAM: Reconstructive Aerial World Action Model for Open-world Semantic-level Object-goal Search](<https://arxiv.org/abs/2612.42894>)**<br>
 <sub>Tongtong Feng et al. · arXiv 2612.42894 · 2026-12-29 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.42894>)</sub>
@@ -203,10 +203,10 @@ node scripts/read-papers.mjs \
 
 <a id="picks-embodied"></a>
 
-#### 空間理解と身体性 &nbsp; <sub>3 本</sub>
+#### 空間理解と身体性 &nbsp; <sub>3 本 · 1 リポジトリ</sub>
 
 `06` **[Improving Generalist Policies via Contrastive Flow at Test-Time](<https://arxiv.org/abs/2612.27445>)**<br>
-<sub>Dwip Dalal et al. · arXiv 2612.27445 · 2026-12-18 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.27445>)</sub>
+<sub>Dwip Dalal et al. · arXiv 2612.27445 · 2026-12-18 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.27445>) · [GitHub ★&nbsp;12](<https://github.com/dwipddalal/ContrastFlow>)</sub>
 
 `08` **[ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation](<https://arxiv.org/abs/2612.45318>)**<br>
 <sub>Yumin Liu et al. · arXiv 2612.45318 · 2026-12-29 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.45318>)</sub>

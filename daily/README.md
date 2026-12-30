@@ -1,9 +1,10 @@
 # 多模日报归档
 
-**29 期**　[官网日报](https://mmaihot.com/zh/daily) · [订阅 RSS](https://mmaihot.com/feed/daily.xml)
+**30 期**　[官网日报](https://mmaihot.com/zh/daily) · [订阅 RSS](https://mmaihot.com/feed/daily.xml)
 
 按出刊日收录自 2026-12-01 起的日报。点击日期读正文，点 JSON 获取同一期的标题、摘要和来源链接。
 
+- [2026-12-30](./2026/2026-12-30.md) · 谷歌承认Gemini 4 Carbon与Gemini 4 Hydrogen代码被盗，FBI介入调查 · 12 条正文 · [JSON](./2026/2026-12-30.json)
 - [2026-12-29](./2026/2026-12-29.md) · Anthropic 确认 Claude Desktop 曾内置代号 Umber Finch 的隐藏系统扫描模块 · 12 条正文 · [JSON](./2026/2026-12-29.json)
 - [2026-12-28](./2026/2026-12-28.md) · 特朗普称不会签署自动生效的2026年出口管制现代化法案 · 12 条正文 · [JSON](./2026/2026-12-28.json)
 - [2026-12-27](./2026/2026-12-27.md) · 斯坦福学者控诉Claude静默删除蛋白质序列，Anthropic披露内部智能体已有数十至数百起类似事件 · 12 条正文 · [JSON](./2026/2026-12-27.json)

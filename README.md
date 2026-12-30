@@ -30,13 +30,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="news"></a>
 
 <!-- today:start -->
-## Daily digest · 2026-12-29
+## Daily digest · 2026-12-30
 
-- Research shows that AI agents are influencing the choice of statistical methods in scientific research and may form a feedback loop between authors and reviewers.　<sub>The Decoder</sub>
-- Tencent Hunyuan releases Hypa: Reusing Coding Agents to Build Physical-World Agents　<sub>Tencent Hunyuan</sub>
-- Researchers from Shanghai Jiao Tong University and other institutions propose M-WAM: robots rehearse three-dimensional trajectories, generating actions in 81 milliseconds on a single RTX 4090　<sub>Machine Heart</sub>
+- Anonymous upload of 18 million lines of Lean code claims to solve the main parts of the Langlands Program and the Grand Riemann Hypothesis　<sub>X</sub>
+- Sand.ai open-sources 482B video-generation model MAGI-2; SGLang lowers the self-hosting cost of 10-second 720p audio-video clips to as little as \$0.031 per second　<sub>Jizhiliu</sub>
+- 1X releases its 2026 update: NEO shifts to on-device autonomy and begins delivery　<sub>1X Research</sub>
 
-[Read the full digest](https://mmaihot.com/en/daily/2026-12-29)
+[Read the full digest](https://mmaihot.com/en/daily/2026-12-30)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,10 +44,10 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-30
 
-1. [Anthropic Disables Hidden Device Detection Module Umber Finch in Claude Desktop](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>86 sources · 141 reports</sub>
-2. [Google disclosed that Gemini 4 Hydrogen and Carbon code was stolen, and the FBI has become involved in the investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>57 sources · 71 reports</sub>
-3. [Trump refuses to sign the China chip-control bill, which will take effect automatically.](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>56 sources · 411 reports</sub>
-4. [OpenAI Codex Cloud launches real-time browser previews of iPhone/iPad apps.](<https://mmaihot.com/en/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>35 sources · 45 reports</sub>
+1. [Google confirms theft of Gemini 4 Hydrogen and Carbon code; FBI joins investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>76 sources · 106 reports</sub>
+2. [Anthropic Disables Hidden Device Detection Module Umber Finch in Claude Desktop](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>89 sources · 150 reports</sub>
+3. [OpenAI Codex Cloud launches real-time browser previews of iPhone/iPad apps.](<https://mmaihot.com/en/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>35 sources · 45 reports</sub>
+4. [Trump refuses to sign the China chip-control bill, which will take effect automatically.](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>44 sources · 412 reports</sub>
 5. [U.S. Defense Department removes ChangXin Memory from 1260H military-linked list](<https://mmaihot.com/en/story/4d243db0-1af0-4b72-9dea-8a7bc20d97d9>)　<sub>21 sources · 23 reports</sub>
 <!-- trending:end -->
 
@@ -116,16 +116,16 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 <!-- spotlight:start -->
 ## Paper picks · 2026-12-30
 
-**30 papers** · 8 topics · 4 repositories
+**30 papers** · 8 topics · 9 repositories
 
-**TerraWeld: Persistent 3D Worlds from Imperfect Generated Views**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.42213>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.42213>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.42213>) 12/29 · #3</sub>
-
-**Gamma-Zero (\$γ\_0\$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.44265>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.44265>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.44265>) Hot · #9</sub>
+**ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation**<br>
+<sub>[Paper](<https://arxiv.org/abs/2612.45318>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.45318>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.45318>) Hot · #10</sub>
 
 **AniCrafter: Customizing Realistic Human-Centric Animation via Avatar-Background Conditioning in Video Diffusion Models**<br>
 <sub>[Paper](<https://arxiv.org/pdf/2505.20255>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2505.20255>) · [GitHub](<https://github.com/MyNiuuu/AniCrafter>) ★ 145</sub>
+
+**AnchorSeg: Language Grounded Query Banks for Reasoning Segmentation**<br>
+<sub>[Paper](<https://aclanthology.org/2026.acl-long.938.pdf>) · [Overview](<https://mmaihot.com/en/papers/doi%3A10.18653%2Fv1%2F2026.acl-long.938>) · [GitHub](<https://github.com/rui-qian/AnchorSeg>) ★ 20</sub>
 
 [All 30 picks](daily-papers/2026/2026-12-30.md) · [BibTeX](daily-papers/2026/2026-12-30.bib) · [JSON](daily-papers/2026/2026-12-30.json)
 <!-- spotlight:end -->
@@ -189,13 +189,13 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 <a id="picks-agent"></a>
 
-#### Agents &nbsp; <sub>4 papers</sub>
+#### Agents &nbsp; <sub>4 papers · 2 repositories</sub>
 
 `01` **[Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents](<https://arxiv.org/abs/2612.41890>)**<br>
-<sub>Yangzhuo Li et al. · arXiv 2612.41890 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.41890>)</sub>
+<sub>Yangzhuo Li et al. · arXiv 2612.41890 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.41890>) · [GitHub ★&nbsp;16](<https://github.com/NARUTO-2024/Chronicle>)</sub>
 
 `05` **[Learning Transferable Interaction Capabilities in Omni-modal LLMs](<https://arxiv.org/abs/2612.31986>)**<br>
-<sub>Xingrui Wang et al. · arXiv 2612.31986 · 2026-12-22 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.31986>)</sub>
+<sub>Xingrui Wang et al. · arXiv 2612.31986 · 2026-12-22 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.31986>) · [GitHub ★&nbsp;7](<https://github.com/facebookresearch/Omnistream>)</sub>
 
 `12` **[ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation](<https://arxiv.org/abs/2612.44558>)**<br>
 <sub>Honggang Jiang et al. · arXiv 2612.44558 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.44558>)</sub>
@@ -207,13 +207,13 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 <a id="picks-world-model"></a>
 
-#### World Models &nbsp; <sub>4 papers</sub>
+#### World Models &nbsp; <sub>4 papers · 2 repositories</sub>
 
 `02` **[Code2World2Action: Code-Guided World Action Models](<https://arxiv.org/abs/2612.42338>)**<br>
-<sub>Wenrui Bao et al. · arXiv 2612.42338 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.42338>)</sub>
+<sub>Wenrui Bao et al. · arXiv 2612.42338 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.42338>) · [GitHub ★&nbsp;4](<https://github.com/BWR-hhh/Coding-WAM>)</sub>
 
 `03` **[Gamma-Zero (\$γ\_0\$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation](<https://arxiv.org/abs/2612.44265>)**<br>
-<sub>Jiakun Zheng et al. · arXiv 2612.44265 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.44265>)</sub>
+<sub>Jiakun Zheng et al. · arXiv 2612.44265 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.44265>) · [GitHub ★&nbsp;5](<https://github.com/Gamma-Robot/Gamma-Zero>)</sub>
 
 `14` **[AerialWAM: Reconstructive Aerial World Action Model for Open-world Semantic-level Object-goal Search](<https://arxiv.org/abs/2612.42894>)**<br>
 <sub>Tongtong Feng et al. · arXiv 2612.42894 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.42894>)</sub>
@@ -225,10 +225,10 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 <a id="picks-embodied"></a>
 
-#### Spatial &amp; Embodied AI &nbsp; <sub>3 papers</sub>
+#### Spatial &amp; Embodied AI &nbsp; <sub>3 papers · 1 repository</sub>
 
 `06` **[Improving Generalist Policies via Contrastive Flow at Test-Time](<https://arxiv.org/abs/2612.27445>)**<br>
-<sub>Dwip Dalal et al. · arXiv 2612.27445 · 2026-12-18 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27445>)</sub>
+<sub>Dwip Dalal et al. · arXiv 2612.27445 · 2026-12-18 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.27445>) · [GitHub ★&nbsp;12](<https://github.com/dwipddalal/ContrastFlow>)</sub>
 
 `08` **[ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation](<https://arxiv.org/abs/2612.45318>)**<br>
 <sub>Yumin Liu et al. · arXiv 2612.45318 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.45318>)</sub>
