@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-31
 
-1. [Google Confirms Gemini 4 Hydrogen and Carbon Code Were Stolen; FBI Joins Investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>125 sources · 191 reports</sub>
-2. [Anthropic disables hidden device-detection module Umber Finch in Claude](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>72 sources · 170 reports</sub>
+1. [Google confirms Gemini 4 model code was stolen; FBI joins investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>125 sources · 196 reports</sub>
+2. [Anthropic disables hidden device-detection module Umber Finch in Claude](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>71 sources · 172 reports</sub>
 3. [CEOs of five AI companies confirm their attendance at a congressional AI safety hearing.](<https://mmaihot.com/en/story/55f9e389-acbb-40e8-8af9-e4a40df43097>)　<sub>40 sources · 41 reports</sub>
-4. [SpaceX reportedly used Claude to train Grok; Anthropic cuts off access](<https://mmaihot.com/en/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>15 sources · 15 reports</sub>
-5. [Qwen-Image-3.5 Release: Image Generation and Editing Models Enter the Arena Leaderboard](<https://mmaihot.com/en/story/0b00a352-a201-487d-ad7b-e250723132b6>)　<sub>17 sources · 21 reports</sub>
+4. [SpaceX reportedly used Claude to train Grok; Anthropic cuts off access](<https://mmaihot.com/en/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>21 sources · 26 reports</sub>
+5. [Qwen-Image-3.5 Release: Image Generation and Editing Models Enter the Arena Leaderboard](<https://mmaihot.com/en/story/0b00a352-a201-487d-ad7b-e250723132b6>)　<sub>18 sources · 23 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>

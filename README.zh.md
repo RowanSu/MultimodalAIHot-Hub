@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-31
 
-1. [谷歌证实 Gemini 4 Hydrogen 与 Carbon 代码遭窃，FBI 介入调查](<https://mmaihot.com/zh/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>125 个来源 · 191 篇报道</sub>
-2. [Anthropic 停用 Claude 隐藏设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>72 个来源 · 170 篇报道</sub>
+1. [谷歌证实 Gemini 4 模型代码遭窃，FBI 介入调查](<https://mmaihot.com/zh/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>125 个来源 · 196 篇报道</sub>
+2. [Anthropic 停用 Claude 隐藏设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>71 个来源 · 172 篇报道</sub>
 3. [五家 AI 公司 CEO 确认出席国会 AI 安全听证](<https://mmaihot.com/zh/story/55f9e389-acbb-40e8-8af9-e4a40df43097>)　<sub>40 个来源 · 41 篇报道</sub>
-4. [SpaceX 被曝用 Claude 训练 Grok，Anthropic 切断访问](<https://mmaihot.com/zh/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>15 个来源 · 15 篇报道</sub>
-5. [Qwen-Image-3.5 发布：图像生成与编辑模型进入 Arena 榜单](<https://mmaihot.com/zh/story/0b00a352-a201-487d-ad7b-e250723132b6>)　<sub>17 个来源 · 21 篇报道</sub>
+4. [SpaceX 被曝用 Claude 训练 Grok，Anthropic 切断访问](<https://mmaihot.com/zh/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>21 个来源 · 26 篇报道</sub>
+5. [Qwen-Image-3.5 发布：图像生成与编辑模型进入 Arena 榜单](<https://mmaihot.com/zh/story/0b00a352-a201-487d-ad7b-e250723132b6>)　<sub>18 个来源 · 23 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
