@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-30
 
-1. [Google confirms theft of Gemini 4 Hydrogen and Carbon code; FBI joins investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>76 sources · 106 reports</sub>
-2. [Anthropic Disables Hidden Device Detection Module Umber Finch in Claude Desktop](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>89 sources · 150 reports</sub>
-3. [OpenAI Codex Cloud launches real-time browser previews of iPhone/iPad apps.](<https://mmaihot.com/en/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>35 sources · 45 reports</sub>
-4. [Trump refuses to sign the China chip-control bill, which will take effect automatically.](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>44 sources · 412 reports</sub>
-5. [U.S. Defense Department removes ChangXin Memory from 1260H military-linked list](<https://mmaihot.com/en/story/4d243db0-1af0-4b72-9dea-8a7bc20d97d9>)　<sub>21 sources · 23 reports</sub>
+1. [Google confirms Gemini 4 Hydrogen and Carbon code stolen; FBI investigating](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>91 sources · 127 reports</sub>
+2. [Anthropic Disables Claude Hidden Device-Detection Module Umber Finch](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>90 sources · 155 reports</sub>
+3. [OpenAI Codex Cloud launches real-time browser previews of iPhone/iPad apps.](<https://mmaihot.com/en/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>36 sources · 46 reports</sub>
+4. [Trump refuses to sign the China chip-control bill, which will take effect automatically on January 1](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>39 sources · 413 reports</sub>
+5. [Ant Group’s Robotics Business Robbyant Completes 6 Billion Yuan Series A Financing, Valued at More Than \$2.8 Billion](<https://mmaihot.com/en/story/d85c0b82-8cca-40ea-8f24-373bc9af7c3d>)　<sub>18 sources · 18 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
