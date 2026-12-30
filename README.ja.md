@@ -96,8 +96,8 @@ node scripts/read-papers.mjs \
 
 論文 **30 本** · 8 分野 · 9 リポジトリ
 
-**ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.45318>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.45318>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.45318>) Hot · #10</sub>
+**Gamma-Zero (\$γ\_0\$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation**<br>
+<sub>[原文](<https://arxiv.org/abs/2612.44265>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.44265>) · [コード](<https://github.com/Gamma-Robot/Gamma-Zero>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.44265>) Hot · #9</sub>
 
 **AniCrafter: Customizing Realistic Human-Centric Animation via Avatar-Background Conditioning in Video Diffusion Models**<br>
 <sub>[原文](<https://arxiv.org/pdf/2505.20255>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2505.20255>) · [GitHub](<https://github.com/MyNiuuu/AniCrafter>) ★ 145</sub>

@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-30
 
-1. [Google 确认 Gemini 4 Hydrogen 与 Carbon 代码遭窃，FBI 介入调查](<https://mmaihot.com/zh/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>91 个来源 · 127 篇报道</sub>
-2. [Anthropic 停用 Claude 隐藏设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>90 个来源 · 155 篇报道</sub>
+1. [谷歌证实 Gemini 4 Hydrogen 与 Carbon 代码遭窃，FBI 介入调查](<https://mmaihot.com/zh/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>114 个来源 · 166 篇报道</sub>
+2. [Anthropic 停用 Claude 隐藏设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>80 个来源 · 160 篇报道</sub>
 3. [OpenAI Codex Cloud 上线 iPhone/iPad 应用浏览器实时预览](<https://mmaihot.com/zh/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>36 个来源 · 46 篇报道</sub>
-4. [特朗普拒签对华芯片管制法案，法案将于 1 月 1 日自动生效](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>39 个来源 · 413 篇报道</sub>
-5. [蚂蚁灵波完成 60 亿元 A 轮融资，估值超 28 亿美元](<https://mmaihot.com/zh/story/d85c0b82-8cca-40ea-8f24-373bc9af7c3d>)　<sub>18 个来源 · 18 篇报道</sub>
+4. [特朗普拒签对华芯片管制法案，法案将于 1 月 1 日自动生效](<https://mmaihot.com/zh/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>31 个来源 · 416 篇报道</sub>
+5. [Oracle 据报安排向 Broadcom 借款 157 亿美元采购 OpenAI 芯片 Jalapeño](<https://mmaihot.com/zh/story/7452e395-1862-4f95-96da-36ed35efa0e3>)　<sub>13 个来源 · 13 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,9 +118,9 @@ node scripts/read-papers.mjs \
 
 本期收录 **30 篇论文**，覆盖 8 个方向，附 9 个代码仓库。
 
-**ABot-Sim 0：从仿真就绪 3D 资产到真实世界机器人操作**<br>
-提出统一机器人操作仿真平台，通过组件化 3D 资产、VR 遥操作与 agent 任务程序自动生成演示，实现仿真到真实操作策略迁移。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.45318>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.45318>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.45318>) Hot · #10</sub>
+**Gamma-Zero（\$\\gamma\_0\$）：面向人形机器人全身移动操作的粗到细世界-动作模型**<br>
+提出γ0 世界-动作模型，从大规模自我中心演示学习交互先验，分层预测视频意图并生成全身运动，在真实机器人上优于所有基线。<br>
+<sub>[原文](<https://arxiv.org/abs/2612.44265>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.44265>) · [代码](<https://github.com/Gamma-Robot/Gamma-Zero>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.44265>) Hot · #9</sub>
 
 **AniCrafter：通过视频扩散模型中的化身-背景条件定制逼真的人本动画**<br>
 AniCrafter 将开放域人体动画重构为修复问题，用化身-背景条件机制在动态背景中生成遮挡感知的角色动画。<br>

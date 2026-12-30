@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-30
 
-1. [Google confirms Gemini 4 Hydrogen and Carbon code stolen; FBI investigating](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>91 sources · 127 reports</sub>
-2. [Anthropic Disables Claude Hidden Device-Detection Module Umber Finch](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>90 sources · 155 reports</sub>
+1. [Google Confirms Gemini 4 Hydrogen and Carbon Code Were Stolen; FBI Joins Investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>114 sources · 166 reports</sub>
+2. [Anthropic Disables Claude Hidden Device-Detection Module Umber Finch](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>80 sources · 160 reports</sub>
 3. [OpenAI Codex Cloud launches real-time browser previews of iPhone/iPad apps.](<https://mmaihot.com/en/story/1051afa3-1c47-4952-bebe-1f16bc9a4897>)　<sub>36 sources · 46 reports</sub>
-4. [Trump refuses to sign the China chip-control bill, which will take effect automatically on January 1](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>39 sources · 413 reports</sub>
-5. [Ant Group’s Robotics Business Robbyant Completes 6 Billion Yuan Series A Financing, Valued at More Than \$2.8 Billion](<https://mmaihot.com/en/story/d85c0b82-8cca-40ea-8f24-373bc9af7c3d>)　<sub>18 sources · 18 reports</sub>
+4. [Trump refuses to sign the China chip-control bill, which will take effect automatically on January 1](<https://mmaihot.com/en/story/295792a0-1dfb-429f-8442-4e554c8975a9>)　<sub>31 sources · 416 reports</sub>
+5. [Oracle reportedly arranges a \$15.7 billion loan from Broadcom to purchase OpenAI chips, the Jalapeño](<https://mmaihot.com/en/story/7452e395-1862-4f95-96da-36ed35efa0e3>)　<sub>13 sources · 13 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,8 +118,8 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 **30 papers** · 8 topics · 9 repositories
 
-**ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.45318>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.45318>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.45318>) Hot · #10</sub>
+**Gamma-Zero (\$γ\_0\$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation**<br>
+<sub>[Paper](<https://arxiv.org/abs/2612.44265>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.44265>) · [Code](<https://github.com/Gamma-Robot/Gamma-Zero>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.44265>) Hot · #9</sub>
 
 **AniCrafter: Customizing Realistic Human-Centric Animation via Avatar-Background Conditioning in Video Diffusion Models**<br>
 <sub>[Paper](<https://arxiv.org/pdf/2505.20255>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2505.20255>) · [GitHub](<https://github.com/MyNiuuu/AniCrafter>) ★ 145</sub>
