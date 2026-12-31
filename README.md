@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-31
 
-1. [Google confirms Gemini 4 model code was stolen; FBI joins investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>131 sources · 218 reports</sub>
-2. [SpaceX Reportedly Distills Claude to Train Grok; Musk Denies, Says Access Was Cut Off on Its Own](<https://mmaihot.com/en/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>39 sources · 54 reports</sub>
-3. [Anthropic disables hidden device-detection module Umber Finch in Claude](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>52 sources · 175 reports</sub>
-4. [CEOs of five AI companies confirm their attendance at a congressional AI safety hearing.](<https://mmaihot.com/en/story/55f9e389-acbb-40e8-8af9-e4a40df43097>)　<sub>40 sources · 41 reports</sub>
-5. [OpenAI and Anthropic discover cryptographic weaknesses; five U.S. agencies name algorithms and accelerate migration](<https://mmaihot.com/en/story/8ec711d9-87e6-4715-a5a1-e50869dc526c>)　<sub>18 sources · 79 reports</sub>
+1. [Google confirms Gemini 4 model code was stolen; FBI joins investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>131 sources · 219 reports</sub>
+2. [SpaceX Reportedly Distills Claude to Train Grok; Musk Denies, Says Access Was Cut Off on Its Own](<https://mmaihot.com/en/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>43 sources · 59 reports</sub>
+3. [Anthropic disables hidden device-detection module Umber Finch in Claude](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>51 sources · 176 reports</sub>
+4. [OpenAI and Anthropic discover cryptographic weaknesses; five U.S. agencies name algorithms and accelerate migration](<https://mmaihot.com/en/story/8ec711d9-87e6-4715-a5a1-e50869dc526c>)　<sub>20 sources · 82 reports</sub>
+5. [CEOs of five AI companies confirm their attendance at a congressional AI safety hearing.](<https://mmaihot.com/en/story/55f9e389-acbb-40e8-8af9-e4a40df43097>)　<sub>40 sources · 41 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
