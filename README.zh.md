@@ -42,13 +42,13 @@
 <a id="trending"></a>
 
 <!-- trending:start -->
-### 近 48 小时热榜 · 2026-12-31
+### 近 48 小时热榜 · 2027-01-01
 
-1. [谷歌证实 Gemini 4 模型代码遭窃，FBI 介入调查](<https://mmaihot.com/zh/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>131 个来源 · 219 篇报道</sub>
-2. [SpaceX 被曝蒸馏 Claude 训练 Grok，Musk 否认称系自行切断访问](<https://mmaihot.com/zh/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>43 个来源 · 59 篇报道</sub>
-3. [Anthropic 停用 Claude 隐藏设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>51 个来源 · 176 篇报道</sub>
-4. [OpenAI 与 Anthropic 发现加密弱点，美国五机构点名算法加速迁移](<https://mmaihot.com/zh/story/8ec711d9-87e6-4715-a5a1-e50869dc526c>)　<sub>20 个来源 · 82 篇报道</sub>
-5. [五家 AI 公司 CEO 确认出席国会 AI 安全听证](<https://mmaihot.com/zh/story/55f9e389-acbb-40e8-8af9-e4a40df43097>)　<sub>40 个来源 · 41 篇报道</sub>
+1. [谷歌证实 Gemini 4 模型代码遭窃，FBI 介入调查](<https://mmaihot.com/zh/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>123 个来源 · 230 篇报道</sub>
+2. [SpaceX 被曝蒸馏 Claude 训练 Grok，Musk 称系自行暂停访问](<https://mmaihot.com/zh/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>54 个来源 · 71 篇报道</sub>
+3. [OpenAI 与 Anthropic 发现加密弱点，美国五机构点名算法加速迁移](<https://mmaihot.com/zh/story/8ec711d9-87e6-4715-a5a1-e50869dc526c>)　<sub>33 个来源 · 95 篇报道</sub>
+4. [Anthropic 停用 Umber Finch 后遭集体诉讼，修复版仍存指纹机制](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>40 个来源 · 184 篇报道</sub>
+5. [五家 AI 公司 CEO 确认出席国会 AI 安全听证](<https://mmaihot.com/zh/story/55f9e389-acbb-40e8-8af9-e4a40df43097>)　<sub>37 个来源 · 42 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
