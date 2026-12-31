@@ -30,13 +30,13 @@
 <a id="news"></a>
 
 <!-- today:start -->
-## 多模日报 · 2026-12-30
+## 多模日报 · 2026-12-31
 
-- 匿名上传 1800 万行 Lean 代码，声称解决 Langlands 计划与 Grand Riemann Hypothesis 的主要部分　<sub>X</sub>
-- Sand.ai 开源 482B 视频生成模型 MAGI-2，SGLang 将 10 秒 720p 音画视频自托管成本降至最低 0.031 美元/秒　<sub>机智流</sub>
-- 1X 发布 2026 年更新：NEO 转向端侧自主并开始交付　<sub>1X Research</sub>
+- Qwen-Image-3.5 发布：从图像生成到第 100 次编辑　<sub>Qwen Research</sub>
+- 小米发布并计划开源 Xiaomi-Robotics-2，推动机器人从演示走向干活　<sub>快科技 AI</sub>
+- 1X 家庭人形机器人 NEO 开始出货，转向世界模型并中止 VLA 开发　<sub>RobotStart</sub>
 
-[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-30)
+[阅读完整日报](https://mmaihot.com/zh/daily/2026-12-31)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-31
 
-1. [谷歌证实 Gemini 4 模型代码遭窃，FBI 介入调查](<https://mmaihot.com/zh/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>125 个来源 · 196 篇报道</sub>
-2. [Anthropic 停用 Claude 隐藏设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>71 个来源 · 172 篇报道</sub>
-3. [五家 AI 公司 CEO 确认出席国会 AI 安全听证](<https://mmaihot.com/zh/story/55f9e389-acbb-40e8-8af9-e4a40df43097>)　<sub>40 个来源 · 41 篇报道</sub>
-4. [SpaceX 被曝用 Claude 训练 Grok，Anthropic 切断访问](<https://mmaihot.com/zh/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>21 个来源 · 26 篇报道</sub>
-5. [Qwen-Image-3.5 发布：图像生成与编辑模型进入 Arena 榜单](<https://mmaihot.com/zh/story/0b00a352-a201-487d-ad7b-e250723132b6>)　<sub>18 个来源 · 23 篇报道</sub>
+1. [谷歌证实 Gemini 4 模型代码遭窃，FBI 介入调查](<https://mmaihot.com/zh/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>127 个来源 · 205 篇报道</sub>
+2. [Anthropic 停用 Claude 隐藏设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>65 个来源 · 173 篇报道</sub>
+3. [SpaceX 被曝用 Claude 训练 Grok，Anthropic 切断访问](<https://mmaihot.com/zh/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>29 个来源 · 39 篇报道</sub>
+4. [五家 AI 公司 CEO 确认出席国会 AI 安全听证](<https://mmaihot.com/zh/story/55f9e389-acbb-40e8-8af9-e4a40df43097>)　<sub>40 个来源 · 41 篇报道</sub>
+5. [Oracle 据报安排向 Broadcom 借款 157 亿美元采购 OpenAI 芯片 Jalapeño](<https://mmaihot.com/zh/story/7452e395-1862-4f95-96da-36ed35efa0e3>)　<sub>20 个来源 · 20 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>

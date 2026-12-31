@@ -30,13 +30,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="news"></a>
 
 <!-- today:start -->
-## Daily digest · 2026-12-30
+## Daily digest · 2026-12-31
 
-- Anonymous upload of 18 million lines of Lean code claims to solve the main parts of the Langlands Program and the Grand Riemann Hypothesis　<sub>X</sub>
-- Sand.ai open-sources 482B video-generation model MAGI-2; SGLang lowers the self-hosting cost of 10-second 720p audio-video clips to as little as \$0.031 per second　<sub>Jizhiliu</sub>
-- 1X releases its 2026 update: NEO shifts to on-device autonomy and begins delivery　<sub>1X Research</sub>
+- Qwen-Image-3.5 release: from image generation to the 100th edit　<sub>Qwen Research</sub>
+- Xiaomi releases and plans to open-source Xiaomi-Robotics-2, advancing robots from demonstrations to real work　<sub>Kuai Technology AI</sub>
+- 1X home humanoid robot NEO begins shipping, turning to world models and halting VLA development　<sub>RobotStart</sub>
 
-[Read the full digest](https://mmaihot.com/en/daily/2026-12-30)
+[Read the full digest](https://mmaihot.com/en/daily/2026-12-31)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-31
 
-1. [Google confirms Gemini 4 model code was stolen; FBI joins investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>125 sources · 196 reports</sub>
-2. [Anthropic disables hidden device-detection module Umber Finch in Claude](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>71 sources · 172 reports</sub>
-3. [CEOs of five AI companies confirm their attendance at a congressional AI safety hearing.](<https://mmaihot.com/en/story/55f9e389-acbb-40e8-8af9-e4a40df43097>)　<sub>40 sources · 41 reports</sub>
-4. [SpaceX reportedly used Claude to train Grok; Anthropic cuts off access](<https://mmaihot.com/en/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>21 sources · 26 reports</sub>
-5. [Qwen-Image-3.5 Release: Image Generation and Editing Models Enter the Arena Leaderboard](<https://mmaihot.com/en/story/0b00a352-a201-487d-ad7b-e250723132b6>)　<sub>18 sources · 23 reports</sub>
+1. [Google confirms Gemini 4 model code was stolen; FBI joins investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>127 sources · 205 reports</sub>
+2. [Anthropic disables hidden device-detection module Umber Finch in Claude](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>65 sources · 173 reports</sub>
+3. [SpaceX reportedly used Claude to train Grok; Anthropic cuts off access](<https://mmaihot.com/en/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>29 sources · 39 reports</sub>
+4. [CEOs of five AI companies confirm their attendance at a congressional AI safety hearing.](<https://mmaihot.com/en/story/55f9e389-acbb-40e8-8af9-e4a40df43097>)　<sub>40 sources · 41 reports</sub>
+5. [Oracle reportedly arranges a \$15.7 billion loan from Broadcom to purchase OpenAI chips, the Jalapeño](<https://mmaihot.com/en/story/7452e395-1862-4f95-96da-36ed35efa0e3>)　<sub>20 sources · 20 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
