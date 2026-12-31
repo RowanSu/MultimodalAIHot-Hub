@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2026-12-31
 
-1. [Google confirms Gemini 4 model code was stolen; FBI joins investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>127 sources · 205 reports</sub>
-2. [Anthropic disables hidden device-detection module Umber Finch in Claude](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>65 sources · 173 reports</sub>
-3. [SpaceX reportedly used Claude to train Grok; Anthropic cuts off access](<https://mmaihot.com/en/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>29 sources · 39 reports</sub>
+1. [Google confirms Gemini 4 model code was stolen; FBI joins investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>131 sources · 218 reports</sub>
+2. [SpaceX Reportedly Distills Claude to Train Grok; Musk Denies, Says Access Was Cut Off on Its Own](<https://mmaihot.com/en/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>39 sources · 54 reports</sub>
+3. [Anthropic disables hidden device-detection module Umber Finch in Claude](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>52 sources · 175 reports</sub>
 4. [CEOs of five AI companies confirm their attendance at a congressional AI safety hearing.](<https://mmaihot.com/en/story/55f9e389-acbb-40e8-8af9-e4a40df43097>)　<sub>40 sources · 41 reports</sub>
-5. [Oracle reportedly arranges a \$15.7 billion loan from Broadcom to purchase OpenAI chips, the Jalapeño](<https://mmaihot.com/en/story/7452e395-1862-4f95-96da-36ed35efa0e3>)　<sub>20 sources · 20 reports</sub>
+5. [OpenAI and Anthropic discover cryptographic weaknesses; five U.S. agencies name algorithms and accelerate migration](<https://mmaihot.com/en/story/8ec711d9-87e6-4715-a5a1-e50869dc526c>)　<sub>18 sources · 79 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,14 +118,14 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 
 **30 papers** · 9 topics · 9 repositories
 
-**HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.45443>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.45443>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.45443>) 12/30 · #4</sub>
-
 **Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation**<br>
 <sub>[Paper](<https://arxiv.org/abs/2612.46308>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.46308>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.46308>) Hot · #4</sub>
 
 **AnyTrack: Unifying Visual Object Tracking with Any Modalities**<br>
 <sub>[Paper](<https://arxiv.org/pdf/2608.06773>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2608.06773>) · [GitHub](<https://github.com/IdolLab/AnyTrack>) ★ 80</sub>
+
+**Any 3D Scene is Worth 1K Tokens: 3D-Grounded Representation for Scene Generation at Scale**<br>
+<sub>[Paper](<https://openreview.net/pdf?id=z0550PJPjK>) · [Overview](<https://mmaihot.com/en/papers/title%3A5af30f539a0bdcb1bd56a2e672254158c3f06d6fd6ed7d044683fd41075b0b38>) · [GitHub](<https://github.com/WU-CVGL/3DRAE>) ★ 79</sub>
 
 [All 30 picks](daily-papers/2026/2026-12-31.md) · [BibTeX](daily-papers/2026/2026-12-31.bib) · [JSON](daily-papers/2026/2026-12-31.json)
 <!-- spotlight:end -->

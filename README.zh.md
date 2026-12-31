@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2026-12-31
 
-1. [谷歌证实 Gemini 4 模型代码遭窃，FBI 介入调查](<https://mmaihot.com/zh/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>127 个来源 · 205 篇报道</sub>
-2. [Anthropic 停用 Claude 隐藏设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>65 个来源 · 173 篇报道</sub>
-3. [SpaceX 被曝用 Claude 训练 Grok，Anthropic 切断访问](<https://mmaihot.com/zh/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>29 个来源 · 39 篇报道</sub>
+1. [谷歌证实 Gemini 4 模型代码遭窃，FBI 介入调查](<https://mmaihot.com/zh/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>131 个来源 · 218 篇报道</sub>
+2. [SpaceX 被曝蒸馏 Claude 训练 Grok，Musk 否认称系自行切断访问](<https://mmaihot.com/zh/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>39 个来源 · 54 篇报道</sub>
+3. [Anthropic 停用 Claude 隐藏设备检测模块 Umber Finch](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>52 个来源 · 175 篇报道</sub>
 4. [五家 AI 公司 CEO 确认出席国会 AI 安全听证](<https://mmaihot.com/zh/story/55f9e389-acbb-40e8-8af9-e4a40df43097>)　<sub>40 个来源 · 41 篇报道</sub>
-5. [Oracle 据报安排向 Broadcom 借款 157 亿美元采购 OpenAI 芯片 Jalapeño](<https://mmaihot.com/zh/story/7452e395-1862-4f95-96da-36ed35efa0e3>)　<sub>20 个来源 · 20 篇报道</sub>
+5. [OpenAI 与 Anthropic 发现加密弱点，美国五机构点名算法加速迁移](<https://mmaihot.com/zh/story/8ec711d9-87e6-4715-a5a1-e50869dc526c>)　<sub>18 个来源 · 79 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -118,10 +118,6 @@ node scripts/read-papers.mjs \
 
 本期收录 **30 篇论文**，覆盖 9 个方向，附 9 个代码仓库。
 
-**HandCrafter：基于多视角视频扩散先验的单目 3D 手部运动重建**<br>
-提出 HandCrafter，利用视频扩散模型合成互补视角，从单目视频重建 3D 手部运动，在严重遮挡下表现优越。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.45443>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.45443>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.45443>) 12/30 · #4</sub>
-
 **Robota-PD：通过特权蒸馏压缩机器人智能体推理并加速训练**<br>
 提出特权蒸馏方法，在纯 RL 中同时缩短机器人智能体推理链并降低训练成本，在 LIBERO 和 RoboDojo 上验证有效。<br>
 <sub>[原文](<https://arxiv.org/abs/2612.46308>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.46308>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.46308>) Hot · #4</sub>
@@ -129,6 +125,10 @@ node scripts/read-papers.mjs \
 **AnyTrack：用任意模态统一视觉目标跟踪**<br>
 提出 AnyTrack 统一框架，通过模态感知交互与上下文理解模块，实现任意模态组合下的视觉目标跟踪。<br>
 <sub>[原文](<https://arxiv.org/pdf/2608.06773>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2608.06773>) · [GitHub](<https://github.com/IdolLab/AnyTrack>) ★ 80</sub>
+
+**Any 3D Scene is Worth 1K Tokens：基于 3D 接地的场景大规模生成表示**<br>
+提出在 3D 隐式潜在空间中直接进行场景生成，利用扩散 Transformer 实现 3D 接地的场景生成，提升效率与空间一致性。<br>
+<sub>[原文](<https://openreview.net/pdf?id=z0550PJPjK>) · [速读](<https://mmaihot.com/zh/papers/title%3A5af30f539a0bdcb1bd56a2e672254158c3f06d6fd6ed7d044683fd41075b0b38>) · [GitHub](<https://github.com/WU-CVGL/3DRAE>) ★ 79</sub>
 
 [完整清单与作者](daily-papers/2026/2026-12-31.md) · [BibTeX](daily-papers/2026/2026-12-31.bib) · [JSON](daily-papers/2026/2026-12-31.json)
 <!-- spotlight:end -->

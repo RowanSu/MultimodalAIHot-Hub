@@ -96,14 +96,14 @@ node scripts/read-papers.mjs \
 
 論文 **30 本** · 9 分野 · 9 リポジトリ
 
-**HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.45443>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.45443>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.45443>) 12/30 · #4</sub>
-
 **Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation**<br>
 <sub>[原文](<https://arxiv.org/abs/2612.46308>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.46308>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.46308>) Hot · #4</sub>
 
 **AnyTrack: Unifying Visual Object Tracking with Any Modalities**<br>
 <sub>[原文](<https://arxiv.org/pdf/2608.06773>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2608.06773>) · [GitHub](<https://github.com/IdolLab/AnyTrack>) ★ 80</sub>
+
+**Any 3D Scene is Worth 1K Tokens: 3D-Grounded Representation for Scene Generation at Scale**<br>
+<sub>[原文](<https://openreview.net/pdf?id=z0550PJPjK>) · [英語で読む](<https://mmaihot.com/en/papers/title%3A5af30f539a0bdcb1bd56a2e672254158c3f06d6fd6ed7d044683fd41075b0b38>) · [GitHub](<https://github.com/WU-CVGL/3DRAE>) ★ 79</sub>
 
 [全 30 件](daily-papers/2026/2026-12-31.md) · [BibTeX](daily-papers/2026/2026-12-31.bib) · [JSON](daily-papers/2026/2026-12-31.json)
 <!-- spotlight:end -->
