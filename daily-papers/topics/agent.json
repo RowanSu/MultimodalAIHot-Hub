@@ -1,5 +1,74 @@
 [
   {
+    "id": "doi:10.18653/2026.findings-emnlp.1352",
+    "kind": "conference",
+    "title": "AsyncWebRL: Efficient Asynchronous Reinforcement Learning for Multi-Step Visual Web Agents",
+    "titleZh": "AsyncWebRL：面向多步视觉网页智能体的高效异步强化学习",
+    "line": "提出异步强化学习系统与常数归一化GRPO，提升视觉网页智能体训练效率与成功率。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:32.789533+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1352.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2F2026.findings-emnlp.1352",
+    "authors": [
+      "Hao Bai",
+      "Rui Yang",
+      "Chenlu Ye",
+      "Spencer Whitehead",
+      "Aviral Kumar",
+      "Tong Zhang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.1352.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "web",
+        "zh": "网页操作",
+        "en": "Web"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.1352.pdf"
+      },
+      "github": {
+        "stars": 50,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:05:51.646Z",
+        "repository": "microsoft/webgym"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
     "id": "arxiv:2612.48994",
     "kind": "arxiv",
     "title": "Omni Agents' Last Exam",

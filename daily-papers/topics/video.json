@@ -1,5 +1,235 @@
 [
   {
+    "id": "arxiv:2612.44220",
+    "kind": "arxiv",
+    "title": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
+    "titleZh": "通过反事实音频-文本干预改进指代音视频分割中的音频接地",
+    "line": "提出CATI反事实数据增强流水线和MISA音视频MLLM分割框架，解决指代音视频分割中音频接地的捷径学习问题。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.44220",
+    "date": "2026-12-29",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-29T10:25:31.479756+00:00",
+    "url": "https://arxiv.org/abs/2612.44220",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.44220",
+    "authors": [
+      "Jun-Chuan Chiew",
+      "Ching-Chun Huang",
+      "Chien-Yi Wang",
+      "Yi-Hsuan Tsai",
+      "Wei-Chen Chiu"
+    ],
+    "arxivId": "2612.44220",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.44220",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-29T11:10:52.314Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2027-01-01T19:10:47.956Z",
+        "repository": "kyoyachuan/CATI"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.44220",
+        "upvotes": 2,
+        "observedAt": "2027-01-01T02:31:22.289Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "title:d89448dd9b3c74c23c36c59fe1e4d7aa24a91c88dee38c978f633a599f47d2d2",
+    "kind": "arxiv",
+    "title": "As the Story Unfolds: Watching a Film and Identifying Characters as a Human Does",
+    "titleZh": "随着故事展开：像人一样观看电影并识别角色",
+    "line": "提出角色命名任务，仅凭电影视频与对白识别主要角色并赋名，构建数据集与渐进式角色库框架。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=S1TjnedI67",
+    "site": "https://mmaihot.com/papers/title%3Ad89448dd9b3c74c23c36c59fe1e4d7aa24a91c88dee38c978f633a599f47d2d2",
+    "authors": [
+      "Zhongrui Gui",
+      "Junyu Xie",
+      "Tengda Han",
+      "Weidi Xie",
+      "Andrew Zisserman"
+    ],
+    "arxivId": "2610.37579",
+    "conferenceUrl": "https://openreview.net/pdf?id=S1TjnedI67",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "long-video",
+        "zh": "长视频",
+        "en": "Long Video"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "tracking",
+        "zh": "定位跟踪",
+        "en": "Tracking"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2610.37579",
+        "likes": 12,
+        "views": 138,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T18:10:41.743Z"
+      },
+      "paperLinks": {
+        "matched": true,
+        "projectUrl": "https://www.robots.ox.ac.uk/~vgg/research/StreamCast/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:42:45.652Z",
+        "repository": "zhrgui/StreamCast"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2610.37579",
+        "upvotes": 0,
+        "observedAt": "2026-12-28T16:10:39.542Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "title:8af7ce6800e3183d56f53e090ec2a2b7c9158f7ed27a7f2958a2b48131952c32",
+    "kind": "conference",
+    "title": "Asynchronous Temporal Modeling with Two-Agent Framework for Streaming Dense Video Captioning",
+    "titleZh": "面向流式密集视频描述的双智能体异步时序建模框架",
+    "line": "提出Takusen双智能体异步框架，用小模型检测事件边界、大模型生成描述，消除阈值依赖并解决训练推理不匹配问题。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:37.626884+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Tang_Asynchronous_Temporal_Modeling_with_Two-Agent_Framework_for_Streaming_Dense_Video_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/title%3A8af7ce6800e3183d56f53e090ec2a2b7c9158f7ed27a7f2958a2b48131952c32",
+    "authors": [
+      "Yolo Y. Tang",
+      "Chao Huang",
+      "Susan Liang",
+      "Jing Bi",
+      "Yicheng Wang",
+      "Daiki Shimada",
+      "Chenliang Xu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Tang_Asynchronous_Temporal_Modeling_with_Two-Agent_Framework_for_Streaming_Dense_Video_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "video-caption",
+        "zh": "描述摘要",
+        "en": "Caption & Summary"
+      },
+      {
+        "id": "streaming",
+        "zh": "实时理解",
+        "en": "Streaming"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Tang_Asynchronous_Temporal_Modeling_with_Two-Agent_Framework_for_Streaming_Dense_Video_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
     "id": "arxiv:2603.10652",
     "kind": "arxiv",
     "title": "Are Video Reasoning Models Ready to Go Outside?",

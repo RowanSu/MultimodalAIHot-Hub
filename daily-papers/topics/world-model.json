@@ -1,5 +1,162 @@
 [
   {
+    "id": "arxiv:2612.51192",
+    "kind": "arxiv",
+    "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+    "titleZh": "DreamOne：仅视频想象实现自我改进的统一世界动作模型",
+    "line": "DreamOne利用世界动作模型的视频生成与理解能力，在测试时想象未来轨迹并自我奖励，无需动作标签即可提升机器人对未见任务的泛化。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.51192",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T06:10:16.844205+00:00",
+    "url": "https://arxiv.org/abs/2612.51192",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.51192",
+    "authors": [
+      "Junyu Zhang",
+      "Mingtong Zhang",
+      "Runpei Dong",
+      "Xialin He",
+      "Edison Zhu",
+      "Yuchen Zhou",
+      "Saurabh Gupta",
+      "C. Karen Liu",
+      "Dhruv Shah",
+      "Huan Zhang",
+      "Jiayuan Mao"
+    ],
+    "arxivId": "2612.51192",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.51192",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T06:10:36.963Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2027-01-01",
+          "rank": 1,
+          "upvotes": 30,
+          "observedAt": "2027-01-01T20:41:26.557Z"
+        },
+        "monthly": {
+          "key": "2027-01",
+          "rank": 1,
+          "upvotes": 30,
+          "observedAt": "2027-01-01T20:41:26.557Z"
+        }
+      },
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2027-01-01T14:10:46.820Z",
+        "repository": "jyzhang1208/DreamOne"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.51192",
+        "upvotes": 30,
+        "observedAt": "2027-01-01T20:41:26.557Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "arxiv:2612.44926",
+    "kind": "arxiv",
+    "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
+    "titleZh": "Kinvas：基于运动学画布锚定世界动作模型",
+    "line": "提出Kinvas-WAM，利用机器人自身运动学先验渲染kinematic canvas，将动作预测与未来观测联合建模，在多个基准上超越RGB基线。",
+    "topics": [
+      {
+        "slug": "world-model",
+        "name": "世界模型"
+      }
+    ],
+    "venue": "arXiv 2612.44926",
+    "date": "2026-12-29",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-29T10:25:31.289027+00:00",
+    "url": "https://arxiv.org/abs/2612.44926",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.44926",
+    "authors": [
+      "Weirong Chen",
+      "Duncan Frost",
+      "Henry Howard-Jenkins",
+      "Stefan Popov",
+      "Oscar Mañas",
+      "Hauke Strasdat",
+      "Hanzhi Chen",
+      "Lingni Ma",
+      "Daniel Cremers",
+      "Jakob Julian Engel",
+      "Yawar Siddiqui"
+    ],
+    "arxivId": "2612.44926",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-world-model",
+        "zh": "世界模型研究",
+        "en": "World Model Research"
+      }
+    ],
+    "subtopics": [],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.44926",
+        "likes": 4,
+        "views": 77,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T11:10:50.777Z"
+      },
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.44926",
+        "upvotes": 1,
+        "observedAt": "2027-01-01T16:25:28.510Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-02"
+  },
+  {
     "id": "arxiv:2612.48085",
     "kind": "arxiv",
     "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",

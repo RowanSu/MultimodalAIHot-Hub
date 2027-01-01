@@ -1,5 +1,363 @@
 [
   {
+    "id": "arxiv:2612.41708",
+    "kind": "arxiv",
+    "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+    "titleZh": "MoganOCR-TR与TurkishOCR-Bench：面向土耳其语文档解析的视觉语言OCR模型与页面级基准",
+    "line": "提出2B参数视觉语言模型MoganOCR-TR，将土耳其语页面图像转为含表格与公式的Markdown，并发布488页基准评测18个模型。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.41708",
+    "date": "2026-12-29",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-29T04:25:25.86187+00:00",
+    "url": "https://arxiv.org/abs/2612.41708",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.41708",
+    "authors": [
+      "Furkan Yilmaz",
+      "Habibe Aleyna Tasdemir",
+      "Muhammed Faruk Gozay"
+    ],
+    "arxivId": "2612.41708",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "document",
+        "zh": "文档OCR",
+        "en": "Documents & OCR"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.41708",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-29T05:10:41.484Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2027-01-01T17:10:39.474Z",
+        "repository": "moganai/TurkishOCR-Bench"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.41708",
+        "upvotes": 2,
+        "observedAt": "2026-12-31T16:25:19.540Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "arxiv:2612.51029",
+    "kind": "arxiv",
+    "title": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality",
+    "titleZh": "ARISA：基于多模态的无人机LiDAR点云语义分割自适应残差图像采样架构",
+    "line": "提出ARISA架构，通过自适应残差图像采样校正LiDAR与RGB配准误差，在UAVScenes和SynDrone上取得前景mIoU 0.784和0.705。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.51029",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T10:25:25.831963+00:00",
+    "url": "https://arxiv.org/abs/2612.51029",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.51029",
+    "authors": [
+      "Saqib Alam Ansari",
+      "Jaya Sreevalsan-Nair",
+      "Atef Abdrabou"
+    ],
+    "arxivId": "2612.51029",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.51029",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T11:10:39.144Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "arxiv:2612.49913",
+    "kind": "arxiv",
+    "title": "Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs",
+    "titleZh": "唤醒Verbalizer取证：面向MLLM中AI生成图像检测的免训练读出对齐方法",
+    "line": "提出免训练的FRA方法，通过词汇投影权重编码取证方向，在冻结MLLM上实现跨生成器的AI生成图像检测。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.49913",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.275983+00:00",
+    "url": "https://arxiv.org/abs/2612.49913",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.49913",
+    "authors": [
+      "Changshuo Wang",
+      "Jiangming Wang",
+      "Ke-Yue Zhang",
+      "Mingyi Zhu",
+      "Taiping Yao",
+      "Shouhong Ding",
+      "Ran Yi",
+      "Lizhuang Ma"
+    ],
+    "arxivId": "2612.49913",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.49913",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T05:10:38.001Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "arxiv:2612.50339",
+    "kind": "arxiv",
+    "title": "Benchmarking vision-language models for coding iRAP road attributes from street imagery",
+    "titleZh": "基于视觉语言模型从街景图像编码iRAP道路属性的基准测试",
+    "line": "微调开源VLM从街景图像自动编码iRAP道路属性，在多视角下超越卷积基线并展现跨区域迁移能力。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.50339",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.158744+00:00",
+    "url": "https://arxiv.org/abs/2612.50339",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.50339",
+    "authors": [
+      "Zhi Hern Tom",
+      "Seyed Sina Mohri",
+      "Neema Nassir",
+      "Shanika Karunaseker"
+    ],
+    "arxivId": "2612.50339",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      },
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.50339",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T05:10:46.444Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "arxiv:2511.22396",
+    "kind": "arxiv",
+    "title": "Asking like Socrates: Socrates helps VLMs understand remote sensing images",
+    "titleZh": "像苏格拉底一样提问：Socrates帮助VLM理解遥感图像",
+    "line": "提出RS-EoT迭代视觉证据寻求范式与SocraticAgent自博弈系统，缓解遥感VLM的伪推理问题。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:17.409096+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Shao_Asking_like_Socrates_Socrates_helps_VLMs_understand_remote_sensing_images_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.22396",
+    "authors": [
+      "Run Shao",
+      "Ziyu Li",
+      "Zhaoyang Zhang",
+      "Linrui Xu",
+      "Xinran He",
+      "Hongyuan Yuan",
+      "Bolei He",
+      "Yongxing Dai",
+      "Yiming Yan",
+      "Yijun Chen",
+      "Wang Guo",
+      "Haifeng Li"
+    ],
+    "arxivId": "2511.22396",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Shao_Asking_like_Socrates_Socrates_helps_VLMs_understand_remote_sensing_images_CVPR_2026_paper.pdf",
+    "domains": [
+      "remote-sensing"
+    ],
+    "scenarios": [
+      {
+        "id": "app-environment",
+        "zh": "环境监测",
+        "en": "Environmental Monitoring"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.22396",
+        "likes": 12,
+        "views": 275,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T20:10:52.080Z"
+      },
+      "paperLinks": {
+        "arxivId": "2511.22396",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Shao_Asking_like_Socrates_Socrates_helps_VLMs_understand_remote_sensing_images_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 27,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:57:40.932Z",
+        "repository": "GeoX-Lab/Asking_like_Socrates"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2511.22396",
+        "upvotes": 4,
+        "observedAt": "2026-12-27T18:11:47.606Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
     "id": "arxiv:2612.47867",
     "kind": "arxiv",
     "title": "OCR Without Neural Nets",

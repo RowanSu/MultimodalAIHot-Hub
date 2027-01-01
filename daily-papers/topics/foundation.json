@@ -1,5 +1,284 @@
 [
   {
+    "id": "arxiv:2612.39124",
+    "kind": "arxiv",
+    "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+    "titleZh": "多模态智能的数据基础：第一部分——预训练与中期训练中文本和视觉数据的构建",
+    "line": "综述多模态预训练与中期训练中文本和视觉数据的构建方法，区分源材料复用与方法复用，比较各数据集的构建步骤与验证流程。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.39124",
+    "date": "2026-12-24",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-24T04:25:46.922113+00:00",
+    "url": "https://arxiv.org/abs/2612.39124",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.39124",
+    "authors": [
+      "Di Yin",
+      "Junru Lu",
+      "Xinyi Dai",
+      "Lingfeng Qiao",
+      "Yunjia Xi",
+      "Qinglong Zhang",
+      "Yun Liu",
+      "Haoyu Cao",
+      "Zhijun Chen"
+    ],
+    "arxivId": "2612.39124",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.39124",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-24T06:10:49.217Z"
+      },
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.39124",
+        "upvotes": 8,
+        "observedAt": "2027-01-01T16:25:28.509Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "title:c7609f10f7b887e2f33e0cf6164fbb06ecc4673d0e868c6ef8e98080902b37e0",
+    "kind": "conference",
+    "title": "AsymHP: Load-Balanced Sparse Attention for Video Diffusion Transformers",
+    "titleZh": "AsymHP：面向视频扩散Transformer的负载均衡稀疏注意力",
+    "line": "提出AsymHP运行时系统，利用上一步去噪的逐头稀疏密度在线估计非均匀分配注意力头到各GPU，解决动态稀疏视频注意力中GPU负载不均衡问题，延迟最高提升1.54倍。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-20T19:46:06.006648+00:00",
+    "url": "https://openreview.net/pdf?id=XyeAckrYOC",
+    "site": "https://mmaihot.com/papers/title%3Ac7609f10f7b887e2f33e0cf6164fbb06ecc4673d0e868c6ef8e98080902b37e0",
+    "authors": [
+      "Xinwei Qiang",
+      "Yue Guan",
+      "Ruihan Zhu",
+      "Mihir Jagtap",
+      "Zaifeng Pan",
+      "Zhongkai Yu",
+      "Chang Chen",
+      "Zhengding Hu",
+      "Yufei Ding",
+      "Adnan Aziz"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=XyeAckrYOC",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "title:7d1da3d93a991cbeb9d041dcec2c83f8c2506219a3fd2b1b2c435fb4ca47d758",
+    "kind": "arxiv",
+    "title": "Asymmetric Hierarchical Anchoring for Robust Audio–Visual Cross-Modal Generalization",
+    "titleZh": "面向鲁棒音视频跨模态泛化的非对称层级锚定",
+    "line": "提出非对称层级锚定AHA，用音频RVQ层级表征引导视频特征蒸馏，提升跨模态泛化。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=y12FDZrZbA",
+    "site": "https://mmaihot.com/papers/title%3A7d1da3d93a991cbeb9d041dcec2c83f8c2506219a3fd2b1b2c435fb4ca47d758",
+    "authors": [
+      "Bixing Wu",
+      "Yuhong Zhao",
+      "Zongli Ye",
+      "Jiachen Lian",
+      "Xiangyu Yue",
+      "Gopala Anumanchipalli"
+    ],
+    "arxivId": "2602.03570",
+    "conferenceUrl": "https://openreview.net/pdf?id=y12FDZrZbA",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2602.03570",
+        "likes": 7,
+        "views": 101,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T17:10:57.131Z"
+      },
+      "paperLinks": {
+        "arxivId": "2602.03570",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "title:6dc269bc742d5ccab63578792b0808fddcc13a13ba3bc515943724e85e35080f",
+    "kind": "conference",
+    "title": "Asynchronous Matching with Dynamic Sampling for Multimodal Dataset Distillation",
+    "titleZh": "面向多模态数据集蒸馏的异步匹配与动态采样",
+    "line": "提出异步匹配与动态采样框架AMD，通过解耦图文轨迹起点并挖掘语义原型，提升多模态数据集蒸馏效果。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:48:14.513109+00:00",
+    "url": "https://openreview.net/pdf?id=7SgSMKM2KF",
+    "site": "https://mmaihot.com/papers/title%3A6dc269bc742d5ccab63578792b0808fddcc13a13ba3bc515943724e85e35080f",
+    "authors": [
+      "Ding Qi",
+      "Jian Li",
+      "Shuguang Dou",
+      "Zifan Song",
+      "Junyao Gao",
+      "Yabiao Wang",
+      "Chengjie Wang",
+      "Cairong Zhao"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=7SgSMKM2KF",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://openreview.net/pdf?id=7SgSMKM2KF",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
     "id": "arxiv:2612.47699",
     "kind": "arxiv",
     "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",

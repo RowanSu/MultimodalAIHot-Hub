@@ -1,5 +1,734 @@
 [
   {
+    "id": "arxiv:2612.51119",
+    "kind": "arxiv",
+    "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+    "titleZh": "It Takes Two: 通过主动与被动接管从回放机器人失败中学习",
+    "line": "提出RoboITT后训练方法，通过回放失败轨迹的主动预防与被动恢复接管，为VLA策略提供纠错示范，在仿真和真实机器人任务上显著提升成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.51119",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T10:25:25.809734+00:00",
+    "url": "https://arxiv.org/abs/2612.51119",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.51119",
+    "authors": [
+      "Zengyi Wo",
+      "Yukang Cao",
+      "Shiyu Zhang",
+      "Zeyu Lou",
+      "Chengjing Yuan",
+      "Wende Tan",
+      "ZY Cui",
+      "Jingkang Yang",
+      "Shiqi Yang",
+      "Liang Wang",
+      "Chenyang Si"
+    ],
+    "arxivId": "2612.51119",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxivHot": {
+        "likes": 1,
+        "views": 32,
+        "position": 10,
+        "observedAt": "2027-01-01T20:41:29.434Z"
+      },
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.51119",
+        "likes": 0,
+        "views": 15,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T11:10:35.903Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2027-01-01",
+          "rank": 6,
+          "upvotes": 4,
+          "observedAt": "2027-01-01T20:41:26.557Z"
+        },
+        "monthly": {
+          "key": "2027-01",
+          "rank": 6,
+          "upvotes": 4,
+          "observedAt": "2027-01-01T20:41:26.557Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.51119",
+        "upvotes": 4,
+        "observedAt": "2027-01-01T20:41:26.557Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "arxiv:2612.47935",
+    "kind": "arxiv",
+    "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+    "titleZh": "Reflex-RUA：通过共演化封装器与策略混合实现快速、低成本的机器人使用智能体",
+    "line": "提出分层机器人使用智能体Reflex-RUA，用快速动作策略处理常规操作，并在错误恢复和关键步骤调用VLM。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.47935",
+    "date": "2026-12-31",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-31T04:25:23.029341+00:00",
+    "url": "https://arxiv.org/abs/2612.47935",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.47935",
+    "authors": [
+      "Weifeng Lin",
+      "Xuecheng Wu",
+      "Ruiqi Yan",
+      "Chaojun Ni",
+      "Haotian Hou",
+      "Ganlong Zhao",
+      "Yuning Zhang",
+      "Yufei Liu",
+      "Hao Li",
+      "Huangxuan Lin",
+      "Xuanyao Tian",
+      "Yitao Huang",
+      "Siyuan Huang",
+      "Jianbo Liu",
+      "Xiaogang Wang",
+      "Hongsheng Li"
+    ],
+    "arxivId": "2612.47935",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.47935",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-31T05:10:35.552Z"
+      },
+      "huggingfaceLists": {
+        "daily": {
+          "key": "2027-01-01",
+          "rank": 3,
+          "upvotes": 13,
+          "observedAt": "2027-01-01T20:41:26.557Z"
+        },
+        "monthly": {
+          "key": "2027-01",
+          "rank": 3,
+          "upvotes": 13,
+          "observedAt": "2027-01-01T20:41:26.557Z"
+        }
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.47935",
+        "upvotes": 13,
+        "observedAt": "2027-01-01T20:41:26.557Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "arxiv:2612.44304",
+    "kind": "arxiv",
+    "title": "Paidex: Dense Interaction Caption is All You Need",
+    "titleZh": "Paidex：密集交互描述就够了",
+    "line": "提出基于密集交互描述的VLA模型，利用约20万小时自我中心人类演示预训练，在多个灵巧操作基准上大幅超越基线。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.44304",
+    "date": "2026-12-29",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-29T10:25:31.443921+00:00",
+    "url": "https://arxiv.org/abs/2612.44304",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.44304",
+    "authors": [
+      "Primotion Team",
+      "Shiyi Liang",
+      "Xinpan Meng",
+      "Tong Lin",
+      "Haisen He",
+      "Yifan Bai",
+      "Zihao Liu",
+      "Siyi Lang",
+      "Yiming Mao",
+      "Zhijie Kang",
+      "Chi Zhang",
+      "Chunsen Huang",
+      "Hanqi Zhang",
+      "Gangcheng Zhang",
+      "Xinyuan Chang",
+      "Zhiheng Ma"
+    ],
+    "arxivId": "2612.44304",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.44304",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-29T11:10:55.209Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 131,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-31T09:10:19.985Z",
+        "repository": "primotion-ai/Paidex"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.44304",
+        "upvotes": 6,
+        "observedAt": "2027-01-01T16:25:28.510Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "arxiv:2612.49644",
+    "kind": "arxiv",
+    "title": "A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision",
+    "titleZh": "面向设备端视觉-语言-动作模型混合精度部署的预算自适应框架",
+    "line": "提出位分配与运行时协同设计框架，使移动机器人VLA策略在内存预算变化时保持推理延迟不变且成功率损失更小。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.49644",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.333056+00:00",
+    "url": "https://arxiv.org/abs/2612.49644",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.49644",
+    "authors": [
+      "Seongjin Yun",
+      "Seungtae Hong",
+      "Jeong-Si Kim"
+    ],
+    "arxivId": "2612.49644",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.49644",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T05:10:34.718Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "arxiv:2612.50263",
+    "kind": "arxiv",
+    "title": "ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies",
+    "titleZh": "ARMS：面向冻结Vision-Language-Action策略的告警触发路由与匹配监督",
+    "line": "ARMS在故障恢复后状态比较候选VLA策略并路由，在仿真与真实双臂人形机器人任务上提升操作成功率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.50263",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.185349+00:00",
+    "url": "https://arxiv.org/abs/2612.50263",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.50263",
+    "authors": [
+      "Jianyu Chen",
+      "Chenyang Jiang",
+      "Junyu Long",
+      "Guoying Sun",
+      "Yandong Guo",
+      "Yiren Zhao",
+      "Ziyang Rao",
+      "Yiling Wu",
+      "Hongyang Yu",
+      "Weiyu Guo",
+      "Jingyong Su"
+    ],
+    "arxivId": "2612.50263",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.50263",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T05:10:45.019Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "arxiv:2612.50214",
+    "kind": "arxiv",
+    "title": "Beyond Task Routing: Conditional Feasible Motion Families for Humanoid Locomotion",
+    "titleZh": "Beyond Task Routing：基于条件可行运动族的人形机器人地形运动",
+    "line": "提出条件可行运动族框架，根据地形几何与身体状态预测步态对后续支撑的影响，实现在泰山台阶与坡道的行走。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.50214",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.196823+00:00",
+    "url": "https://arxiv.org/abs/2612.50214",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.50214",
+    "authors": [
+      "Xiaoyu Xu"
+    ],
+    "arxivId": "2612.50214",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.50214",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T05:10:42.974Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "arxiv:2607.27749",
+    "kind": "arxiv",
+    "title": "Articulated Object Reconstruction from Rest-State Observation",
+    "titleZh": "从静止状态观测重建铰接物体",
+    "line": "提出静止状态铰接物体重建设定，用显式网格融合视觉语言与分割模型输出，并借视频扩散模型合成关节假设，实现无运动观测下的部件分解与关节估计。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:04.686906+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5245.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2607.27749",
+    "authors": [
+      "Daeun Lee",
+      "Jaeah Lee",
+      "Woosung Kim",
+      "Haebeom Jung",
+      "Jaesik Park"
+    ],
+    "arxivId": "2607.27749",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5245.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2607.27749",
+        "likes": 12,
+        "views": 154,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T11:10:37.297Z"
+      },
+      "paperLinks": {
+        "arxivId": "2607.27749",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5245.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2607.27749",
+        "upvotes": 46,
+        "observedAt": "2026-12-28T00:41:48.699Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "arxiv:2605.12845",
+    "kind": "arxiv",
+    "title": "AssemblyBench: Physics-Aware Assembly of Complex Industrial Objects",
+    "titleZh": "AssemblyBench：物理感知的复杂工业物体装配",
+    "line": "提出含2789个工业物体的多模态装配数据集AssemblyBench及预测装配顺序与轨迹的AssemblyDyno模型。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:17.283667+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_AssemblyBench_Physics-Aware_Assembly_of_Complex_Industrial_Objects_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2605.12845",
+    "authors": [
+      "Danrui Li",
+      "Jiahao Zhang",
+      "Bernhard Egger",
+      "Moitreya Chatterjee",
+      "Suhas Lohit",
+      "Tim K. Marks",
+      "Anoop Cherian"
+    ],
+    "arxivId": "2605.12845",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_AssemblyBench_Physics-Aware_Assembly_of_Complex_Industrial_Objects_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.12845",
+        "likes": 11,
+        "views": 239,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T13:10:55.605Z"
+      },
+      "paperLinks": {
+        "arxivId": "2605.12845",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_AssemblyBench_Physics-Aware_Assembly_of_Complex_Industrial_Objects_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2605.12845",
+        "upvotes": 0,
+        "observedAt": "2026-12-27T19:14:49.674Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "arxiv:2603.07648",
+    "kind": "arxiv",
+    "title": "AtomicVLA: Unlocking the Potential of Atomic Skill Learning in Robots",
+    "titleZh": "AtomicVLA：释放机器人原子技能学习的潜力",
+    "line": "提出AtomicVLA统一规划与执行框架，用原子技能库和SG-MoE提升长程操作与持续学习能力。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:19.107431+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_AtomicVLA_Unlocking_the_Potential_of_Atomic_Skill_Learning_in_Robots_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.07648",
+    "authors": [
+      "Likui Zhang",
+      "Tao Tang",
+      "Zhihao Zhan",
+      "Xiuwei Chen",
+      "Zisheng Chen",
+      "Jianhua Han",
+      "Jiangtong Zhu",
+      "Pei Xu",
+      "Hang Xu",
+      "Hefeng Wu",
+      "Liang Lin",
+      "Xiaodan Liang"
+    ],
+    "arxivId": "2603.07648",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_AtomicVLA_Unlocking_the_Potential_of_Atomic_Skill_Learning_in_Robots_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.07648",
+        "likes": 55,
+        "views": 1103,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T09:10:41.383Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.07648",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_AtomicVLA_Unlocking_the_Potential_of_Atomic_Skill_Learning_in_Robots_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
     "id": "arxiv:2612.47800",
     "kind": "arxiv",
     "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",

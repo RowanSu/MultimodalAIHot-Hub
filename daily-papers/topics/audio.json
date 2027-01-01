@@ -1,5 +1,59 @@
 [
   {
+    "id": "arxiv:2612.50550",
+    "kind": "arxiv",
+    "title": "A 60.6 mW 0.386 mm^2 Automatic Speech Recognition Accelerator with K/V Local Token Merging and Phase-Aware Scheduling",
+    "titleZh": "一种60.6 mW、0.386 mm²的自动语音识别加速器，采用K/V局部Token合并与相位感知调度",
+    "line": "提出低功耗ASR加速器，通过KV局部Token合并与相位感知调度在16nm工艺下实现高效语音识别。",
+    "topics": [
+      {
+        "slug": "audio",
+        "name": "音频语音"
+      }
+    ],
+    "venue": "arXiv 2612.50550",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.129463+00:00",
+    "url": "https://arxiv.org/abs/2612.50550",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.50550",
+    "authors": [
+      "Tseng-Jen Li",
+      "Tian-Sheuan Chang"
+    ],
+    "arxivId": "2612.50550",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-audio",
+        "zh": "语音音频研究",
+        "en": "Audio & Speech Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "recognition",
+        "zh": "语音识别",
+        "en": "Speech Recognition"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.50550",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T06:10:37.388Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
     "id": "doi:10.18653/2026.emnlp-main.1249",
     "kind": "conference",
     "title": "AnyAudio-Judge: A Dynamic Rubric-Based Benchmark and Evaluator for Audio Instruction Following",

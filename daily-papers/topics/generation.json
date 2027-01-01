@@ -1,5 +1,385 @@
 [
   {
+    "id": "arxiv:2506.05096",
+    "kind": "arxiv",
+    "title": "Astraea: A Token-wise Acceleration Framework for Video Diffusion Transformers",
+    "titleZh": "Astraea：面向视频扩散Transformer的Token级加速框架",
+    "line": "Astraea通过轻量token选择、稀疏注意力与进化搜索配置，在保持视频质量的同时显著加速vDiT推理。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:07.296781+00:00",
+    "url": "https://openreview.net/pdf?id=e8P4Oo8S6U",
+    "site": "https://mmaihot.com/papers/arxiv%3A2506.05096",
+    "authors": [
+      "Haosong Liu",
+      "Yuge Cheng",
+      "Wenxuan Miao",
+      "Zihan Liu",
+      "Aiyue Chen",
+      "Jing Lin",
+      "Yiwu Yao",
+      "Chen Chen",
+      "Jingwen Leng",
+      "Minyi Guo",
+      "Yu Feng"
+    ],
+    "arxivId": "2506.05096",
+    "conferenceUrl": "https://openreview.net/pdf?id=e8P4Oo8S6U",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2506.05096",
+        "likes": 9,
+        "views": 173,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T21:10:45.102Z"
+      },
+      "paperLinks": {
+        "arxivId": "2506.05096",
+        "matched": true,
+        "pdfUrl": "https://openreview.net/pdf?id=e8P4Oo8S6U",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "title:10088a8b2b16ab25c86b7db755e4ac7bd976ef95da88fad3a94977ecd3eac4c0",
+    "kind": "conference",
+    "title": "AsymPipe: Accelerating Large-scale DiTs Image Editing via Asymmetry-Aware Pipeline Parallelism",
+    "titleZh": "AsymPipe：通过非对称感知流水线并行加速大规模DiT图像编辑",
+    "line": "AsymPipe提出免训练的算法-系统协同框架，利用编辑与非编辑区域的时空非对称性并配合负载均衡令牌重排，加速大规模DiT图像编辑推理。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=zvdQTz8byr",
+    "site": "https://mmaihot.com/papers/title%3A10088a8b2b16ab25c86b7db755e4ac7bd976ef95da88fad3a94977ecd3eac4c0",
+    "authors": [
+      "Huage Deng",
+      "LYU WENKAI",
+      "WU YONGJIN",
+      "Tianyang Zheng",
+      "heng Guo",
+      "Fangyun Zhou",
+      "Yu Shi",
+      "Wenxi Zhu",
+      "Minwen Deng"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=zvdQTz8byr",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:48:40.773Z",
+        "repository": "Yaegaki1Erika/AsymPipe"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "arxiv:2510.04504",
+    "kind": "arxiv",
+    "title": "Asynchronous Denoising Diffusion Models for Aligning Text-to-Image Generation",
+    "titleZh": "用于对齐文本到图像生成的异步去噪扩散模型",
+    "line": "提出异步扩散模型，为不同像素分配不同时间步，让提示相关区域参考更清晰上下文，从而改善文本到图像对齐。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:10:57.054654+00:00",
+    "url": "https://openreview.net/pdf?id=ZHb4bduWkM",
+    "site": "https://mmaihot.com/papers/arxiv%3A2510.04504",
+    "authors": [
+      "Zijing Hu",
+      "Yunze Tong",
+      "Fengda Zhang",
+      "Junkun Yuan",
+      "Jun Xiao",
+      "Kun Kuang"
+    ],
+    "arxivId": "2510.04504",
+    "conferenceUrl": "https://openreview.net/pdf?id=ZHb4bduWkM",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2510.04504",
+        "likes": 9,
+        "views": 219,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T22:10:38.669Z"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "github": {
+        "stars": 19,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:53:20.003Z",
+        "repository": "hu-zijing/AsynDM"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2510.04504",
+        "upvotes": 2,
+        "observedAt": "2026-12-28T08:11:01.975Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "arxiv:2605.22645",
+    "kind": "arxiv",
+    "title": "AtelierEval: Agentic Evaluation of Humans & LLMs as Text-to-Image Prompters",
+    "titleZh": "AtelierEval：人类与LLM作为文生图提示词生成者的智能体评测",
+    "line": "提出AtelierEval基准与AtelierJudge智能体裁判，系统评测人类与MLLM的文生图提示词能力。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:18.784194+00:00",
+    "url": "https://proceedings.mlr.press/v306/luo26k.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2605.22645",
+    "authors": [
+      "Hanjun Luo",
+      "Zhimu Huang",
+      "Sylvia Chung",
+      "Yiran Wang",
+      "Yingbin Jin",
+      "Jialin Li",
+      "Jiang Li",
+      "Xinfeng Li",
+      "Hanan Salam"
+    ],
+    "arxivId": "2605.22645",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/luo26k.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.22645",
+        "likes": 4,
+        "views": 54,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T14:10:40.736Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:02:48.336Z",
+        "repository": "Astarojth/AtelierEval"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
+    "id": "title:d2a43379c9038e884007669f7c14b922ea1790fe30474b9cde7e530c3cc09067",
+    "kind": "arxiv",
+    "title": "AtlasVid: Efficient Ultra-High-Resolution Long Video Generation via Decoupled Global-Local Modeling",
+    "titleZh": "AtlasVid：基于解耦全局-局部建模的高效超高清长视频生成",
+    "line": "提出AtlasVid解耦全局-局部框架，通过低分辨率语义代理与层次化局部注意力实现超高清长视频高效生成，60.9倍加速。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-20T19:46:05.343284+00:00",
+    "url": "https://openreview.net/pdf?id=i7HwynFyoG",
+    "site": "https://mmaihot.com/papers/title%3Ad2a43379c9038e884007669f7c14b922ea1790fe30474b9cde7e530c3cc09067",
+    "authors": [
+      "Ziyang Mai",
+      "Yuyao Zhang",
+      "Yu-Wing Tai"
+    ],
+    "arxivId": "2605.16649",
+    "conferenceUrl": "https://openreview.net/pdf?id=i7HwynFyoG",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.16649",
+        "likes": 2,
+        "views": 32,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-20T22:11:03.748Z"
+      },
+      "paperLinks": {
+        "arxivId": "2605.16649",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2605.16649",
+        "upvotes": 0,
+        "observedAt": "2026-12-28T04:10:28.132Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-02"
+  },
+  {
     "id": "arxiv:2612.48799",
     "kind": "arxiv",
     "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
