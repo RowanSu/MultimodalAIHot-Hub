@@ -24,7 +24,7 @@
 
 - 2027-01-02 · [It Takes Two: 通过主动与被动接管从回放机器人失败中学习](<https://arxiv.org/abs/2612.51119>)
 - 2027-01-02 · [Reflex-RUA：通过共演化封装器与策略混合实现快速、低成本的机器人使用智能体](<https://arxiv.org/abs/2612.47935>)
-- 2027-01-02 · [Paidex：密集交互描述就够了](<https://arxiv.org/abs/2612.44304>) · [GitHub ★&nbsp;131](<https://github.com/primotion-ai/Paidex>)
+- 2027-01-02 · [Paidex：密集交互描述就够了](<https://arxiv.org/abs/2612.44304>) · [GitHub ★&nbsp;133](<https://github.com/primotion-ai/Paidex>)
 
 <a id="topic-video"></a>
 

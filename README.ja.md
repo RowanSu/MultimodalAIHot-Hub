@@ -103,7 +103,7 @@ node scripts/read-papers.mjs \
 <sub>[原文](<https://arxiv.org/abs/2612.51119>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.51119>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.51119>) Hot · #10</sub>
 
 **Paidex: Dense Interaction Caption is All You Need**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.44304>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.44304>) · [GitHub](<https://github.com/primotion-ai/Paidex>) ★ 131</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.44304>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.44304>) · [GitHub](<https://github.com/primotion-ai/Paidex>) ★ 133</sub>
 
 [全 30 件](daily-papers/2027/2027-01-02.md) · [BibTeX](daily-papers/2027/2027-01-02.bib) · [JSON](daily-papers/2027/2027-01-02.json)
 <!-- spotlight:end -->
@@ -122,7 +122,7 @@ node scripts/read-papers.mjs \
 <sub>Weifeng Lin et al. · arXiv 2612.47935 · 2026-12-31 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.47935>)</sub>
 
 `07` **[Paidex: Dense Interaction Caption is All You Need](<https://arxiv.org/abs/2612.44304>)**<br>
-<sub>Primotion Team et al. · arXiv 2612.44304 · 2026-12-29 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.44304>) · [GitHub ★&nbsp;131](<https://github.com/primotion-ai/Paidex>)</sub>
+<sub>Primotion Team et al. · arXiv 2612.44304 · 2026-12-29 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.44304>) · [GitHub ★&nbsp;133](<https://github.com/primotion-ai/Paidex>)</sub>
 
 `10` **[A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision](<https://arxiv.org/abs/2612.49644>)**<br>
 <sub>Seongjin Yun et al. · arXiv 2612.49644 · 2027-01-01 · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.49644>)</sub>

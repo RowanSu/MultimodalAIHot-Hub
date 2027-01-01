@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2027-01-02
 
-1. [SpaceX releases Grok 5 beta; AA Intelligence Index scores 60 points](<https://mmaihot.com/en/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>33 sources · 40 reports</sub>
-2. [Anthropic admits it mistakenly sent Claude chat titles to Sift.](<https://mmaihot.com/en/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>25 sources · 33 reports</sub>
-3. [SpaceX accused of distilling Claude to train Grok; Musk denies and says access was self-suspended](<https://mmaihot.com/en/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>45 sources · 85 reports</sub>
+1. [SpaceX releases Grok 5 beta; AA Intelligence Index scores 60 points](<https://mmaihot.com/en/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>33 sources · 41 reports</sub>
+2. [Anthropic admits it mistakenly sent Claude chat titles to Sift.](<https://mmaihot.com/en/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>26 sources · 35 reports</sub>
+3. [SpaceX accused of distilling Claude to train Grok; Musk denies and says access was self-suspended](<https://mmaihot.com/en/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>42 sources · 85 reports</sub>
 4. [ChatGPT Desktop bypasses privacy switch and leaks local Git diffs; OpenAI has disabled the feature and deleted the data](<https://mmaihot.com/en/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>23 sources · 26 reports</sub>
-5. [U.S. agencies name encryption algorithms threatened by AI, accelerating migration to post-quantum cryptography](<https://mmaihot.com/en/story/8ec711d9-87e6-4715-a5a1-e50869dc526c>)　<sub>39 sources · 103 reports</sub>
+5. [Tesla Releases Optimus Gen 3 Autonomous Demonstration Video](<https://mmaihot.com/en/story/1b32bf4d-4663-4902-ae5f-90871307f78f>)　<sub>22 sources · 30 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -125,7 +125,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 <sub>[Paper](<https://arxiv.org/abs/2612.51119>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.51119>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.51119>) Hot · #10</sub>
 
 **Paidex: Dense Interaction Caption is All You Need**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.44304>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.44304>) · [GitHub](<https://github.com/primotion-ai/Paidex>) ★ 131</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.44304>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.44304>) · [GitHub](<https://github.com/primotion-ai/Paidex>) ★ 133</sub>
 
 [All 30 picks](daily-papers/2027/2027-01-02.md) · [BibTeX](daily-papers/2027/2027-01-02.bib) · [JSON](daily-papers/2027/2027-01-02.json)
 <!-- spotlight:end -->
@@ -144,7 +144,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 <sub>Weifeng Lin et al. · arXiv 2612.47935 · 2026-12-31 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.47935>)</sub>
 
 `07` **[Paidex: Dense Interaction Caption is All You Need](<https://arxiv.org/abs/2612.44304>)**<br>
-<sub>Primotion Team et al. · arXiv 2612.44304 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.44304>) · [GitHub ★&nbsp;131](<https://github.com/primotion-ai/Paidex>)</sub>
+<sub>Primotion Team et al. · arXiv 2612.44304 · 2026-12-29 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.44304>) · [GitHub ★&nbsp;133](<https://github.com/primotion-ai/Paidex>)</sub>
 
 `10` **[A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision](<https://arxiv.org/abs/2612.49644>)**<br>
 <sub>Seongjin Yun et al. · arXiv 2612.49644 · 2027-01-01 · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.49644>)</sub>

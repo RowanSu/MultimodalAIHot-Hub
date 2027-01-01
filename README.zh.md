@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2027-01-02
 
-1. [SpaceX 发布 Grok 5 测试版，AA 智能指数 60 分](<https://mmaihot.com/zh/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>33 个来源 · 40 篇报道</sub>
-2. [Anthropic 承认误将 Claude 聊天标题发送给 Sift](<https://mmaihot.com/zh/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>25 个来源 · 33 篇报道</sub>
-3. [SpaceX 被曝蒸馏 Claude 训练 Grok，马斯克否认并称自行暂停访问](<https://mmaihot.com/zh/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>45 个来源 · 85 篇报道</sub>
+1. [SpaceX 发布 Grok 5 测试版，AA 智能指数 60 分](<https://mmaihot.com/zh/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>33 个来源 · 41 篇报道</sub>
+2. [Anthropic 承认误将 Claude 聊天标题发送给 Sift](<https://mmaihot.com/zh/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>26 个来源 · 35 篇报道</sub>
+3. [SpaceX 被曝蒸馏 Claude 训练 Grok，马斯克否认并称自行暂停访问](<https://mmaihot.com/zh/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>42 个来源 · 85 篇报道</sub>
 4. [ChatGPT Desktop 绕过隐私开关外泄本地 Git diff，OpenAI 已停用相关功能并删除数据](<https://mmaihot.com/zh/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>23 个来源 · 26 篇报道</sub>
-5. [美国五机构点名受 AI 威胁的加密算法，加速迁移后量子密码](<https://mmaihot.com/zh/story/8ec711d9-87e6-4715-a5a1-e50869dc526c>)　<sub>39 个来源 · 103 篇报道</sub>
+5. [Tesla 发布 Optimus Gen 3 自主演示视频](<https://mmaihot.com/zh/story/1b32bf4d-4663-4902-ae5f-90871307f78f>)　<sub>22 个来源 · 30 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -128,7 +128,7 @@ DreamOne 利用世界动作模型的视频生成与理解能力，在测试时�
 
 **Paidex：密集交互描述就够了**<br>
 提出基于密集交互描述的 VLA 模型，利用约 20 万小时自我中心人类演示预训练，在多个灵巧操作基准上大幅超越基线。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.44304>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.44304>) · [GitHub](<https://github.com/primotion-ai/Paidex>) ★ 131</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.44304>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.44304>) · [GitHub](<https://github.com/primotion-ai/Paidex>) ★ 133</sub>
 
 [完整清单与作者](daily-papers/2027/2027-01-02.md) · [BibTeX](daily-papers/2027/2027-01-02.bib) · [JSON](daily-papers/2027/2027-01-02.json)
 <!-- spotlight:end -->
@@ -150,7 +150,7 @@ DreamOne 利用世界动作模型的视频生成与理解能力，在测试时�
 
 `07` **[Paidex：密集交互描述就够了](<https://arxiv.org/abs/2612.44304>)**<br>
 提出基于密集交互描述的 VLA 模型，利用约 20 万小时自我中心人类演示预训练，在多个灵巧操作基准上大幅超越基线。<br>
-<sub>Primotion Team et al. · arXiv 2612.44304 · 2026-12-29 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.44304>) · [GitHub ★&nbsp;131](<https://github.com/primotion-ai/Paidex>)</sub>
+<sub>Primotion Team et al. · arXiv 2612.44304 · 2026-12-29 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.44304>) · [GitHub ★&nbsp;133](<https://github.com/primotion-ai/Paidex>)</sub>
 
 `10` **[面向设备端视觉-语言-动作模型混合精度部署的预算自适应框架](<https://arxiv.org/abs/2612.49644>)**<br>
 提出位分配与运行时协同设计框架，使移动机器人 VLA 策略在内存预算变化时保持推理延迟不变且成功率损失更小。<br>
