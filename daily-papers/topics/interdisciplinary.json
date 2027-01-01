@@ -1,5 +1,94 @@
 [
   {
+    "id": "arxiv:2607.16321",
+    "kind": "arxiv",
+    "title": "Art Beyond Semantics: Sheaf-Informed Contrastive Learning for Multi-Relational Representations",
+    "titleZh": "超越语义的艺术：面向多关系表征的层论启发对比学习",
+    "line": "提出CANVAS框架，用层论启发的多关系对比学习替代CLIP单一对齐，提升艺术图像-文本检索与理解。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:11.274816+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10590.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2607.16321",
+    "authors": [
+      "Ludovica Schaerf",
+      "Antonio Purificato",
+      "Piera Riccio",
+      "Fabrizio Silvestri",
+      "Noa Garcia"
+    ],
+    "arxivId": "2607.16321",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10590.pdf",
+    "domains": [
+      "humanities"
+    ],
+    "scenarios": [
+      {
+        "id": "app-heritage",
+        "zh": "文保修复",
+        "en": "Heritage Conservation"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "humanities",
+        "zh": "人文艺术",
+        "en": "Humanities & Arts"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2607.16321",
+        "likes": 5,
+        "views": 80,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T08:10:59.118Z"
+      },
+      "paperLinks": {
+        "arxivId": "2607.16321",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10590.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "github": {
+        "stars": 1,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:03:31.479Z",
+        "repository": "antoniopurificato/artistic_sheaf"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2607.16321",
+        "upvotes": 0,
+        "observedAt": "2026-12-27T23:10:54.624Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-01"
+  },
+  {
     "id": "arxiv:2604.22202",
     "kind": "arxiv",
     "title": "ArchSym: Detecting 3D-Grounded Architectural Symmetries in the Wild",

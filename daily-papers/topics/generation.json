@@ -1,5 +1,642 @@
 [
   {
+    "id": "arxiv:2612.48799",
+    "kind": "arxiv",
+    "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+    "titleZh": "CineLong：一致的长时程多镜头音视频生成",
+    "line": "提出CineLong框架，结合长期与短期记忆机制及GDMA智能体，实现长时程多镜头音视频叙事的一致性生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.48799",
+    "date": "2026-12-31",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-31T04:25:22.794537+00:00",
+    "url": "https://arxiv.org/abs/2612.48799",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.48799",
+    "authors": [
+      "Minghong Cai",
+      "Zhenhao Yang",
+      "Kaixin Ding",
+      "Xiao Fu",
+      "Peiwen Sun",
+      "Yilei Jiang",
+      "Yuang Ai",
+      "Jiadi You",
+      "Xuyuan Xiong",
+      "Kaiqi Liu",
+      "Chuang Yu",
+      "Xiangyu Yue"
+    ],
+    "arxivId": "2612.48799",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "audio-gen",
+        "zh": "音频生成",
+        "en": "Audio Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.48799",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-31T06:10:27.574Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 8,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-31T17:10:29.602Z",
+        "repository": "onevfall/CineLong"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.48799",
+        "upvotes": 7,
+        "observedAt": "2027-01-01T02:31:22.289Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.47191",
+    "kind": "arxiv",
+    "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+    "titleZh": "PreciseGen：在统一多模态模型中实现精确图像生成与编辑",
+    "line": "PreciseGen提出Plan-and-Execute框架，通过区域感知路由注意力和边界对齐RoPE，将理解塔的物体级先验迁移到生成塔，实现统一多模态模型的精细图像生成与编辑。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.47191",
+    "date": "2026-12-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-30T10:25:29.900552+00:00",
+    "url": "https://arxiv.org/abs/2612.47191",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.47191",
+    "authors": [
+      "Yawen Luo",
+      "Nanxuan Zhao",
+      "Ziwen Chen",
+      "Difan Liu",
+      "Haitian Zheng",
+      "Krishna Kumar Singh",
+      "Yiran Xu",
+      "Tianfan Xue"
+    ],
+    "arxivId": "2612.47191",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.47191",
+        "likes": 0,
+        "views": 3,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T12:10:58.921Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 18,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-31T03:10:29.521Z",
+        "repository": "luo0207/PreciseGen"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.47191",
+        "upvotes": 37,
+        "observedAt": "2027-01-01T02:31:22.289Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.43775",
+    "kind": "arxiv",
+    "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+    "titleZh": "DesignX：基于推荐的视觉设计编码与生成",
+    "line": "DesignX提出推荐式视觉设计智能体与栅格图像分解框架，将设计分解为可编辑的栅格、矢量和文本元素并生成代码。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.43775",
+    "date": "2026-12-29",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-29T10:25:31.544388+00:00",
+    "url": "https://arxiv.org/abs/2612.43775",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.43775",
+    "authors": [
+      "Bin Xia",
+      "Jian Wang",
+      "Jiehui Huang",
+      "Wenhu Zhang",
+      "Chengyao Wang",
+      "Sitong Wu",
+      "Mingkang Zhu",
+      "Meng Chu",
+      "Zhao Wang",
+      "Yitong Wang",
+      "Changsheng Lu",
+      "Wenbo Li",
+      "Bei Yu",
+      "Jiaya Jia"
+    ],
+    "arxivId": "2612.43775",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.43775",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-29T11:10:48.453Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-31T00:10:29.164Z",
+        "repository": "Aixio-AI/DesignX"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.43775",
+        "upvotes": 31,
+        "observedAt": "2026-12-31T16:25:19.540Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "title:5b91beb56144816d195aace5a672d9f1f88519a013edd41d151e367ea9bbe790",
+    "kind": "conference",
+    "title": "Are Text-to-Image Models Inductivist Turkeys? A Counterfactual Benchmark for Causal Reasoning",
+    "titleZh": "文本到图像模型是归纳主义火鸡吗？一个因果推理的反事实基准",
+    "line": "提出CF-World反事实基准，评估文本到图像模型能否按违背现实先验的规则生成图像，发现所有模型从事实到反事实场景性能骤降。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=TD8M73M2nz",
+    "site": "https://mmaihot.com/papers/title%3A5b91beb56144816d195aace5a672d9f1f88519a013edd41d151e367ea9bbe790",
+    "authors": [
+      "jiayi lei",
+      "Yuandong Pu",
+      "Xingyu Han",
+      "Rongpeng Zhu",
+      "Jing Xu",
+      "Jinyao Wang",
+      "Zijian Zhou",
+      "Bin Fu",
+      "Yuewen Cao",
+      "Yihao Liu",
+      "Hongsheng Li"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=TD8M73M2nz",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "projectUrl": "https://github.com/jylei16/CF-World"
+      },
+      "conferenceAuthority": "official",
+      "github": {
+        "stars": 4,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:49:25.195Z",
+        "repository": "jylei16/CF-World"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2512.10949",
+    "kind": "arxiv",
+    "title": "Are We Ready for RL in Text-to-3D Generation? A Progressive Investigation",
+    "titleZh": "我们准备好将强化学习用于文本到3D生成了吗？一项渐进式探究",
+    "line": "系统研究强化学习用于文本到3D生成，提出Hi-GRPO与AR3D-R1模型及MME-3DR基准。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:08:18.768025+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Tang_Are_We_Ready_for_RL_in_Text-to-3D_Generation_A_Progressive_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2512.10949",
+    "authors": [
+      "Yiwen Tang",
+      "Zoey Guo",
+      "Kaixin Zhu",
+      "Ray Zhang",
+      "Qizhi Chen",
+      "Dongzhi Jiang",
+      "Junli Liu",
+      "Bohan Zeng",
+      "Haoming Song",
+      "Delin Qu",
+      "Tianyi Bai",
+      "Dan Xu",
+      "Wentao Zhang",
+      "Bin Zhao"
+    ],
+    "arxivId": "2512.10949",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Tang_Are_We_Ready_for_RL_in_Text-to-3D_Generation_A_Progressive_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2512.10949",
+        "likes": 43,
+        "views": 671,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T20:10:49.434Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 126,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:54:45.923Z",
+        "repository": "Ivan-Tang-3D/3DGen-R1"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2512.10949",
+        "upvotes": 47,
+        "observedAt": "2026-12-27T18:10:37.399Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "title:ca81445a772972a534704fc65c55a36a5e440651fd6fde69adff0efab183d74c",
+    "kind": "conference",
+    "title": "Are we really tilting? The mechanics of reward guidance in flow and diffusion models",
+    "titleZh": "我们真的在倾斜吗？流模型与扩散模型中奖励引导的机制",
+    "line": "本文揭示奖励引导扩散中的reward hacking源于Doob h函数的有限粒子近似，并提出闭式阻尼调度加以修正。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=y7pWRezznh",
+    "site": "https://mmaihot.com/papers/title%3Aca81445a772972a534704fc65c55a36a5e440651fd6fde69adff0efab183d74c",
+    "authors": [
+      "Sanjit Dandapanthula",
+      "Nicholas Boffi"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=y7pWRezznh",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "projectUrl": "https://sanjitdp.github.io/are-we-really-tilting/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "title:ae8bae0a663eb857186623bd1f83885fcabbfdd9507cb9a38aed5ed057466972",
+    "kind": "arxiv",
+    "title": "Arena-T2I Hard: Benchmarking and Improving Faithfulness with Dependency-Aware Checklist Rewards",
+    "titleZh": "Arena-T2I Hard：用依赖感知清单奖励评测并提升忠实度",
+    "line": "提出Arena-T2I Hard压力基准与依赖感知清单奖励，结合GDPO提升文生图忠实度与美学的权衡。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": {
+      "url": "https://openreview.net/forum?id=bNK3Svyy8O",
+      "kind": "spotlight"
+    },
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=bNK3Svyy8O",
+    "site": "https://mmaihot.com/papers/title%3Aae8bae0a663eb857186623bd1f83885fcabbfdd9507cb9a38aed5ed057466972",
+    "authors": [
+      "Yuanhao Ban",
+      "Tong Xie",
+      "Sohyun An",
+      "Yunqi Hong",
+      "Evan Frick",
+      "I-Hung Hsu",
+      "Wei-Lin Chiang",
+      "Ion Stoica",
+      "Cho-Jui Hsieh"
+    ],
+    "arxivId": "2606.31711",
+    "conferenceUrl": "https://openreview.net/pdf?id=bNK3Svyy8O",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.31711",
+        "likes": 11,
+        "views": 148,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T17:10:59.182Z"
+      },
+      "paperLinks": {
+        "arxivId": "2606.31711",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "projectUrl": "https://banyuanhao.github.io/Arena-T2I-Hard-Page/"
+      },
+      "conferenceAuthority": "official",
+      "conferencePresentation": {
+        "url": "https://openreview.net/forum?id=bNK3Svyy8O",
+        "kind": "spotlight"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2606.31711",
+        "upvotes": 1,
+        "observedAt": "2026-12-27T05:10:44.728Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2603.01142",
+    "kind": "arxiv",
+    "title": "ArtLLM: Generating Articulated Assets via 3D LLM",
+    "titleZh": "ArtLLM：通过3D LLM生成铰接资产",
+    "line": "提出ArtLLM，用3D多模态大模型从点云自回归预测部件与关节，再生成高保真几何，在PartNet-Mobility上优于现有方法。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:17.076925+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_ArtLLM_Generating_Articulated_Assets_via_3D_LLM_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.01142",
+    "authors": [
+      "Penghao Wang",
+      "Siyuan Xie",
+      "Hongyu Yan",
+      "Xianghui Yang",
+      "Jingwei Huang",
+      "Chunchao Guo",
+      "Jiayuan Gu"
+    ],
+    "arxivId": "2603.01142",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_ArtLLM_Generating_Articulated_Assets_via_3D_LLM_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d-gen",
+        "zh": "3D 建模与生成",
+        "en": "3D Modeling & Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.01142",
+        "likes": 27,
+        "views": 509,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T14:10:42.875Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.01142",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_ArtLLM_Generating_Articulated_Assets_via_3D_LLM_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.01142",
+        "upvotes": 3,
+        "observedAt": "2026-12-27T18:13:41.947Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-01"
+  },
+  {
     "id": "arxiv:2612.47147",
     "kind": "arxiv",
     "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",

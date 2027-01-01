@@ -1,6 +1,6 @@
 # Multimodal AI HOT · 每日论文
 
-**31 期 · 894 条推荐**　[本期速读](../README.zh.md#papers) · [按推荐日下载](#dates) · [arXiv 公告日归档](../papers/README.md)
+**32 期 · 924 条推荐**　[本期速读](../README.zh.md#papers) · [按推荐日下载](#dates) · [arXiv 公告日归档](../papers/README.md)
 
 <a id="topics"></a>
 
@@ -8,47 +8,71 @@
 
 各方向列出最近推荐的 3 篇不同原文。点击标题读论文，点击 JSON 获取该方向的全部记录。
 
-[世界模型](#topic-world-model) · [空间具身](#topic-embodied) · [图文理解](#topic-vision-language) · [生成与 3D 建模](#topic-generation) · [Agent](#topic-agent) · [音频语音](#topic-audio) · [视频理解](#topic-video) · [通用研究](#topic-foundation) · [交叉学科](#topic-interdisciplinary)
-
-<a id="topic-world-model"></a>
-
-### 世界模型　<sub>[38 条 · JSON](topics/world-model.json)</sub>
-
-- 2026-12-31 · [GWM-Elysium-v1：面向实时全模态流式交互的智能体驱动世界模型](<https://arxiv.org/abs/2612.45408>) · [GitHub ★&nbsp;72](<https://github.com/OpenGWM/GWM-Elysium>)
-- 2026-12-31 · [通过并行采样加速测试时的世界动作模型](<https://arxiv.org/abs/2612.46000>)
-- 2026-12-30 · [Code2World2Action：基于代码引导的世界动作模型](<https://arxiv.org/abs/2612.42338>) · [GitHub ★&nbsp;4](<https://github.com/BWR-hhh/Coding-WAM>)
-
-<a id="topic-embodied"></a>
-
-### 空间具身　<sub>[208 条 · JSON](topics/embodied.json)</sub>
-
-- 2026-12-31 · [HandCrafter：基于多视角视频扩散先验的单目 3D 手部运动重建](<https://arxiv.org/abs/2612.45443>)
-- 2026-12-31 · [Robota-PD：通过特权蒸馏压缩机器人智能体推理并加速训练](<https://arxiv.org/abs/2612.46308>)
-- 2026-12-31 · [PodeRUA：用指向与编码让小型 VLM 成为机器人使用智能体](<https://arxiv.org/abs/2612.45377>)
-
-<a id="topic-vision-language"></a>
-
-### 图文理解　<sub>[99 条 · JSON](topics/vision-language.json)</sub>
-
-- 2026-12-31 · [Hidden in the Picture：智能体能通过图像秘密通信吗？](<https://arxiv.org/abs/2612.46990>) · [GitHub](<https://github.com/saxenarohit/hidden-in-the-picture>)
-- 2026-12-31 · [面向流式 VLM 的有界视觉 token 记忆：结构先验、粒度与读出稀释](<https://arxiv.org/abs/2612.47016>)
-- 2026-12-31 · [CanaryIPI：将模型易感性转化为针对视觉间接提示注入的防御](<https://arxiv.org/abs/2612.46006>)
+[生成与 3D 建模](#topic-generation) · [图文理解](#topic-vision-language) · [Agent](#topic-agent) · [空间具身](#topic-embodied) · [通用研究](#topic-foundation) · [世界模型](#topic-world-model) · [视频理解](#topic-video) · [交叉学科](#topic-interdisciplinary) · [音频语音](#topic-audio)
 
 <a id="topic-generation"></a>
 
-### 生成与 3D 建模　<sub>[192 条 · JSON](topics/generation.json)</sub>
+### 生成与 3D 建模　<sub>[200 条 · JSON](topics/generation.json)</sub>
 
-- 2026-12-31 · [PixelWorld：基于像素编程的物理一致视频生成](<https://arxiv.org/abs/2612.47147>) · [GitHub ★&nbsp;32](<https://github.com/Sphere-AI-Lab/PixelWorld>)
-- 2026-12-31 · [Baram 技术报告：实时音频驱动说话头像视频生成](<https://arxiv.org/abs/2612.46015>)
-- 2026-12-31 · [基于长 rollout 稳定性的注意力头分类：面向自回归视频扩散的免训练稀疏注意力](<https://arxiv.org/abs/2612.46189>)
+- 2027-01-01 · [CineLong：一致的长时程多镜头音视频生成](<https://arxiv.org/abs/2612.48799>) · [GitHub ★&nbsp;8](<https://github.com/onevfall/CineLong>)
+- 2027-01-01 · [PreciseGen：在统一多模态模型中实现精确图像生成与编辑](<https://arxiv.org/abs/2612.47191>) · [GitHub ★&nbsp;18](<https://github.com/luo0207/PreciseGen>)
+- 2027-01-01 · [DesignX：基于推荐的视觉设计编码与生成](<https://arxiv.org/abs/2612.43775>) · [GitHub ★&nbsp;2](<https://github.com/Aixio-AI/DesignX>)
+
+<a id="topic-vision-language"></a>
+
+### 图文理解　<sub>[102 条 · JSON](topics/vision-language.json)</sub>
+
+- 2027-01-01 · [无神经网络的 OCR](<https://arxiv.org/abs/2612.47867>) · [GitHub ★&nbsp;15](<https://github.com/YesianRohn/ocr-without-neural-nets>)
+- 2027-01-01 · [PAMPA：照片与多语言多边形标注](<https://arxiv.org/abs/2612.48898>) · [GitHub ★&nbsp;2](<https://github.com/NoeFlandre/PAMPA>)
+- 2027-01-01 · [VLM 是在看还是只在说？揭示视觉复查的错觉](<https://proceedings.mlr.press/v306/shi26ad.html>) · [GitHub ★&nbsp;16](<https://github.com/visualswap/visualswap>)
 
 <a id="topic-agent"></a>
 
-### Agent　<sub>[72 条 · JSON](topics/agent.json)</sub>
+### Agent　<sub>[75 条 · JSON](topics/agent.json)</sub>
 
-- 2026-12-31 · [先澄清再编辑：解决意图对齐图像编辑中的歧义](<https://arxiv.org/abs/2612.46362>)
-- 2026-12-30 · [Chronicle：面向实时双脑语音智能体的统一数据、后训练与评测框架](<https://arxiv.org/abs/2612.41890>) · [GitHub ★&nbsp;16](<https://github.com/NARUTO-2024/Chronicle>)
-- 2026-12-30 · [Omni-modal LLM 中可迁移交互能力的学习](<https://arxiv.org/abs/2612.31986>) · [GitHub ★&nbsp;7](<https://github.com/facebookresearch/Omnistream>)
+- 2027-01-01 · [Omni Agents' Last Exam：面向专业音视频工作流的多模态智能体评测基准](<https://arxiv.org/abs/2612.48994>) · [GitHub ★&nbsp;16](<https://github.com/NJU-LINK/OmniALE>)
+- 2027-01-01 · [SkyCUA：面向实时计算机使用智能体](<https://arxiv.org/abs/2612.48821>) · [GitHub ★&nbsp;48](<https://github.com/Accio-org/SkyCUA>)
+- 2027-01-01 · [VisualFD-27k：基于流式因果视觉-语音展开构建 27k 小时音视频全双工对话](<https://arxiv.org/abs/2612.46430>) · [GitHub ★&nbsp;4](<https://github.com/SLAI-AITP-Team/VisualFD-27K>)
+
+<a id="topic-embodied"></a>
+
+### 空间具身　<sub>[212 条 · JSON](topics/embodied.json)</sub>
+
+- 2027-01-01 · [TOWER：面向接触丰富、长时域双臂操作的实体基准](<https://arxiv.org/abs/2612.47800>) · [GitHub ★&nbsp;5](<https://github.com/tower-benchmark/TOWER>)
+- 2027-01-01 · [MapNavBench：在地图-世界偏差下诊断视觉语言模型的导航能力](<https://arxiv.org/abs/2612.45578>) · [GitHub ★&nbsp;2](<https://github.com/muxin-zhou/MapNavBench>)
+- 2027-01-01 · [WoRV-0：从模拟示教中学习记忆与推理的原生机器人控制](<https://arxiv.org/abs/2612.47164>) · [GitHub ★&nbsp;1](<https://github.com/worv-ai/WoRV-0>)
+
+<a id="topic-foundation"></a>
+
+### 通用研究　<sub>[147 条 · JSON](topics/foundation.json)</sub>
+
+- 2027-01-01 · [多模态智能的数据基础：第 2 部分 面向预训练与中期训练的语音、音视频及具身数据构建](<https://arxiv.org/abs/2612.47699>)
+- 2027-01-01 · [From Pixels to Sounds——迈向原生全模态理解](<https://arxiv.org/abs/2612.46057>) · [GitHub ★&nbsp;19](<https://github.com/BeierLab/NEO-Omni>)
+- 2027-01-01 · [我们剪对 token 了吗？为视觉 token 剪枝精炼文本引导相关性](<https://2026.acmmm.org/site/technical-programme.html#:~:text=Are%20We%20Pruning%20the%20Right%20Tokens%3F%20Refining%20Text-Guided%20Relevance%20for%20Visual%20Token%20Pruning>)
+
+<a id="topic-world-model"></a>
+
+### 世界模型　<sub>[39 条 · JSON](topics/world-model.json)</sub>
+
+- 2027-01-01 · [WeaveWAM：将公开人类与机器人数据编织为因果世界动作模型](<https://arxiv.org/abs/2612.48085>)
+- 2026-12-31 · [GWM-Elysium-v1：面向实时全模态流式交互的智能体驱动世界模型](<https://arxiv.org/abs/2612.45408>) · [GitHub ★&nbsp;72](<https://github.com/OpenGWM/GWM-Elysium>)
+- 2026-12-31 · [通过并行采样加速测试时的世界动作模型](<https://arxiv.org/abs/2612.46000>)
+
+<a id="topic-video"></a>
+
+### 视频理解　<sub>[60 条 · JSON](topics/video.json)</sub>
+
+- 2027-01-01 · [视频推理模型准备好走向户外了吗？](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5590.pdf>) · [GitHub ★&nbsp;8](<https://github.com/codepassionor/ROVA>)
+- 2027-01-01 · [Ariadne 的 LipSync 线索：通过唇部运动与头部姿态的不一致性破解伪造](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/she26a/she26a.pdf>)
+- 2027-01-01 · [ArrowGEV：通过学习时间之箭在视频中定位事件](<https://aclanthology.org/2026.findings-acl.1730.pdf>) · [GitHub ★&nbsp;3](<https://github.com/Yu-Fangxu/ArrowGEV>)
+
+<a id="topic-interdisciplinary"></a>
+
+### 交叉学科　<sub>[33 条 · JSON](topics/interdisciplinary.json)</sub>
+
+- 2027-01-01 · [超越语义的艺术：面向多关系表征的层论启发对比学习](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10590.pdf>) · [GitHub ★&nbsp;1](<https://github.com/antoniopurificato/artistic_sheaf>)
+- 2026-12-31 · [ArchSym：在真实场景中检测基于 3D 的建筑对称性](<https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_ArchSym_Detecting_3D-Grounded_Architectural_Symmetries_in_the_Wild_CVPR_2026_paper.pdf>)
+- 2026-12-29 · [分析与缓解多语言医疗 VQA 中的跨语言退化](<https://aclanthology.org/2026.emnlp-main.920.pdf>)
 
 <a id="topic-audio"></a>
 
@@ -58,30 +82,6 @@
 - 2026-12-31 · [Arab Voices：标准阿拉伯语与方言语音技术全景测绘](<https://aclanthology.org/2026.findings-acl.575.pdf>)
 - 2026-12-30 · [南亚与东南亚英语说话人在自动语音识别中的口音偏差](<https://arxiv.org/abs/2612.41478>)
 
-<a id="topic-video"></a>
-
-### 视频理解　<sub>[57 条 · JSON](topics/video.json)</sub>
-
-- 2026-12-31 · [AnyTrack：用任意模态统一视觉目标跟踪](<https://arxiv.org/pdf/2608.06773>) · [GitHub ★&nbsp;80](<https://github.com/IdolLab/AnyTrack>)
-- 2026-12-31 · [面向文本-视频检索的外观-运动解耦对齐](<https://ojs.aaai.org/index.php/AAAI/article/view/37745>)
-- 2026-12-30 · [Animation2Code：评估视频到代码生成中的时序视觉推理](<https://openreview.net/pdf?id=veADXfstkO>)
-
-<a id="topic-foundation"></a>
-
-### 通用研究　<sub>[140 条 · JSON](topics/foundation.json)</sub>
-
-- 2026-12-31 · [ApET：基于近似误差引导的 VLM 高效 token 压缩](<https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_ApET_Approximation-Error_Guided_Token_Compression_for_Efficient_VLMs_CVPR_2026_paper.pdf>) · [GitHub ★&nbsp;56](<https://github.com/Maqkccx/ApET>)
-- 2026-12-31 · [物体中心表征在组合泛化上更优吗？](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/kapl26b/kapl26b.pdf>)
-- 2026-12-30 · [Simmer：面向视频-文本编码器的可扩展预训练方案](<https://openreview.net/pdf?id=EYFTk3vtZR>)
-
-<a id="topic-interdisciplinary"></a>
-
-### 交叉学科　<sub>[32 条 · JSON](topics/interdisciplinary.json)</sub>
-
-- 2026-12-31 · [ArchSym：在真实场景中检测基于 3D 的建筑对称性](<https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_ArchSym_Detecting_3D-Grounded_Architectural_Symmetries_in_the_Wild_CVPR_2026_paper.pdf>)
-- 2026-12-29 · [分析与缓解多语言医疗 VQA 中的跨语言退化](<https://aclanthology.org/2026.emnlp-main.920.pdf>)
-- 2026-12-29 · [解剖知识引导的医学指代表达分割语义条件化方法](<https://2026.acmmm.org/site/technical-programme.html#:~:text=Anatomical%20Knowledge-Guided%20Semantic%20Conditioning%20for%20Medical%20Referring%20Expression%20Segmentation>)
-
 <a id="dates"></a>
 
 ## 按推荐日下载
@@ -90,6 +90,7 @@
 
 | 推荐日 | 推荐数 | 本期文件 |
 | :--- | ---: | :--- |
+| [2027-01-01](./2027/2027-01-01.md) | 30 | [BibTeX](./2027/2027-01-01.bib) · [JSON](./2027/2027-01-01.json) |
 | [2026-12-31](./2026/2026-12-31.md) | 30 | [BibTeX](./2026/2026-12-31.bib) · [JSON](./2026/2026-12-31.json) |
 | [2026-12-30](./2026/2026-12-30.md) | 30 | [BibTeX](./2026/2026-12-30.bib) · [JSON](./2026/2026-12-30.json) |
 | [2026-12-29](./2026/2026-12-29.md) | 30 | [BibTeX](./2026/2026-12-29.bib) · [JSON](./2026/2026-12-29.json) |

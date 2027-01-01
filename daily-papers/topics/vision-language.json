@@ -1,5 +1,257 @@
 [
   {
+    "id": "arxiv:2612.47867",
+    "kind": "arxiv",
+    "title": "OCR Without Neural Nets",
+    "titleZh": "无神经网络的OCR",
+    "line": "论文探索用经典图像处理方法实现可解释的光学字符识别，仅以字体为训练数据即在三个基准的35项任务中16项超越Tesseract。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.47867",
+    "date": "2026-12-31",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-31T03:31:18.885197+00:00",
+    "url": "https://arxiv.org/abs/2612.47867",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.47867",
+    "authors": [
+      "Xingsong Ye",
+      "Yanglin Huang",
+      "Pinxuan Chen",
+      "Yuanjie Chen",
+      "Zhixian Li",
+      "Jinzheng Li",
+      "Zhiheng Li",
+      "Chenyu Mu",
+      "Linnan Zhao",
+      "Haojie Zhang",
+      "Chenmin Yu",
+      "Weiyao Zhang",
+      "Yunyan Xiao",
+      "Conghan Yue",
+      "Shijie Li"
+    ],
+    "arxivId": "2612.47867",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "document",
+        "zh": "文档OCR",
+        "en": "Documents & OCR"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.47867",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-31T04:10:30.580Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 15,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-31T13:10:19.056Z",
+        "repository": "YesianRohn/ocr-without-neural-nets"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.47867",
+        "upvotes": 10,
+        "observedAt": "2027-01-01T02:31:22.289Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.48898",
+    "kind": "arxiv",
+    "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+    "titleZh": "PAMPA：照片与多语言多边形标注",
+    "line": "构建118M条多语言地理定位文本数据集，用于遥感视觉语言模型的土地覆盖与生境预测。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.48898",
+    "date": "2026-12-31",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-31T04:25:22.765422+00:00",
+    "url": "https://arxiv.org/abs/2612.48898",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.48898",
+    "authors": [
+      "Noé Y. Flandre",
+      "Ananthu Aniraj",
+      "Roberto Interdonato",
+      "Hugo Riffaud de Turckheim",
+      "Sara Beery",
+      "Sylvain Lobry",
+      "Diego Marcos"
+    ],
+    "arxivId": "2612.48898",
+    "conferenceUrl": null,
+    "domains": [
+      "remote-sensing"
+    ],
+    "scenarios": [
+      {
+        "id": "app-environment",
+        "zh": "环境监测",
+        "en": "Environmental Monitoring"
+      },
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      },
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.48898",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-31T06:10:28.997Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-31T19:10:28.595Z",
+        "repository": "NoeFlandre/PAMPA"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.48898",
+        "upvotes": 7,
+        "observedAt": "2027-01-01T02:31:22.289Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2605.15864",
+    "kind": "arxiv",
+    "title": "Are VLMs Seeing or Just Saying? Uncovering the Illusion of Visual Re-examination",
+    "titleZh": "VLM是在看还是只在说？揭示视觉复查的错觉",
+    "line": "论文提出VISUALSWAP图像替换探测框架，发现VLM声称复查图像时大多未真正重看，思考模型更易受骗。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": {
+      "url": "https://icml.cc/virtual/2026/oral/71047",
+      "kind": "oral"
+    },
+    "discoveredAt": "2026-12-06T04:20:42.494088+00:00",
+    "url": "https://proceedings.mlr.press/v306/shi26ad.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2605.15864",
+    "authors": [
+      "Chufan Shi",
+      "Cheng Yang",
+      "Yaokang Wu",
+      "Linghao Jin",
+      "Bo Shui",
+      "Taylor Berg-Kirkpatrick",
+      "Xuezhe Ma"
+    ],
+    "arxivId": "2605.15864",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/shi26ad.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.15864",
+        "likes": 25,
+        "views": 661,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T04:10:37.331Z"
+      },
+      "conferenceAuthority": "official",
+      "conferencePresentation": {
+        "url": "https://icml.cc/virtual/2026/oral/71047",
+        "kind": "oral"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 16,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:02:41.892Z",
+        "repository": "visualswap/visualswap"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-01"
+  },
+  {
     "id": "arxiv:2612.46990",
     "kind": "arxiv",
     "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",

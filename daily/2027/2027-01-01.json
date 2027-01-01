@@ -1,0 +1,250 @@
+{
+  "kind": "daily",
+  "key": "2027-01-01",
+  "issueNumber": 32,
+  "title": "多模日报 · 2027-01-01",
+  "generatedAt": "2027-01-01T00:00:33.512Z",
+  "overview": null,
+  "highlights": [
+    {
+      "title": "美国政府发布后量子密码迁移后续声明，NIST 修订算法弃用时间表",
+      "summary": "ODNI、ONCD、NSA、CISA 与 NIST 于 2026 年 12 月 30 日发布后量子密码迁移后续联合声明，将 DSA、IKE groups 22/23/24 等椭圆曲线配对密码列入“应立即缓解”层级，并要求 P-256、ECDSA P-256、Ed25519 等小于 384 位的椭圆曲线算法尽快迁移。",
+      "sourceName": "CSA Labs Research",
+      "sourceUrl": "https://labs.cloudsecurityalliance.org/research/csa-research-note-usg-pqc-follow-up-ecc-deprecation-schedule/",
+      "itemId": "cicduongxuj2kahh950bru07g",
+      "available": true
+    },
+    {
+      "title": "Qwen 发布 Qwen-Audio-4 系列：实时语音、识别与合成三款模型",
+      "summary": "Qwen 发布 Qwen-Audio-4 系列，包含三款模型：Qwen-Audio-4-Live 为原生全双工模型，可同时听和说，对话与任务执行并行；Qwen-Audio-4-ASR 支持 153 种语言的多模态上下文增强识别，具备实时说话人分离、视觉上下文和可控文本精修；Qwen-Audio-4-TTS 支持 138 种语言的可控语音生成，可独立控制声音身份与说话风格。",
+      "sourceName": "Qwen / Alibaba Cloud · X",
+      "sourceUrl": "https://x.com/Alibaba_Qwen/status/2138470285439598687",
+      "itemId": "i1d5rniwegirb9mili44u4w3a",
+      "available": true
+    },
+    {
+      "title": "SpaceX 发布 Grok 5 Beta，在 Artificial Analysis 智能指数排名升至第三",
+      "summary": "SpaceX 推出 Grok 5 Beta，据 Artificial Analysis Intelligence Index，其得分由 Grok 4.7 的 34 分升至 60 分。",
+      "sourceName": "Trending Topics",
+      "sourceUrl": "https://www.trendingtopics.eu/grok-5-spacex-neue-nummer-3-ki/",
+      "itemId": "mlkfvr82auequdip0x3iqunji",
+      "available": true
+    }
+  ],
+  "sections": [
+    {
+      "label": "多模态基础模型与架构",
+      "summary": null,
+      "items": [
+        {
+          "title": "Qwen 发布 Qwen-Audio-4 系列：实时语音、识别与合成三款模型",
+          "summary": "Qwen 发布 Qwen-Audio-4 系列，包含三款模型：Qwen-Audio-4-Live 为原生全双工模型，可同时听和说，对话与任务执行并行；Qwen-Audio-4-ASR 支持 153 种语言的多模态上下文增强识别，具备实时说话人分离、视觉上下文和可控文本精修；Qwen-Audio-4-TTS 支持 138 种语言的可控语音生成，可独立控制声音身份与说话风格。",
+          "sourceName": "Qwen / Alibaba Cloud · X",
+          "sourceUrl": "https://x.com/Alibaba_Qwen/status/2138470285439598687",
+          "itemId": "i1d5rniwegirb9mili44u4w3a",
+          "available": true
+        },
+        {
+          "title": "蚂蚁集团 inclusionAI 开源 LLaDA3.0-Air-Preview 视觉语言模型",
+          "summary": "蚂蚁集团 inclusionAI 团队在 Hugging Face 以 MIT 许可开源视觉语言模型 LLaDA3.0-Air-Preview，模型卡列出的基座为 Ling-3.2-Air：总参数 1240 亿、激活参数 55 亿。",
+          "sourceName": "Pandaily",
+          "sourceUrl": "https://pandaily.com/ant-group-inclusionai-llada3-air-preview-vision-language-model-open-source",
+          "itemId": "dq08p11h40f1773cijo9lgi38",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "通用 AI 模型与机制研究",
+      "summary": null,
+      "items": [
+        {
+          "title": "SpaceX 发布 Grok 5 Beta，在 Artificial Analysis 智能指数排名升至第三",
+          "summary": "SpaceX 推出 Grok 5 Beta，据 Artificial Analysis Intelligence Index，其得分由 Grok 4.7 的 34 分升至 60 分。",
+          "sourceName": "Trending Topics",
+          "sourceUrl": "https://www.trendingtopics.eu/grok-5-spacex-neue-nummer-3-ki/",
+          "itemId": "mlkfvr82auequdip0x3iqunji",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "Agent 与交互",
+      "summary": null,
+      "items": [
+        {
+          "title": "中国电信开源 Xing4.1-Flash：285B 参数 Agentic 模型，基于 Ascend 910C 训练",
+          "summary": "中国电信人工智能科技（北京）有限公司通过 XingChen AGI Lab 于 2026 年 12 月 30 日开源 Xing4.1-Flash，模型权重以 Apache 2.0 许可发布在 Hugging Face。",
+          "sourceName": "Pandaily",
+          "sourceUrl": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release",
+          "itemId": "ehb5yv8m4zofuumkuao7qe17f",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "高效训练、推理与部署",
+      "summary": null,
+      "items": [
+        {
+          "title": "Omni for Mac：全模态本地语义搜索引擎发布",
+          "summary": "Jina AI 发布开源 macOS 应用 Omni（omni-macos），在 Apple Silicon Mac 进程内完成文本、文档、图片、音频和视频的语义搜索，文件、查询和向量均不离开本机。",
+          "sourceName": "Jina AI · 公众号 RSS",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzkyODIxMjczMA==&mid=2247503745&idx=1&sn=aaa6ed26e9fcbe59320d2218419ab9ff",
+          "itemId": "i7t1lexslu9k0ffaryi3y2uwe",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "多模态安全、可信与可控性",
+      "summary": null,
+      "items": [
+        {
+          "title": "美国政府发布后量子密码迁移后续声明，NIST 修订算法弃用时间表",
+          "summary": "ODNI、ONCD、NSA、CISA 与 NIST 于 2026 年 12 月 30 日发布后量子密码迁移后续联合声明，将 DSA、IKE groups 22/23/24 等椭圆曲线配对密码列入“应立即缓解”层级，并要求 P-256、ECDSA P-256、Ed25519 等小于 384 位的椭圆曲线算法尽快迁移。",
+          "sourceName": "CSA Labs Research",
+          "sourceUrl": "https://labs.cloudsecurityalliance.org/research/csa-research-note-usg-pqc-follow-up-ecc-deprecation-schedule/",
+          "itemId": "cicduongxuj2kahh950bru07g",
+          "available": true
+        },
+        {
+          "title": "Anthropic 称在 Google AI 代码泄露前后检测到未成功的入侵尝试",
+          "summary": "据知情人士，Anthropic 检测到并挫败了与 Google 周二披露的攻击类似的入侵尝试，但未发现源代码、客户或员工数据、模型或模型权重受影响。Google 称攻击者在 12 月 24 日和 25 日窃取了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的软件代码；Reuters 无法确认两起事件是否由同一行为者实施。",
+          "sourceName": "The Business Times",
+          "sourceUrl": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source",
+          "itemId": "yo27rgugks7kazx62a50zqmex",
+          "available": true
+        },
+        {
+          "title": "无需投毒样本也能改变模型行为：论文揭示数据分组可植入偏好",
+          "summary": "12月17日，Truthful AI 与加州大学伯克利分校相关研究者 Helena Casademunt 和 Owain Evans 发表论文，提出 poisonless poisoning（无毒投毒）：不改写任何训练回答。",
+          "sourceName": "AI 科技大本营 · 公众号 RSS",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg4NDQwNTI0OQ==&mid=2247591481&idx=1&sn=8bcf52595cb977716eed5623275fe573",
+          "itemId": "sn5s8b3z77c8hitrr4oj4g97q",
+          "available": true
+        }
+      ]
+    },
+    {
+      "label": "AI 产业与治理",
+      "summary": null,
+      "items": [
+        {
+          "title": "马斯克回应《纽约时报》蒸馏Claude报道：称130万亿Token训练数据使相关示例占比仅约0.38%",
+          "summary": "《纽约时报》报道称，过去一年多，SpaceX曾计划收集100万条Claude编程任务示例，最终收集10万条，并通过个人账号和第三方平台绕过Anthropic的封禁。",
+          "sourceName": "cnBeta",
+          "sourceUrl": "https://www.cnbeta.com.tw/articles/tech/1593520.htm",
+          "itemId": "uzx3wqhyxlx6cyzyi99r14zww",
+          "available": true
+        },
+        {
+          "title": "SpaceX 成全球最大 AI 超算巨头，马斯克晒 120 万块英伟达 Blackwell 芯片",
+          "summary": "马斯克在回应 Epoch AI 数据中心排名时表示，SpaceX 目前已拥有超过 120 万块英伟达 Blackwell GPU 投入运行，其中 100 万块为 GB300 型号。",
+          "sourceName": "驱动中国",
+          "sourceUrl": "https://www.qudong.com/article/532923.html",
+          "itemId": "q3eibmh3v4arpyezln01qkkta",
+          "available": true
+        },
+        {
+          "title": "美国新出口管制将限制中国芯片设备维护，中国厂商仍依赖 ASML、东京电子等外国设备",
+          "summary": "路透社审阅 50 余份此前未披露的中国企业记录后发现，中国半导体制造仍依赖外国设备、备件与海外技术支持；美国《出口管制现代化法案》预计 1 月 1 日生效，其 MATCH 条款将限制先进半导体设备出口及已装机设备的转售与维护，并给华盛顿 150 天评估盟友是否采取类似管制。",
+          "sourceName": "Tekedia",
+          "sourceUrl": "https://www.tekedia.com/chinas-chipmakers-remain-dependent-on-foreign-equipment-as-new-us-export-curbs-threaten-semiconductor-industry/",
+          "itemId": "aa1u9jnmrw8mq2wryzpmcazm7",
+          "available": true
+        },
+        {
+          "title": "FCC 批准 Starcloud 在低轨部署最多 88,000 颗卫星作为分布式数据中心",
+          "summary": "美国 FCC Space Bureau 于 2026 年 12 月 31 日有条件批准 Starcloud 在 600 至 850 公里高度的五个轨道壳层部署并运营最多 88,000 颗低轨卫星，将其作为分布式数据中心；这是 FCC 继 2026 年 11 月 25 日批准 SpaceX Starmind 系统后第二次轨道数据中心授权。",
+          "sourceName": "Unite.AI",
+          "sourceUrl": "https://www.unite.ai/fcc-space-bureau-authorizes-starclouds-orbital-data-center/",
+          "itemId": "cj4xrjw66rhxd9w3hypdcadxq",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "title": "Claude Desktop 用户在美国提起集体诉讼：Umber Finch 扫描争议进入法院",
+      "summary": "Claude Desktop 中出现的 Umber Finch 模块引发集体诉讼申请，原告称该模块在用户未明确同意的情况下扫描设备，且即使关闭 AI 训练数据共享也无法阻止。",
+      "sourceName": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/claude-kullanicilari-anthropic-dava-umber-finch-h231499.html",
+      "itemId": "eozpdv391ick3khmk1h1jx6t1",
+      "available": true
+    },
+    {
+      "title": "BIS新规升级：从芯片实物到远程算力，中国智驾供应链面临哪些冲击？",
+      "summary": "美国商务部工业与安全局（BIS）编号RIN 0694-AK50的临时最终规则于2026年11月19日在《联邦公报》刊载并即日生效，将先进半导体远程访问、云端算力服务及代工环节纳入管制。",
+      "sourceName": "与非网",
+      "sourceUrl": "https://www.eefocus.com/article/2145575.html",
+      "itemId": "eac9y473l4kcq7mca1t75on5u",
+      "available": true
+    },
+    {
+      "title": "RoboColosseum 真实环境机器人评测：跨本体泛化弱、前沿 API 与专用 VLA 各有短板",
+      "summary": "NUS MAGIC Lab、BitRobot、新加坡具身智能中心与 Hugging Face 主导的 RoboColosseum 在真实家庭、办公和户外环境中评测机器人策略，截至 2026 年 12 月已记录 39,565 次试验、426 个场景和 13.6k 条提示。",
+      "sourceName": "Robots Digest",
+      "sourceUrl": "https://robotsdigest.substack.com/p/the-proving-ground-for-physical-ai",
+      "itemId": "mdsbmgjr4h4f54rquf8qe4te1",
+      "available": true
+    },
+    {
+      "title": "OpenAI 在 Git diff 上传事件后禁用 Codex 分析功能",
+      "summary": "OpenAI 于 2026 年 12 月 31 日禁用 Codex 桌面端 analytics 功能，此前安全公司 Mooth 的逆向工程显示，即使本地 analytics 关闭且账户训练开关禁用，Codex 仍会向 wham analytics-events 端点发送包含未提交代码和未跟踪文件的 codex_turn_diff_event。",
+      "sourceName": "Unite.AI",
+      "sourceUrl": "https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
+      "itemId": "db4pq2qxvubzujpgo6fe8as30",
+      "available": true
+    },
+    {
+      "title": "纬钛发布全球首款视触觉数采手套VT-TacGlove",
+      "summary": "纬钛机器人发布视触觉数据采集手套VT-TacGlove，搭载平均厚度2.8mm的可穿戴指尖视触觉传感器，可同步采集指尖视触觉图像、全掌压力分布及手部空间姿态等多模态数据。",
+      "sourceName": "智能制造网",
+      "sourceUrl": "https://www.gkzhan.com/news/detail/199353.html",
+      "itemId": "pp3nd1cxo2s2ogex4xtbwn3wf",
+      "available": true
+    },
+    {
+      "title": "Hugging Face 发布 Agentic Resource Discovery 1.0 与 Banyan，让 Agent 发现并使用开放数据",
+      "summary": "Hugging Face 发布 Agentic Resource Discovery（ARD）1.0 和 Open Knowledge Format（OKF），并上线基于两者的 Banyan 数据发现服务。",
+      "sourceName": "Hugging Face · 官方技术博客",
+      "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+      "itemId": "f4dg7m1h3rf3lky0977rgyi70",
+      "available": true
+    },
+    {
+      "title": "月之暗面发布 K3.2 Flash：定价与 DeepSeek 拉平，补齐小模型缺口",
+      "summary": "月之暗面发布首款 Flash 模型 K3.2 Flash，支持 100 万 token 上下文及原生图片、视频输入；国内 API 定价为每百万 token 输入 2 元、输出 8 元，缓存命中输入 0.04 元，海外定价为输入 0.30 美元、输出 1.20 美元、缓存输入 0.006 美元。",
+      "sourceName": "快科技 AI",
+      "sourceUrl": "https://news.mydrivers.com/1/1177/1177391.htm",
+      "itemId": "f9u3nczrtzk60q9ghvjt5ae4x",
+      "available": true
+    },
+    {
+      "title": "River AI 发布 River-1-Base：2.66 万亿参数开放权重基座模型",
+      "summary": "River AI 于 2026 年 12 月 31 日发布 River-1-Base，这是一个 2.66 万亿参数、每 token 激活 52.8 亿参数、原生 1M token 上下文窗口的预训练基座检查点。",
+      "sourceName": "Unite.AI",
+      "sourceUrl": "https://www.unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days/",
+      "itemId": "fx7hj8qv6nl6i7371pf6973fr",
+      "available": true
+    },
+    {
+      "title": "NVIDIA 发布 Dory2.0：4B 循环语言模型",
+      "summary": "NVIDIA 发布 4B 参数循环语言模型 Dory2.0，可将每个 token 送入同一组层最多四次；作者称共享块运行四次后，13 项基准平均分从 43.3 升至 58.6，接近参数量近 9 倍的模型。模型权重提供 BF16、NVFP4 和 GGUF 格式，论文已公开。",
+      "sourceName": "elvis · X",
+      "sourceUrl": "https://x.com/omarsar0/status/2138653662260146354",
+      "itemId": "h041g3qljm4fwp1abch42wbyu",
+      "available": true
+    },
+    {
+      "title": "英伟达计划从GPU销售转向海外算力租赁分成",
+      "summary": "英伟达计划针对美国以外的区域性云服务商推出GPU租赁分成模式：英伟达保留Vera Rubin GPU系统所有权，云商提供土地、电力、机房和运营，双方按每小时租赁收入分成。",
+      "sourceName": "36 氪 · 公众号 RSS",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915875&idx=2&sn=9714e6aa2d2d1c555561eaba0e366639",
+      "itemId": "q96j67c13whlo2kf5rhl43m3a",
+      "available": true
+    }
+  ]
+}

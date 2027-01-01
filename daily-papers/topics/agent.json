@@ -1,5 +1,266 @@
 [
   {
+    "id": "arxiv:2612.48994",
+    "kind": "arxiv",
+    "title": "Omni Agents' Last Exam",
+    "titleZh": "Omni Agents' Last Exam：面向专业音视频工作流的多模态智能体评测基准",
+    "line": "提出OmniALE基准，用88项长程专业音视频任务评测智能体，结果显示顶尖模型平均仅62.34分。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.48994",
+    "date": "2026-12-31",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-31T05:41:12.652692+00:00",
+    "url": "https://arxiv.org/abs/2612.48994",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.48994",
+    "authors": [
+      "Jiahao Wang",
+      "Yize Zhang",
+      "Yukai Huang",
+      "Tong Wu",
+      "Qize Yang",
+      "Jiafu Tang",
+      "Zhongmou Ji",
+      "Jiaming Wang",
+      "An Ping",
+      "Junxian Zhang",
+      "Yinlong Zhou",
+      "Siyi Xie",
+      "Bofan Hua",
+      "Yiyan Ji",
+      "Jiangtao Wu",
+      "Yuxuan Wang",
+      "Jin Xu",
+      "Dayiheng Liu",
+      "Jiaheng Liu"
+    ],
+    "arxivId": "2612.48994",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.48994",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-31T06:10:21.761Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 16,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-31T20:10:30.747Z",
+        "repository": "NJU-LINK/OmniALE"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.48994",
+        "upvotes": 93,
+        "observedAt": "2027-01-01T02:31:22.289Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.48821",
+    "kind": "arxiv",
+    "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+    "titleZh": "SkyCUA：面向实时计算机使用智能体",
+    "line": "SkyCUA提出双速框架，在冻结骨干上学习直接动作预测并保留显式推理，减少推理延迟，在桌面、网页和移动网页任务上提升多步基准性能。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.48821",
+    "date": "2026-12-31",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-31T04:25:22.785369+00:00",
+    "url": "https://arxiv.org/abs/2612.48821",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.48821",
+    "authors": [
+      "Yuhan Guo",
+      "Pengfei Wang",
+      "Qiankun Shi",
+      "Feng Ji",
+      "Wang Qi",
+      "Yidong He",
+      "Sicong Xie",
+      "Guannan Zhang",
+      "Xin Jin",
+      "Wenjun Zeng"
+    ],
+    "arxivId": "2612.48821",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      },
+      {
+        "id": "web",
+        "zh": "网页操作",
+        "en": "Web"
+      },
+      {
+        "id": "mobile",
+        "zh": "移动操作",
+        "en": "Mobile"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.48821",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-31T06:10:28.148Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 48,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-31T18:10:23.329Z",
+        "repository": "Accio-org/SkyCUA"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.48821",
+        "upvotes": 48,
+        "observedAt": "2027-01-01T02:31:22.289Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.46430",
+    "kind": "arxiv",
+    "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+    "titleZh": "VisualFD-27k：基于流式因果视觉-语音展开构建27k小时音视频全双工对话",
+    "line": "提出VisualFD框架，从真实视频合成音视频全双工对话，构建27.3K小时数据集并微调模型提升实时交互能力。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.46430",
+    "date": "2026-12-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-30T10:25:30.227783+00:00",
+    "url": "https://arxiv.org/abs/2612.46430",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.46430",
+    "authors": [
+      "Kuang Wang",
+      "Yunxin Li",
+      "Zhaokai Sun",
+      "Zhenyu Liu",
+      "Yitian Rong",
+      "Longteng Zhao",
+      "Taihua Chen",
+      "Xuanyu Zhang",
+      "Yunrong Ma",
+      "Shuhan Zhang",
+      "Zhengjun Yue",
+      "Baotian Hu",
+      "Min Zhang",
+      "Haizhou Li"
+    ],
+    "arxivId": "2612.46430",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "tools",
+        "zh": "工具使用",
+        "en": "Tool Use"
+      },
+      {
+        "id": "voice-agent",
+        "zh": "语音Agent",
+        "en": "Voice Agents"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.46430",
+        "likes": 0,
+        "views": 1,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T11:11:00.832Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 4,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-31T05:10:29.184Z",
+        "repository": "SLAI-AITP-Team/VisualFD-27K"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.46430",
+        "upvotes": 26,
+        "observedAt": "2027-01-01T02:31:22.289Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-01"
+  },
+  {
     "id": "arxiv:2612.46362",
     "kind": "arxiv",
     "title": "Clarify Before You Edit: Resolving Ambiguity in Intent-Aligned Image Editing",

@@ -1,5 +1,548 @@
 [
   {
+    "id": "arxiv:2612.47699",
+    "kind": "arxiv",
+    "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+    "titleZh": "多模态智能的数据基础：第2部分 面向预训练与中期训练的语音、音视频及具身数据构建",
+    "line": "综述比较语音、音视频和具身数据在预训练与中期训练中的样本保留内容、预测目标与可检验性，并梳理287个资源条目。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.47699",
+    "date": "2026-12-31",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-31T04:25:23.109406+00:00",
+    "url": "https://arxiv.org/abs/2612.47699",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.47699",
+    "authors": [
+      "Di Yin",
+      "Junru Lu",
+      "Xinyi Dai",
+      "Lingfeng Qiao",
+      "Yunjia Xi",
+      "Qinglong Zhang",
+      "Yun Liu",
+      "Haoyu Cao",
+      "Zhijun Chen"
+    ],
+    "arxivId": "2612.47699",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.47699",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-31T05:10:32.278Z"
+      },
+      "huggingfaceLists": {},
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.47699",
+        "upvotes": 3,
+        "observedAt": "2027-01-01T02:31:22.289Z"
+      }
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2612.46057",
+    "kind": "arxiv",
+    "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+    "titleZh": "From Pixels to Sounds——迈向原生全模态理解",
+    "line": "提出无编码器原生全模态模型NEO-Omni，通过统一骨干与时序交织的音频视频token实现跨模态交互，并在多任务上超越Gemma 4 12B Unified。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.46057",
+    "date": "2026-12-30",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2026-12-30T10:25:30.306944+00:00",
+    "url": "https://arxiv.org/abs/2612.46057",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.46057",
+    "authors": [
+      "Ningning Wang",
+      "Zhiyuan Han",
+      "Wenwen Tong",
+      "Hewei Guo",
+      "Haiwen Diao",
+      "Jiahao Wang",
+      "Lewei Lu",
+      "Ziwei Liu",
+      "Beier Zhu",
+      "Xun Yang"
+    ],
+    "arxivId": "2612.46057",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.46057",
+        "likes": 0,
+        "views": 4,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T11:10:56.701Z"
+      },
+      "huggingfaceLists": {},
+      "github": {
+        "stars": 19,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-31T10:10:27.860Z",
+        "repository": "BeierLab/NEO-Omni"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2612.46057",
+        "upvotes": 7,
+        "observedAt": "2027-01-01T02:31:22.289Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": true,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "title:007f3327fc323907fe911dfe27c6f0224457736fcc374dcced2f70d2fc726836",
+    "kind": "conference",
+    "title": "Are We Pruning the Right Tokens? Refining Text-Guided Relevance for Visual Token Pruning",
+    "titleZh": "我们剪对token了吗？为视觉token剪枝精炼文本引导相关性",
+    "line": "提出免训练剪枝流程TEDPrune，通过双重中心校正与能量距离精炼文本引导相关性，在激进剪枝下兼顾效率与生成质量。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ACM MM 2026",
+    "date": "2026-07-09",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-07-09",
+      "url": "https://2026.acmmm.org/site/important-dates.html"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T02:33:59.28834+00:00",
+    "url": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Are%20We%20Pruning%20the%20Right%20Tokens%3F%20Refining%20Text-Guided%20Relevance%20for%20Visual%20Token%20Pruning",
+    "site": "https://mmaihot.com/papers/title%3A007f3327fc323907fe911dfe27c6f0224457736fcc374dcced2f70d2fc726836",
+    "authors": [
+      "Zhuoxin Liye",
+      "Haichen Bai",
+      "Wei Jing",
+      "Qi Wang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Are%20We%20Pruning%20the%20Right%20Tokens%3F%20Refining%20Text-Guided%20Relevance%20for%20Visual%20Token%20Pruning",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://2026.acmmm.org/site/technical-programme.html#:~:text=Are%20We%20Pruning%20the%20Right%20Tokens%3F%20Refining%20Text-Guided%20Relevance%20for%20Visual%20Token%20Pruning"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "title:937a0d1a90992de658750047ad0975a8b8bed7b70c71a7bd538cdef1bcff1999",
+    "kind": "arxiv",
+    "title": "Are We Using the Right Benchmark: An Evaluation Framework for Visual Token Compression Methods",
+    "titleZh": "我们用的是对的基准吗：视觉token压缩方法的评测框架",
+    "line": "研究发现简单图像下采样在多个基准上优于先进视觉token压缩方法，并提出VTC-Bench去噪评测框架。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:50.842292+00:00",
+    "url": "https://aclanthology.org/2026.acl-long.195.pdf",
+    "site": "https://mmaihot.com/papers/title%3A937a0d1a90992de658750047ad0975a8b8bed7b70c71a7bd538cdef1bcff1999",
+    "authors": [
+      "Chenfei Liao",
+      "Wensong Wang",
+      "Zichen Wen",
+      "Xu Zheng",
+      "Yiyu Wang",
+      "Haocong He",
+      "Yuanhuiyi Lyu",
+      "Lutao Jiang",
+      "Xin Zou",
+      "Yuqian Fu",
+      "Bin Ren",
+      "Linfeng Zhang",
+      "Xuming Hu"
+    ],
+    "arxivId": "2510.07143",
+    "conferenceUrl": "https://aclanthology.org/2026.acl-long.195.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2510.07143",
+        "likes": 24,
+        "views": 400,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-18T09:10:37.914Z"
+      },
+      "paperLinks": {
+        "arxivId": "2510.07143",
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.acl-long.195.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "github": {
+        "stars": 39,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:36:08.743Z",
+        "repository": "Chenfei-Liao/VTC-Bench"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2510.07143",
+        "upvotes": 13,
+        "observedAt": "2026-12-28T02:10:54.972Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "arxiv:2508.03644",
+    "kind": "arxiv",
+    "title": "Are We on the Right Way to Assess Document Retrieval-Augmented Generation?",
+    "titleZh": "我们评估文档检索增强生成的方式正确吗？",
+    "line": "提出多语言多模态基准Double-Bench，细粒度评估文档RAG各组件，揭示检索模型不足与框架过度自信问题。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "AAAI 2026",
+    "date": "2025-11-08",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2025-11-08",
+      "url": "https://aaai.org/conference/aaai/aaai-26/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:17.183999+00:00",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40574",
+    "site": "https://mmaihot.com/papers/arxiv%3A2508.03644",
+    "authors": [
+      "Wenxuan Shen",
+      "Mingjia Wang",
+      "Yaochen Wang",
+      "Dongping Chen",
+      "Junjie Yang",
+      "Yao Wan",
+      "Weiwei Lin"
+    ],
+    "arxivId": "2508.03644",
+    "conferenceUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/40574",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2508.03644",
+        "likes": 29,
+        "views": 479,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-27T03:10:58.745Z"
+      },
+      "paperLinks": {
+        "arxivId": "2508.03644",
+        "matched": true,
+        "pdfUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/40574",
+        "portalUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/AAAI2026_Abstract/"
+      },
+      "github": {
+        "stars": 33,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:55:02.284Z",
+        "repository": "Episoode/Double-Bench"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2508.03644",
+        "upvotes": 25,
+        "observedAt": "2026-12-27T13:11:22.952Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "title:97f5d1a2afebf59848e887ff4eb4acd4e1a4ade8c87da755a54ebbf6a53ea782",
+    "kind": "conference",
+    "title": "Argus-Retriever: Vision- LLM Late-Interaction Retrieval with Region-Aware Query-Conditioned M o E for Visual Document Retrieval",
+    "titleZh": "Argus-Retriever：面向视觉文档检索的区域感知查询条件化MoE晚期交互检索",
+    "line": "Argus用查询条件化区域MoE改造晚期交互视觉文档检索，以更小索引和更少监督取得领先NDCG。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T09:09:54.675363+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.352.pdf",
+    "site": "https://mmaihot.com/papers/title%3A97f5d1a2afebf59848e887ff4eb4acd4e1a4ade8c87da755a54ebbf6a53ea782",
+    "authors": [
+      "Abdelrahman Abdallah",
+      "Mahmoud Abdalla",
+      "Mohammed Ali",
+      "Adam Jatowt"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.352.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      },
+      {
+        "id": "efficiency",
+        "zh": "高效计算",
+        "en": "Efficiency"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.352.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "github": {
+        "stars": 7,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:05:46.706Z",
+        "repository": "DataScienceUIBK/Argus-Retriever"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "doi:10.18653/2026.emnlp-main.352",
+    "kind": "conference",
+    "title": "Argus-Retriever: Vision-LLM Late-Interaction Retrieval with Region-Aware Query-Conditioned MoE for Visual Document Retrieval",
+    "titleZh": "Argus-Retriever：面向视觉文档检索的区域感知查询条件化MoE晚期交互检索",
+    "line": "Argus提出查询条件化晚期交互检索器，用区域感知MoE按查询选择专家，以更低维索引在ViDoRe上取得领先检索效果。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:30:47.278573+00:00",
+    "url": "https://aclanthology.org/2026.emnlp-main.352.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2F2026.emnlp-main.352",
+    "authors": [
+      "Abdelrahman Abdallah",
+      "Mahmoud Abdalla",
+      "Mohammed Ali",
+      "Adam Jatowt"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.emnlp-main.352.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.emnlp-main.352.pdf"
+      },
+      "github": {
+        "stars": 7,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:05:46.706Z",
+        "repository": "DataScienceUIBK/Argus-Retriever"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-01"
+  },
+  {
     "id": "arxiv:2602.19870",
     "kind": "arxiv",
     "title": "ApET: Approximation-Error Guided Token Compression for Efficient VLMs",

@@ -1,5 +1,246 @@
 [
   {
+    "id": "arxiv:2603.10652",
+    "kind": "arxiv",
+    "title": "Are Video Reasoning Models Ready to Go Outside?",
+    "titleZh": "视频推理模型准备好走向户外了吗？",
+    "line": "提出ROVA训练框架与PVRBench基准，提升视频推理模型在真实扰动下的鲁棒性。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:08.861601+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5590.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.10652",
+    "authors": [
+      "Yangfan He",
+      "Changgyu Boo",
+      "Jaehong Yoon"
+    ],
+    "arxivId": "2603.10652",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5590.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.10652",
+        "likes": 14,
+        "views": 178,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T09:10:46.238Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.10652",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5590.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "github": {
+        "stars": 8,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:58:52.815Z",
+        "repository": "codepassionor/ROVA"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.10652",
+        "upvotes": 8,
+        "observedAt": "2026-12-27T22:11:03.070Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "title:91ab782521380a7a728f4e9094a81dc34cf2323b4b7db7c29f2c326c76c25aff",
+    "kind": "arxiv",
+    "title": "Ariadne's Thread of LipSync: Unraveling Forgeries via Inconsistency between Lip Motions and Head Poses",
+    "titleZh": "Ariadne的LipSync线索：通过唇部运动与头部姿态的不一致性破解伪造",
+    "line": "提出LipDA框架，利用唇动与头部姿态不一致检测LipSync伪造并归因生成模型，AUC超97%。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T07:52:43.919689+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/she26a/she26a.pdf",
+    "site": "https://mmaihot.com/papers/title%3A91ab782521380a7a728f4e9094a81dc34cf2323b4b7db7c29f2c326c76c25aff",
+    "authors": [
+      "Tianyi She",
+      "Jiawei Liu",
+      "Weifeng Liu",
+      "Hanqing Zhao",
+      "Weiming Zhang",
+      "Kejiang Chen"
+    ],
+    "arxivId": "2610.08417",
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/she26a/she26a.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-safety",
+        "zh": "公共安全",
+        "en": "Public Safety"
+      },
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      },
+      {
+        "id": "anomaly",
+        "zh": "异常理解",
+        "en": "Anomaly Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2610.08417",
+        "likes": 3,
+        "views": 38,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-30T18:11:01.606Z"
+      },
+      "paperLinks": {
+        "arxivId": "2610.08417",
+        "matched": true,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/she26a/she26a.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-01"
+  },
+  {
+    "id": "doi:10.18653/v1/2026.findings-acl.1730",
+    "kind": "conference",
+    "title": "ArrowGEV: Grounding Events in Video via Learning the Arrow of Time",
+    "titleZh": "ArrowGEV：通过学习时间之箭在视频中定位事件",
+    "line": "提出强化学习框架ArrowGEV，利用时间方向性奖励提升VLM的视频事件定位与时间方向理解能力。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:30:40.867495+00:00",
+    "url": "https://aclanthology.org/2026.findings-acl.1730.pdf",
+    "site": "https://mmaihot.com/papers/doi%3A10.18653%2Fv1%2F2026.findings-acl.1730",
+    "authors": [
+      "Fangxu Yu",
+      "Ziyao Lu",
+      "Liqiang Niu",
+      "Fandong Meng",
+      "Jie Zhou"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-acl.1730.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "action-event",
+        "zh": "动作事件",
+        "en": "Actions & Events"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-acl.1730.pdf"
+      },
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:08:42.523Z",
+        "repository": "Yu-Fangxu/ArrowGEV"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-01"
+  },
+  {
     "id": "arxiv:2608.06773",
     "kind": "arxiv",
     "title": "AnyTrack: Unifying Visual Object Tracking with Any Modalities",
