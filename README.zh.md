@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2027-01-01
 
-1. [SpaceX 被曝蒸馏 Claude 训练 Grok，马斯克否认并称自行暂停访问](<https://mmaihot.com/zh/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>59 个来源 · 84 篇报道</sub>
-2. [谷歌证实 Gemini 4 模型代码遭窃，FBI 介入调查](<https://mmaihot.com/zh/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>63 个来源 · 237 篇报道</sub>
-3. [OpenAI 与 Anthropic 发现加密弱点，美国五机构点名算法加速迁移](<https://mmaihot.com/zh/story/8ec711d9-87e6-4715-a5a1-e50869dc526c>)　<sub>37 个来源 · 100 篇报道</sub>
-4. [SpaceX 发布 Grok 5 测试版，AA 智能指数 60 分](<https://mmaihot.com/zh/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>22 个来源 · 26 篇报道</sub>
-5. [Anthropic 承认隐藏反欺诈测试后遭集体诉讼，修复版仍存指纹机制](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>29 个来源 · 196 篇报道</sub>
+1. [SpaceX 被曝蒸馏 Claude 训练 Grok，马斯克否认并称自行暂停访问](<https://mmaihot.com/zh/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>60 个来源 · 85 篇报道</sub>
+2. [SpaceX 发布 Grok 5 测试版，AA 智能指数 60 分](<https://mmaihot.com/zh/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>28 个来源 · 33 篇报道</sub>
+3. [美国五机构点名受 AI 威胁的加密算法，加速迁移后量子密码](<https://mmaihot.com/zh/story/8ec711d9-87e6-4715-a5a1-e50869dc526c>)　<sub>39 个来源 · 103 篇报道</sub>
+4. [Anthropic 就 Claude 隐私事件道歉并启动审计](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>28 个来源 · 202 篇报道</sub>
+5. [谷歌证实 Gemini 4 模型代码遭窃，FBI 介入调查](<https://mmaihot.com/zh/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>42 个来源 · 237 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -120,7 +120,7 @@ node scripts/read-papers.mjs \
 
 **TOWER：面向接触丰富、长时域双臂操作的实体基准**<br>
 TOWER 基于可重复搭建的 Jenga 结构构建双臂操作基准，通过 Real2Sim 校准与进度扰动指标揭示策略对结构变化的响应。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.47800>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.47800>) · [代码](<https://github.com/tower-benchmark/TOWER>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.47800>) Hot · #7</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.47800>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.47800>) · [代码](<https://github.com/tower-benchmark/TOWER>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.47800>) Hot · #10</sub>
 
 **我们准备好将强化学习用于文本到 3D 生成了吗？一项渐进式探究**<br>
 系统研究强化学习用于文本到 3D 生成，提出 Hi-GRPO 与 AR3D-R1 模型及 MME-3DR 基准。<br>

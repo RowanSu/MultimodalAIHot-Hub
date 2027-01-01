@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2027-01-01
 
-1. [SpaceX accused of distilling Claude to train Grok; Musk denies and says access was self-suspended](<https://mmaihot.com/en/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>59 sources · 84 reports</sub>
-2. [Google confirms Gemini 4 model code was stolen; FBI joins investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>63 sources · 237 reports</sub>
-3. [OpenAI and Anthropic discover cryptographic weaknesses; five U.S. agencies name algorithms and accelerate migration](<https://mmaihot.com/en/story/8ec711d9-87e6-4715-a5a1-e50869dc526c>)　<sub>37 sources · 100 reports</sub>
-4. [SpaceX releases Grok 5 beta; AA Intelligence Index scores 60 points](<https://mmaihot.com/en/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>22 sources · 26 reports</sub>
-5. [After acknowledging hidden anti-fraud testing, Anthropic faces a class action; fingerprinting mechanisms remain in the fixed version](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>29 sources · 196 reports</sub>
+1. [SpaceX accused of distilling Claude to train Grok; Musk denies and says access was self-suspended](<https://mmaihot.com/en/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>60 sources · 85 reports</sub>
+2. [SpaceX releases Grok 5 beta; AA Intelligence Index scores 60 points](<https://mmaihot.com/en/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>28 sources · 33 reports</sub>
+3. [U.S. agencies name encryption algorithms threatened by AI, accelerating migration to post-quantum cryptography](<https://mmaihot.com/en/story/8ec711d9-87e6-4715-a5a1-e50869dc526c>)　<sub>39 sources · 103 reports</sub>
+4. [Anthropic apologizes over Claude privacy incident and launches audit](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>28 sources · 202 reports</sub>
+5. [Google confirms Gemini 4 model code was stolen; FBI joins investigation](<https://mmaihot.com/en/story/9d1e99bb-e737-45c0-914e-d13851acad71>)　<sub>42 sources · 237 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -119,7 +119,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 **29 papers** · 8 topics · 21 repositories
 
 **TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.47800>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.47800>) · [Code](<https://github.com/tower-benchmark/TOWER>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.47800>) Hot · #7</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.47800>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.47800>) · [Code](<https://github.com/tower-benchmark/TOWER>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.47800>) Hot · #10</sub>
 
 **Are We Ready for RL in Text-to-3D Generation? A Progressive Investigation**<br>
 <sub>[Paper](<https://openaccess.thecvf.com/content/CVPR2026/papers/Tang_Are_We_Ready_for_RL_in_Text-to-3D_Generation_A_Progressive_CVPR_2026_paper.pdf>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2512.10949>) · [GitHub](<https://github.com/Ivan-Tang-3D/3DGen-R1>) ★ 126</sub>

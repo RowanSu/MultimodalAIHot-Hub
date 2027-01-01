@@ -97,7 +97,7 @@ node scripts/read-papers.mjs \
 論文 **29 本** · 8 分野 · 21 リポジトリ
 
 **TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.47800>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.47800>) · [コード](<https://github.com/tower-benchmark/TOWER>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.47800>) Hot · #7</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.47800>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.47800>) · [コード](<https://github.com/tower-benchmark/TOWER>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.47800>) Hot · #10</sub>
 
 **Are We Ready for RL in Text-to-3D Generation? A Progressive Investigation**<br>
 <sub>[原文](<https://openaccess.thecvf.com/content/CVPR2026/papers/Tang_Are_We_Ready_for_RL_in_Text-to-3D_Generation_A_Progressive_CVPR_2026_paper.pdf>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2512.10949>) · [GitHub](<https://github.com/Ivan-Tang-3D/3DGen-R1>) ★ 126</sub>
