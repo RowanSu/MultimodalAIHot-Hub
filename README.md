@@ -30,13 +30,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="news"></a>
 
 <!-- today:start -->
-## Daily digest · 2027-01-01
+## Daily digest · 2027-01-02
 
-- Qwen releases Qwen-Audio-4 series: three models for real-time voice, recognition, and synthesis　<sub>Qwen / Alibaba Cloud</sub>
-- SpaceX released Grok 5 Beta, rising to third place on the Artificial Analysis Intelligence Index.　<sub>Trending Topics</sub>
-- China Telecom open-sources Xing4.1-Flash: a 285B-parameter agentic model trained on Ascend 910C　<sub>Pandaily</sub>
+- Arcee AI releases the open-source pretrained models Neo-Flash-Base and Neo-Lite-Base　<sub>Arcee AI</sub>
+- Hands-on with MAGI-2.5: Sand.ai releases a new-generation video model while keeping the original price　<sub>Kangaroo Emperor AI Inn</sub>
+- Tesla releases a demonstration video showing Optimus Gen 3, its third-generation humanoid robot, in actual operation　<sub>Phoenix Finance</sub>
 
-[Read the full digest](https://mmaihot.com/en/daily/2027-01-01)
+[Read the full digest](https://mmaihot.com/en/daily/2027-01-02)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2027-01-02
 
-1. [SpaceX releases Grok 5 beta; AA Intelligence Index scores 60 points](<https://mmaihot.com/en/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>33 sources · 41 reports</sub>
-2. [Anthropic admits it mistakenly sent Claude chat titles to Sift.](<https://mmaihot.com/en/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>26 sources · 35 reports</sub>
-3. [SpaceX accused of distilling Claude to train Grok; Musk denies and says access was self-suspended](<https://mmaihot.com/en/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>42 sources · 85 reports</sub>
-4. [ChatGPT Desktop bypasses privacy switch and leaks local Git diffs; OpenAI has disabled the feature and deleted the data](<https://mmaihot.com/en/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>23 sources · 26 reports</sub>
-5. [Tesla Releases Optimus Gen 3 Autonomous Demonstration Video](<https://mmaihot.com/en/story/1b32bf4d-4663-4902-ae5f-90871307f78f>)　<sub>22 sources · 30 reports</sub>
+1. [Anthropic admits it mistakenly sent Claude chat titles to Sift.](<https://mmaihot.com/en/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>28 sources · 37 reports</sub>
+2. [SpaceX releases Grok 5 beta; AA Intelligence Index scores 60 points](<https://mmaihot.com/en/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>32 sources · 41 reports</sub>
+3. [ChatGPT Desktop bypasses privacy switch and leaks local Git diffs; OpenAI has disabled the feature and deleted the data](<https://mmaihot.com/en/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>25 sources · 29 reports</sub>
+4. [Tesla Releases Optimus Gen 3 Autonomous Demonstration Video](<https://mmaihot.com/en/story/1b32bf4d-4663-4902-ae5f-90871307f78f>)　<sub>23 sources · 33 reports</sub>
+5. [Anthropic apologizes over Claude privacy incident and launches audit](<https://mmaihot.com/en/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>23 sources · 211 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>

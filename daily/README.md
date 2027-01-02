@@ -1,9 +1,10 @@
 # 多模日报归档
 
-**32 期**　[官网日报](https://mmaihot.com/zh/daily) · [订阅 RSS](https://mmaihot.com/feed/daily.xml)
+**33 期**　[官网日报](https://mmaihot.com/zh/daily) · [订阅 RSS](https://mmaihot.com/feed/daily.xml)
 
 按出刊日收录自 2026-12-01 起的日报。点击日期读正文，点 JSON 获取同一期的标题、摘要和来源链接。
 
+- [2027-01-02](./2027/2027-01-02.md) · Anthropic 承认向第三方 Sift 错误共享 Claude 用户聊天标题等数据近两年半 · 12 条正文 · [JSON](./2027/2027-01-02.json)
 - [2027-01-01](./2027/2027-01-01.md) · 马斯克回应《纽约时报》蒸馏Claude报道：称130万亿Token训练数据使相关示例占比仅约0.38% · 12 条正文 · [JSON](./2027/2027-01-01.json)
 - [2026-12-31](./2026/2026-12-31.md) · FTC 指控 Google 将青少年版 Gemini 安全规则用于 13 岁以下儿童 · 12 条正文 · [JSON](./2026/2026-12-31.json)
 - [2026-12-30](./2026/2026-12-30.md) · 谷歌承认Gemini 4 Carbon与Gemini 4 Hydrogen代码被盗，FBI介入调查 · 12 条正文 · [JSON](./2026/2026-12-30.json)

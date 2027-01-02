@@ -30,13 +30,13 @@
 <a id="news"></a>
 
 <!-- today:start -->
-## 多模日报 · 2027-01-01
+## 多模日报 · 2027-01-02
 
-- Qwen 发布 Qwen-Audio-4 系列：实时语音、识别与合成三款模型　<sub>Qwen / Alibaba Cloud</sub>
-- SpaceX 发布 Grok 5 Beta，在 Artificial Analysis 智能指数排名升至第三　<sub>Trending Topics</sub>
-- 中国电信开源 Xing4.1-Flash：285B 参数 Agentic 模型，基于 Ascend 910C 训练　<sub>Pandaily</sub>
+- Arcee AI 发布 Neo-Flash-Base 与 Neo-Lite-Base 开源预训练模型　<sub>Arcee AI</sub>
+- 实测 MAGI-2.5：Sand.ai 发布新一代视频模型并沿用原价　<sub>袋鼠帝 AI 客栈</sub>
+- 特斯拉发布第三代人形机器人 Optimus Gen 3 实际运行演示视频　<sub>凤凰财经</sub>
 
-[阅读完整日报](https://mmaihot.com/zh/daily/2027-01-01)
+[阅读完整日报](https://mmaihot.com/zh/daily/2027-01-02)
 <!-- today:end -->
 
 <a id="trending"></a>
@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2027-01-02
 
-1. [SpaceX 发布 Grok 5 测试版，AA 智能指数 60 分](<https://mmaihot.com/zh/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>33 个来源 · 41 篇报道</sub>
-2. [Anthropic 承认误将 Claude 聊天标题发送给 Sift](<https://mmaihot.com/zh/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>26 个来源 · 35 篇报道</sub>
-3. [SpaceX 被曝蒸馏 Claude 训练 Grok，马斯克否认并称自行暂停访问](<https://mmaihot.com/zh/story/90c1d990-374b-4dea-962e-1bb2bdfba6e8>)　<sub>42 个来源 · 85 篇报道</sub>
-4. [ChatGPT Desktop 绕过隐私开关外泄本地 Git diff，OpenAI 已停用相关功能并删除数据](<https://mmaihot.com/zh/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>23 个来源 · 26 篇报道</sub>
-5. [Tesla 发布 Optimus Gen 3 自主演示视频](<https://mmaihot.com/zh/story/1b32bf4d-4663-4902-ae5f-90871307f78f>)　<sub>22 个来源 · 30 篇报道</sub>
+1. [Anthropic 承认误将 Claude 聊天标题发送给 Sift](<https://mmaihot.com/zh/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>28 个来源 · 37 篇报道</sub>
+2. [SpaceX 发布 Grok 5 测试版，AA 智能指数 60 分](<https://mmaihot.com/zh/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>32 个来源 · 41 篇报道</sub>
+3. [ChatGPT Desktop 绕过隐私开关外泄本地 Git diff，OpenAI 已停用相关功能并删除数据](<https://mmaihot.com/zh/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>25 个来源 · 29 篇报道</sub>
+4. [Tesla 发布 Optimus Gen 3 自主演示视频](<https://mmaihot.com/zh/story/1b32bf4d-4663-4902-ae5f-90871307f78f>)　<sub>23 个来源 · 33 篇报道</sub>
+5. [Anthropic 就 Claude 隐私事件道歉并启动审计](<https://mmaihot.com/zh/story/2858a409-278e-4a0c-961e-81e5acf0a86c>)　<sub>23 个来源 · 211 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
