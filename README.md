@@ -44,11 +44,11 @@ The website is available in English and Chinese. This repository archives digest
 <!-- trending:start -->
 ### Top stories in the past 48 hours · 2027-01-02
 
-1. [Anthropic admits it mistakenly sent Claude chat titles to Sift.](<https://mmaihot.com/en/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>31 sources · 41 reports</sub>
-2. [SpaceX releases Grok 5 beta; AA Intelligence Index scores 60 points](<https://mmaihot.com/en/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>34 sources · 43 reports</sub>
-3. [ChatGPT Desktop bypasses privacy switch and leaks local Git diffs; OpenAI has disabled the feature and deleted the data](<https://mmaihot.com/en/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>28 sources · 32 reports</sub>
+1. [Anthropic admits it mistakenly sent Claude chat titles to Sift.](<https://mmaihot.com/en/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>34 sources · 43 reports</sub>
+2. [SpaceX releases Grok 5 beta; AA Intelligence Index scores 60 points](<https://mmaihot.com/en/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>35 sources · 45 reports</sub>
+3. [ChatGPT Desktop bypasses privacy switch and leaks local Git diffs; OpenAI has disabled the feature and deleted the data](<https://mmaihot.com/en/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>28 sources · 33 reports</sub>
 4. [Tesla Releases Optimus Gen 3 Autonomous Demonstration Video](<https://mmaihot.com/en/story/1b32bf4d-4663-4902-ae5f-90871307f78f>)　<sub>25 sources · 36 reports</sub>
-5. [New York State's RAISE Act Takes Effect: Frontier AI Developers Must Report Safety Incidents Within 72 Hours](<https://mmaihot.com/en/story/04ae043e-24f5-4af6-b1f0-d7c37604dd40>)　<sub>18 sources · 25 reports</sub>
+5. [New York State's RAISE Act Takes Effect: Frontier AI Developers Must Report Safety Incidents Within 72 Hours](<https://mmaihot.com/en/story/04ae043e-24f5-4af6-b1f0-d7c37604dd40>)　<sub>19 sources · 26 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -122,7 +122,7 @@ A paper may be recommended after publication. Browse [arXiv by announcement date
 <sub>[Paper](<https://arxiv.org/abs/2612.51192>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.51192>) · [Code](<https://github.com/jyzhang1208/DreamOne>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.51192>) 01/01 · #2</sub>
 
 **It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers**<br>
-<sub>[Paper](<https://arxiv.org/abs/2612.51119>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.51119>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.51119>) Hot · #9</sub>
+<sub>[Paper](<https://arxiv.org/abs/2612.51119>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.51119>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.51119>) Hot · #14</sub>
 
 **Paidex: Dense Interaction Caption is All You Need**<br>
 <sub>[Paper](<https://arxiv.org/abs/2612.44304>) · [Overview](<https://mmaihot.com/en/papers/arxiv%3A2612.44304>) · [GitHub](<https://github.com/primotion-ai/Paidex>) ★ 133</sub>

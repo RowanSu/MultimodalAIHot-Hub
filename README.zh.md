@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2027-01-02
 
-1. [Anthropic 承认误将 Claude 聊天标题发送给 Sift](<https://mmaihot.com/zh/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>31 个来源 · 41 篇报道</sub>
-2. [SpaceX 发布 Grok 5 测试版，AA 智能指数 60 分](<https://mmaihot.com/zh/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>34 个来源 · 43 篇报道</sub>
-3. [ChatGPT Desktop 绕过隐私开关外泄本地 Git diff，OpenAI 已停用功能并删除数据](<https://mmaihot.com/zh/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>28 个来源 · 32 篇报道</sub>
+1. [Anthropic 承认误将 Claude 聊天标题发送给 Sift](<https://mmaihot.com/zh/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>34 个来源 · 43 篇报道</sub>
+2. [SpaceX 发布 Grok 5 测试版，AA 智能指数 60 分](<https://mmaihot.com/zh/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>35 个来源 · 45 篇报道</sub>
+3. [ChatGPT Desktop 绕过隐私开关外泄本地 Git diff，OpenAI 已停用功能并删除数据](<https://mmaihot.com/zh/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>28 个来源 · 33 篇报道</sub>
 4. [Tesla 发布 Optimus Gen 3 自主演示视频](<https://mmaihot.com/zh/story/1b32bf4d-4663-4902-ae5f-90871307f78f>)　<sub>25 个来源 · 36 篇报道</sub>
-5. [纽约州 RAISE Act 生效：前沿 AI 开发者须 72 小时内报告安全事件](<https://mmaihot.com/zh/story/04ae043e-24f5-4af6-b1f0-d7c37604dd40>)　<sub>18 个来源 · 25 篇报道</sub>
+5. [纽约州 RAISE Act 生效：前沿 AI 开发者须 72 小时内报告安全事件](<https://mmaihot.com/zh/story/04ae043e-24f5-4af6-b1f0-d7c37604dd40>)　<sub>19 个来源 · 26 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -124,7 +124,7 @@ DreamOne 利用世界动作模型的视频生成与理解能力，在测试时�
 
 **It Takes Two: 通过主动与被动接管从回放机器人失败中学习**<br>
 提出 RoboITT 后训练方法，通过回放失败轨迹的主动预防与被动恢复接管，为 VLA 策略提供纠错示范，在仿真和真实机器人任务上显著提升成功率。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.51119>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.51119>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.51119>) Hot · #9</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.51119>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.51119>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.51119>) Hot · #14</sub>
 
 **Paidex：密集交互描述就够了**<br>
 提出基于密集交互描述的 VLA 模型，利用约 20 万小时自我中心人类演示预训练，在多个灵巧操作基准上大幅超越基线。<br>
