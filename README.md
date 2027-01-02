@@ -42,13 +42,13 @@ The website is available in English and Chinese. This repository archives digest
 <a id="trending"></a>
 
 <!-- trending:start -->
-### Top stories in the past 48 hours · 2027-01-02
+### Top stories in the past 48 hours · 2027-01-03
 
-1. [Anthropic admits it mistakenly sent Claude chat titles to Sift.](<https://mmaihot.com/en/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>34 sources · 43 reports</sub>
-2. [SpaceX releases Grok 5 beta; AA Intelligence Index scores 60 points](<https://mmaihot.com/en/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>35 sources · 45 reports</sub>
-3. [ChatGPT Desktop bypasses privacy switch and leaks local Git diffs; OpenAI has disabled the feature and deleted the data](<https://mmaihot.com/en/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>28 sources · 33 reports</sub>
-4. [Tesla Releases Optimus Gen 3 Autonomous Demonstration Video](<https://mmaihot.com/en/story/1b32bf4d-4663-4902-ae5f-90871307f78f>)　<sub>25 sources · 36 reports</sub>
-5. [New York State's RAISE Act Takes Effect: Frontier AI Developers Must Report Safety Incidents Within 72 Hours](<https://mmaihot.com/en/story/04ae043e-24f5-4af6-b1f0-d7c37604dd40>)　<sub>19 sources · 26 reports</sub>
+1. [Anthropic admits it sent Claude headlines to Sift by mistake for two and a half years and faces a class-action lawsuit](<https://mmaihot.com/en/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>42 sources · 56 reports</sub>
+2. [Tesla Releases Optimus Gen 3 Autonomous Demonstration Video](<https://mmaihot.com/en/story/1b32bf4d-4663-4902-ae5f-90871307f78f>)　<sub>30 sources · 44 reports</sub>
+3. [SpaceX releases Grok 5 beta; AA Intelligence Index scores 60 points](<https://mmaihot.com/en/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>34 sources · 48 reports</sub>
+4. [ChatGPT Desktop bypasses privacy switch and leaks local Git diffs; OpenAI has disabled the feature and deleted the data](<https://mmaihot.com/en/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>29 sources · 35 reports</sub>
+5. [China's AI Law draft released for full public consultation, with maximum fines of 10 million yuan](<https://mmaihot.com/en/story/7489f26a-3f33-4b9a-aa0b-eae804907fb3>)　<sub>22 sources · 52 reports</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
