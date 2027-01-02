@@ -97,10 +97,10 @@ node scripts/read-papers.mjs \
 論文 **30 本** · 8 分野 · 10 リポジトリ
 
 **DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.51192>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.51192>) · [コード](<https://github.com/jyzhang1208/DreamOne>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.51192>) 01/01 · #1</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.51192>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.51192>) · [コード](<https://github.com/jyzhang1208/DreamOne>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.51192>) 01/01 · #2</sub>
 
 **It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers**<br>
-<sub>[原文](<https://arxiv.org/abs/2612.51119>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.51119>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.51119>) Hot · #10</sub>
+<sub>[原文](<https://arxiv.org/abs/2612.51119>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.51119>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.51119>) Hot · #9</sub>
 
 **Paidex: Dense Interaction Caption is All You Need**<br>
 <sub>[原文](<https://arxiv.org/abs/2612.44304>) · [英語で読む](<https://mmaihot.com/en/papers/arxiv%3A2612.44304>) · [GitHub](<https://github.com/primotion-ai/Paidex>) ★ 133</sub>
