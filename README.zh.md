@@ -47,7 +47,7 @@
 1. [Anthropic 承认误传 Claude 标题给 Sift 并遭集体诉讼](<https://mmaihot.com/zh/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>44 个来源 · 61 篇报道</sub>
 2. [Tesla 发布 Optimus Gen 3 自主演示视频](<https://mmaihot.com/zh/story/1b32bf4d-4663-4902-ae5f-90871307f78f>)　<sub>29 个来源 · 45 篇报道</sub>
 3. [中国 AI 法草案全文公开征求意见，最高罚 1000 万元](<https://mmaihot.com/zh/story/7489f26a-3f33-4b9a-aa0b-eae804907fb3>)　<sub>24 个来源 · 54 篇报道</sub>
-4. [SpaceX 发布 Grok 5 测试版，AA 智能指数 60 分](<https://mmaihot.com/zh/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>34 个来源 · 48 篇报道</sub>
+4. [SpaceX 发布 Grok 5 测试版，AA 智能指数 60 分](<https://mmaihot.com/zh/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>33 个来源 · 48 篇报道</sub>
 5. [ChatGPT Desktop 绕过隐私开关外泄本地 Git diff，OpenAI 已停用功能并删除数据](<https://mmaihot.com/zh/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>28 个来源 · 36 篇报道</sub>
 <!-- trending:end -->
 

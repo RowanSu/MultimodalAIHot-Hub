@@ -47,7 +47,7 @@ The website is available in English and Chinese. This repository archives digest
 1. [Anthropic admits mistakenly sending Claude titles to Sift and faces class-action lawsuits](<https://mmaihot.com/en/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>44 sources · 61 reports</sub>
 2. [Tesla Releases Optimus Gen 3 Autonomous Demonstration Video](<https://mmaihot.com/en/story/1b32bf4d-4663-4902-ae5f-90871307f78f>)　<sub>29 sources · 45 reports</sub>
 3. [China's AI Law draft released for full public consultation, with maximum fines of 10 million yuan](<https://mmaihot.com/en/story/7489f26a-3f33-4b9a-aa0b-eae804907fb3>)　<sub>24 sources · 54 reports</sub>
-4. [SpaceX releases Grok 5 beta; AA Intelligence Index scores 60 points](<https://mmaihot.com/en/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>34 sources · 48 reports</sub>
+4. [SpaceX releases Grok 5 beta; AA Intelligence Index scores 60 points](<https://mmaihot.com/en/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>33 sources · 48 reports</sub>
 5. [ChatGPT Desktop bypasses privacy switch and leaks local Git diffs; OpenAI has disabled the feature and deleted the data](<https://mmaihot.com/en/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>28 sources · 36 reports</sub>
 <!-- trending:end -->
 
