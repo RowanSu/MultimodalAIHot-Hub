@@ -44,11 +44,11 @@
 <!-- trending:start -->
 ### 近 48 小时热榜 · 2027-01-03
 
-1. [Anthropic 承认两年半误传 Claude 标题给 Sift 并遭集体诉讼](<https://mmaihot.com/zh/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>42 个来源 · 56 篇报道</sub>
-2. [Tesla 发布 Optimus Gen 3 自主演示视频](<https://mmaihot.com/zh/story/1b32bf4d-4663-4902-ae5f-90871307f78f>)　<sub>30 个来源 · 44 篇报道</sub>
-3. [SpaceX 发布 Grok 5 测试版，AA 智能指数 60 分](<https://mmaihot.com/zh/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>34 个来源 · 48 篇报道</sub>
-4. [ChatGPT Desktop 绕过隐私开关外泄本地 Git diff，OpenAI 已停用功能并删除数据](<https://mmaihot.com/zh/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>29 个来源 · 35 篇报道</sub>
-5. [中国 AI 法草案全文公开征求意见，最高罚 1000 万元](<https://mmaihot.com/zh/story/7489f26a-3f33-4b9a-aa0b-eae804907fb3>)　<sub>22 个来源 · 52 篇报道</sub>
+1. [Anthropic 承认误传 Claude 标题给 Sift 并遭集体诉讼](<https://mmaihot.com/zh/story/7a5a1105-e4c3-4ea2-b774-00195c34025a>)　<sub>44 个来源 · 61 篇报道</sub>
+2. [Tesla 发布 Optimus Gen 3 自主演示视频](<https://mmaihot.com/zh/story/1b32bf4d-4663-4902-ae5f-90871307f78f>)　<sub>29 个来源 · 45 篇报道</sub>
+3. [中国 AI 法草案全文公开征求意见，最高罚 1000 万元](<https://mmaihot.com/zh/story/7489f26a-3f33-4b9a-aa0b-eae804907fb3>)　<sub>24 个来源 · 54 篇报道</sub>
+4. [SpaceX 发布 Grok 5 测试版，AA 智能指数 60 分](<https://mmaihot.com/zh/story/bca665c4-e29f-4ebb-838f-7a9c893124fa>)　<sub>34 个来源 · 48 篇报道</sub>
+5. [ChatGPT Desktop 绕过隐私开关外泄本地 Git diff，OpenAI 已停用功能并删除数据](<https://mmaihot.com/zh/story/0f3078b0-3738-41a6-a098-018b6376d517>)　<sub>28 个来源 · 36 篇报道</sub>
 <!-- trending:end -->
 
 <a id="agent"></a>
@@ -114,195 +114,195 @@ node scripts/read-papers.mjs \
 <a id="papers"></a>
 
 <!-- spotlight:start -->
-## 每日论文推荐 · 2027-01-02
+## 每日论文推荐 · 2027-01-03
 
-本期收录 **30 篇论文**，覆盖 8 个方向，附 10 个代码仓库。
+本期收录 **30 篇论文**，覆盖 8 个方向，附 8 个代码仓库。
 
-**DreamOne：仅视频想象实现自我改进的统一世界动作模型**<br>
-DreamOne 利用世界动作模型的视频生成与理解能力，在测试时想象未来轨迹并自我奖励，无需动作标签即可提升机器人对未见任务的泛化。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.51192>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.51192>) · [代码](<https://github.com/jyzhang1208/DreamOne>) · [Hugging&nbsp;Face](<https://huggingface.co/papers/2612.51192>) 01/01 · #2</sub>
+**通过下一帧预测与智能体群体进化物理模拟器**<br>
+利用智能体群体最小化真实机器人视频上的下一帧预测误差，重写物理模拟器源码，使其在验证集上超越 Cosmos 3 Super。<br>
+<sub>[原文](<https://arxiv.org/abs/2612.51061>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.51061>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.51061>) Hot · #6</sub>
 
-**It Takes Two: 通过主动与被动接管从回放机器人失败中学习**<br>
-提出 RoboITT 后训练方法，通过回放失败轨迹的主动预防与被动恢复接管，为 VLA 策略提供纠错示范，在仿真和真实机器人任务上显著提升成功率。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.51119>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.51119>) · [alphaXiv](<https://www.alphaxiv.org/abs/2612.51119>) Hot · #14</sub>
+**先注视再注意力：通过自回归注视实现高效可扩展的视频理解**<br>
+AutoGaze 在 ViT 或 MLLM 前自回归选取多尺度关键 patch，减少 4 至 100 倍视觉 token 并加速长高分辨率视频理解。<br>
+<sub>[原文](<https://openaccess.thecvf.com/content/CVPR2026/papers/Shi_Attend_Before_Attention_Efficient_and_Scalable_Video_Understanding_via_Autoregressive_CVPR_2026_paper.pdf>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2603.12254>) · [GitHub](<https://github.com/NVlabs/AutoGaze>) ★ 311</sub>
 
-**Paidex：密集交互描述就够了**<br>
-提出基于密集交互描述的 VLA 模型，利用约 20 万小时自我中心人类演示预训练，在多个灵巧操作基准上大幅超越基线。<br>
-<sub>[原文](<https://arxiv.org/abs/2612.44304>) · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.44304>) · [GitHub](<https://github.com/primotion-ai/Paidex>) ★ 133</sub>
+**RetrieveVGGT：基于 Query-Key 相似度检索的无训练长上下文流式 3D 重建**<br>
+将 VGGT 上下文构建转化为检索问题，用首层注意力 Query-Key 相似度选取历史帧，实现恒定内存的流式 3D 重建。<br>
+<sub>[原文](<https://openreview.net/pdf?id=jAIfluCaNL>) · [速读](<https://mmaihot.com/zh/papers/title%3Af9a8d1d5638d232b3590e20be62ac9d9803ba1513ff51b2922035e3a706ac4ce>) · [GitHub](<https://github.com/zzctmd/RetrieveVGGT>) ★ 30</sub>
 
-[完整清单与作者](daily-papers/2027/2027-01-02.md) · [BibTeX](daily-papers/2027/2027-01-02.bib) · [JSON](daily-papers/2027/2027-01-02.json)
+[完整清单与作者](daily-papers/2027/2027-01-03.md) · [BibTeX](daily-papers/2027/2027-01-03.bib) · [JSON](daily-papers/2027/2027-01-03.json)
 <!-- spotlight:end -->
 
 <!-- papers:start -->
 ### 按研究方向浏览
 
-<a id="picks-embodied"></a>
-
-#### 空间具身 &nbsp; <sub>9 篇 · 1 个代码仓库</sub>
-
-`02` **[It Takes Two: 通过主动与被动接管从回放机器人失败中学习](<https://arxiv.org/abs/2612.51119>)**<br>
-提出 RoboITT 后训练方法，通过回放失败轨迹的主动预防与被动恢复接管，为 VLA 策略提供纠错示范，在仿真和真实机器人任务上显著提升成功率。<br>
-<sub>Zengyi Wo et al. · arXiv 2612.51119 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.51119>)</sub>
-
-`03` **[Reflex-RUA：通过共演化封装器与策略混合实现快速、低成本的机器人使用智能体](<https://arxiv.org/abs/2612.47935>)**<br>
-提出分层机器人使用智能体 Reflex-RUA，用快速动作策略处理常规操作，并在错误恢复和关键步骤调用 VLM。<br>
-<sub>Weifeng Lin et al. · arXiv 2612.47935 · 2026-12-31 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.47935>)</sub>
-
-`07` **[Paidex：密集交互描述就够了](<https://arxiv.org/abs/2612.44304>)**<br>
-提出基于密集交互描述的 VLA 模型，利用约 20 万小时自我中心人类演示预训练，在多个灵巧操作基准上大幅超越基线。<br>
-<sub>Primotion Team et al. · arXiv 2612.44304 · 2026-12-29 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.44304>) · [GitHub ★&nbsp;133](<https://github.com/primotion-ai/Paidex>)</sub>
-
-`10` **[面向设备端视觉-语言-动作模型混合精度部署的预算自适应框架](<https://arxiv.org/abs/2612.49644>)**<br>
-提出位分配与运行时协同设计框架，使移动机器人 VLA 策略在内存预算变化时保持推理延迟不变且成功率损失更小。<br>
-<sub>Seongjin Yun et al. · arXiv 2612.49644 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.49644>)</sub>
-
-`12` **[ARMS：面向冻结 Vision-Language-Action 策略的告警触发路由与匹配监督](<https://arxiv.org/abs/2612.50263>)**<br>
-ARMS 在故障恢复后状态比较候选 VLA 策略并路由，在仿真与真实双臂人形机器人任务上提升操作成功率。<br>
-<sub>Jianyu Chen et al. · arXiv 2612.50263 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.50263>)</sub>
-
-`15` **[Beyond Task Routing：基于条件可行运动族的人形机器人地形运动](<https://arxiv.org/abs/2612.50214>)**<br>
-提出条件可行运动族框架，根据地形几何与身体状态预测步态对后续支撑的影响，实现在泰山台阶与坡道的行走。<br>
-<sub>Xiaoyu Xu · arXiv 2612.50214 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.50214>)</sub>
-
-`16` **[从静止状态观测重建铰接物体](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5245.pdf>)**<br>
-提出静止状态铰接物体重建设定，用显式网格融合视觉语言与分割模型输出，并借视频扩散模型合成关节假设，实现无运动观测下的部件分解与关节估计。<br>
-<sub>Daeun Lee et al. · ECCV 2026 · 2026-06-17 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2607.27749>)</sub>
-
-`19` **[AssemblyBench：物理感知的复杂工业物体装配](<https://openaccess.thecvf.com/content/CVPR2026/papers/Li_AssemblyBench_Physics-Aware_Assembly_of_Complex_Industrial_Objects_CVPR_2026_paper.pdf>)**<br>
-提出含 2789 个工业物体的多模态装配数据集 AssemblyBench 及预测装配顺序与轨迹的 AssemblyDyno 模型。<br>
-<sub>Danrui Li et al. · CVPR 2026 · 2026-02-20 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2605.12845>)</sub>
-
-`30` **[AtomicVLA：释放机器人原子技能学习的潜力](<https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_AtomicVLA_Unlocking_the_Potential_of_Atomic_Skill_Learning_in_Robots_CVPR_2026_paper.pdf>)**<br>
-提出 AtomicVLA 统一规划与执行框架，用原子技能库和 SG-MoE 提升长程操作与持续学习能力。<br>
-<sub>Likui Zhang et al. · CVPR 2026 · 2026-02-20 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2603.07648>)</sub>
-
-[更多论文 ↗](https://mmaihot.com/zh/papers?direction=embodied)
-
 <a id="picks-vision-language"></a>
 
-#### 图文理解 &nbsp; <sub>5 篇 · 2 个代码仓库</sub>
+#### 图文理解 &nbsp; <sub>8 篇 · 1 个代码仓库</sub>
 
-`06` **[MoganOCR-TR 与 TurkishOCR-Bench：面向土耳其语文档解析的视觉语言 OCR 模型与页面级基准](<https://arxiv.org/abs/2612.41708>)**<br>
-提出 2B 参数视觉语言模型 MoganOCR-TR，将土耳其语页面图像转为含表格与公式的 Markdown，并发布 488 页基准评测 18 个模型。<br>
-<sub>Furkan Yilmaz et al. · arXiv 2612.41708 · 2026-12-29 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.41708>) · [GitHub ★&nbsp;1](<https://github.com/moganai/TurkishOCR-Bench>)</sub>
+`05` **[CounterGround3D：基于反事实干预探查与改进 3D LMM 定位能力](<https://arxiv.org/abs/2612.50188>)**<br>
+提出反事实干预基准 CounterGround3D，揭示 3D LMM 过度依赖语言先验，并提出 m2DPO 框架提升定位能力。<br>
+<sub>Quan Liu et al. · arXiv 2612.50188 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.50188>)</sub>
 
-`11` **[ARISA：基于多模态的无人机 LiDAR 点云语义分割自适应残差图像采样架构](<https://arxiv.org/abs/2612.51029>)**<br>
-提出 ARISA 架构，通过自适应残差图像采样校正 LiDAR 与 RGB 配准误差，在 UAVScenes 和 SynDrone 上取得前景 mIoU 0.784 和 0.705。<br>
-<sub>Saqib Alam Ansari et al. · arXiv 2612.51029 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.51029>)</sub>
+`06` **[CulturalScenes：图像生成器是否尊重当地文化规范？](<https://arxiv.org/abs/2612.50873>)**<br>
+提出 CulturalScenes 基准评估文生图模型的文化对齐，发现多数违规请求仍被生成。<br>
+<sub>Omar Abdelnasser et al. · arXiv 2612.50873 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.50873>)</sub>
 
-`13` **[唤醒 Verbalizer 取证：面向 MLLM 中 AI 生成图像检测的免训练读出对齐方法](<https://arxiv.org/abs/2612.49913>)**<br>
-提出免训练的 FRA 方法，通过词汇投影权重编码取证方向，在冻结 MLLM 上实现跨生成器的 AI 生成图像检测。<br>
-<sub>Changshuo Wang et al. · arXiv 2612.49913 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.49913>)</sub>
+`07` **[DirectDraw：用视觉语言模型评估免提案的 3D 车辆标注用于检测器训练](<https://arxiv.org/abs/2612.50067>)**<br>
+DirectDraw 用 VLM 从单帧传感器视图生成 3D 车辆标注，替代 LiDAR 高度后标签 3D AP 从 50.51 升至 61.58，检测器 3D AP 从 57.23 升至 65.75。<br>
+<sub>Yumin Han, Dong-Hee Paek · arXiv 2612.50067 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.50067>)</sub>
 
-`14` **[基于视觉语言模型从街景图像编码 iRAP 道路属性的基准测试](<https://arxiv.org/abs/2612.50339>)**<br>
-微调开源 VLM 从街景图像自动编码 iRAP 道路属性，在多视角下超越卷积基线并展现跨区域迁移能力。<br>
-<sub>Zhi Hern Tom et al. · arXiv 2612.50339 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.50339>)</sub>
+`08` **[通过视觉语言模型反馈发现机器地图阅读的顺序色彩编码](<https://arxiv.org/abs/2612.49971>)**<br>
+提出基于 VLM 阅读反馈的闭环框架优化地图顺序色带配色，机器学习配色在独立地图上表现与 ColorBrewer 相当。<br>
+<sub>Chengyun Zhou et al. · arXiv 2612.49971 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.49971>)</sub>
 
-`18` **[像苏格拉底一样提问：Socrates 帮助 VLM 理解遥感图像](<https://openaccess.thecvf.com/content/CVPR2026/papers/Shao_Asking_like_Socrates_Socrates_helps_VLMs_understand_remote_sensing_images_CVPR_2026_paper.pdf>)**<br>
-提出 RS-EoT 迭代视觉证据寻求范式与 SocraticAgent 自博弈系统，缓解遥感 VLM 的伪推理问题。<br>
-<sub>Run Shao et al. · CVPR 2026 · 2026-02-20 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2511.22396>) · [GitHub ★&nbsp;27](<https://github.com/GeoX-Lab/Asking_like_Socrates>)</sub>
+`10` **[DualTCVA：面向多标签零样本学习的双路径文本条件化视觉适配](<https://arxiv.org/abs/2612.49773>)**<br>
+DualTCVA 通过双路径文本条件化视觉适配改进 CLIP 多标签零样本识别，在 MS-COCO 和 NUS-WIDE 上取得 86.71% 和 54.50% mAP。<br>
+<sub>Xiaowen Yan et al. · arXiv 2612.49773 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.49773>)</sub>
+
+`12` **[少样本与类别无关目标计数：面向可靠开放世界数值感知的机制驱动综述](<https://arxiv.org/abs/2612.49900>)**<br>
+综述少样本与类别无关目标计数，提出目标引导与计算机制两轴框架，分析目标表示、交互与数值解码链条及可靠性瓶颈。<br>
+<sub>Gang Lyu et al. · arXiv 2612.49900 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.49900>)</sub>
+
+`22` **[注意力头是互补的视觉单元：通过自适应视觉线索聚焦缓解 LVLM 幻觉](<https://openreview.net/pdf?id=q8PFA0lviK>)**<br>
+从注意力头视角揭示视觉线索互补性及生成中衰减现象，提出免训练 VerDA 方法缓解 LVLM 幻觉。<br>
+<sub>Zhenglin Hua et al. · NeurIPS 2026 · 2026-09-24 · [速读](<https://mmaihot.com/zh/papers/title%3Ae4b3fc28b0b8652d83f3edba1df148637e674781d7f964f34c50dcc20a6829da>) · [GitHub ★&nbsp;3](<https://github.com/huazhenglin2003/VerDA>)</sub>
+
+`29` **[面向持续 VQA 组合泛化的注意力 logit 引导](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12527.pdf>)**<br>
+提出 Q-STEER 框架，通过按需扩展专家与注意力漂移引导，缓解持续 VQA 中的遗忘并提升组合泛化。<br>
+<sub>Suyoung Yang · ECCV 2026 · 2026-06-17 · [速读](<https://mmaihot.com/zh/papers/title%3Aac023c038b137769022440067683f90029c8c07ada5b1828dba5d03bdc5cfde7>)</sub>
 
 [更多论文 ↗](https://mmaihot.com/zh/papers?direction=vision-language)
+
+<a id="picks-foundation"></a>
+
+#### 通用研究 &nbsp; <sub>6 篇 · 1 个代码仓库</sub>
+
+`02` **[COVE：面向流式持续视觉指令微调的概念词表演化](<https://arxiv.org/abs/2612.50699>)**<br>
+提出 COVE 方法，将持续视觉指令微调组织为动态演化的概念词表，在流式异构数据下提升持续性能并显著缓解灾难性遗忘。<br>
+<sub>Zixin Tong et al. · arXiv 2612.50699 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.50699>)</sub>
+
+`18` **[基于自适应 SVD 结构对抗对齐的灰盒大型视觉语言模型攻击](<https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26c/liu26c.pdf>)**<br>
+提出灰盒攻击方法，仅访问视觉编码器，通过 SVD 子空间语义对齐扰动视觉特征以匹配目标文本。<br>
+<sub>Daizong Liu et al. · ICML 2026 · 2026-04-30 · [速读](<https://mmaihot.com/zh/papers/title%3A5a8ac195aec9e9bb1269d37d16ffebef95a70c8b6ee6ea116b724d15a8b9779f>)</sub>
+
+`20` **[Attend to Anything：统一人类注意力建模的基础模型](<https://proceedings.mlr.press/v306/zhao26bc.html>)**<br>
+提出多模态基础模型 AAM，以层级语言提示与扩散时序演化统一图像、视频和音视频注意力建模，在 16 个基准上平均超越 SOTA 约 6%。<br>
+<sub>Wenzhuo Zhao et al. · ICML 2026 · 2026-04-30 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2606.03540>) · [GitHub ★&nbsp;17](<https://github.com/wz-zhao/Attend-to-Anything>)</sub>
+
+`21` **[人类与视觉语言模型之间的注意力对齐](<https://openreview.net/pdf?id=6839tYClgV>)**<br>
+论文用 2×2 因子设计训练四个 VLM，发现解码器架构比编码器更主导注意力与人类注视的对齐。<br>
+<sub>Isaac Christian et al. · NeurIPS 2026 · 2026-09-24 · [速读](<https://mmaihot.com/zh/papers/title%3A5b12c466b08266d41b3b155eb7b23b3b0d837697c0e90599c5d7d87724bbfc45>)</sub>
+
+`26` **[注意力即选择器：释放 VLM 注意力用于长文档页面检索](<https://aclanthology.org/2026.acl-long.1117.pdf>)**<br>
+提出 CAPS 框架，利用 VLM 跨模态注意力进行长文档页面检索，以少量对比数据超越嵌入基线并提升 DocQA 准确率。<br>
+<sub>Minfeng Zhu et al. · ACL 2026 · 2026-04-04 · [速读](<https://mmaihot.com/zh/papers/title%3A838729f62457b5dadd093427d00eaa08bdfbfa6285f640c671c383513ec88b07>)</sub>
+
+`27` **[注意力对大小写敏感](<https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1330.pdf>)**<br>
+研究揭示 LLM 与 VLM 中字母大小写会改变内部注意力分配，但注意力集中并不必然提升准确率。<br>
+<sub>Maximilian Dillitzer et al. · ECCV 2026 · 2026-06-17 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2608.03711>)</sub>
+
+[更多论文 ↗](https://mmaihot.com/zh/papers?direction=foundation)
+
+<a id="picks-embodied"></a>
+
+#### 空间具身 &nbsp; <sub>5 篇 · 1 个代码仓库</sub>
+
+`01` **[CFG-DAgger：从纠正中学习，规避错误](<https://arxiv.org/abs/2612.51021>)**<br>
+提出无需遥操作的失败轨迹利用方法，通过正负标签条件流策略与分类器无关引导，在机器人操作任务上超越 HG-DAgger 和 RECAP。<br>
+<sub>Xi Zhang et al. · arXiv 2612.51021 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.51021>)</sub>
+
+`09` **[穿越野火烟雾：自动驾驶视觉-语言-动作模型的闭环基准测试与故障诊断](<https://arxiv.org/abs/2612.49912>)**<br>
+论文构建烟雾与晴空对照的闭环驾驶基准，评估七个 VLA 模型，并提出 Lane-Probe Pull 修正轨迹曲率。<br>
+<sub>Parthib Roy et al. · arXiv 2612.49912 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.49912>)</sub>
+
+`13` **[FlowTether：面向流匹配视觉-语言-动作模型的嵌套漂移在线策略蒸馏](<https://arxiv.org/abs/2612.50536>)**<br>
+提出 FlowTether 在线策略蒸馏框架，通过双尺度连续监督与受控 rollout 采集解决流匹配 VLA 嵌套漂移问题，在 LIBERO 等基准上大幅提升紧凑学生性能。<br>
+<sub>Jingliang Gu · arXiv 2612.50536 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.50536>)</sub>
+
+`23` **[RetrieveVGGT：基于 Query-Key 相似度检索的无训练长上下文流式 3D 重建](<https://openreview.net/pdf?id=jAIfluCaNL>)**<br>
+将 VGGT 上下文构建转化为检索问题，用首层注意力 Query-Key 相似度选取历史帧，实现恒定内存的流式 3D 重建。<br>
+<sub>Zichen Zou et al. · NeurIPS 2026 · 2026-09-24 · [速读](<https://mmaihot.com/zh/papers/title%3Af9a8d1d5638d232b3590e20be62ac9d9803ba1513ff51b2922035e3a706ac4ce>) · [GitHub ★&nbsp;30](<https://github.com/zzctmd/RetrieveVGGT>)</sub>
+
+`30` **[基于注意力的视觉-语言记忆用于空间推理](<https://hongsong-wang.github.io/ECCV2026/>)**<br>
+提出带双记忆模块的 VLM²，从 2D 视频构建 3D 感知表征，实现高效视频空间推理。<br>
+<sub>Zuntao Liu et al. · ECCV 2026 · 2026-06-17 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2511.20644>)</sub>
+
+[更多论文 ↗](https://mmaihot.com/zh/papers?direction=embodied)
 
 <a id="picks-generation"></a>
 
 #### 生成与 3D 建模 &nbsp; <sub>5 篇 · 3 个代码仓库</sub>
 
-`20` **[Astraea：面向视频扩散 Transformer 的 Token 级加速框架](<https://openreview.net/pdf?id=e8P4Oo8S6U>)**<br>
-Astraea 通过轻量 token 选择、稀疏注意力与进化搜索配置，在保持视频质量的同时显著加速 vDiT 推理。<br>
-<sub>Haosong Liu et al. · ICLR 2026 · 2026-01-25 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2506.05096>)</sub>
+`14` **[Forgedit-XL：基于噪声潜变量的选择性交叉注意力遗忘实现文本引导图像编辑](<https://arxiv.org/abs/2612.50970>)**<br>
+提出 Forgedit-XL 框架，在冻结 SDXL 上学习轻量参考交叉注意力投影，通过选择性遗忘与源图噪声初始化实现高保真文本引导图像编辑。<br>
+<sub>Shansi Han et al. · arXiv 2612.50970 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.50970>)</sub>
 
-`22` **[AsymPipe：通过非对称感知流水线并行加速大规模 DiT 图像编辑](<https://openreview.net/pdf?id=zvdQTz8byr>)**<br>
-AsymPipe 提出免训练的算法-系统协同框架，利用编辑与非编辑区域的时空非对称性并配合负载均衡令牌重排，加速大规模 DiT 图像编辑推理。<br>
-<sub>Huage Deng et al. · NeurIPS 2026 · 2026-09-24 · [速读](<https://mmaihot.com/zh/papers/title%3A10088a8b2b16ab25c86b7db755e4ac7bd976ef95da88fad3a94977ecd3eac4c0>) · [GitHub ★&nbsp;2](<https://github.com/Yaegaki1Erika/AsymPipe>)</sub>
+`15` **[不要忘记"不"：统一多模态模型中否定的追踪与增强](<https://arxiv.org/abs/2612.50392>)**<br>
+统一多模态模型在图像生成中忽略否定语义，论文追踪否定线索在 MLP 神经元中的存储与衰减机制，提出无需训练地放大否定线索以提升生成遵循度。<br>
+<sub>Jiyoon Kim et al. · arXiv 2612.50392 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.50392>)</sub>
 
-`25` **[用于对齐文本到图像生成的异步去噪扩散模型](<https://openreview.net/pdf?id=ZHb4bduWkM>)**<br>
-提出异步扩散模型，为不同像素分配不同时间步，让提示相关区域参考更清晰上下文，从而改善文本到图像对齐。<br>
-<sub>Zijing Hu et al. · ICLR 2026 · 2026-01-25 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2510.04504>) · [GitHub ★&nbsp;19](<https://github.com/hu-zijing/AsynDM>)</sub>
+`24` **[扩散 Transformer 中的注意力汇：因果分析](<https://proceedings.mlr.press/v306/wu26ax.html>)**<br>
+对文本到图像扩散模型中的注意力汇做免训练因果干预，发现抑制汇不损害语义对齐，但引起汇特异的感知偏移。<br>
+<sub>FANGZHENG WU, Brian Summa · ICML 2026 · 2026-04-30 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2605.09313>) · [GitHub ★&nbsp;6](<https://github.com/wfz666/ICML26-attention-sink>)</sub>
 
-`28` **[AtelierEval：人类与 LLM 作为文生图提示词生成者的智能体评测](<https://proceedings.mlr.press/v306/luo26k.html>)**<br>
-提出 AtelierEval 基准与 AtelierJudge 智能体裁判，系统评测人类与 MLLM 的文生图提示词能力。<br>
-<sub>Hanjun Luo et al. · ICML 2026 · 2026-04-30 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2605.22645>) · [GitHub ★&nbsp;1](<https://github.com/Astarojth/AtelierEval>)</sub>
+`25` **[注意力稀疏性具有输入稳定性：基于离线稀疏度分析与在线 QK 协同聚类的免训练稀疏注意力视频生成方法](<https://proceedings.mlr.press/v306/luo26a.html>)**<br>
+提出 SVOO 免训练稀疏注意力框架，通过离线层敏感度分析与在线双向协同聚类，在七个视频生成模型上实现最高 1.93 倍加速且保持 PSNR 达 29 dB。<br>
+<sub>Jiayi Luo et al. · ICML 2026 · 2026-04-30 · [速读](<https://mmaihot.com/zh/papers/title%3A9401038119117dfd3a12f37416078c5e963bbcf3f363478418dd9958932303da>) · [GitHub ★&nbsp;26](<https://github.com/Mutual-Luo/SVOO>)</sub>
 
-`29` **[AtlasVid：基于解耦全局-局部建模的高效超高清长视频生成](<https://openreview.net/pdf?id=i7HwynFyoG>)**<br>
-提出 AtlasVid 解耦全局-局部框架，通过低分辨率语义代理与层次化局部注意力实现超高清长视频高效生成，60.9 倍加速。<br>
-<sub>Ziyang Mai et al. · NeurIPS 2026 · 2026-09-24 · [速读](<https://mmaihot.com/zh/papers/title%3Ad2a43379c9038e884007669f7c14b922ea1790fe30474b9cde7e530c3cc09067>)</sub>
+`28` **[注意力，可以做出你的决定吗？定位扩散模型中的生成性选择](<https://openaccess.thecvf.com/content/CVPR2026/papers/Zaleska_Attention_May_I_Have_Your_Decision_Localizing_Generative_Choices_in_CVPR_2026_paper.pdf>)**<br>
+本文用探针定位扩散模型中决定隐含属性的自注意力层，并提出 ICM 精准干预方法实现更优去偏生成。<br>
+<sub>Katarzyna Zaleska et al. · CVPR 2026 · 2026-02-20 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2604.06052>) · [GitHub ★&nbsp;3](<https://github.com/kzaleskaa/icm>)</sub>
 
 [更多论文 ↗](https://mmaihot.com/zh/papers?direction=generation)
 
-<a id="picks-foundation"></a>
+<a id="picks-agent"></a>
 
-#### 通用研究 &nbsp; <sub>4 篇</sub>
+#### Agent &nbsp; <sub>2 篇 · 1 个代码仓库</sub>
 
-`08` **[多模态智能的数据基础：第一部分——预训练与中期训练中文本和视觉数据的构建](<https://arxiv.org/abs/2612.39124>)**<br>
-综述多模态预训练与中期训练中文本和视觉数据的构建方法，区分源材料复用与方法复用，比较各数据集的构建步骤与验证流程。<br>
-<sub>Di Yin et al. · arXiv 2612.39124 · 2026-12-24 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.39124>)</sub>
+`03` **[AuthActBench：视觉不确定性下授权感知动作的诊断基准](<https://arxiv.org/abs/2612.49213>)**<br>
+提出 AuthActBench 基准，评估视觉语言模型智能体在视觉不确定性下是否依据授权委托采取行动，发现现有模型普遍忽视授权信息。<br>
+<sub>Yeseul E. Chang et al. · arXiv 2612.49213 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.49213>)</sub>
 
-`21` **[AsymHP：面向视频扩散 Transformer 的负载均衡稀疏注意力](<https://openreview.net/pdf?id=XyeAckrYOC>)**<br>
-提出 AsymHP 运行时系统，利用上一步去噪的逐头稀疏密度在线估计非均匀分配注意力头到各 GPU，解决动态稀疏视频注意力中 GPU 负载不均衡问题，延迟最高提升 1.54 倍。<br>
-<sub>Xinwei Qiang et al. · NeurIPS 2026 · 2026-09-24 · [速读](<https://mmaihot.com/zh/papers/title%3Ac7609f10f7b887e2f33e0cf6164fbb06ecc4673d0e868c6ef8e98080902b37e0>)</sub>
+`16` **[智能体的原子性：暴露、利用与缓解浏览器使用智能体中的 TOCTOU 漏洞](<https://aclanthology.org/2026.findings-emnlp.680.pdf>)**<br>
+论文将网页变化导致的观察-执行时序错配定义为浏览器智能体的 TOCTOU 漏洞，构建 DYNWEB 基准并验证执行前校验可显著缩小可利用窗口。<br>
+<sub>Linxi Jiang et al. · EMNLP 2026 · 2026-08-20 · [速读](<https://mmaihot.com/zh/papers/title%3A5367f72ffcb557ef544a795621ba6739877429162de6ccfe5010407da0985f5f>) · [GitHub ★&nbsp;2](<https://github.com/OSUSecLab/TOCTOU-WebAgent>)</sub>
 
-`23` **[面向鲁棒音视频跨模态泛化的非对称层级锚定](<https://openreview.net/pdf?id=y12FDZrZbA>)**<br>
-提出非对称层级锚定 AHA，用音频 RVQ 层级表征引导视频特征蒸馏，提升跨模态泛化。<br>
-<sub>Bixing Wu et al. · NeurIPS 2026 · 2026-09-24 · [速读](<https://mmaihot.com/zh/papers/title%3A7d1da3d93a991cbeb9d041dcec2c83f8c2506219a3fd2b1b2c435fb4ca47d758>)</sub>
-
-`26` **[面向多模态数据集蒸馏的异步匹配与动态采样](<https://openreview.net/pdf?id=7SgSMKM2KF>)**<br>
-提出异步匹配与动态采样框架 AMD，通过解耦图文轨迹起点并挖掘语义原型，提升多模态数据集蒸馏效果。<br>
-<sub>Ding Qi et al. · ICLR 2026 · 2026-01-25 · [速读](<https://mmaihot.com/zh/papers/title%3A6dc269bc742d5ccab63578792b0808fddcc13a13ba3bc515943724e85e35080f>)</sub>
-
-[更多论文 ↗](https://mmaihot.com/zh/papers?direction=foundation)
+[更多论文 ↗](https://mmaihot.com/zh/papers?direction=agent)
 
 <a id="picks-video"></a>
 
-#### 视频理解 &nbsp; <sub>3 篇 · 2 个代码仓库</sub>
+#### 视频理解 &nbsp; <sub>2 篇 · 1 个代码仓库</sub>
 
-`04` **[通过反事实音频-文本干预改进指代音视频分割中的音频接地](<https://arxiv.org/abs/2612.44220>)**<br>
-提出 CATI 反事实数据增强流水线和 MISA 音视频 MLLM 分割框架，解决指代音视频分割中音频接地的捷径学习问题。<br>
-<sub>Jun-Chuan Chiew et al. · arXiv 2612.44220 · 2026-12-29 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.44220>) · [GitHub ★&nbsp;3](<https://github.com/kyoyachuan/CATI>)</sub>
+`04` **[基于多模态大语言模型的视频时刻检索连续时间建模](<https://arxiv.org/abs/2612.49848>)**<br>
+提出连续时间建模框架，用专用 Time Decoder 直接预测连续时间并引入 Time Encoder 实现时间回归优化，在多个基准上超越离散时间基线。<br>
+<sub>Takehiro Imamura et al. · arXiv 2612.49848 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.49848>)</sub>
 
-`17` **[随着故事展开：像人一样观看电影并识别角色](<https://openreview.net/pdf?id=S1TjnedI67>)**<br>
-提出角色命名任务，仅凭电影视频与对白识别主要角色并赋名，构建数据集与渐进式角色库框架。<br>
-<sub>Zhongrui Gui et al. · NeurIPS 2026 · 2026-09-24 · [速读](<https://mmaihot.com/zh/papers/title%3Ad89448dd9b3c74c23c36c59fe1e4d7aa24a91c88dee38c978f633a599f47d2d2>) · [GitHub ★&nbsp;3](<https://github.com/zhrgui/StreamCast>)</sub>
-
-`27` **[面向流式密集视频描述的双智能体异步时序建模框架](<https://openaccess.thecvf.com/content/CVPR2026/papers/Tang_Asynchronous_Temporal_Modeling_with_Two-Agent_Framework_for_Streaming_Dense_Video_CVPR_2026_paper.pdf>)**<br>
-提出 Takusen 双智能体异步框架，用小模型检测事件边界、大模型生成描述，消除阈值依赖并解决训练推理不匹配问题。<br>
-<sub>Yolo Y. Tang et al. · CVPR 2026 · 2026-02-20 · [速读](<https://mmaihot.com/zh/papers/title%3A8af7ce6800e3183d56f53e090ec2a2b7c9158f7ed27a7f2958a2b48131952c32>)</sub>
+`19` **[先注视再注意力：通过自回归注视实现高效可扩展的视频理解](<https://openaccess.thecvf.com/content/CVPR2026/papers/Shi_Attend_Before_Attention_Efficient_and_Scalable_Video_Understanding_via_Autoregressive_CVPR_2026_paper.pdf>)**<br>
+AutoGaze 在 ViT 或 MLLM 前自回归选取多尺度关键 patch，减少 4 至 100 倍视觉 token 并加速长高分辨率视频理解。<br>
+<sub>Baifeng Shi et al. · CVPR 2026 · 2026-02-20 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2603.12254>) · [GitHub ★&nbsp;311](<https://github.com/NVlabs/AutoGaze>)</sub>
 
 [更多论文 ↗](https://mmaihot.com/zh/papers?direction=video)
 
 <a id="picks-world-model"></a>
 
-#### 世界模型 &nbsp; <sub>2 篇 · 1 个代码仓库</sub>
+#### 世界模型 &nbsp; <sub>1 篇</sub>
 
-`01` **[DreamOne：仅视频想象实现自我改进的统一世界动作模型](<https://arxiv.org/abs/2612.51192>)**<br>
-DreamOne 利用世界动作模型的视频生成与理解能力，在测试时想象未来轨迹并自我奖励，无需动作标签即可提升机器人对未见任务的泛化。<br>
-<sub>Junyu Zhang et al. · arXiv 2612.51192 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.51192>) · [GitHub ★&nbsp;3](<https://github.com/jyzhang1208/DreamOne>)</sub>
-
-`05` **[Kinvas：基于运动学画布锚定世界动作模型](<https://arxiv.org/abs/2612.44926>)**<br>
-提出 Kinvas-WAM，利用机器人自身运动学先验渲染 kinematic canvas，将动作预测与未来观测联合建模，在多个基准上超越 RGB 基线。<br>
-<sub>Weirong Chen et al. · arXiv 2612.44926 · 2026-12-29 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.44926>)</sub>
+`11` **[通过下一帧预测与智能体群体进化物理模拟器](<https://arxiv.org/abs/2612.51061>)**<br>
+利用智能体群体最小化真实机器人视频上的下一帧预测误差，重写物理模拟器源码，使其在验证集上超越 Cosmos 3 Super。<br>
+<sub>Lunjun Zhang, Jimmy Ba · arXiv 2612.51061 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.51061>)</sub>
 
 [更多论文 ↗](https://mmaihot.com/zh/papers?direction=world-model)
 
-<a id="picks-audio"></a>
+<a id="picks-interdisciplinary"></a>
 
-#### 音频语音 &nbsp; <sub>1 篇</sub>
+#### 交叉学科 &nbsp; <sub>1 篇</sub>
 
-`09` **[一种 60.6 mW、0.386 mm²的自动语音识别加速器，采用 K/V 局部 Token 合并与相位感知调度](<https://arxiv.org/abs/2612.50550>)**<br>
-提出低功耗 ASR 加速器，通过 KV 局部 Token 合并与相位感知调度在 16nm 工艺下实现高效语音识别。<br>
-<sub>Tseng-Jen Li, Tian-Sheuan Chang · arXiv 2612.50550 · 2027-01-01 · [速读](<https://mmaihot.com/zh/papers/arxiv%3A2612.50550>)</sub>
+`17` **[AttTok：将属性 token 与生成式预训练视觉语言模型结合以用于医学图像理解](<https://openreview.net/pdf?id=UjSoF5CM09>)**<br>
+提出属性 token 与属性中心适配器及匹配损失，缓解医学属性混淆，提升诊断与 VQA 表现。<br>
+<sub>Hualiang Wang et al. · ICLR 2026 · 2026-01-25 · [速读](<https://mmaihot.com/zh/papers/title%3Ae3bd027434f6ea26c0dd1f013681e7573e7fddb6a636c4a6a733b6ee1ba4dafc>)</sub>
 
-[更多论文 ↗](https://mmaihot.com/zh/papers?direction=audio)
-
-<a id="picks-agent"></a>
-
-#### Agent &nbsp; <sub>1 篇 · 1 个代码仓库</sub>
-
-`24` **[AsyncWebRL：面向多步视觉网页智能体的高效异步强化学习](<https://aclanthology.org/2026.findings-emnlp.1352.pdf>)**<br>
-提出异步强化学习系统与常数归一化 GRPO，提升视觉网页智能体训练效率与成功率。<br>
-<sub>Hao Bai et al. · EMNLP 2026 · 2026-08-20 · [速读](<https://mmaihot.com/zh/papers/doi%3A10.18653%2F2026.findings-emnlp.1352>) · [GitHub ★&nbsp;50](<https://github.com/microsoft/webgym>)</sub>
-
-[更多论文 ↗](https://mmaihot.com/zh/papers?direction=agent)
+[更多论文 ↗](https://mmaihot.com/zh/papers?direction=interdisciplinary)
 
 <sub>编号对应本期清单。每篇标注 arXiv 公告日或会议录用日，排名和 Star 数取自收录时。</sub>
 <!-- papers:end -->

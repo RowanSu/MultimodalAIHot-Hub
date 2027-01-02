@@ -1,5 +1,352 @@
 [
   {
+    "id": "arxiv:2612.51021",
+    "kind": "arxiv",
+    "title": "CFG-DAgger: Learning from Corrections, Steering Away from Mistakes",
+    "titleZh": "CFG-DAgger：从纠正中学习，规避错误",
+    "line": "提出无需遥操作的失败轨迹利用方法，通过正负标签条件流策略与分类器无关引导，在机器人操作任务上超越HG-DAgger和RECAP。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.51021",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T10:25:25.838689+00:00",
+    "url": "https://arxiv.org/abs/2612.51021",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.51021",
+    "authors": [
+      "Xi Zhang",
+      "Caicheng Wang",
+      "Ziyuan Qin",
+      "Shuo Li",
+      "Zipeng Ye",
+      "Jie Hu"
+    ],
+    "arxivId": "2612.51021",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.51021",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T11:10:38.926Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "arxiv:2612.49912",
+    "kind": "arxiv",
+    "title": "Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving",
+    "titleZh": "穿越野火烟雾：自动驾驶视觉-语言-动作模型的闭环基准测试与故障诊断",
+    "line": "论文构建烟雾与晴空对照的闭环驾驶基准，评估七个VLA模型，并提出Lane-Probe Pull修正轨迹曲率。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.49912",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.280976+00:00",
+    "url": "https://arxiv.org/abs/2612.49912",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.49912",
+    "authors": [
+      "Parthib Roy",
+      "Wesley Maia",
+      "Ross Greer"
+    ],
+    "arxivId": "2612.49912",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-driving",
+        "zh": "自动驾驶",
+        "en": "Autonomous Driving"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.49912",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T05:10:37.755Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "arxiv:2612.50536",
+    "kind": "arxiv",
+    "title": "FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift",
+    "titleZh": "FlowTether：面向流匹配视觉-语言-动作模型的嵌套漂移在线策略蒸馏",
+    "line": "提出FlowTether在线策略蒸馏框架，通过双尺度连续监督与受控rollout采集解决流匹配VLA嵌套漂移问题，在LIBERO等基准上大幅提升紧凑学生性能。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "arXiv 2612.50536",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.134748+00:00",
+    "url": "https://arxiv.org/abs/2612.50536",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.50536",
+    "authors": [
+      "Jingliang Gu"
+    ],
+    "arxivId": "2612.50536",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-robotics",
+        "zh": "机器人作业",
+        "en": "Robotic Work"
+      },
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "manipulation",
+        "zh": "机器人操作",
+        "en": "Manipulation"
+      },
+      {
+        "id": "vla",
+        "zh": "VLA",
+        "en": "VLA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.50536",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T05:10:47.841Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "title:f9a8d1d5638d232b3590e20be62ac9d9803ba1513ff51b2922035e3a706ac4ce",
+    "kind": "arxiv",
+    "title": "Attention Itself Could Retrieve. RetrieveVGGT: Training-Free Long Context Streaming 3D Reconstruction via Query-Key Similarity Retrieval",
+    "titleZh": "RetrieveVGGT：基于Query-Key相似度检索的无训练长上下文流式3D重建",
+    "line": "将VGGT上下文构建转化为检索问题，用首层注意力Query-Key相似度选取历史帧，实现恒定内存的流式3D重建。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=jAIfluCaNL",
+    "site": "https://mmaihot.com/papers/title%3Af9a8d1d5638d232b3590e20be62ac9d9803ba1513ff51b2922035e3a706ac4ce",
+    "authors": [
+      "Zichen Zou",
+      "Xiaosong Jia",
+      "Zuxuan Wu",
+      "Yu-Gang Jiang"
+    ],
+    "arxivId": "2605.09644",
+    "conferenceUrl": "https://openreview.net/pdf?id=jAIfluCaNL",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.09644",
+        "likes": 14,
+        "views": 261,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T17:10:58.405Z"
+      },
+      "paperLinks": {
+        "matched": false,
+        "projectUrl": "https://zzctmd.github.io/RetrieveVGGT/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "github": {
+        "stars": 30,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:45:51.774Z",
+        "repository": "zzctmd/RetrieveVGGT"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "arxiv:2511.20644",
+    "kind": "arxiv",
+    "title": "Attention-based Vision-Language Memory for Spatial Reasoning",
+    "titleZh": "基于注意力的视觉-语言记忆用于空间推理",
+    "line": "提出带双记忆模块的VLM²，从2D视频构建3D感知表征，实现高效视频空间推理。",
+    "topics": [
+      {
+        "slug": "embodied",
+        "name": "空间具身"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:05.200564+00:00",
+    "url": "https://hongsong-wang.github.io/ECCV2026/",
+    "site": "https://mmaihot.com/papers/arxiv%3A2511.20644",
+    "authors": [
+      "Zuntao Liu",
+      "Zuntao Liu",
+      "Taimeng Fu",
+      "Shaoshu Su",
+      "Cherie Ho",
+      "Chen Wang"
+    ],
+    "arxivId": "2511.20644",
+    "conferenceUrl": "https://hongsong-wang.github.io/ECCV2026/",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-spatial",
+        "zh": "空间计算研究",
+        "en": "Spatial Computing Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "3d",
+        "zh": "三维理解",
+        "en": "3D Understanding"
+      },
+      {
+        "id": "spatial",
+        "zh": "空间推理",
+        "en": "Spatial Reasoning"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2511.20644",
+        "likes": 45,
+        "views": 943,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T10:10:49.869Z"
+      },
+      "paperLinks": {
+        "arxivId": "2511.20644",
+        "matched": true,
+        "pdfUrl": "https://hongsong-wang.github.io/ECCV2026/",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2511.20644",
+        "upvotes": 0,
+        "observedAt": "2026-12-27T05:25:37.430Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
     "id": "arxiv:2612.51119",
     "kind": "arxiv",
     "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",

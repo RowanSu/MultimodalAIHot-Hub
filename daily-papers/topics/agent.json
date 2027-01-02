@@ -1,5 +1,137 @@
 [
   {
+    "id": "arxiv:2612.49213",
+    "kind": "arxiv",
+    "title": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
+    "titleZh": "AuthActBench：视觉不确定性下授权感知动作的诊断基准",
+    "line": "提出AuthActBench基准，评估视觉语言模型智能体在视觉不确定性下是否依据授权委托采取行动，发现现有模型普遍忽视授权信息。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "arXiv 2612.49213",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.405076+00:00",
+    "url": "https://arxiv.org/abs/2612.49213",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.49213",
+    "authors": [
+      "Yeseul E. Chang",
+      "Woosang Lim",
+      "Jaewoo Lee"
+    ],
+    "arxivId": "2612.49213",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.49213",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T05:10:30.241Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "title:5367f72ffcb557ef544a795621ba6739877429162de6ccfe5010407da0985f5f",
+    "kind": "conference",
+    "title": "Atomicity for Agents: Exposing, Exploiting, and Mitigating TOCTOU Vulnerabilities in Browser-Use Agents",
+    "titleZh": "智能体的原子性：暴露、利用与缓解浏览器使用智能体中的TOCTOU漏洞",
+    "line": "论文将网页变化导致的观察-执行时序错配定义为浏览器智能体的TOCTOU漏洞，构建DYNWEB基准并验证执行前校验可显著缩小可利用窗口。",
+    "topics": [
+      {
+        "slug": "agent",
+        "name": "Agent"
+      }
+    ],
+    "venue": "EMNLP 2026",
+    "date": "2026-08-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-08-20",
+      "url": "https://2026.emnlp.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:34.031422+00:00",
+    "url": "https://aclanthology.org/2026.findings-emnlp.680.pdf",
+    "site": "https://mmaihot.com/papers/title%3A5367f72ffcb557ef544a795621ba6739877429162de6ccfe5010407da0985f5f",
+    "authors": [
+      "Linxi Jiang",
+      "Zhijie Liu",
+      "Haotian Luo",
+      "Zhiqiang Lin"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.findings-emnlp.680.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-agent",
+        "zh": "智能体技术研究",
+        "en": "Agent Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "gui",
+        "zh": "界面操作",
+        "en": "GUI"
+      },
+      {
+        "id": "web",
+        "zh": "网页操作",
+        "en": "Web"
+      },
+      {
+        "id": "planning",
+        "zh": "规划记忆",
+        "en": "Planning & Memory"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "pdfUrl": "https://aclanthology.org/2026.findings-emnlp.680.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/emnlp2026/"
+      },
+      "github": {
+        "stars": 2,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:18:30.557Z",
+        "repository": "OSUSecLab/TOCTOU-WebAgent"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
     "id": "doi:10.18653/2026.findings-emnlp.1352",
     "kind": "conference",
     "title": "AsyncWebRL: Efficient Asynchronous Reinforcement Learning for Multi-Step Visual Web Agents",

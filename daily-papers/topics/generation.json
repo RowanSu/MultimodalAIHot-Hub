@@ -1,5 +1,349 @@
 [
   {
+    "id": "arxiv:2612.50970",
+    "kind": "arxiv",
+    "title": "Forgedit-XL: Selective Cross-Attention Forgetting from Noised Latents for Text-Guided Image Editing",
+    "titleZh": "Forgedit-XL：基于噪声潜变量的选择性交叉注意力遗忘实现文本引导图像编辑",
+    "line": "提出Forgedit-XL框架，在冻结SDXL上学习轻量参考交叉注意力投影，通过选择性遗忘与源图噪声初始化实现高保真文本引导图像编辑。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.50970",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T10:25:25.856342+00:00",
+    "url": "https://arxiv.org/abs/2612.50970",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.50970",
+    "authors": [
+      "Shansi Han",
+      "Richard Qi",
+      "Chongji Chang"
+    ],
+    "arxivId": "2612.50970",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "app-creation",
+        "zh": "内容创作",
+        "en": "Content Creation"
+      },
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.50970",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T11:10:38.233Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "arxiv:2612.50392",
+    "kind": "arxiv",
+    "title": "Forget Not the \"Not\": Tracing and Boosting Negation in Unified Multimodal Models",
+    "titleZh": "不要忘记\"不\"：统一多模态模型中否定的追踪与增强",
+    "line": "统一多模态模型在图像生成中忽略否定语义，论文追踪否定线索在MLP神经元中的存储与衰减机制，提出无需训练地放大否定线索以提升生成遵循度。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "arXiv 2612.50392",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.152674+00:00",
+    "url": "https://arxiv.org/abs/2612.50392",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.50392",
+    "authors": [
+      "Jiyoon Kim",
+      "Junha Park",
+      "Jaehui Hwang",
+      "Songkuk Kim",
+      "Jong-Seok Lee"
+    ],
+    "arxivId": "2612.50392",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.50392",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T05:10:46.736Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "arxiv:2605.09313",
+    "kind": "arxiv",
+    "title": "Attention Sinks in Diffusion Transformers: A Causal Analysis",
+    "titleZh": "扩散Transformer中的注意力汇：因果分析",
+    "line": "对文本到图像扩散模型中的注意力汇做免训练因果干预，发现抑制汇不损害语义对齐，但引起汇特异的感知偏移。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:12:10.453309+00:00",
+    "url": "https://proceedings.mlr.press/v306/wu26ax.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2605.09313",
+    "authors": [
+      "FANGZHENG WU",
+      "Brian Summa"
+    ],
+    "arxivId": "2605.09313",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/wu26ax.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2605.09313",
+        "likes": 5,
+        "views": 106,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-25T17:10:41.338Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 6,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:58:56.426Z",
+        "repository": "wfz666/ICML26-attention-sink"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "title:9401038119117dfd3a12f37416078c5e963bbcf3f363478418dd9958932303da",
+    "kind": "arxiv",
+    "title": "Attention Sparsity is Input-Stable: Training-Free Sparse Attention for Video Generation via Offline Sparsity Profiling and Online QK Co-Clustering",
+    "titleZh": "注意力稀疏性具有输入稳定性：基于离线稀疏度分析与在线QK协同聚类的免训练稀疏注意力视频生成方法",
+    "line": "提出SVOO免训练稀疏注意力框架，通过离线层敏感度分析与在线双向协同聚类，在七个视频生成模型上实现最高1.93倍加速且保持PSNR达29 dB。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-20T19:45:18.358872+00:00",
+    "url": "https://proceedings.mlr.press/v306/luo26a.html",
+    "site": "https://mmaihot.com/papers/title%3A9401038119117dfd3a12f37416078c5e963bbcf3f363478418dd9958932303da",
+    "authors": [
+      "Jiayi Luo",
+      "Jiayu Chen",
+      "Jiankun Wang",
+      "Cong Wang",
+      "Hanxin Zhu",
+      "Qingyun Sun",
+      "Chen Gao",
+      "Zhibo Chen",
+      "Jianxin Li"
+    ],
+    "arxivId": "2603.18636",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/luo26a.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-gen",
+        "zh": "视频生成",
+        "en": "Video Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.18636",
+        "likes": 12,
+        "views": 231,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-20T23:11:07.960Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.18636",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "github": {
+        "stars": 26,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-20T20:12:26.954Z",
+        "repository": "Mutual-Luo/SVOO"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "arxiv:2604.06052",
+    "kind": "arxiv",
+    "title": "Attention, May I Have Your Decision? Localizing Generative Choices in Diffusion Models",
+    "titleZh": "注意力，可以做出你的决定吗？定位扩散模型中的生成性选择",
+    "line": "本文用探针定位扩散模型中决定隐含属性的自注意力层，并提出ICM精准干预方法实现更优去偏生成。",
+    "topics": [
+      {
+        "slug": "generation",
+        "name": "多模态生成&3D建模"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:16.479723+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zaleska_Attention_May_I_Have_Your_Decision_Localizing_Generative_Choices_in_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2604.06052",
+    "authors": [
+      "Katarzyna Zaleska",
+      "Łukasz Popek",
+      "Monika Wysoczańska",
+      "Kamil Deja"
+    ],
+    "arxivId": "2604.06052",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zaleska_Attention_May_I_Have_Your_Decision_Localizing_Generative_Choices_in_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-generation",
+        "zh": "生成技术研究",
+        "en": "Generative Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "image-gen",
+        "zh": "图像生成",
+        "en": "Image Generation"
+      },
+      {
+        "id": "editing",
+        "zh": "编辑控制",
+        "en": "Editing & Control"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2604.06052",
+        "likes": 6,
+        "views": 94,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T15:10:38.883Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:48:05.010Z",
+        "repository": "kzaleskaa/icm"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
     "id": "arxiv:2506.05096",
     "kind": "arxiv",
     "title": "Astraea: A Token-wise Acceleration Framework for Video Diffusion Transformers",

@@ -1,5 +1,163 @@
 [
   {
+    "id": "arxiv:2612.49848",
+    "kind": "arxiv",
+    "title": "Continuous Time Modeling for Video Moment Retrieval based on Multimodal Large Language Model",
+    "titleZh": "基于多模态大语言模型的视频时刻检索连续时间建模",
+    "line": "提出连续时间建模框架，用专用Time Decoder直接预测连续时间并引入Time Encoder实现时间回归优化，在多个基准上超越离散时间基线。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "arXiv 2612.49848",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.311425+00:00",
+    "url": "https://arxiv.org/abs/2612.49848",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.49848",
+    "authors": [
+      "Takehiro Imamura",
+      "Tatsuya Komatsu",
+      "Hokuto Munakata",
+      "Tomoki Toda"
+    ],
+    "arxivId": "2612.49848",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "temporal",
+        "zh": "时空推理",
+        "en": "Spatiotemporal"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.49848",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T05:10:36.278Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "arxiv:2603.12254",
+    "kind": "arxiv",
+    "title": "Attend Before Attention: Efficient and Scalable Video Understanding via Autoregressive Gazing",
+    "titleZh": "先注视再注意力：通过自回归注视实现高效可扩展的视频理解",
+    "line": "AutoGaze在ViT或MLLM前自回归选取多尺度关键patch，减少4至100倍视觉token并加速长高分辨率视频理解。",
+    "topics": [
+      {
+        "slug": "video",
+        "name": "视频理解"
+      }
+    ],
+    "venue": "CVPR 2026",
+    "date": "2026-02-20",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-02-20",
+      "url": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T03:47:16.321676+00:00",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Shi_Attend_Before_Attention_Efficient_and_Scalable_Video_Understanding_via_Autoregressive_CVPR_2026_paper.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2603.12254",
+    "authors": [
+      "Baifeng Shi",
+      "Stephanie Fu",
+      "Long Lian",
+      "Hanrong Ye",
+      "David Eigen",
+      "Aaron Reite",
+      "Boyi Li",
+      "Jan Kautz",
+      "Song Han",
+      "David M. Chan",
+      "Pavlo Molchanov",
+      "Trevor Darrell",
+      "Hongxu Yin"
+    ],
+    "arxivId": "2603.12254",
+    "conferenceUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Shi_Attend_Before_Attention_Efficient_and_Scalable_Video_Understanding_via_Autoregressive_CVPR_2026_paper.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-video",
+        "zh": "视频分析研究",
+        "en": "Video Analysis Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "video-qa",
+        "zh": "视频问答",
+        "en": "Video QA"
+      },
+      {
+        "id": "long-video",
+        "zh": "长视频",
+        "en": "Long Video"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2603.12254",
+        "likes": 60,
+        "views": 1797,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T15:10:40.013Z"
+      },
+      "paperLinks": {
+        "arxivId": "2603.12254",
+        "matched": true,
+        "pdfUrl": "https://openaccess.thecvf.com/content/CVPR2026/papers/Shi_Attend_Before_Attention_Efficient_and_Scalable_Video_Understanding_via_Autoregressive_CVPR_2026_paper.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/CVPR2026/"
+      },
+      "github": {
+        "stars": 311,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:58:14.514Z",
+        "repository": "NVlabs/AutoGaze"
+      },
+      "huggingface": {
+        "url": "https://huggingface.co/papers/2603.12254",
+        "upvotes": 21,
+        "observedAt": "2026-12-27T19:11:06.692Z"
+      },
+      "codeOrigin": "huggingface"
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
     "id": "arxiv:2612.44220",
     "kind": "arxiv",
     "title": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",

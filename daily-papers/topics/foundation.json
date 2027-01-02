@@ -1,5 +1,427 @@
 [
   {
+    "id": "arxiv:2612.50699",
+    "kind": "arxiv",
+    "title": "COVE: Concept Vocabulary Evolution for Streaming Continual Visual Instruction Tuning",
+    "titleZh": "COVE：面向流式持续视觉指令微调的概念词表演化",
+    "line": "提出COVE方法，将持续视觉指令微调组织为动态演化的概念词表，在流式异构数据下提升持续性能并显著缓解灾难性遗忘。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "arXiv 2612.50699",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.060671+00:00",
+    "url": "https://arxiv.org/abs/2612.50699",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.50699",
+    "authors": [
+      "Zixin Tong",
+      "Zhiqiang Gao",
+      "Yang Li"
+    ],
+    "arxivId": "2612.50699",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.50699",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T06:10:39.696Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "title:5a8ac195aec9e9bb1269d37d16ffebef95a70c8b6ee6ea116b724d15a8b9779f",
+    "kind": "conference",
+    "title": "Attacking Gray-Box Large Vision-Language Models with Adaptive SVD-Structured Adversarial Alignment",
+    "titleZh": "基于自适应SVD结构对抗对齐的灰盒大型视觉语言模型攻击",
+    "line": "提出灰盒攻击方法，仅访问视觉编码器，通过SVD子空间语义对齐扰动视觉特征以匹配目标文本。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:13:49.715049+00:00",
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26c/liu26c.pdf",
+    "site": "https://mmaihot.com/papers/title%3A5a8ac195aec9e9bb1269d37d16ffebef95a70c8b6ee6ea116b724d15a8b9779f",
+    "authors": [
+      "Daizong Liu",
+      "Xiaowen Cai",
+      "Junhao Dong",
+      "Zhongliang Guo",
+      "Xiaoye Qu",
+      "Runwei Guan",
+      "Xiang Fang",
+      "Dengpan Ye"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26c/liu26c.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26c/liu26c.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "arxiv:2606.03540",
+    "kind": "arxiv",
+    "title": "Attend to Anything: Foundation Model for Unified Human Attention Modeling",
+    "titleZh": "Attend to Anything：统一人类注意力建模的基础模型",
+    "line": "提出多模态基础模型AAM，以层级语言提示与扩散时序演化统一图像、视频和音视频注意力建模，在16个基准上平均超越SOTA约6%。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ICML 2026",
+    "date": "2026-04-30",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-30",
+      "url": "https://icml.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T04:20:44.01247+00:00",
+    "url": "https://proceedings.mlr.press/v306/zhao26bc.html",
+    "site": "https://mmaihot.com/papers/arxiv%3A2606.03540",
+    "authors": [
+      "Wenzhuo Zhao",
+      "Ronghao Xian",
+      "Keren Fu",
+      "Qijun Zhao"
+    ],
+    "arxivId": "2606.03540",
+    "conferenceUrl": "https://proceedings.mlr.press/v306/zhao26bc.html",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "training",
+        "zh": "训练方法",
+        "en": "Training"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.03540",
+        "likes": 8,
+        "views": 128,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-22T01:10:38.871Z"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICML2026/"
+      },
+      "github": {
+        "stars": 17,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T09:03:07.039Z",
+        "repository": "wz-zhao/Attend-to-Anything"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "title:5b12c466b08266d41b3b155eb7b23b3b0d837697c0e90599c5d7d87724bbfc45",
+    "kind": "arxiv",
+    "title": "Attention Alignment Between Humans and Vision-Language Models",
+    "titleZh": "人类与视觉语言模型之间的注意力对齐",
+    "line": "论文用2×2因子设计训练四个VLM，发现解码器架构比编码器更主导注意力与人类注视的对齐。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=6839tYClgV",
+    "site": "https://mmaihot.com/papers/title%3A5b12c466b08266d41b3b155eb7b23b3b0d837697c0e90599c5d7d87724bbfc45",
+    "authors": [
+      "Isaac Christian",
+      "Udith Haputhanthri",
+      "Declan Campbell",
+      "Samuel Nastase",
+      "Taylor Webb",
+      "Michael S Graziano"
+    ],
+    "arxivId": "2606.17410",
+    "conferenceUrl": "https://openreview.net/pdf?id=6839tYClgV",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "representation",
+        "zh": "跨模态表征",
+        "en": "Representation"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2606.17410",
+        "likes": 6,
+        "views": 116,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-23T17:10:58.947Z"
+      },
+      "paperLinks": {
+        "arxivId": "2606.17410",
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "title:838729f62457b5dadd093427d00eaa08bdfbfa6285f640c671c383513ec88b07",
+    "kind": "conference",
+    "title": "Attention as Selector: Unlocking VLM Attention for Long Document Page Retrieval",
+    "titleZh": "注意力即选择器：释放VLM注意力用于长文档页面检索",
+    "line": "提出CAPS框架，利用VLM跨模态注意力进行长文档页面检索，以少量对比数据超越嵌入基线并提升DocQA准确率。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ACL 2026",
+    "date": "2026-04-04",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-04-04",
+      "url": "https://2026.aclweb.org/calls/main_conference_papers/"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:07:49.443156+00:00",
+    "url": "https://aclanthology.org/2026.acl-long.1117.pdf",
+    "site": "https://mmaihot.com/papers/title%3A838729f62457b5dadd093427d00eaa08bdfbfa6285f640c671c383513ec88b07",
+    "authors": [
+      "Minfeng Zhu",
+      "Linxin Bao",
+      "Wei Chen",
+      "Linchao Zhu"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://aclanthology.org/2026.acl-long.1117.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "retrieval",
+        "zh": "检索增强",
+        "en": "Retrieval & RAG"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://aclanthology.org/2026.acl-long.1117.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/acl2026/"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/acl2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "arxiv:2608.03711",
+    "kind": "arxiv",
+    "title": "Attention is Case-Sensitive",
+    "titleZh": "注意力对大小写敏感",
+    "line": "研究揭示LLM与VLM中字母大小写会改变内部注意力分配，但注意力集中并不必然提升准确率。",
+    "topics": [
+      {
+        "slug": "foundation",
+        "name": "通用研究"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:09:04.070111+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1330.pdf",
+    "site": "https://mmaihot.com/papers/arxiv%3A2608.03711",
+    "authors": [
+      "Maximilian Dillitzer",
+      "Tin Stribor Sohn",
+      "Jason Corso",
+      "Michael Auerbach"
+    ],
+    "arxivId": "2608.03711",
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1330.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-foundation",
+        "zh": "通用方法研究",
+        "en": "General Methods Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "architecture",
+        "zh": "基础模型",
+        "en": "Foundation Models"
+      },
+      {
+        "id": "trust",
+        "zh": "评测可信",
+        "en": "Evaluation & Trust"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2608.03711",
+        "likes": 10,
+        "views": 118,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2026-12-26T11:10:40.327Z"
+      },
+      "paperLinks": {
+        "arxivId": "2608.03711",
+        "matched": true,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1330.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
     "id": "arxiv:2612.39124",
     "kind": "arxiv",
     "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",

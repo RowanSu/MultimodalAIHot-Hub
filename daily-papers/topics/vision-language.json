@@ -1,5 +1,499 @@
 [
   {
+    "id": "arxiv:2612.50188",
+    "kind": "arxiv",
+    "title": "CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark",
+    "titleZh": "CounterGround3D：基于反事实干预探查与改进3D LMM定位能力",
+    "line": "提出反事实干预基准CounterGround3D，揭示3D LMM过度依赖语言先验，并提出m2DPO框架提升定位能力。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.50188",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.205113+00:00",
+    "url": "https://arxiv.org/abs/2612.50188",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.50188",
+    "authors": [
+      "Quan Liu",
+      "Weihao Xuan",
+      "Junjue Wang",
+      "Naoto Yokoya",
+      "Ling Shao",
+      "Shijian Lu"
+    ],
+    "arxivId": "2612.50188",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.50188",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T05:10:42.487Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "arxiv:2612.50873",
+    "kind": "arxiv",
+    "title": "CulturalScenes: Do Image Generators Respect Local Cultural Norms?",
+    "titleZh": "CulturalScenes：图像生成器是否尊重当地文化规范？",
+    "line": "提出CulturalScenes基准评估文生图模型的文化对齐，发现多数违规请求仍被生成。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.50873",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.016702+00:00",
+    "url": "https://arxiv.org/abs/2612.50873",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.50873",
+    "authors": [
+      "Omar Abdelnasser",
+      "Abdullah Ayman",
+      "Mohammed E. Fouda"
+    ],
+    "arxivId": "2612.50873",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.50873",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T06:10:41.194Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "arxiv:2612.50067",
+    "kind": "arxiv",
+    "title": "DirectDraw: Evaluating Proposal-Free 3D Car Annotation with Vision-Language Models for Detector Training",
+    "titleZh": "DirectDraw：用视觉语言模型评估免提案的3D车辆标注用于检测器训练",
+    "line": "DirectDraw用VLM从单帧传感器视图生成3D车辆标注，替代LiDAR高度后标签3D AP从50.51升至61.58，检测器3D AP从57.23升至65.75。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.50067",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.234585+00:00",
+    "url": "https://arxiv.org/abs/2612.50067",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.50067",
+    "authors": [
+      "Yumin Han",
+      "Dong-Hee Paek"
+    ],
+    "arxivId": "2612.50067",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.50067",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T05:10:40.468Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "arxiv:2612.49971",
+    "kind": "arxiv",
+    "title": "Discovering Sequential Color Encodings for Machine Map Reading through Vision-Language Model Feedback",
+    "titleZh": "通过视觉语言模型反馈发现机器地图阅读的顺序色彩编码",
+    "line": "提出基于VLM阅读反馈的闭环框架优化地图顺序色带配色，机器学习配色在独立地图上表现与ColorBrewer相当。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.49971",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.262791+00:00",
+    "url": "https://arxiv.org/abs/2612.49971",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.49971",
+    "authors": [
+      "Chengyun Zhou",
+      "Yonghe Sun",
+      "Hua Liao",
+      "Wenjia Xu",
+      "Kaichun Zhou",
+      "Mengjie Zhou",
+      "Weihua Dong",
+      "Zhiwei Wei"
+    ],
+    "arxivId": "2612.49971",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.49971",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T05:10:38.975Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "arxiv:2612.49773",
+    "kind": "arxiv",
+    "title": "DualTCVA: Dual-Path Text-Conditioned Visual Adaptation for Multi-Label Zero-Shot Learning",
+    "titleZh": "DualTCVA：面向多标签零样本学习的双路径文本条件化视觉适配",
+    "line": "DualTCVA通过双路径文本条件化视觉适配改进CLIP多标签零样本识别，在MS-COCO和NUS-WIDE上取得86.71%和54.50% mAP。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.49773",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.327014+00:00",
+    "url": "https://arxiv.org/abs/2612.49773",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.49773",
+    "authors": [
+      "Xiaowen Yan",
+      "Xiaohui Zhong",
+      "Jiangnan Li",
+      "Linqing Huang",
+      "Kaixi Wang",
+      "Jinfu Fan"
+    ],
+    "arxivId": "2612.49773",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.49773",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T05:10:35.007Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "arxiv:2612.49900",
+    "kind": "arxiv",
+    "title": "Few-Shot and Class-Agnostic Object Counting: A Mechanism-Driven Survey toward Reliable Open-World Numerical Perception",
+    "titleZh": "少样本与类别无关目标计数：面向可靠开放世界数值感知的机制驱动综述",
+    "line": "综述少样本与类别无关目标计数，提出目标引导与计算机制两轴框架，分析目标表示、交互与数值解码链条及可靠性瓶颈。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "arXiv 2612.49900",
+    "date": "2027-01-01",
+    "dateType": "arxiv-announced",
+    "acceptance": null,
+    "presentation": null,
+    "discoveredAt": "2027-01-01T04:25:22.293722+00:00",
+    "url": "https://arxiv.org/abs/2612.49900",
+    "site": "https://mmaihot.com/papers/arxiv%3A2612.49900",
+    "authors": [
+      "Gang Lyu",
+      "Kai Jiang",
+      "Qiang Chen"
+    ],
+    "arxivId": "2612.49900",
+    "conferenceUrl": null,
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      },
+      {
+        "id": "caption",
+        "zh": "图像描述",
+        "en": "Captioning"
+      },
+      {
+        "id": "multi-image",
+        "zh": "多图理解",
+        "en": "Multi-image"
+      }
+    ],
+    "metrics": {
+      "alphaxiv": {
+        "url": "https://www.alphaxiv.org/abs/2612.49900",
+        "likes": 0,
+        "views": 0,
+        "titles": [],
+        "comments": 0,
+        "observedAt": "2027-01-01T05:10:37.482Z"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "title:e4b3fc28b0b8652d83f3edba1df148637e674781d7f964f34c50dcc20a6829da",
+    "kind": "conference",
+    "title": "Attention Heads are Complementary Visual Units: Mitigating Hallucinations in LVLMs via Adaptive Visual Cues Focusing",
+    "titleZh": "注意力头是互补的视觉单元：通过自适应视觉线索聚焦缓解LVLM幻觉",
+    "line": "从注意力头视角揭示视觉线索互补性及生成中衰减现象，提出免训练VerDA方法缓解LVLM幻觉。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "NeurIPS 2026",
+    "date": "2026-09-24",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-09-24",
+      "url": "https://neurips.cc/Conferences/2026/CallForPapers"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:31:39.432894+00:00",
+    "url": "https://openreview.net/pdf?id=q8PFA0lviK",
+    "site": "https://mmaihot.com/papers/title%3Ae4b3fc28b0b8652d83f3edba1df148637e674781d7f964f34c50dcc20a6829da",
+    "authors": [
+      "Zhenglin Hua",
+      "Yutong Xie",
+      "Yaxin Hou",
+      "Jiawei Tang",
+      "Jinghan He",
+      "Haiyun Guo",
+      "Junfeng Fang",
+      "Yuheng Jia"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=q8PFA0lviK",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      },
+      {
+        "id": "grounding",
+        "zh": "定位识别",
+        "en": "Grounding"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": true,
+        "portalUrl": "https://hongsong-wang.github.io/NeurIPS2026/",
+        "projectUrl": "https://github.com/huazhenglin2003/VerDA"
+      },
+      "conferenceAuthority": "official",
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/NeurIPS2026/"
+      },
+      "github": {
+        "stars": 3,
+        "stars7d": null,
+        "baselineAt": null,
+        "observedAt": "2026-12-16T08:51:03.055Z",
+        "repository": "huazhenglin2003/VerDA"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
+    "id": "title:ac023c038b137769022440067683f90029c8c07ada5b1828dba5d03bdc5cfde7",
+    "kind": "conference",
+    "title": "Attention-Logit Steering to Compositional Generalization for Continual VQA",
+    "titleZh": "面向持续VQA组合泛化的注意力logit引导",
+    "line": "提出Q-STEER框架，通过按需扩展专家与注意力漂移引导，缓解持续VQA中的遗忘并提升组合泛化。",
+    "topics": [
+      {
+        "slug": "vision-language",
+        "name": "图文理解"
+      }
+    ],
+    "venue": "ECCV 2026",
+    "date": "2026-06-17",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-06-17",
+      "url": "https://eccv.ecva.net/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-06T10:06:30.220692+00:00",
+    "url": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12527.pdf",
+    "site": "https://mmaihot.com/papers/title%3Aac023c038b137769022440067683f90029c8c07ada5b1828dba5d03bdc5cfde7",
+    "authors": [
+      "Suyoung Yang"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12527.pdf",
+    "domains": [],
+    "scenarios": [
+      {
+        "id": "research-visual",
+        "zh": "视觉理解研究",
+        "en": "Visual Understanding Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "visual-qa",
+        "zh": "视觉问答",
+        "en": "Visual QA"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12527.pdf",
+        "portalUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ECCV2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
     "id": "arxiv:2612.41708",
     "kind": "arxiv",
     "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",

@@ -1,5 +1,73 @@
 [
   {
+    "id": "title:e3bd027434f6ea26c0dd1f013681e7573e7fddb6a636c4a6a733b6ee1ba4dafc",
+    "kind": "conference",
+    "title": "AttTok: Marrying Attribute Tokens with Generative Pre-trained Vision-Language Models towards Medical Image Understanding",
+    "titleZh": "AttTok：将属性token与生成式预训练视觉语言模型结合以用于医学图像理解",
+    "line": "提出属性token与属性中心适配器及匹配损失，缓解医学属性混淆，提升诊断与VQA表现。",
+    "topics": [
+      {
+        "slug": "interdisciplinary",
+        "name": "交叉学科"
+      }
+    ],
+    "venue": "ICLR 2026",
+    "date": "2026-01-25",
+    "dateType": "accepted",
+    "acceptance": {
+      "date": "2026-01-25",
+      "url": "https://iclr.cc/Conferences/2026/Dates"
+    },
+    "presentation": null,
+    "discoveredAt": "2026-12-04T01:11:45.845998+00:00",
+    "url": "https://openreview.net/pdf?id=UjSoF5CM09",
+    "site": "https://mmaihot.com/papers/title%3Ae3bd027434f6ea26c0dd1f013681e7573e7fddb6a636c4a6a733b6ee1ba4dafc",
+    "authors": [
+      "Hualiang Wang",
+      "Xinyue Xu",
+      "Lehan Wang",
+      "Bin Pu",
+      "Xiaomeng Li"
+    ],
+    "arxivId": null,
+    "conferenceUrl": "https://openreview.net/pdf?id=UjSoF5CM09",
+    "domains": [
+      "medical-imaging"
+    ],
+    "scenarios": [
+      {
+        "id": "app-medical",
+        "zh": "医疗诊疗",
+        "en": "Clinical Care"
+      },
+      {
+        "id": "research-interdisciplinary",
+        "zh": "交叉学科研究",
+        "en": "Interdisciplinary Research"
+      }
+    ],
+    "subtopics": [
+      {
+        "id": "medical-imaging",
+        "zh": "医疗健康",
+        "en": "Healthcare"
+      }
+    ],
+    "metrics": {
+      "paperLinks": {
+        "matched": false,
+        "pdfUrl": "https://openreview.net/pdf?id=UjSoF5CM09",
+        "portalUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      },
+      "portal": {
+        "url": "https://github.com/hongsong-wang/CV_Paper_Portal",
+        "editionUrl": "https://hongsong-wang.github.io/ICLR2026/"
+      }
+    },
+    "huggingFaceTrending": false,
+    "pushedOn": "2027-01-03"
+  },
+  {
     "id": "arxiv:2607.16321",
     "kind": "arxiv",
     "title": "Art Beyond Semantics: Sheaf-Informed Contrastive Learning for Multi-Relational Representations",
